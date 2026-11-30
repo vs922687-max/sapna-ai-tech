@@ -10,6 +10,7 @@
 - [x] Allow up to 10,000 characters in Script to MP4 narration input and API, and clarify the existing 65-second MP4 limit in the FAQ.
 - [x] Make the Script to MP4 narration box visibly larger and show its 10,000-character capacity beside the label.
 - [x] Improve AI Content Creator with streamed complete packages, strict validation, preserved drafts and clear errors.
+- [x] Make direct Gemini the primary provider for chat, AI tools and text AI server functions while preserving the existing streaming format; use Lovable only when Gemini is unconfigured.
 - [x] Add a browser-only festival poster maker with five templates, local lead saving, watermarked download and a clearly labelled demo HD modal.
 - [x] Fix the signed-in homepage 500 caused by notification channel reuse and verify repeated menu remounts without a crash.
 - [x] Replace poster demo checkout with the owner's Paytm QR, ₹29 UPI link and manual WhatsApp payment confirmation.
