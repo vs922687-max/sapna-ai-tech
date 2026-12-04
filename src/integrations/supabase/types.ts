@@ -28,6 +28,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description: string
@@ -70,6 +71,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           ai_next_steps?: string | null
           created_at?: string
@@ -111,6 +113,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           document_number?: string | null
@@ -150,6 +153,7 @@ export type Database = {
           user_id: string
           utr_number: string
         }
+        ComputedFields: never
         Insert: {
           admin_note?: string | null
           amount?: number
@@ -211,6 +215,7 @@ export type Database = {
           user_id: string
           voter_id: string | null
         }
+        ComputedFields: never
         Insert: {
           aadhaar?: string | null
           address?: string | null
@@ -286,6 +291,7 @@ export type Database = {
           singleton: boolean
           total: number
         }
+        ComputedFields: never
         Insert: {
           singleton?: boolean
           total?: number
@@ -301,6 +307,7 @@ export type Database = {
           created_at: string
           id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -321,6 +328,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           activated_at?: string | null
           expires_at?: string | null
@@ -356,6 +364,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -385,6 +394,7 @@ export type Database = {
           updated_at: string
           worker_id: string
         }
+        ComputedFields: never
         Insert: {
           cover_note: string
           created_at?: string
@@ -439,6 +449,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           budget_inr?: number
           category: string
@@ -484,6 +495,7 @@ export type Database = {
           recipient_id: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           application_id?: string | null
           created_at?: string
@@ -531,11 +543,15 @@ export type Database = {
         Row: {
           total: number | null
         }
+        ComputedFields: never
         Relationships: []
       }
     }
     Functions: {
-      get_site_visit_count: { Args: never; Returns: number }
+      get_site_visit_count: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
       has_role: {
         Args: {
           _role: Database["public"]["Enums"]["app_role"]
