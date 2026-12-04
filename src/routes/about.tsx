@@ -50,7 +50,19 @@ function AboutPage() {
     <div className="min-h-dvh bg-background text-foreground">
       <SiteHeader />
       <main className="mx-auto max-w-5xl px-4 py-12 sm:px-6 sm:py-16">
-        <header className="text-center">
+        <section
+          aria-labelledby="founder-introduction"
+          className="rounded-2xl border border-primary/30 bg-card/40 p-6 sm:p-8"
+        >
+          <h2 id="founder-introduction" className="font-display text-2xl font-bold text-primary">
+            संस्थापक का परिचय
+          </h2>
+          <p className="mt-4 text-base leading-8 text-muted-foreground sm:text-lg">
+            नमस्ते, मेरा नाम वरिंदर सिंह है, और मैं रोपड़, पंजाब का रहने वाला हूँ। एक प्राइवेट जॉब करने के बावजूद, मैंने तकनीक के प्रति अपने जुनून और लोगों की मदद करने के उद्देश्य से &quot;Bharat AI Sathi&quot; को अकेले तैयार किया है। मेरा सपना हर भारतीय तक आधुनिक एआई टूल्स और सरकारी योजनाओं की जानकारी आसान भाषा में पहुँचाना है।
+          </p>
+        </section>
+
+        <header className="mt-12 text-center">
           <div className="mx-auto inline-flex items-center gap-2 rounded-full border border-border/60 bg-card/40 px-3 py-1 text-xs text-muted-foreground">
             <Sparkles className="h-3.5 w-3.5" /> About us
           </div>
