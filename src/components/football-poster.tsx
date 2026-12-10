@@ -8,6 +8,9 @@ import { posterPaymentReceiptUrl } from "@/lib/poster-payment";
 import { savePosterLead } from "@/components/poster-maker";
 import { PosterPaymentDialog } from "@/components/poster-payment-dialog";
 
+import { PosterStyleControls } from "@/components/poster-style-controls";
+import { drawStyledPoster, styleContent, EMPTY_STYLE_FIELDS, type PosterLook } from "@/lib/poster-styles";
+
 const WIDTH = 1080;
 const HEIGHT = 1920;
 
@@ -279,6 +282,8 @@ export function FootballPoster() {
     scale: 1,
     shift: 0,
   });
+  const [look, setLook] = useState<PosterLook>("original");
+  const [styleFields, setStyleFields] = useState(EMPTY_STYLE_FIELDS);
   const [playerImage, setPlayerImage] = useState<HTMLImageElement | null>(null);
   const [playerPreview, setPlayerPreview] = useState("");
   const [crestImage, setCrestImage] = useState<HTMLImageElement | null>(null);
@@ -294,10 +299,14 @@ export function FootballPoster() {
     return () => { cancelled = true; };
   }, []);
 
+  function renderPoster(canvas: HTMLCanvasElement, watermark: boolean) {
+    if (look === "original") drawFootballPoster(canvas, state, THEMES[themeIndex], playerImage, crestImage, watermark);
+    else drawStyledPoster(canvas, look, styleContent({ heading: state.edition || "FOOTBALL", name: state.playerName || "PLAYER NAME", price: "", shop: state.club, phone: state.location, ribbon: state.tagline, action: "Match Day" }, styleFields), playerImage, HEIGHT, watermark, styleFields.removeBackground);
+  }
   useEffect(() => {
     const canvas = canvasRef.current;
-    if (canvas) drawFootballPoster(canvas, state, THEMES[themeIndex], playerImage, crestImage, true);
-  }, [state, themeIndex, playerImage, crestImage, fontsReady]);
+    if (canvas) renderPoster(canvas, true);
+  }, [state, themeIndex, playerImage, crestImage, fontsReady, look, styleFields]);
 
   useEffect(() => () => {
     if (playerPreview) URL.revokeObjectURL(playerPreview);
@@ -345,7 +354,7 @@ export function FootballPoster() {
   const download = (watermark: boolean) => {
     if (!requireName()) return;
     const canvas = document.createElement("canvas");
-    drawFootballPoster(canvas, state, THEMES[themeIndex], playerImage, crestImage, watermark);
+    renderPoster(canvas, watermark);
     canvas.toBlob((blob) => {
       if (!blob) { toast.error("Download taiyar nahi hua. Dobara try karein."); return; }
       const url = URL.createObjectURL(blob);
@@ -368,6 +377,7 @@ export function FootballPoster() {
             <h2 className="font-display text-lg font-bold">Football Poster Details</h2>
           </div>
           <div className="space-y-4">
+            <PosterStyleControls look={look} onLook={setLook} fields={styleFields} onFields={setStyleFields} overrides />
             <label className="block">
               <span className="mb-1.5 block text-sm font-medium">Player Ka Naam <span className="text-poster">*</span></span>
               <Input value={state.playerName} onChange={(e) => update({ playerName: e.target.value })} maxLength={24} placeholder="Jaise: Bruno Fernandes" className="h-11" />
@@ -472,7 +482,7 @@ export function FootballPoster() {
 
         <section className="min-w-0">
           <div className="overflow-hidden rounded-xl border border-poster/30 bg-card/50 p-2 shadow-elegant sm:p-4">
-            <canvas ref={canvasRef} className="mx-auto aspect-[9/16] h-auto w-full max-w-md rounded-lg" aria-label="Live vertical football player poster preview" />
+            <canvas ref={canvasRef} data-testid="football-poster-preview" data-style={look} className="mx-auto aspect-[9/16] h-auto w-full max-w-md rounded-lg" aria-label="Live vertical football player poster preview" />
           </div>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <Button type="button" variant="outline" size="lg" className="h-auto min-h-11 whitespace-normal" onClick={() => download(true)}><Download /> Free Download (With Watermark)</Button>

@@ -1,3 +1,4 @@
+import { drawStyledPoster, styleContent, EMPTY_STYLE_FIELDS, type PosterLook, type PosterStyleFields, type StyledPosterContent } from "./poster-styles";
 export const SHOP_POSTER_TYPES = [
   { id: "sale", label: "Sale / Discount" },
   { id: "opening", label: "Grand Opening / Udghatan" },
@@ -37,9 +38,23 @@ export function validateShopPoster(type: ShopPosterType, details: ShopPosterDeta
   return null;
 }
 
-export function drawShopPoster(canvas: HTMLCanvasElement, type: ShopPosterType, size: PosterSize, d: ShopPosterDetails, image: HTMLImageElement | null) {
+export function drawShopPoster(canvas: HTMLCanvasElement, type: ShopPosterType, size: PosterSize, d: ShopPosterDetails, image: HTMLImageElement | null, look: PosterLook = "original", fields: PosterStyleFields = EMPTY_STYLE_FIELDS) {
   const { width, height } = posterDimensions(size);
   canvas.width = width; canvas.height = height;
+  if (look !== "original") {
+    const base: StyledPosterContent = {
+      heading: { sale: "MEGA SALE", opening: "GRAND OPENING", menu: d.menuTitle || "MENU / RATE LIST", wishes: d.occasion === "Anniversary" ? "HAPPY ANNIVERSARY" : "HAPPY BIRTHDAY", arrival: "NEW ARRIVAL" }[type],
+      name: type === "arrival" ? d.productName || "PRODUCT KA NAAM" : type === "wishes" ? d.personName || "AAPKA NAAM" : d.shopName || "AAPKI DUKAAN",
+      price: type === "sale" ? d.offer : type === "arrival" ? d.productPrice : "",
+      shop: d.shopName || "AAPKI DUKAAN", phone: d.whatsapp,
+      ribbon: look === "premium" ? "LIMITED EDITION" : "LIMITED STOCK", action: type === "wishes" ? "Best Wishes" : type === "opening" ? "Join Us" : "Shop Now",
+    };
+    if (type === "menu") base.lines = d.items.map((item) => `${item.name || "Item ka naam"}  —  ₹${item.price || "—"}`);
+    if (type === "opening") { base.lines = [d.invitation, [posterDate(d.eventDate), d.eventTime].filter(Boolean).join(" • "), d.address].filter(Boolean); }
+    if (type === "wishes") base.ribbon = [posterDate(d.eventDate), d.message].filter(Boolean).join(" • ");
+    if (type === "sale" && (d.startDate || d.endDate)) base.ribbon = [posterDate(d.startDate), posterDate(d.endDate)].filter(Boolean).join(" — ");
+    drawStyledPoster(canvas, look, styleContent(base, fields), image, height, true, fields.removeBackground); return;
+  }
   const ctx = canvas.getContext("2d");
   if (!ctx) return;
   const story = size === "story";

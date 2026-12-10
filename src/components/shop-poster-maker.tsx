@@ -7,6 +7,9 @@ import { PosterPaymentDialog } from "@/components/poster-payment-dialog";
 import { posterPaymentReceiptUrl } from "@/lib/poster-payment";
 import { drawShopPoster, SHOP_POSTER_TYPES, validateShopPoster, type PosterSize, type ShopPosterDetails, type ShopPosterType } from "@/lib/shop-posters";
 
+import { PosterStyleControls } from "@/components/poster-style-controls";
+import { EMPTY_STYLE_FIELDS, type PosterLook } from "@/lib/poster-styles";
+
 const INITIAL: ShopPosterDetails = {
   shopName: "", whatsapp: "", offer: "Flat 50% OFF", startDate: "", endDate: "", eventDate: "", eventTime: "",
   address: "", invitation: "Aap sab saadar aamantrit hain", menuTitle: "Menu / Rate List",
@@ -15,6 +18,8 @@ const INITIAL: ShopPosterDetails = {
 };
 
 export function ShopPosterMaker() {
+  const [look, setLook] = useState<PosterLook>("original");
+  const [styleFields, setStyleFields] = useState(EMPTY_STYLE_FIELDS);
   const [type, setType] = useState<ShopPosterType>("sale");
   const [size, setSize] = useState<PosterSize>("square");
   const [details, setDetails] = useState<ShopPosterDetails>(INITIAL);
@@ -27,8 +32,8 @@ export function ShopPosterMaker() {
   const label = SHOP_POSTER_TYPES.find((item) => item.id === type)?.label ?? "Shop Poster";
 
   useEffect(() => {
-    if (canvasRef.current) { drawShopPoster(canvasRef.current, type, size, details, image); setReady(true); }
-  }, [type, size, details, image]);
+    if (canvasRef.current) { drawShopPoster(canvasRef.current, type, size, details, image, look, styleFields); setReady(true); }
+  }, [type, size, details, image, look, styleFields]);
   useEffect(() => () => { if (imageUrl) URL.revokeObjectURL(imageUrl); }, [imageUrl]);
   useEffect(() => () => { uploadVersion.current += 1; }, []);
 
@@ -63,6 +68,7 @@ export function ShopPosterMaker() {
           <select value={type} onChange={(e) => setType(e.target.value as ShopPosterType)} className="h-11 w-full rounded-md border border-input bg-background px-3 text-sm">
             {SHOP_POSTER_TYPES.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}
           </select></label>
+        <PosterStyleControls look={look} onLook={setLook} fields={styleFields} onFields={setStyleFields} />
         <fieldset><legend className="mb-2 text-sm font-medium">Poster Size</legend><div className="grid grid-cols-2 gap-2">
           <Button variant={size === "square" ? "default" : "outline"} aria-pressed={size === "square"} onClick={() => setSize("square")} className="h-auto min-h-12 whitespace-normal">Square · Instagram Post</Button>
           <Button variant={size === "story" ? "default" : "outline"} aria-pressed={size === "story"} onClick={() => setSize("story")} className="h-auto min-h-12 whitespace-normal">Story · WhatsApp Status</Button>
@@ -98,7 +104,7 @@ export function ShopPosterMaker() {
       </section>
       <section className="min-w-0">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2"><h2 className="font-display font-bold">{label} Preview</h2><span className="text-xs text-muted-foreground">1080 × {size === "square" ? "1080" : "1920"} px</span></div>
-        <div className="rounded-xl border border-poster/30 bg-card/50 p-2 sm:p-4"><canvas ref={canvasRef} data-testid="shop-poster-preview" data-ready={ready} aria-label={`Live ${size} ${label} poster preview`} className="mx-auto block h-auto w-full max-w-[620px] rounded-lg" /></div>
+        <div className="rounded-xl border border-poster/30 bg-card/50 p-2 sm:p-4"><canvas ref={canvasRef} data-testid="shop-poster-preview" data-ready={ready} data-style={look} aria-label={`Live ${size} ${label} poster preview`} className="mx-auto block h-auto w-full max-w-[620px] rounded-lg" /></div>
         <div className="mt-4 grid gap-3 sm:grid-cols-2">
           <Button variant="outline" size="lg" className="h-auto min-h-12 whitespace-normal" onClick={download}><Download /> Free Download (With Watermark)</Button>
           <Button size="lg" className="h-auto min-h-12 whitespace-normal bg-poster text-poster-foreground hover:bg-poster/90" onClick={() => { if (valid()) setPaymentOpen(true); }}><Sparkles /> Order HD Poster (No Watermark) - ₹29</Button>

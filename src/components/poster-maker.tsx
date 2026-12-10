@@ -14,6 +14,9 @@ import { cn } from "@/lib/utils";
 import { posterPaymentReceiptUrl } from "@/lib/poster-payment";
 import { PosterPaymentDialog } from "@/components/poster-payment-dialog";
 
+import { PosterStyleControls } from "@/components/poster-style-controls";
+import { drawStyledPoster, styleContent, EMPTY_STYLE_FIELDS, type PosterLook } from "@/lib/poster-styles";
+
 const SIZE = 1080;
 const LEADS_KEY = "bas.poster-maker.leads.v1";
 const FESTIVALS = ["Diwali", "Holi", "15 August", "Dussehra", "New Year", "Eid"] as const;
@@ -166,6 +169,8 @@ export function savePosterLead(shopName: string, whatsapp: string, festival: str
 export function PosterMaker() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const fileRef = useRef<HTMLInputElement | null>(null);
+  const [look, setLook] = useState<PosterLook>("original");
+  const [styleFields, setStyleFields] = useState(EMPTY_STYLE_FIELDS);
   const [shopName, setShopName] = useState("");
   const [whatsapp, setWhatsapp] = useState("");
   const [festival, setFestival] = useState<Festival>("Diwali");
@@ -176,10 +181,14 @@ export function PosterMaker() {
   const [generating, setGenerating] = useState(false);
   const [paymentOpen, setPaymentOpen] = useState(false);
 
+  function renderPoster(canvas: HTMLCanvasElement, watermark: boolean) {
+    if (look === "original") drawPoster(canvas, shopName, whatsapp, festival, TEMPLATES[templateIndex], image, watermark);
+    else drawStyledPoster(canvas, look, styleContent({ heading: `HAPPY ${festival.toUpperCase()}`, name: shopName || "AAPKI DUKAAN", price: "", shop: shopName || "AAPKI DUKAAN", phone: whatsapp, ribbon: "FESTIVAL SPECIAL", action: "Visit Us" }, styleFields), image, 1080, watermark, styleFields.removeBackground);
+  }
   useEffect(() => {
     const canvas = canvasRef.current;
-    if (canvas) drawPoster(canvas, shopName, whatsapp, festival, TEMPLATES[templateIndex], image, true);
-  }, [shopName, whatsapp, festival, templateIndex, image]);
+    if (canvas) renderPoster(canvas, true);
+  }, [shopName, whatsapp, festival, templateIndex, image, look, styleFields]);
 
   useEffect(() => () => { if (previewUrl) URL.revokeObjectURL(previewUrl); }, [previewUrl]);
 
@@ -212,7 +221,7 @@ export function PosterMaker() {
   const download = (watermark: boolean) => {
     if (!requireName()) return;
     const canvas = document.createElement("canvas");
-    drawPoster(canvas, shopName, whatsapp, festival, TEMPLATES[templateIndex], image, watermark);
+    renderPoster(canvas, watermark);
     canvas.toBlob((blob) => {
       if (!blob) { toast.error("Download taiyar nahi hua. Dobara try karein."); return; }
       const url = URL.createObjectURL(blob);
@@ -233,6 +242,7 @@ export function PosterMaker() {
             <h2 className="font-display text-lg font-bold">Poster Details</h2>
           </div>
           <div className="space-y-5">
+            <PosterStyleControls look={look} onLook={setLook} fields={styleFields} onFields={setStyleFields} overrides />
             <label className="block">
               <span className="mb-1.5 block text-sm font-medium">Dukaan Ka Naam <span className="text-poster">*</span></span>
               <Input value={shopName} onChange={(e) => setShopName(e.target.value)} maxLength={55} placeholder="Jaise: Punjab Sweet House" className="h-11" />
@@ -281,7 +291,7 @@ export function PosterMaker() {
 
         <section className="min-w-0">
           <div className="overflow-hidden rounded-xl border border-poster/30 bg-card/50 p-2 shadow-elegant sm:p-4">
-            <canvas ref={canvasRef} className="aspect-square h-auto w-full rounded-lg" aria-label="Live square festival poster preview" />
+            <canvas ref={canvasRef} data-testid="festival-poster-preview" data-style={look} className="aspect-square h-auto w-full rounded-lg" aria-label="Live square festival poster preview" />
           </div>
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <Button type="button" variant="outline" size="lg" className="h-auto min-h-11 whitespace-normal" onClick={() => download(true)}><Download /> Free Download (With Watermark)</Button>

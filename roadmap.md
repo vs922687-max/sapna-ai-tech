@@ -1,3 +1,4 @@
+- [x] Add shared Streetwear and Black & Gold styles to every poster mode; verified edited details, transparent-photo outlines, 24 free PNG downloads and mobile layout.
 - [x] Add five Shop & Celebration poster forms and distinct Canvas layouts in square/story sizes; check all ten PNG exports and existing poster modes.
 - [x] Load the saved Google web client ID for the Shorts Agent connection flow from the server environment; expose only the validated public ID to Google Identity Services.
 - [x] Confirm Google sign-in is enabled and verify the signed-in YouTube connection button opens Google.
