@@ -15,9 +15,9 @@ export const Route = createFileRoute("/resume")({
       { property: "og:description", content: "Generate ATS-friendly resumes tailored for Indian and global recruiters." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://bharataisathi.com/resume" },
+      { property: "og:url", content: "https://www.bharataisathi.com/resume" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/resume" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/resume" }],
   }),
   component: ResumePage,
 });

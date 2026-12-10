@@ -17,9 +17,9 @@ export const Route = createFileRoute("/gov/bookmarks")({
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "robots", content: "noindex" },
-      { property: "og:url", content: "https://bharataisathi.com/gov/bookmarks" },
+      { property: "og:url", content: "https://www.bharataisathi.com/gov/bookmarks" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/gov/bookmarks" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/gov/bookmarks" }],
   }),
   component: BookmarksPage,
 });

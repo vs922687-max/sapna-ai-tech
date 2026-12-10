@@ -14,9 +14,9 @@ export const Route = createFileRoute("/social")({
       { property: "og:description", content: "Generate ready-to-post captions with emojis and hashtags for Instagram, LinkedIn, WhatsApp, X." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://bharataisathi.com/social" },
+      { property: "og:url", content: "https://www.bharataisathi.com/social" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/social" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/social" }],
   }),
   component: SocialPage,
 });

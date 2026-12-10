@@ -14,9 +14,9 @@ export const Route = createFileRoute("/pdf")({
       { property: "og:description", content: "Upload a PDF and chat with it — extract answers instantly." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://bharataisathi.com/pdf" },
+      { property: "og:url", content: "https://www.bharataisathi.com/pdf" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/pdf" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/pdf" }],
   }),
   component: PdfPage,
 });

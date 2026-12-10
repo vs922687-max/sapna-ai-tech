@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { LegalShell } from "@/components/legal-shell";
 
-const URL = "https://bharataisathi.com/editorial-policy";
+const URL = "https://www.bharataisathi.com/editorial-policy";
 const TITLE = "Editorial Policy — Bharat AI Sathi";
 const DESC = "Bharat AI Sathi editorial standards: how we research, write, fact-check, attribute and correct content across our blog, help articles and government service explainers.";
 

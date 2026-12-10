@@ -3,7 +3,7 @@ import { LegalShell } from "@/components/legal-shell";
 
 const TITLE = "Disclaimer — Bharat AI Sathi";
 const DESCRIPTION = "Bharat AI Sathi is an informational AI assistance platform, not a government website. Please verify important information from official sources.";
-const URL = "https://bharataisathi.com/disclaimer";
+const URL = "https://www.bharataisathi.com/disclaimer";
 const UPDATED = "4 December 2026";
 
 export const Route = createFileRoute("/disclaimer")({

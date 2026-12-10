@@ -4,7 +4,7 @@ import { BusinessGuidePage } from "@/components/business-guide-page";
 const TITLE = "FSSAI License Guide - Food Business Registration | Bharat AI Sathi";
 const DESCRIPTION =
   "FSSAI License (fssai.gov.in) simple guide - khane-peene ka business karne walon ke liye zaroori food safety license, Basic/State/Central types.";
-const URL = "https://bharataisathi.com/business/fssai";
+const URL = "https://www.bharataisathi.com/business/fssai";
 
 export const Route = createFileRoute("/business/fssai")({
   head: () => ({

@@ -24,7 +24,7 @@ export const Route = createFileRoute("/gov/documents/$slug")({
     if (!loaderData) return { meta: [{ title: "Template not found" }, { name: "robots", content: "noindex" }] };
     const tpl = getTemplate(loaderData.slug)!;
     const title = `${tpl.name} — AI Document Generator | Bharat AI Sathi`;
-    const url = `https://bharataisathi.com/gov/documents/${params.slug}`;
+    const url = `https://www.bharataisathi.com/gov/documents/${params.slug}`;
     return {
       meta: [
         { title },

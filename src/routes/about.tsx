@@ -6,7 +6,7 @@ import { Sparkles, Landmark, FileText, Wrench, ShieldCheck, Mail, Target, Eye, U
 const TITLE = "About Bharat AI Sathi — India's AI + Government Assistant";
 const DESCRIPTION =
   "Learn about Bharat AI Sathi — our mission to democratise AI and government services for every Indian through free, multilingual, easy-to-use tools.";
-const URL = "https://bharataisathi.com/about";
+const URL = "https://www.bharataisathi.com/about";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -34,7 +34,7 @@ export const Route = createFileRoute("/about")({
           mainEntity: {
             "@type": "Organization",
             name: "Bharat AI Sathi",
-            url: "https://bharataisathi.com",
+            url: "https://www.bharataisathi.com",
             email: "support@bharataisathi.com",
             areaServed: "IN",
           },

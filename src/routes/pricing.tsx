@@ -9,7 +9,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { PlanPaymentDialog } from "@/components/plan-payment-dialog";
 import type { PaidPlanName } from "@/lib/plan-payment";
 
-const PRICING_URL = "https://bharataisathi.com/pricing";
+const PRICING_URL = "https://www.bharataisathi.com/pricing";
 const PRICING_TITLE = "Pricing — Bharat AI Sathi";
 const PRICING_DESC = "Simple, transparent pricing in ₹ INR. Free forever plan plus Pro (₹499/mo) and Team (₹1,499/mo).";
 

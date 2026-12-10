@@ -18,7 +18,7 @@ import { Search, Loader2, ArrowLeft, Briefcase, CalendarDays, Wallet } from "luc
 const TITLE = "Work Marketplace — Find Online Work | Bharat AI Sathi";
 const DESCRIPTION =
   "Browse genuine online work by category on Bharat AI Sathi. Income is not guaranteed and depends on available work and approval.";
-const URL = "https://bharataisathi.com/work/marketplace";
+const URL = "https://www.bharataisathi.com/work/marketplace";
 
 export const Route = createFileRoute("/work/marketplace")({
   validateSearch: (search: Record<string, unknown>) => ({

@@ -47,10 +47,10 @@ export const Route = createFileRoute("/creator/")({
       { property: "og:title", content: "AI Creator Studio — Bharat AI Sathi" },
       { property: "og:description", content: DESC },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://bharataisathi.com/creator" },
+      { property: "og:url", content: "https://www.bharataisathi.com/creator" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/creator" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/creator" }],
     scripts: [
       {
         type: "application/ld+json",

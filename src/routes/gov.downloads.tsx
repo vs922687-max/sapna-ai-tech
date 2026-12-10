@@ -17,9 +17,9 @@ export const Route = createFileRoute("/gov/downloads")({
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "robots", content: "noindex" },
-      { property: "og:url", content: "https://bharataisathi.com/gov/downloads" },
+      { property: "og:url", content: "https://www.bharataisathi.com/gov/downloads" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/gov/downloads" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/gov/downloads" }],
   }),
   component: Downloads,
 });

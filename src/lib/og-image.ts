@@ -1,6 +1,6 @@
 import type { BlogPost } from "./blog-posts";
 
-export const SITE_URL = "https://bharataisathi.com";
+export const SITE_URL = "https://www.bharataisathi.com";
 
 /** Category → branded social preview image (1200×630, served from /public). */
 const CATEGORY_OG: Record<BlogPost["category"], string> = {

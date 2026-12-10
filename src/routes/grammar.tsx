@@ -14,9 +14,9 @@ export const Route = createFileRoute("/grammar")({
       { property: "og:description", content: "Fix grammar, spelling, and tone in English or Hindi with AI." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://bharataisathi.com/grammar" },
+      { property: "og:url", content: "https://www.bharataisathi.com/grammar" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/grammar" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/grammar" }],
   }),
   component: GrammarPage,
 });

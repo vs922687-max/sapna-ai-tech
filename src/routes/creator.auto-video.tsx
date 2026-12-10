@@ -29,7 +29,7 @@ export const Route = createFileRoute("/creator/auto-video")({
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/creator/auto-video" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/creator/auto-video" }],
     scripts: [{ type: "application/ld+json", children: creatorSchema(tool, FAQS) }],
   }),
   component: AutoVideoPage,

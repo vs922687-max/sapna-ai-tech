@@ -24,7 +24,7 @@ export const Route = createFileRoute("/poster-maker")({
       { name: "twitter:description", content: DESCRIPTION },
     ],
     links: [
-      { rel: "canonical", href: "https://bharataisathi.com/poster-maker" },
+      { rel: "canonical", href: "https://www.bharataisathi.com/poster-maker" },
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=JetBrains+Mono:wght@400;700&family=Oswald:wght@700&display=swap" },
     ],
   }),

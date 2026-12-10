@@ -21,7 +21,7 @@ export const Route = createFileRoute("/gov/ocr")({
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/gov/ocr" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/gov/ocr" }],
   }),
   component: OcrPage,
 });

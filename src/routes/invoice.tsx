@@ -6,7 +6,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
 import { supabase } from "@/integrations/supabase/client";
 
-const URL_SELF = "https://bharataisathi.com/invoice";
+const URL_SELF = "https://www.bharataisathi.com/invoice";
 const TITLE = "Invoice Generator — Free GST Invoice Maker | Bharat AI Sathi";
 const DESC = "Create professional GST-ready invoices in INR with live preview and one-click PDF download. Free, no signup required.";
 

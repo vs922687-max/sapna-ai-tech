@@ -21,9 +21,9 @@ export const Route = createFileRoute("/gov/profile")({
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "robots", content: "noindex" },
-      { property: "og:url", content: "https://bharataisathi.com/gov/profile" },
+      { property: "og:url", content: "https://www.bharataisathi.com/gov/profile" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/gov/profile" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/gov/profile" }],
   }),
   component: ProfilePage,
 });

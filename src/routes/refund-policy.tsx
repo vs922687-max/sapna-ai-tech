@@ -4,7 +4,7 @@ import { LegalShell } from "@/components/legal-shell";
 const TITLE = "Refund & Cancellation Policy — Bharat AI Sathi";
 const DESCRIPTION =
   "How cancellations and refunds work for Bharat AI Sathi paid plans and HD poster downloads paid by UPI, including failed or duplicate payments.";
-const URL = "https://bharataisathi.com/refund-policy";
+const URL = "https://www.bharataisathi.com/refund-policy";
 const UPDATED = "12 November 2026";
 
 export const Route = createFileRoute("/refund-policy")({

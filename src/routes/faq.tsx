@@ -13,11 +13,11 @@ const FAQS = [
   },
   {
     q: "Kaunsa AI model use hota hai?",
-    a: "Hum Google Gemini 2.5 Flash aur Pro models use karte hain, Lovable AI Gateway ke through — fast responses aur superior Hindi/Indian language understanding ke liye.",
+    a: "AI chat aur text tools ke liye Google Gemini 2.5 Flash primary model hai. Kuch doosri AI features alag models use kar sakti hain.",
   },
   {
     q: "Kya mera data secure hai?",
-    a: "Bilkul. Aapki conversations end-to-end encrypted hain, hum aapka data kabhi bhi third parties ko sell nahi karte, aur aap kabhi bhi apna account aur data delete kar sakte hain.",
+    a: "Hum aapka personal data nahi bechte. Saved data par account-based access rules hain. AI jawab banane ke liye aapka prompt aur bheja gaya content AI service providers tak jaata hai; isliye chats ko end-to-end encrypted kehna sahi nahi hoga. Password, OTP ya bank details AI tools mein na bhejein. Poori jaankari Privacy Policy mein padhein.",
   },
   {
     q: "Kaunsi Indian languages support hoti hain?",
@@ -29,15 +29,15 @@ const FAQS = [
   },
   {
     q: "Payment kaise karein?",
-    a: "Hum UPI, credit/debit cards, net banking aur wallets accept karte hain — sab kuch ₹ INR mein, koi dollar surprises nahi.",
+    a: "Abhi payment Paytm UPI QR scan karke ya UPI ID 8146896118@ptsbi par hoti hai. Pro/Team plan ke liye payment ke baad 12-digit UTR submit karein; payment verify hone par plan activate hota hai, sirf UTR bhejne se nahi. Card, net-banking aur alag wallet checkout abhi available nahi hain. HD poster orders ki receipt WhatsApp par manually review hoti hai.",
   },
   {
     q: "Refund policy kya hai?",
-    a: "7-day money-back guarantee — agar Pro ya Team plan pasand nahi aaye, poora refund milega, no questions asked.",
+    a: "Refund & Cancellation Policy ke mutabik duplicate payment, confirmed wrong amount, ya payment ke baad service/file deliver na hone jaise cases review kiye jaate hain. Har purchase par 7-day ya no-questions-asked refund guarantee nahi hai. Request ke liye UTR aur payment receipt ke saath support@bharataisathi.com ya WhatsApp par sampark karein.",
   },
 ];
 
-const URL = "https://bharataisathi.com/faq";
+const URL = "https://www.bharataisathi.com/faq";
 
 export const Route = createFileRoute("/faq")({
   head: () => ({
@@ -48,6 +48,7 @@ export const Route = createFileRoute("/faq")({
       { property: "og:description", content: "Common questions about Bharat AI Sathi — India's premium AI companion." },
       { property: "og:url", content: URL },
       { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: URL }],
     scripts: [

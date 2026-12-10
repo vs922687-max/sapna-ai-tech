@@ -17,7 +17,7 @@ export const Route = createFileRoute("/presentation")({
       { property: "og:description", content: "Generate a full slide deck outline from any topic and export as PPTX." },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/presentation" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/presentation" }],
   }),
   component: PresentationPage,
 });

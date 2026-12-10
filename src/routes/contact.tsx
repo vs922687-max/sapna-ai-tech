@@ -20,9 +20,9 @@ export const Route = createFileRoute("/contact")({
       { property: "og:description", content: "Contact the Bharat AI Sathi team by form, email at support@bharataisathi.com or WhatsApp for help, feedback, partnerships or corrections." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://bharataisathi.com/contact" },
+      { property: "og:url", content: "https://www.bharataisathi.com/contact" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/contact" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/contact" }],
   }),
   component: ContactPage,
 });

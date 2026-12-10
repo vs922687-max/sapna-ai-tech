@@ -15,9 +15,9 @@ export const Route = createFileRoute("/email")({
       { property: "og:description", content: "Write professional emails in seconds with AI — formal, casual, sales, apology." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://bharataisathi.com/email" },
+      { property: "og:url", content: "https://www.bharataisathi.com/email" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/email" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/email" }],
   }),
   component: EmailPage,
 });

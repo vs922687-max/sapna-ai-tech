@@ -17,7 +17,7 @@ export const Route = createFileRoute("/gov/search")({
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/gov/search" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/gov/search" }],
   }),
   component: SearchPage,
 });

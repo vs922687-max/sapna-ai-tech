@@ -22,7 +22,7 @@ import { ArrowLeft, Briefcase, Loader2 } from "lucide-react";
 const TITLE = "Post a Job — Hire Skilled Workers | Bharat AI Sathi";
 const DESCRIPTION =
   "Post a job on Bharat AI Sathi Work & Earn: set a clear budget, requirements and deadline, and receive applications from skilled workers.";
-const URL = "https://bharataisathi.com/work/post-job";
+const URL = "https://www.bharataisathi.com/work/post-job";
 
 export const Route = createFileRoute("/work/post-job")({
   head: () => ({

@@ -3,7 +3,7 @@ import { LegalShell } from "@/components/legal-shell";
 
 const TITLE = "Privacy Policy — Bharat AI Sathi";
 const DESCRIPTION = "How Bharat AI Sathi collects, uses and protects your data — Google AdSense and cookies, visitor analytics, Gemini AI, UPI payments, third-party services and your rights.";
-const URL = "https://bharataisathi.com/privacy";
+const URL = "https://www.bharataisathi.com/privacy";
 const UPDATED = "4 December 2026";
 
 export const Route = createFileRoute("/privacy")({

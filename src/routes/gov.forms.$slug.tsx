@@ -28,10 +28,10 @@ export const Route = createFileRoute("/gov/forms/$slug")({
         { property: "og:title", content: `${f.name} — AI Auto-Fill | Bharat AI Sathi` },
         { property: "og:description", content: `${f.description} Fill the ${f.name} form with AI auto-fill from your saved profile.` },
         { property: "og:type", content: "website" },
-        { property: "og:url", content: `https://bharataisathi.com/gov/forms/${params.slug}` },
+        { property: "og:url", content: `https://www.bharataisathi.com/gov/forms/${params.slug}` },
         { name: "twitter:card", content: "summary_large_image" },
       ],
-      links: [{ rel: "canonical", href: `https://bharataisathi.com/gov/forms/${params.slug}` }],
+      links: [{ rel: "canonical", href: `https://www.bharataisathi.com/gov/forms/${params.slug}` }],
     };
   },
   notFoundComponent: () => <div className="p-10 text-center">Form not found. <Link to="/gov/forms" className="text-primary">Back</Link></div>,

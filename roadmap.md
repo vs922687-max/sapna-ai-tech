@@ -1,3 +1,5 @@
+- [x] Align sitemap, robots and page metadata with the primary www domain; verified eight rendered canonical URLs, all 114 sitemap URLs and unchanged prerender eligibility.
+- [x] Correct unsupported FAQ payment/privacy/refund/model claims; verified visible answers and matching FAQ structured data, with all 67 existing tests passing.
 - [x] Add shared Streetwear and Black & Gold styles to every poster mode; verified edited details, transparent-photo outlines, 24 free PNG downloads and mobile layout.
 - [x] Add five Shop & Celebration poster forms and distinct Canvas layouts in square/story sizes; check all ten PNG exports and existing poster modes.
 - [x] Load the saved Google web client ID for the Shorts Agent connection flow from the server environment; expose only the validated public ID to Google Identity Services.

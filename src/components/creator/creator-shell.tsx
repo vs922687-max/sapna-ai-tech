@@ -106,7 +106,7 @@ export function creatorSchema(tool: CreatorTool, faqs: { q: string; a: string }[
       name: `${tool.title} — Bharat AI Sathi`,
       applicationCategory: "MultimediaApplication",
       operatingSystem: "Web",
-      url: `https://bharataisathi.com${tool.to}`,
+      url: `https://www.bharataisathi.com${tool.to}`,
       description: tool.description,
       offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
     },

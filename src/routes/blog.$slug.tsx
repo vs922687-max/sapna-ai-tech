@@ -7,7 +7,7 @@ import { AdSlot } from "@/components/ad-slot";
 import { ShareButtons } from "@/components/share-buttons";
 import { coverImageForPost, ogImageForPost } from "@/lib/og-image";
 
-const BASE = "https://bharataisathi.com";
+const BASE = "https://www.bharataisathi.com";
 
 export const Route = createFileRoute("/blog/$slug")({
   loader: ({ params }) => {

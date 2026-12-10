@@ -31,9 +31,9 @@ export const Route = createFileRoute("/auth")({
       { property: "og:description", content: "Sign in or create your Bharat AI Sathi account with email or Google." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://bharataisathi.com/auth" },
+      { property: "og:url", content: "https://www.bharataisathi.com/auth" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/auth" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/auth" }],
   }),
   component: AuthPage,
 });

@@ -34,7 +34,7 @@ import {
 const TITLE = "Work & Earn — AI de naal kam karo, skills naal kamao | Bharat AI Sathi";
 const DESCRIPTION =
   "Bharat AI Sathi te genuine online work labho. Apni skills use karo, work complete karo, te approved work ton earning karo. Income guaranteed nahi hai.";
-const URL = "https://bharataisathi.com/work";
+const URL = "https://www.bharataisathi.com/work";
 
 export const Route = createFileRoute("/work/")({
   head: () => ({

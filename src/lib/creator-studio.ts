@@ -14,7 +14,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-export const SITE = "https://bharataisathi.com";
+export const SITE = "https://www.bharataisathi.com";
 
 export type CreatorTool = {
   slug: string;

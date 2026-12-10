@@ -7,7 +7,7 @@ import { BLOG_POSTS, BLOG_CATEGORIES } from "@/lib/blog-posts";
 import { AdSlot } from "@/components/ad-slot";
 import { coverImageForPost } from "@/lib/og-image";
 
-const BLOG_URL = "https://bharataisathi.com/blog";
+const BLOG_URL = "https://www.bharataisathi.com/blog";
 const BLOG_TITLE = "Blog — Bharat AI Sathi";
 const BLOG_DESC =
   "Tutorials, government service walkthroughs, AI research and productivity guides from the Bharat AI Sathi editorial team. New articles every week.";
@@ -40,7 +40,7 @@ export const Route = createFileRoute("/blog/")({
           publisher: {
             "@type": "Organization",
             name: "Bharat AI Sathi",
-            url: "https://bharataisathi.com",
+            url: "https://www.bharataisathi.com",
           },
           blogPost: BLOG_POSTS.map((p) => ({
             "@type": "BlogPosting",

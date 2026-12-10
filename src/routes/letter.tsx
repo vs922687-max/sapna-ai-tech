@@ -18,9 +18,9 @@ export const Route = createFileRoute("/letter")({
       { property: "og:description", content: "AI Official Letter Writer for Indian formats — leave, job, resignation, complaint, RTI, bank & school applications in Hindi, English or Hinglish." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://bharataisathi.com/letter" },
+      { property: "og:url", content: "https://www.bharataisathi.com/letter" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/letter" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/letter" }],
   }),
   component: LetterPage,
 });

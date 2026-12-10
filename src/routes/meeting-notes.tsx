@@ -16,7 +16,7 @@ export const Route = createFileRoute("/meeting-notes")({
       { property: "og:description", content: "AI-powered meeting minutes: summary, action items and decisions from your transcript or audio." },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/meeting-notes" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/meeting-notes" }],
   }),
   component: MeetingNotesPage,
 });

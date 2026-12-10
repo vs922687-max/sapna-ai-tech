@@ -20,7 +20,7 @@ export const Route = createFileRoute("/gov/scan")({
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/gov/scan" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/gov/scan" }],
   }),
   component: ScanPage,
 });

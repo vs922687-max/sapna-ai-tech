@@ -8,7 +8,7 @@ import { CORE_TOOLS, OFFICE_TOOLS, accentClass, type AiTool } from "@/lib/ai-too
 import { BLOG_POSTS } from "@/lib/blog-posts";
 import { PLANS } from "@/lib/plans";
 
-const HOME_URL = "https://bharataisathi.com/";
+const HOME_URL = "https://www.bharataisathi.com/";
 const HOME_TITLE = "Bharat AI Sathi — Free AI Tools in Hindi & English for India";
 const HOME_DESC =
   "Free AI chat, translator, resume builder, poster maker, creator tools and government service guides in Hindi, English and Indian languages — made in India.";

@@ -22,9 +22,9 @@ export const Route = createFileRoute("/hr-assistant")({
       { property: "og:description", content: "AI HR Assistant for Indian teams — generate professional job descriptions and categorized interview questions (Technical, Behavioural, Situational) in Hindi or English." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://bharataisathi.com/hr-assistant" },
+      { property: "og:url", content: "https://www.bharataisathi.com/hr-assistant" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/hr-assistant" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/hr-assistant" }],
   }),
   component: HrAssistantPage,
 });

@@ -20,9 +20,9 @@ export const Route = createFileRoute("/gov/tracker")({
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "robots", content: "noindex" },
-      { property: "og:url", content: "https://bharataisathi.com/gov/tracker" },
+      { property: "og:url", content: "https://www.bharataisathi.com/gov/tracker" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/gov/tracker" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/gov/tracker" }],
   }),
   component: Tracker,
 });

@@ -35,9 +35,9 @@ export const Route = createFileRoute("/data-analyzer")({
       { property: "og:description", content: "Upload CSV or Excel files and chat with your data. Get instant insights, summaries, error detection and auto-generated charts." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://bharataisathi.com/data-analyzer" },
+      { property: "og:url", content: "https://www.bharataisathi.com/data-analyzer" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/data-analyzer" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/data-analyzer" }],
   }),
   component: DataAnalyzerPage,
 });

@@ -14,9 +14,9 @@ export const Route = createFileRoute("/summarizer")({
       { property: "og:description", content: "Summarize long articles into crisp bullet points with AI." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://bharataisathi.com/summarizer" },
+      { property: "og:url", content: "https://www.bharataisathi.com/summarizer" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/summarizer" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/summarizer" }],
   }),
   component: SummarizerPage,
 });

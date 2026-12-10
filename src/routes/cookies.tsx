@@ -5,7 +5,7 @@ import { openCookiePreferences } from "@/components/cookie-consent";
 
 const TITLE = "Cookie Policy — Bharat AI Sathi";
 const DESCRIPTION = "How Bharat AI Sathi uses essential, analytics, preference and third-party cookies — and how you can manage or change your consent at any time.";
-const URL = "https://bharataisathi.com/cookies";
+const URL = "https://www.bharataisathi.com/cookies";
 const UPDATED = "12 November 2026";
 
 export const Route = createFileRoute("/cookies")({

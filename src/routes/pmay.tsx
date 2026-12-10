@@ -6,7 +6,7 @@ import { Home, Building2, Percent, AlertTriangle, ExternalLink, CheckCircle2, La
 const TITLE = "Pradhan Mantri Awas Yojana (PMAY) - Simple Guide | Bharat AI Sathi";
 const DESCRIPTION =
   "PMAY guide in Hindi/English: types of PMAY 2.0 (BLC, AHP, ISS), eligibility, documents and official application link. Simple, verified information only.";
-const URL = "https://bharataisathi.com/pmay";
+const URL = "https://www.bharataisathi.com/pmay";
 
 export const Route = createFileRoute("/pmay")({
   head: () => ({

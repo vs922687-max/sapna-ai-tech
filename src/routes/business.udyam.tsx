@@ -4,7 +4,7 @@ import { BusinessGuidePage } from "@/components/business-guide-page";
 const TITLE = "Udyam Registration Guide - Free MSME Registration | Bharat AI Sathi";
 const DESCRIPTION =
   "Udyam Registration (udyamregistration.gov.in) ki simple guide - MSME ke liye free registration, Aadhaar se turant certificate. Sirf jaankari.";
-const URL = "https://bharataisathi.com/business/udyam";
+const URL = "https://www.bharataisathi.com/business/udyam";
 
 export const Route = createFileRoute("/business/udyam")({
   head: () => ({

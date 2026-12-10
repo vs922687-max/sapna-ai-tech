@@ -4,7 +4,7 @@ import { BusinessGuidePage } from "@/components/business-guide-page";
 const TITLE = "GST Portal Guide - Registration, Returns & Invoice | Bharat AI Sathi";
 const DESCRIPTION =
   "GST portal (gst.gov.in) ki simple guide - registration kab zaroori hai, return filing aur invoice rules. Sirf jaankari, official work official site par karein.";
-const URL = "https://bharataisathi.com/business/gst";
+const URL = "https://www.bharataisathi.com/business/gst";
 
 export const Route = createFileRoute("/business/gst")({
   head: () => ({

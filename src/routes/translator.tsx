@@ -14,9 +14,9 @@ export const Route = createFileRoute("/translator")({
       { property: "og:description", content: "Translate across Hindi, Tamil, Bengali, Marathi, Telugu, Gujarati and more with AI." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://bharataisathi.com/translator" },
+      { property: "og:url", content: "https://www.bharataisathi.com/translator" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/translator" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/translator" }],
   }),
   component: TranslatorPage,
 });

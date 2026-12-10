@@ -4,7 +4,7 @@ import { BusinessGuidePage } from "@/components/business-guide-page";
 const TITLE = "PM SVANidhi Guide - Street Vendor Loan Yojana | Bharat AI Sathi";
 const DESCRIPTION =
   "PM SVANidhi (pmsvanidhi.mohua.gov.in) simple guide - rehri-patri walon ke liye ₹10,000 se ₹50,000 tak bina guarantee loan aur digital payment cashback.";
-const URL = "https://bharataisathi.com/business/svanidhi";
+const URL = "https://www.bharataisathi.com/business/svanidhi";
 
 export const Route = createFileRoute("/business/svanidhi")({
   head: () => ({

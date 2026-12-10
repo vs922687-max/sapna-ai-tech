@@ -10,9 +10,9 @@ export const Route = createFileRoute("/admin")({
     meta: [
       { title: "Admin Dashboard — Bharat AI Sathi" },
       { name: "robots", content: "noindex" },
-      { property: "og:url", content: "https://bharataisathi.com/admin" },
+      { property: "og:url", content: "https://www.bharataisathi.com/admin" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/admin" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/admin" }],
   }),
   component: AdminPage,
 });

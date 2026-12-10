@@ -3,7 +3,7 @@ import { LegalShell } from "@/components/legal-shell";
 
 const TITLE = "Terms & Conditions — Bharat AI Sathi";
 const DESCRIPTION = "The rules for using Bharat AI Sathi — acceptable use, AI limitations, government information disclaimer, intellectual property, liability and governing law (India).";
-const URL = "https://bharataisathi.com/terms";
+const URL = "https://www.bharataisathi.com/terms";
 const UPDATED = "18 July 2026";
 
 export const Route = createFileRoute("/terms")({

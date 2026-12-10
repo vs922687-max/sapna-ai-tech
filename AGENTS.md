@@ -33,3 +33,5 @@
 - Test database rules (RLS, triggers) by replaying every migration into in-memory PGlite via src/test/migrated-db.ts and acting as users with asUser; the sandbox database role cannot impersonate signed-in users and tests must never write to the live database.
 
 - Share sample-inspired poster artwork through poster-styles.ts and controls through PosterStyleControls across all modes; keep original renderers and local-only photo processing so previews and downloads match without paid AI.
+
+- Keep sitemap, robots, canonical, Open Graph and structured-data origins aligned with the primary public domain; preserve route eligibility and omit lastmod without a page-specific content timestamp.

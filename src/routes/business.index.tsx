@@ -7,7 +7,7 @@ import type { LucideIcon } from "lucide-react";
 const TITLE = "Business Services Guide - Dukandaron Ke Liye Zaroori Jaankari | Bharat AI Sathi";
 const DESCRIPTION =
   "Chhote business aur dukaan chalane walon ke liye important government services aur registration ki simple guide - GST, Udyam, PM SVANidhi, FSSAI.";
-const URL = "https://bharataisathi.com/business";
+const URL = "https://www.bharataisathi.com/business";
 
 export const Route = createFileRoute("/business/")({
   head: () => ({

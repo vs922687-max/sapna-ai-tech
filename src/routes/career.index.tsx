@@ -18,7 +18,7 @@ export const Route = createFileRoute("/career/")({
       { property: "og:description", content: "AI mock interviews, study planners, exam prep, scholarship finder and personalised skills roadmap." },
       { property: "og:type", content: "website" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/career" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/career" }],
   }),
   component: CareerHub,
 });

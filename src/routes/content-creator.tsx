@@ -25,9 +25,9 @@ export const Route = createFileRoute("/content-creator")({
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:url", content: "https://bharataisathi.com/content-creator" },
+      { property: "og:url", content: "https://www.bharataisathi.com/content-creator" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/content-creator" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/content-creator" }],
   }),
   component: ContentCreatorPage,
 });

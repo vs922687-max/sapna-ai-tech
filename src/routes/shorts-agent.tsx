@@ -67,10 +67,10 @@ export const Route = createFileRoute("/shorts-agent")({
         content: "Create a complete, ready-to-record YouTube Shorts content package with AI.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://bharataisathi.com/shorts-agent" },
+      { property: "og:url", content: "https://www.bharataisathi.com/shorts-agent" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://bharataisathi.com/shorts-agent" }],
+    links: [{ rel: "canonical", href: "https://www.bharataisathi.com/shorts-agent" }],
   }),
   component: ShortsAgentPage,
 });

@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { LegalShell } from "@/components/legal-shell";
 
-const URL = "https://bharataisathi.com/ai-policy";
+const URL = "https://www.bharataisathi.com/ai-policy";
 const TITLE = "AI Usage Policy — Bharat AI Sathi";
 const DESC = "How Bharat AI Sathi uses artificial intelligence, what models power our tools, how outputs are generated, and what users should know before relying on AI-generated content.";
 

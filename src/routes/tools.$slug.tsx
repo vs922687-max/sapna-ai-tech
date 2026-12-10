@@ -6,7 +6,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
 
-const BASE = "https://bharataisathi.com";
+const BASE = "https://www.bharataisathi.com";
 
 export const Route = createFileRoute("/tools/$slug")({
   loader: ({ params }) => {
