@@ -3,12 +3,13 @@ import { createFileRoute } from "@tanstack/react-router";
 import { PartyPopper, Shield } from "lucide-react";
 import { FootballPoster } from "@/components/football-poster";
 import { PosterMaker } from "@/components/poster-maker";
+import { ShopPosterMaker } from "@/components/shop-poster-maker";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { cn } from "@/lib/utils";
 
 const TITLE = "AI Dukaan Festival Poster Maker - Apni Dukaan Ka Poster 5 Sec Me";
-const DESCRIPTION = "Apni dukaan ke liye Diwali, Holi, Independence Day, Dussehra, New Year aur Eid poster browser mein free banayein. Football player posters bhi banayein.";
+const DESCRIPTION = "Festival, football, sale, grand opening, menu, birthday aur new arrival posters browser mein free banayein. Shop posters ke liye square aur story sizes.";
 
 export const Route = createFileRoute("/poster-maker")({
   head: () => ({
@@ -31,7 +32,7 @@ export const Route = createFileRoute("/poster-maker")({
 });
 
 function PosterMakerPage() {
-  const [mode, setMode] = useState<"festival" | "football">("festival");
+  const [mode, setMode] = useState<"festival" | "football" | "shop">("festival");
   return (
     <div className="min-h-screen">
       <SiteHeader />
@@ -42,8 +43,8 @@ function PosterMakerPage() {
             <span className="text-poster">AI Dukaan Festival Poster Maker</span>
             <span className="mt-2 block text-foreground">Apni Dukaan Ka Poster 5 Sec Me</span>
           </h1>
-          <p className="mx-auto mt-4 max-w-2xl text-sm text-muted-foreground sm:text-base">Dukaan ka naam, photo aur festival chunein—ya football player poster banayein. Sab kuch browser mein, koi photo server par upload nahi hoti.</p>
-          <div className="mt-6 inline-flex rounded-full border border-poster/30 bg-card/60 p-1">
+          <p className="mx-auto mt-4 max-w-2xl text-sm text-muted-foreground sm:text-base">Festival aur football ke saath sale, opening, menu, wishes aur new arrival posters bhi banayein. Sab kuch browser mein, koi photo server par upload nahi hoti.</p>
+          <div className="mt-6 inline-flex flex-wrap justify-center rounded-2xl border border-poster/30 bg-card/60 p-1">
             <button
               type="button"
               onClick={() => setMode("festival")}
@@ -59,9 +60,10 @@ function PosterMakerPage() {
               <Shield className="h-4 w-4" /> Football Poster
               <span className="rounded bg-poster px-1.5 py-0.5 text-[9px] font-bold text-poster-foreground">NEW</span>
             </button>
+            <button type="button" onClick={() => setMode("shop")} className={cn("inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition-colors", mode === "shop" ? "bg-poster text-poster-foreground" : "text-muted-foreground hover:text-foreground")}>Shop & Celebration Posters <span className="rounded bg-poster px-1.5 py-0.5 text-[9px] font-bold text-poster-foreground">NEW</span></button>
           </div>
         </header>
-        {mode === "festival" ? <PosterMaker /> : <FootballPoster />}
+        {mode === "festival" ? <PosterMaker /> : mode === "football" ? <FootballPoster /> : <ShopPosterMaker />}
       </main>
       <SiteFooter />
     </div>

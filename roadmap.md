@@ -1,3 +1,4 @@
+- [x] Add five Shop & Celebration poster forms and distinct Canvas layouts in square/story sizes; check all ten PNG exports and existing poster modes.
 - [x] Load the saved Google web client ID for the Shorts Agent connection flow from the server environment; expose only the validated public ID to Google Identity Services.
 - [x] Confirm Google sign-in is enabled and verify the signed-in YouTube connection button opens Google.
 - [ ] Google recognizes the saved OAuth client, but consent is blocked by `400 origin_mismatch` in the local preview. The owner must add the app's exact website origins in Google Cloud (including the published domain and any preview origin used for testing), enable YouTube Data API v3, and finish channel consent to verify the channel read.

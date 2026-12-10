@@ -19,6 +19,7 @@
 - Use Viral Hook Engine only for short form, and send text AI through authenticated, validated Responses streaming; this keeps long-form distinct and prevents blank output.
 - Route chat, AI tools and text AI server functions through the shared AI helper with the server-only Gemini key as primary and Lovable only when Gemini is unconfigured; adapt Gemini SSE to the existing Responses events so clients stay unchanged.
 - Render festival posters entirely in the browser with Canvas and keep uploaded shop images on-device; this avoids credit usage and protects customer photos.
+- Keep Shop & Celebration poster forms in their own component and their typed square/story Canvas renderer in shop-posters.ts; this preserves existing festival/football behavior and uses the same renderer for previews and free PNGs.
 - Poster checkout displays the owner's uploaded QR and UPI intent with manual WhatsApp receipt review; never unlock HD exports from client-side payment claims because static QR payment has no verified callback.
 - Keep chat and AI-tool system instructions in a server-only preset registry; accept only validated preset IDs, language/service choices and non-privileged task content, and send earlier chat turns as a quoted user-role transcript, so callers cannot replace app rules or forge assistant replies.
 - Give each WorkNotifications effect its own unique realtime channel name and remove that channel on cleanup; simultaneous header instances and remounts must not reuse an already-subscribed channel.
