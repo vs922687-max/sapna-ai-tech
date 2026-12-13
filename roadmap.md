@@ -50,3 +50,7 @@
 ## Focused futuristic homepage
 - [x] Match sample with scoped space/aurora styling, Hindi phone illustration, task box and glowing cards; preserve other pages.
 - [x] Check homepage at desktop and phone sizes; tool search and links passed, About kept its original styling.
+
+## Latest homepage reference
+- [x] Match the compact opening layout, space artwork, phone and six featured cards without changing other pages.
+- [x] Desktop/phone opening, search, no horizontal overflow and installation dialog checked.

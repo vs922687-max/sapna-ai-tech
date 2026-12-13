@@ -1,13 +1,14 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowRight, Check, Sparkles, Zap, Shield, Globe, UserPlus, MousePointerClick, Download, ChevronDown, Search, Mic, FileText, Languages, Image, Briefcase, Landmark, Grid2X2, Palette } from "lucide-react";
+import { ArrowRight, Check, Sparkles, Zap, Shield, Globe, UserPlus, MousePointerClick, Download, ChevronDown, Search, Mic, FileText, Languages, Image, Briefcase, Landmark, Grid2X2, Palette, Play, Users } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
 import { CORE_TOOLS, OFFICE_TOOLS, accentClass, type AiTool } from "@/lib/ai-tools";
 import { BLOG_POSTS } from "@/lib/blog-posts";
 import { PLANS } from "@/lib/plans";
+import spaceBharat from "@/assets/space-bharat.png.asset.json";
 
 const HOME_URL = "https://www.bharataisathi.com/";
 const HOME_TITLE = "Bharat AI Sathi — Free AI Tools in Hindi & English for India";
@@ -97,7 +98,9 @@ function HomePage() {
 function Hero({ query, onQuery }: { query: string; onQuery: (value: string) => void }) {
   return (
     <section className="future-hero relative overflow-hidden">
+      <img src={spaceBharat.url} width={1792} height={1008} fetchPriority="high" alt="" className="future-space-art" />
       <div className="future-stars" aria-hidden="true" />
+      {/* The artwork stays behind real, interactive controls. */}
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <div className="future-hero-grid">
           <div className="relative z-10 min-w-0">
@@ -113,7 +116,7 @@ function Hero({ query, onQuery }: { query: string; onQuery: (value: string) => v
               <Button asChild size="lg" className="future-start"><Link to="/chat">Start free <ArrowRight className="h-4 w-4" /></Link></Button>
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/tools"><Grid2X2 className="h-4 w-4" /> Explore tools</Link></Button>
             </div>
-            <div className="mt-5 flex flex-wrap gap-4 text-xs text-muted-foreground"><span className="inline-flex items-center gap-1"><Check className="h-3 w-3" /> No credit card</span><span>Hindi + Indian languages</span></div>
+
           </div>
           <div className="future-showcase" aria-label="Preview of Hindi AI chat">
             <div className="future-orbit" aria-hidden="true" />
@@ -122,11 +125,11 @@ function Hero({ query, onQuery }: { query: string; onQuery: (value: string) => v
               <div className="flex items-center justify-between gap-2 text-sm font-bold"><span className="future-brand">✦ Bharat AI Sathi</span><Grid2X2 className="h-4 w-4" /></div>
               <div className="future-chat user">नमस्ते! मुझे क्या मदद मिल सकती है?</div>
               <div className="future-chat"><Sparkles className="mb-2 h-5 w-5 text-primary" />नमस्ते! 👋<br />मैं आपका AI Sathi हूँ।<br />मैं आपकी कैसे मदद कर सकता हूँ?</div>
-              <div className="space-y-2 mt-5">{["सरकारी योजना की जानकारी", "Resume बनाना है", "हिंदी विषय पर समझाएं", "Poster बनाना है"].map((text) => <div className="future-phone-option" key={text}>{text}</div>)}</div>
+              <div className="space-y-2 mt-5">{["सरकारी योजना की जानकारी", "Resume बनाना है", "Image बनानी है", "हिंदी विषय पर समझाएं", "Poster बनाना है"].map((text) => <div className="future-phone-option" key={text}>{text}</div>)}</div>
               <div className="future-phone-input">अपना सवाल लिखिए... <Mic className="h-4 w-4" /></div>
             </div>
             <div className="future-floating future-doc"><FileText /><span>Documents<br />& Summarize</span></div>
-            <div className="future-floating future-image"><Image /><span>AI Creative<br />Tools</span></div>
+            <div className="future-floating future-image"><Image /><span>Image<br />Tools</span></div>
             <div className="future-floating future-translate"><Languages /><span>Translate<br />हिंदी ↔ EN</span></div>
             <div className="future-floating future-resume"><Briefcase /><span>Resume Builder</span></div>
             <div className="future-floating future-poster"><Palette /><span>Poster Maker</span></div>
@@ -134,7 +137,7 @@ function Hero({ query, onQuery }: { query: string; onQuery: (value: string) => v
           </div>
         </div>
         <div className="future-stats">
-          {[{ icon: Sparkles, value: "110+", label: "AI Tools", detail: "From content to creativity — all in one place" }, { icon: Landmark, value: "270+", label: "Govt Guides", detail: "Schemes, jobs, exams and more" }, { icon: () => <span className="text-3xl">₹</span>, value: "₹0", label: "To Start", detail: "Powerful tools. No cost to begin." }].map((stat) => <div key={stat.label} className="future-stat"><div className="future-stat-icon"><stat.icon /></div><div><strong>{stat.value}</strong><p>{stat.label}</p></div><p className="future-stat-detail">{stat.detail}</p></div>)}
+          {[{ icon: Users, value: "110+", label: "AI Tools", detail: "From content to creativity — all in one place" }, { icon: Landmark, value: "270+", label: "Govt Guides", detail: "Schemes, jobs, exams and more" }, { icon: () => <span className="text-3xl">₹</span>, value: "₹0", label: "To Start", detail: "Powerful tools. No cost to begin." }].map((stat) => <div key={stat.label} className="future-stat"><div className="future-stat-icon"><stat.icon /></div><div><strong>{stat.value}</strong><p>{stat.label}</p></div><p className="future-stat-detail">{stat.detail}</p></div>)}
         </div>
       </div>
     </section>
@@ -209,14 +212,27 @@ function ToolsGrid({ query }: { query: string }) {
   const matches = (tool: AiTool) => `${tool.title} ${tool.hindi} ${tool.description}`.toLowerCase().includes(query.trim().toLowerCase());
   return (
     <section id="tools" className="mx-auto max-w-7xl px-4 py-16 sm:px-6">
-      <div className="mb-10 max-w-2xl">
-        <p className="text-xs font-semibold uppercase tracking-widest text-primary">
-          Explore Our AI Tools
-        </p>
-        <h2 className="mt-2 font-display text-3xl font-bold sm:text-4xl">
-          Everything you need to learn, create and grow.
-        </h2>
+      <div className="future-tools-heading">
+        <div><h2 className="font-display font-bold">Explore Our AI Tools</h2>
+          <p className="text-xs text-muted-foreground">Everything you need to learn, create, work and grow — powered by AI, built for Bharat.</p></div>
+        <Link to="/tools" className="inline-flex items-center gap-2 text-xs text-primary">View all tools <ArrowRight className="h-3 w-3" /></Link>
       </div>
+      {!query.trim() && <>
+        <div className="future-featured-grid">
+          {[
+            { to: "/content-creator", title: "Content Creator", text: "Blogs, scripts, social media and more", icon: FileText, color: "saffron" },
+            { to: "/creator/thumbnail-maker", title: "Image Tools", text: "Turn your ideas into stunning visuals", icon: Image, color: "cyan" },
+            { to: "/creator/video-editor", title: "Video Tools", text: "Create, edit and enhance videos with AI", icon: Play, color: "purple" },
+            { to: "/resume", title: "Resume Builder", text: "Make a professional resume in minutes", icon: Briefcase, color: "green" },
+            { to: "/translator", title: "Translate", text: "Translate between Indian languages", icon: Languages, color: "saffron" },
+            { to: "/gov", title: "Govt Scheme Guide", text: "Easy info on schemes, jobs and exams", icon: Landmark, color: "cyan" },
+          ].map((tool) => <Link key={tool.title} to={tool.to} className={`future-featured future-featured-${tool.color}`}>
+            <div className="future-featured-icon"><tool.icon /></div><div><h3>{tool.title}</h3><p>{tool.text}</p></div><ArrowRight className="future-card-arrow" />
+          </Link>)}
+        </div>
+        <div className="future-trust"><span>Technology for Every Indian&nbsp; | &nbsp;A Smarter, Stronger, More Inclusive Bharat</span><span><Shield /> Safe &amp; Secure</span><span><Users /> Built for Bharat</span><span>♡ People First</span><span>🇮🇳 Jai Hind</span></div>
+        <h2 className="future-catalog-title font-display font-bold">More tools for every task</h2>
+      </>}
 
       {!CORE_TOOLS.some(matches) && !OFFICE_TOOLS.some(matches) && <p className="text-muted-foreground">No matching tools. Try chat, resume or translate.</p>}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

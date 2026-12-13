@@ -40,3 +40,5 @@
 - Keep phone installability manifest-only with same-origin root id/start_url/scope and shared header install guidance; no app-shell service worker or offline caching without an explicit offline request, to prevent stale previews.
 
 - Scope futuristic homepage styling under .home-future in styles.css; this prevents the sample-inspired palette and header treatment from changing other routes.
+
+- Keep homepage space artwork as a high-priority CDN image behind real controls, with featured links pointing to existing tools; this preserves interaction and avoids embedding a screenshot as the page.
