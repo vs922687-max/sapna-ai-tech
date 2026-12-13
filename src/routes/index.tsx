@@ -36,7 +36,7 @@ export const Route = createFileRoute("/")({
               "@id": HOME_URL + "#org",
               name: "Bharat AI Sathi",
               url: HOME_URL,
-              logo: HOME_URL + "favicon.ico",
+              logo: HOME_URL + "app-icon-512.png",
               sameAs: [],
               areaServed: "IN",
             },

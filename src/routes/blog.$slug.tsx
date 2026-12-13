@@ -69,7 +69,7 @@ export const Route = createFileRoute("/blog/$slug")({
               "@type": "Organization",
               name: "Bharat AI Sathi",
               url: BASE,
-              logo: { "@type": "ImageObject", url: `${BASE}/favicon.ico` },
+              logo: { "@type": "ImageObject", url: `${BASE}/app-icon-512.png` },
             },
             mainEntityOfPage: url,
           }),
