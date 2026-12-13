@@ -6,6 +6,7 @@ import type { User } from "@supabase/supabase-js";
 import { Button } from "@/components/ui/button";
 import { WorkNotifications } from "@/components/work-notifications";
 import { cn } from "@/lib/utils";
+import { AppInstallBanner } from "@/components/app-install-banner";
 
 type NavItem = {
   to: string;
@@ -92,6 +93,7 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 w-full">
+      <AppInstallBanner />
       <div className="glass-strong border-b border-border/50">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
           <Link to="/" className="flex shrink-0 items-center gap-2">

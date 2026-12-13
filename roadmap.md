@@ -19,6 +19,9 @@
 - [x] Fix the signed-in homepage 500 caused by notification channel reuse and verify repeated menu remounts without a crash.
 - [x] Replace poster demo checkout with the owner's Paytm QR, ₹29 UPI link and manual WhatsApp payment confirmation.
 
+## Phone app installation
+- [x] Add manifest-only home-screen installation, matching brand icons and top-of-site announcement; desktop/mobile guidance, simulated accept/dismiss install prompts, standalone mode, all icons and navigation passed. Actual phone installation awaits publishing and a phone browser; no offline support added.
+
 ## Dependency security (December 2026)
 - [x] Update listed dependency chains using scanner commands; install fixed MCP parent, PDF.js and Zod, and official SheetJS 0.20.3 tarball.
 - [x] Verify all 70 regression tests, browser PDF/Excel uploads, homepage, anonymous MCP denial, generated four-tool manifest and latest build after dependency updates. Lockfile versions meet all listed floors; SheetJS tarball declares 0.20.3 (registry scanner skips URL dependencies).
