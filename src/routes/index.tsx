@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import { CORE_TOOLS, OFFICE_TOOLS, accentClass, type AiTool } from "@/lib/ai-tools";
 import { BLOG_POSTS } from "@/lib/blog-posts";
 import { PLANS } from "@/lib/plans";
-import spaceBharat from "@/assets/space-bharat.png.asset.json";
+import spaceBharat from "@/assets/space-bharat.webp.asset.json";
 
 const HOME_URL = "https://www.bharataisathi.com/";
 const HOME_TITLE = "Bharat AI Sathi — Free AI Tools in Hindi & English for India";
@@ -26,7 +26,10 @@ export const Route = createFileRoute("/")({
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: HOME_URL }],
+    links: [
+      { rel: "canonical", href: HOME_URL },
+      { rel: "preload", as: "image", href: spaceBharat.url, type: "image/webp", fetchPriority: "high" },
+    ],
     scripts: [
       {
         type: "application/ld+json",

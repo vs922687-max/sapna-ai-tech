@@ -54,3 +54,9 @@
 ## Latest homepage reference
 - [x] Match the compact opening layout, space artwork, phone and six featured cards without changing other pages.
 - [x] Desktop/phone opening, search, no horizontal overflow and installation dialog checked.
+
+## LCP improvement
+- [x] Measure real visitor p75 by page; sitewide LCP is 4.65s across 68 readings, and no individual page yet has 30 LCP readings.
+- [x] Compress the unchanged homepage artwork from 2,308,971 to 156,050 bytes and preload it in the homepage head only.
+- [x] Verify WebP delivery, matching high-priority preload, unchanged desktop/mobile appearance and tool search; other pages do not preload the artwork. Build check passed.
+- [ ] Publish and gather new visitor readings to measure the real LCP change; the current visitor baseline predates this optimization.
