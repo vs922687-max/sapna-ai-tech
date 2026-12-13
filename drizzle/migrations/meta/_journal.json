@@ -92,6 +92,13 @@
       "when": 1795423360214,
       "tag": "0012_activate_plan_only_after_admin_approval",
       "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1797133806311,
+      "tag": "0013_prevent_plan_payment_self_review",
+      "breakpoints": true
     }
   ]
 }

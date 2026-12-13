@@ -6,6 +6,7 @@ import { supabase } from "@/integrations/supabase/client";
 
 type PaymentRow = {
   id: string;
+  user_id: string;
   user_email: string | null;
   plan_name: string;
   amount: number;
@@ -23,11 +24,14 @@ const STATUS_LABEL: Record<string, string> = {
 export function AdminPlanPayments() {
   const [rows, setRows] = useState<PaymentRow[] | null>(null);
   const [busy, setBusy] = useState<string | null>(null);
+  const [reviewerId, setReviewerId] = useState<string | null>(null);
 
   const load = useCallback(async () => {
+    const { data: sessionData } = await supabase.auth.getSession();
+    setReviewerId(sessionData.session?.user.id ?? null);
     const { data, error } = await supabase
       .from("plan_payments")
-      .select("id, user_email, plan_name, amount, utr_number, status, created_at")
+      .select("id, user_id, user_email, plan_name, amount, utr_number, status, created_at")
       .order("created_at", { ascending: false })
       .limit(100);
     if (error) { toast.error("Could not load plan payments"); setRows([]); return; }
@@ -37,10 +41,15 @@ export function AdminPlanPayments() {
   useEffect(() => { void load(); }, [load]);
 
   const review = async (id: string, status: "approved" | "rejected") => {
+    const payment = rows?.find((row) => row.id === id);
+    if (!reviewerId || !payment || payment.user_id === reviewerId) {
+      toast.error("Another admin must review your payment");
+      return;
+    }
     setBusy(id);
-    const { error } = await supabase.from("plan_payments").update({ status }).eq("id", id);
+    const { data, error } = await supabase.from("plan_payments").update({ status }).eq("id", id).select("id");
     setBusy(null);
-    if (error) { toast.error("Could not update this payment"); return; }
+    if (error || data?.length !== 1) { toast.error("Could not update this payment"); return; }
     toast.success(status === "approved" ? "Marked as received" : "Payment rejected");
     void load();
   };
@@ -74,10 +83,12 @@ export function AdminPlanPayments() {
                   <td className="pr-3 font-mono">{r.utr_number}</td>
                   <td className="pr-3">{STATUS_LABEL[r.status] ?? r.status}</td>
                   <td className="py-2 whitespace-nowrap text-right">
-                    {r.status === "pending" && (
+                    {r.status === "pending" && r.user_id === reviewerId ? (
+                      <span className="text-muted-foreground">Another admin must review your payment</span>
+                    ) : r.status === "pending" && (
                       <div className="flex justify-end gap-2">
-                        <Button size="sm" disabled={busy === r.id} onClick={() => review(r.id, "approved")}>Received</Button>
-                        <Button size="sm" variant="outline" disabled={busy === r.id} onClick={() => review(r.id, "rejected")}>Reject</Button>
+                        <Button size="sm" disabled={!reviewerId || busy === r.id} onClick={() => review(r.id, "approved")}>Received</Button>
+                        <Button size="sm" variant="outline" disabled={!reviewerId || busy === r.id} onClick={() => review(r.id, "rejected")}>Reject</Button>
                       </div>
                     )}
                   </td>

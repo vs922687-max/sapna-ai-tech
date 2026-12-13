@@ -27,6 +27,7 @@
 - Read tracking permission only through src/lib/consent.ts (Google Consent Mode v2 + GPC), with its defaults script first in the root head; one banner controls analytics and advertising separately.
 - Plan checkout saves UPI UTR submissions to plan_payments as pending; triggers set the amount from the plan and activate user_plans only when an admin marks the payment received, because a typed UTR is unverified and clients never write user_plans.
 - Keep plan prices in src/lib/plans.ts and render pricing/homepage tiers from it so prices never drift between pages.
+- Require a different admin to review a payer-admin's plan payment in RLS and the review trigger; the UI must report success only when a payment row actually changed.
 - Prerender every same-for-everyone public page (list built in prerender-pages.ts from the sitemap, blog posts, tools and gov forms) and keep router trailingSlash "preserve"; prerendering cuts first-load time and the default trailing-slash redirect loops during prerender. Never read browser storage during render on these pages.
 - Keep /tools/$slug pages noindex and out of the sitemap until each has its own substantial guide text; their shared template FAQs read as thin content to AdSense and Search reviews.
 

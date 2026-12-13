@@ -33,6 +33,7 @@
 - [ ] Create real AdSense ad units and paste their slot IDs (placeholders show until then)
 
 ## Plan payments (UPI)
+- [x] Block admin self-review in database and review screen; verified live policy, trigger protection and another admin's approval in regression tests.
 - [x] Pricing page UPI QR payment for Pro/Team (QR, UPI copy, amount, 12-digit UTR, saved submission, success message)
 - [x] Activate the plan instantly on UTR submit; admin can reject fake payments to revoke the plan
 - [x] Admin panel list of plan payments with verify/reject

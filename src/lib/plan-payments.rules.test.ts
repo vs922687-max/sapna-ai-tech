@@ -143,6 +143,49 @@ describe("who can see and review plan payments", () => {
     assert.ok(days > 29.9 && days <= 30, `expected ~30 days, got ${days}`);
   });
 
+  it("an admin cannot approve or reject their own payment", async () => {
+    await resetUser(ADMIN);
+    const id = (await pay(ADMIN, "Pro")).rows[0]!.id;
+    for (const status of ["approved", "rejected"]) {
+      const result = await asUser(db, ADMIN, () => db.query(
+        "UPDATE public.plan_payments SET status = $1 WHERE id = $2 RETURNING id", [status, id]));
+      assert.equal(result.rows.length, 0);
+    }
+    const payment = await db.query<{ status: string; reviewed_at: string | null }>(
+      "SELECT status, reviewed_at FROM public.plan_payments WHERE id = $1", [id]);
+    assert.equal(payment.rows[0]?.status, "pending");
+    assert.equal(payment.rows[0]?.reviewed_at, null);
+    assert.equal((await planOf(ADMIN))?.status, "pending");
+  });
+
+  it("another admin can verify an admin's payment and activate their plan", async () => {
+    await resetUser(ADMIN);
+    const id = (await pay(ADMIN, "Team")).rows[0]!.id;
+    await db.query("INSERT INTO public.user_roles (user_id, role) VALUES ($1, 'admin')", [OTHER]);
+    try {
+      const result = await asUser(db, OTHER, () => db.query(
+        "UPDATE public.plan_payments SET status = 'approved' WHERE id = $1 RETURNING id", [id]));
+      assert.equal(result.rows.length, 1);
+      assert.equal((await planOf(ADMIN))?.status, "active");
+    } finally {
+      await db.query("DELETE FROM public.user_roles WHERE user_id = $1 AND role = 'admin'", [OTHER]);
+    }
+  });
+
+  it("the review trigger blocks self-approval even when row policies are bypassed", async () => {
+    await resetUser(ADMIN);
+    const id = (await pay(ADMIN, "Pro")).rows[0]!.id;
+    await db.query("SELECT set_config('request.jwt.claim.sub', $1, false)", [ADMIN]);
+    try {
+      await assert.rejects(db.query(
+        "UPDATE public.plan_payments SET status = 'approved' WHERE id = $1", [id]),
+      /Another admin must review your payment/);
+      assert.equal((await planOf(ADMIN))?.status, "pending");
+    } finally {
+      await db.exec("SELECT set_config('request.jwt.claim.sub', '', false)");
+    }
+  });
+
   it("a new unverified UTR does not replace an active plan", async () => {
     await resetUser(USER);
     const id = (await pay(USER, "Pro")).rows[0]!.id;
