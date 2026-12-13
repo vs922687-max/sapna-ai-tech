@@ -232,3 +232,90 @@
 @utility shadow-elegant {
   box-shadow: var(--shadow-elegant);
 }
+
+/* Futuristic art direction is deliberately isolated to the homepage. */
+.home-future {
+  --future-ink: oklch(0.115 0.028 250);
+  --future-cyan: oklch(0.83 0.15 195);
+  --future-green: oklch(0.82 0.19 160);
+  --future-purple: oklch(0.72 0.2 305);
+  --future-line: color-mix(in oklab, var(--future-cyan) 25%, transparent);
+  --background: var(--future-ink);
+  --card: oklch(0.18 0.035 245 / 80%);
+  --muted-foreground: oklch(0.78 0.025 240);
+  background: var(--future-ink);
+  color: var(--foreground);
+}
+.home-future > header > .glass-strong { background: color-mix(in oklab, var(--future-ink) 85%, transparent); border-color: var(--future-line); }
+.home-future header .font-display { background: linear-gradient(100deg,var(--saffron),var(--foreground),var(--future-green)); color: transparent; background-clip: text; }
+.future-hero { background: radial-gradient(ellipse at 0% 35%,color-mix(in oklab,var(--saffron) 15%,transparent),transparent 45%), radial-gradient(ellipse at 85% 50%,color-mix(in oklab,var(--future-cyan) 17%,transparent),transparent 48%), radial-gradient(ellipse at 65% 100%,color-mix(in oklab,var(--future-green) 13%,transparent),transparent 45%); }
+.future-stars { position:absolute; inset:0; opacity:.35; pointer-events:none; background-image:radial-gradient(circle,var(--foreground) .7px,transparent 1px),radial-gradient(circle,var(--future-cyan) 1px,transparent 1.5px); background-size:83px 97px,193px 157px; background-position:15px 23px,60px 70px; mask-image:linear-gradient(to bottom,transparent,black 15%,transparent); }
+.future-hero-grid { display:grid; grid-template-columns:1.1fr 1fr; align-items:center; gap:35px; min-height:560px; padding:35px 0 15px; }
+.future-badge { display:inline-flex; gap:8px; align-items:center; padding:8px 13px; border:1px solid color-mix(in oklab,var(--future-green) 45%,transparent); border-radius:24px; font-size:12px; box-shadow:inset 0 0 15px color-mix(in oklab,var(--future-green) 10%,transparent); }
+.future-badge svg { color:var(--future-cyan); }
+.future-heading { font-size:clamp(3rem,5.2vw,4.6rem); line-height:1.05; letter-spacing:-.04em; margin-top:22px; background:linear-gradient(110deg,var(--saffron) 8%,var(--foreground) 38%,var(--future-cyan) 65%,var(--future-green)); background-clip:text; color:transparent; filter:drop-shadow(0 0 18px color-mix(in oklab,var(--future-cyan) 14%,transparent)); }
+.future-search { display:flex; align-items:center; gap:13px; padding:9px 10px 9px 17px; border:1px solid var(--future-line); border-radius:17px; background:linear-gradient(100deg,color-mix(in oklab,var(--foreground) 10%,transparent),var(--card)); box-shadow:inset 0 0 16px color-mix(in oklab,var(--future-cyan) 5%,transparent),0 7px 30px color-mix(in oklab,var(--future-ink) 60%,transparent); }
+.future-search input { min-width:0; flex:1; background:transparent; outline:none; font-size:14px; }
+.future-search:focus-within { border-color:var(--future-cyan); }
+.future-search input::placeholder { color:var(--muted-foreground); }
+.future-mic { display:grid; place-items:center; width:43px; height:43px; flex-shrink:0; border-radius:50%; border:1px solid var(--future-cyan); color:var(--foreground); background:color-mix(in oklab,var(--future-cyan) 28%,transparent); box-shadow:0 0 18px color-mix(in oklab,var(--future-cyan) 45%,transparent),inset 0 0 12px var(--future-cyan); }
+.home-future .future-start { background:linear-gradient(100deg,var(--saffron),var(--future-cyan),var(--future-green)); color:var(--future-ink); font-weight:700; min-width:165px; box-shadow:0 0 22px color-mix(in oklab,var(--future-cyan) 25%,transparent); }
+.future-explore { background:var(--card); border-color:var(--future-line); min-width:165px; }
+.future-showcase { position:relative; height:500px; }
+.future-orbit { position:absolute; width:460px; height:215px; top:185px; left:0; border:2px solid var(--future-cyan); border-radius:50%; transform:rotate(-28deg); box-shadow:0 0 20px var(--future-cyan),inset 0 0 24px color-mix(in oklab,var(--future-cyan) 35%,transparent); opacity:.6; }
+.future-phone { position:absolute; top:18px; left:90px; width:258px; height:462px; padding:35px 17px 16px; border:3px solid color-mix(in oklab,var(--future-cyan) 55%,var(--foreground)); border-radius:38px; background:linear-gradient(155deg, var(--secondary),var(--future-ink) 50%,color-mix(in oklab,var(--future-cyan) 12%,var(--future-ink))); transform:rotate(9deg); box-shadow:8px 3px 0 var(--future-ink),12px 3px 0 var(--future-purple),0 0 35px color-mix(in oklab,var(--future-cyan) 30%,transparent); }
+.future-phone-camera { position:absolute; width:85px; height:15px; border-radius:0 0 15px 15px; background:var(--future-ink); top:0; left:80px; }
+.future-brand { color:var(--future-green); font-size:12px; }
+.future-chat { font-size:12px; line-height:1.8; margin-top:17px; padding:12px; border:1px solid var(--future-line); border-radius:13px; background:color-mix(in oklab,var(--royal) 20%,transparent); }
+.future-chat.user { margin-left:20px; font-size:10px; padding:8px; }
+.future-phone-option { border:1px solid var(--future-line); border-radius:7px; font-size:10px; padding:5px 10px; background:var(--card); }
+.future-phone-input { display:flex; align-items:center; justify-content:space-between; font-size:10px; padding:10px; border:1px solid var(--future-line); border-radius:12px; margin-top:18px; color:var(--muted-foreground); }
+.future-floating { position:absolute; display:flex; flex-direction:column; align-items:center; gap:9px; text-align:center; font-size:10px; font-weight:500; }
+.future-floating > svg { width:52px; height:52px; padding:12px; border:1px solid currentColor; border-radius:50%; background:var(--card); box-shadow:0 0 22px color-mix(in oklab,currentColor 35%,transparent),inset 0 0 13px color-mix(in oklab,currentColor 20%,transparent); }
+.future-floating span { color:var(--foreground); }
+.future-doc { right:28px; top:25px; color:var(--future-purple); }
+.future-image { right:0; top:145px; color:var(--future-cyan); }
+.future-translate { right:25px; top:275px; color:var(--future-purple); }
+.future-resume { left:0; top:340px; color:var(--future-green); }
+.future-poster { right:5px; bottom:2px; color:var(--future-purple); }
+.future-motto { position:absolute; left:0; top:100px; font-size:13px; line-height:1.5; letter-spacing:.09em; color:var(--muted-foreground); }
+.future-motto strong { color:var(--saffron); font-weight:500; }
+.future-stats { position:relative; display:grid; grid-template-columns:repeat(3,1fr); gap:20px; padding:0 0 25px; }
+.future-stat { display:flex; align-items:center; gap:17px; padding:22px; border:1px solid var(--future-line); border-radius:13px; background:linear-gradient(140deg,var(--card),color-mix(in oklab,var(--future-cyan) 6%,var(--future-ink))); box-shadow:inset 0 0 15px color-mix(in oklab,var(--future-cyan) 6%,transparent); }
+.future-stat strong { color:var(--future-cyan); font-size:30px; line-height:1; font-family:var(--font-display); }
+.future-stat p { font-size:12px; margin-top:5px; }
+.future-stat-icon { color:var(--future-cyan); filter:drop-shadow(0 0 9px currentColor); }
+.future-stat-icon svg { width:32px; height:32px; }
+.future-stat-detail { margin-left:auto; max-width:140px; color:var(--muted-foreground); }
+.future-stat:last-child strong,.future-stat:last-child .future-stat-icon { color:var(--future-green); }
+.home-future #tools { padding-top:26px; scroll-margin-top:110px; }
+.home-future #tools > div:first-child { margin-bottom:25px; }
+.home-future #tools h2 { font-size:23px; }
+.future-tool { --tool-glow:var(--saffron); border-color:color-mix(in oklab,var(--tool-glow) 35%,transparent); background:linear-gradient(130deg,color-mix(in oklab,var(--tool-glow) 7%,var(--future-ink)),var(--future-ink)); box-shadow:inset 0 0 20px color-mix(in oklab,var(--tool-glow) 4%,transparent); }
+.future-tool-green { --tool-glow:var(--future-green); }
+.future-tool-royal { --tool-glow:var(--future-cyan); }
+.future-tool:hover { border-color:var(--tool-glow); box-shadow:0 0 23px color-mix(in oklab,var(--tool-glow) 13%,transparent); }
+.home-future .future-tool > div:first-child > div { filter:drop-shadow(0 0 9px color-mix(in oklab,var(--tool-glow) 45%,transparent)); }
+@media(min-width:1100px) {
+ .home-future header nav { display:flex; justify-content:center; }
+ .home-future header nav > :is(a,div):not(:nth-child(1),:nth-child(2),:nth-child(4),:nth-child(6),:nth-child(8)) { display:none; }
+ .home-future header nav a { font-size:11px; padding:8px; }
+ .home-future header nav + div { display:flex; }
+ .home-future header button[aria-label="Toggle menu"] { display:none; }
+ .home-future header nav + div a[href*="signup"] { background:linear-gradient(100deg,var(--saffron),var(--future-cyan),var(--future-green)); color:var(--future-ink); }
+}
+@media(max-width:767px) {
+ .future-hero-grid { grid-template-columns:1fr; padding-top:35px; gap:5px; }
+ .future-heading { font-size:clamp(2.7rem,10vw,4rem); }
+ .future-showcase { height:470px; width:100%; max-width:400px; margin:0 auto; transform:scale(.88); transform-origin:center; }
+ .future-phone { left:65px; }
+ .future-orbit { width:350px; left:0; }
+ .future-motto { display:none; }
+ .future-doc { right:0; }
+ .future-image { right:-5px; }
+ .future-translate { right:0; }
+ .future-resume { left:-5px; }
+ .future-stats { grid-template-columns:1fr; gap:12px; }
+ .future-stat { padding:18px; }
+ .future-stat-detail { max-width:160px; }
+}

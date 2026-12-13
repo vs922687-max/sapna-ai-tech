@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowRight, Check, Sparkles, Zap, Shield, Globe, UserPlus, MousePointerClick, Download, ChevronDown } from "lucide-react";
+import { ArrowRight, Check, Sparkles, Zap, Shield, Globe, UserPlus, MousePointerClick, Download, ChevronDown, Search, Mic, FileText, Languages, Image, Briefcase, Landmark, Grid2X2, Palette } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
@@ -74,14 +75,15 @@ export const Route = createFileRoute("/")({
 });
 
 function HomePage() {
+  const [query, setQuery] = useState("");
   return (
-    <div className="min-h-screen">
+    <div className="home-future min-h-screen">
       <SiteHeader />
-      <Hero />
+      <Hero query={query} onQuery={setQuery} />
+      <ToolsGrid query={query} />
       <AboutIntro />
       <Features />
       <HowItWorks />
-      <ToolsGrid />
       <Why />
       <PricingPreview />
       <LatestArticles />
@@ -92,87 +94,48 @@ function HomePage() {
   );
 }
 
-function Hero() {
+function Hero({ query, onQuery }: { query: string; onQuery: (value: string) => void }) {
   return (
-    <section className="relative overflow-hidden">
-      <div className="mx-auto max-w-7xl px-4 pb-16 pt-20 sm:px-6 sm:pt-28">
-        <motion.div
-          initial={false}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6 }}
-          className="mx-auto max-w-3xl text-center"
-        >
-          <div className="glass mx-auto mb-6 inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-medium">
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary opacity-75" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-primary" />
-            </span>
-            Powered by Gemini · Made for Bharat
-          </div>
-
-          <h1 className="font-display text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl md:text-7xl">
-            Your all-in-one <br />
-            <span className="text-gradient-tricolor">Bharatiya AI</span> साथी
-          </h1>
-
-          <p className="mx-auto mt-6 max-w-2xl text-base text-muted-foreground sm:text-lg">
-            Chat, create, translate, code, and build — in Hindi, English, and every
-            major Indian language. One premium AI suite designed for India, from India.
-          </p>
-
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-            <Button
-              asChild
-              size="lg"
-              className="bg-gradient-to-r from-primary to-[oklch(0.68_0.2_30)] text-primary-foreground shadow-glow hover:opacity-90"
-            >
-              <Link to="/chat">
-                Start chatting free <ArrowRight className="ml-1 h-4 w-4" />
-              </Link>
-            </Button>
-            <Button asChild size="lg" variant="outline" className="glass border-border/60">
-              <Link to="/tools">Explore all AI tools</Link>
-            </Button>
-          </div>
-
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-muted-foreground">
-            {[
-              "No credit card",
-              "Hindi + 10 Indian languages",
-              "Voice & PDF support",
-            ].map((t) => (
-              <span key={t} className="inline-flex items-center gap-1.5">
-                <Check className="h-3.5 w-3.5 text-[oklch(0.72_0.16_155)]" /> {t}
-              </span>
-            ))}
-          </div>
-        </motion.div>
-
-        <motion.div
-          initial={false}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.2 }}
-          className="glass-strong mx-auto mt-16 max-w-5xl overflow-hidden rounded-3xl border border-border/60 p-1 shadow-elegant"
-        >
-          <div className="rounded-[calc(theme(borderRadius.3xl)-4px)] bg-background/60 p-6 sm:p-10">
-            <div className="grid gap-6 sm:grid-cols-3">
-              {[
-                { k: "110+", v: "AI & utility tools" },
-                { k: "270+", v: "Govt service guides" },
-                { k: "₹0", v: "To get started" },
-              ].map((s) => (
-                <div key={s.v} className="text-center">
-                  <div className="font-display text-4xl font-bold text-gradient-primary">
-                    {s.k}
-                  </div>
-                  <div className="mt-1 text-xs uppercase tracking-widest text-muted-foreground">
-                    {s.v}
-                  </div>
-                </div>
-              ))}
+    <section className="future-hero relative overflow-hidden">
+      <div className="future-stars" aria-hidden="true" />
+      <div className="mx-auto max-w-7xl px-4 sm:px-6">
+        <div className="future-hero-grid">
+          <div className="relative z-10 min-w-0">
+            <div className="future-badge"><Sparkles className="h-4 w-4" /> Powered by AI · Made for Bharat</div>
+            <h1 className="future-heading font-display font-bold">Bharat ka<br /><span>Future AI Sathi</span></h1>
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">AI tools, government guides, career support and creative tools — all in one place. Simple. Useful. Made for every Indian.</p>
+            <form className="future-search mt-7" onSubmit={(event) => { event.preventDefault(); document.getElementById("tools")?.scrollIntoView({ behavior: "smooth" }); }}>
+              <button type="submit" aria-label="Search homepage tools"><Search className="h-5 w-5" /></button>
+              <input aria-label="Aap kya karna chahte hain?" placeholder="Aap kya karna chahte hain?" value={query} onChange={(event) => onQuery(event.target.value)} />
+              <Link to="/voice" aria-label="Open Voice Assistant" className="future-mic"><Mic className="h-6 w-6" /></Link>
+            </form>
+            <div className="mt-5 flex flex-wrap gap-4">
+              <Button asChild size="lg" className="future-start"><Link to="/chat">Start free <ArrowRight className="h-4 w-4" /></Link></Button>
+              <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/tools"><Grid2X2 className="h-4 w-4" /> Explore tools</Link></Button>
             </div>
+            <div className="mt-5 flex flex-wrap gap-4 text-xs text-muted-foreground"><span className="inline-flex items-center gap-1"><Check className="h-3 w-3" /> No credit card</span><span>Hindi + Indian languages</span></div>
           </div>
-        </motion.div>
+          <div className="future-showcase" aria-label="Preview of Hindi AI chat">
+            <div className="future-orbit" aria-hidden="true" />
+            <div className="future-phone">
+              <div className="future-phone-camera" />
+              <div className="flex items-center justify-between gap-2 text-sm font-bold"><span className="future-brand">✦ Bharat AI Sathi</span><Grid2X2 className="h-4 w-4" /></div>
+              <div className="future-chat user">नमस्ते! मुझे क्या मदद मिल सकती है?</div>
+              <div className="future-chat"><Sparkles className="mb-2 h-5 w-5 text-primary" />नमस्ते! 👋<br />मैं आपका AI Sathi हूँ।<br />मैं आपकी कैसे मदद कर सकता हूँ?</div>
+              <div className="space-y-2 mt-5">{["सरकारी योजना की जानकारी", "Resume बनाना है", "हिंदी विषय पर समझाएं", "Poster बनाना है"].map((text) => <div className="future-phone-option" key={text}>{text}</div>)}</div>
+              <div className="future-phone-input">अपना सवाल लिखिए... <Mic className="h-4 w-4" /></div>
+            </div>
+            <div className="future-floating future-doc"><FileText /><span>Documents<br />& Summarize</span></div>
+            <div className="future-floating future-image"><Image /><span>AI Creative<br />Tools</span></div>
+            <div className="future-floating future-translate"><Languages /><span>Translate<br />हिंदी ↔ EN</span></div>
+            <div className="future-floating future-resume"><Briefcase /><span>Resume Builder</span></div>
+            <div className="future-floating future-poster"><Palette /><span>Poster Maker</span></div>
+            <p className="future-motto">AI FOR<br /><strong>A BRIGHTER<br />BHARAT</strong></p>
+          </div>
+        </div>
+        <div className="future-stats">
+          {[{ icon: Sparkles, value: "110+", label: "AI Tools", detail: "From content to creativity — all in one place" }, { icon: Landmark, value: "270+", label: "Govt Guides", detail: "Schemes, jobs, exams and more" }, { icon: () => <span className="text-3xl">₹</span>, value: "₹0", label: "To Start", detail: "Powerful tools. No cost to begin." }].map((stat) => <div key={stat.label} className="future-stat"><div className="future-stat-icon"><stat.icon /></div><div><strong>{stat.value}</strong><p>{stat.label}</p></div><p className="future-stat-detail">{stat.detail}</p></div>)}
+        </div>
       </div>
     </section>
   );
@@ -205,14 +168,14 @@ function Features() {
 function ToolCard({ tool, i }: { tool: AiTool; i: number }) {
   return (
     <motion.div
-      initial={{ opacity: 0, y: 20 }}
+      initial={false}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-50px" }}
       transition={{ duration: 0.4, delay: i * 0.04 }}
     >
       <Link
         to={tool.to}
-        className="group relative block h-full overflow-hidden rounded-2xl border border-border/60 bg-card/40 p-6 backdrop-blur-xl transition-all hover:border-primary/40 hover:shadow-glow"
+        className={`future-tool future-tool-${tool.accent} group relative block h-full overflow-hidden rounded-2xl border border-border/60 bg-card/40 p-6 backdrop-blur-xl transition-all hover:border-primary/40 hover:shadow-glow`}
       >
         <div className="flex items-start justify-between">
           <div
@@ -242,20 +205,22 @@ function ToolCard({ tool, i }: { tool: AiTool; i: number }) {
   );
 }
 
-function ToolsGrid() {
+function ToolsGrid({ query }: { query: string }) {
+  const matches = (tool: AiTool) => `${tool.title} ${tool.hindi} ${tool.description}`.toLowerCase().includes(query.trim().toLowerCase());
   return (
     <section id="tools" className="mx-auto max-w-7xl px-4 py-16 sm:px-6">
       <div className="mb-10 max-w-2xl">
         <p className="text-xs font-semibold uppercase tracking-widest text-primary">
-          AI Tools Directory
+          Explore Our AI Tools
         </p>
         <h2 className="mt-2 font-display text-3xl font-bold sm:text-4xl">
-          Everything you need. <span className="text-gradient-tricolor">One saathi.</span>
+          Everything you need to learn, create and grow.
         </h2>
       </div>
 
+      {!CORE_TOOLS.some(matches) && !OFFICE_TOOLS.some(matches) && <p className="text-muted-foreground">No matching tools. Try chat, resume or translate.</p>}
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {CORE_TOOLS.map((tool, i) => (
+        {CORE_TOOLS.filter(matches).map((tool, i) => (
           <ToolCard key={tool.slug} tool={tool} i={i} />
         ))}
       </div>
@@ -270,7 +235,7 @@ function ToolsGrid() {
           </h2>
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {OFFICE_TOOLS.map((tool, i) => (
+          {OFFICE_TOOLS.filter(matches).map((tool, i) => (
             <ToolCard key={tool.slug} tool={tool} i={i} />
           ))}
         </div>

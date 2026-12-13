@@ -46,3 +46,7 @@
 - [x] Activate the plan instantly on UTR submit; admin can reject fake payments to revoke the plan
 - [x] Admin panel list of plan payments with verify/reject
 - [x] Tests for plan payment rules
+
+## Focused futuristic homepage
+- [x] Match sample with scoped space/aurora styling, Hindi phone illustration, task box and glowing cards; preserve other pages.
+- [x] Check homepage at desktop and phone sizes; tool search and links passed, About kept its original styling.
