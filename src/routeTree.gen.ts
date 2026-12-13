@@ -55,7 +55,6 @@ import { Route as ToolsRouteImport } from './routes/tools'
 import { Route as TranslatorRouteImport } from './routes/translator'
 import { Route as VoiceRouteImport } from './routes/voice'
 import { Route as WorkRouteImport } from './routes/work'
-import { Route as Char91DotmcpChar93ListToolsRouteImport } from './routes/[.mcp]/list-tools'
 import { Route as Char91DotwellKnownChar93OauthProtectedResourceRouteImport } from './routes/[.well-known]/oauth-protected-resource'
 import { Route as ApiAiRouteImport } from './routes/api/ai'
 import { Route as ApiChatRouteImport } from './routes/api/chat'
@@ -103,7 +102,6 @@ import { Route as WorkMarketplaceRouteImport } from './routes/work.marketplace'
 import { Route as WorkMyRouteImport } from './routes/work.my'
 import { Route as WorkPostJobRouteImport } from './routes/work.post-job'
 import { Route as DotlovableOauthConsentRouteImport } from './routes/[.]lovable.oauth.consent'
-import { Route as Char91DotmcpChar93InvokeToolToolRouteImport } from './routes/[.mcp]/invoke-tool/$tool'
 import { Route as GovDocumentsIndexRouteImport } from './routes/gov.documents.index'
 import { Route as GovDocumentsSlugRouteImport } from './routes/gov.documents.$slug'
 import { Route as GovFormsIndexRouteImport } from './routes/gov.forms.index'
@@ -340,12 +338,6 @@ const WorkRoute = WorkRouteImport.update({
   path: '/work',
   getParentRoute: () => rootRouteImport,
 } as any)
-const Char91DotmcpChar93ListToolsRoute =
-  Char91DotmcpChar93ListToolsRouteImport.update({
-    id: '/.mcp/list-tools',
-    path: '/.mcp/list-tools',
-    getParentRoute: () => rootRouteImport,
-  } as any)
 const Char91DotwellKnownChar93OauthProtectedResourceRoute =
   Char91DotwellKnownChar93OauthProtectedResourceRouteImport.update({
     id: '/.well-known/oauth-protected-resource',
@@ -583,12 +575,6 @@ const DotlovableOauthConsentRoute = DotlovableOauthConsentRouteImport.update({
   path: '/.lovable/oauth/consent',
   getParentRoute: () => rootRouteImport,
 } as any)
-const Char91DotmcpChar93InvokeToolToolRoute =
-  Char91DotmcpChar93InvokeToolToolRouteImport.update({
-    id: '/.mcp/invoke-tool/$tool',
-    path: '/.mcp/invoke-tool/$tool',
-    getParentRoute: () => rootRouteImport,
-  } as any)
 const GovDocumentsIndexRoute = GovDocumentsIndexRouteImport.update({
   id: '/',
   path: '/',
@@ -662,7 +648,6 @@ export interface FileRoutesByFullPath {
   '/translator': typeof TranslatorRoute
   '/voice': typeof VoiceRoute
   '/work': typeof WorkRouteWithChildren
-  '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   '/api/ai': typeof ApiAiRoute
   '/api/chat': typeof ApiChatRoute
@@ -710,7 +695,6 @@ export interface FileRoutesByFullPath {
   '/tools/': typeof ToolsIndexRoute
   '/work/': typeof WorkIndexRoute
   '/.lovable/oauth/consent': typeof DotlovableOauthConsentRoute
-  '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
   '/gov/documents/$slug': typeof GovDocumentsSlugRoute
   '/gov/forms/$slug': typeof GovFormsSlugRoute
   '/work/job/$id': typeof WorkJobIdRoute
@@ -758,7 +742,6 @@ export interface FileRoutesByTo {
   '/terms': typeof TermsRoute
   '/translator': typeof TranslatorRoute
   '/voice': typeof VoiceRoute
-  '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   '/api/ai': typeof ApiAiRoute
   '/api/chat': typeof ApiChatRoute
@@ -804,7 +787,6 @@ export interface FileRoutesByTo {
   '/tools': typeof ToolsIndexRoute
   '/work': typeof WorkIndexRoute
   '/.lovable/oauth/consent': typeof DotlovableOauthConsentRoute
-  '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
   '/gov/documents/$slug': typeof GovDocumentsSlugRoute
   '/gov/forms/$slug': typeof GovFormsSlugRoute
   '/work/job/$id': typeof WorkJobIdRoute
@@ -859,7 +841,6 @@ export interface FileRoutesById {
   '/translator': typeof TranslatorRoute
   '/voice': typeof VoiceRoute
   '/work': typeof WorkRouteWithChildren
-  '/.mcp/list-tools': typeof Char91DotmcpChar93ListToolsRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   '/api/ai': typeof ApiAiRoute
   '/api/chat': typeof ApiChatRoute
@@ -907,7 +888,6 @@ export interface FileRoutesById {
   '/tools/': typeof ToolsIndexRoute
   '/work/': typeof WorkIndexRoute
   '/.lovable/oauth/consent': typeof DotlovableOauthConsentRoute
-  '/.mcp/invoke-tool/$tool': typeof Char91DotmcpChar93InvokeToolToolRoute
   '/gov/documents/$slug': typeof GovDocumentsSlugRoute
   '/gov/forms/$slug': typeof GovFormsSlugRoute
   '/work/job/$id': typeof WorkJobIdRoute
@@ -963,7 +943,6 @@ export interface FileRouteTypes {
     | '/translator'
     | '/voice'
     | '/work'
-    | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
     | '/api/ai'
     | '/api/chat'
@@ -1011,7 +990,6 @@ export interface FileRouteTypes {
     | '/tools/'
     | '/work/'
     | '/.lovable/oauth/consent'
-    | '/.mcp/invoke-tool/$tool'
     | '/gov/documents/$slug'
     | '/gov/forms/$slug'
     | '/work/job/$id'
@@ -1059,7 +1037,6 @@ export interface FileRouteTypes {
     | '/terms'
     | '/translator'
     | '/voice'
-    | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
     | '/api/ai'
     | '/api/chat'
@@ -1105,7 +1082,6 @@ export interface FileRouteTypes {
     | '/tools'
     | '/work'
     | '/.lovable/oauth/consent'
-    | '/.mcp/invoke-tool/$tool'
     | '/gov/documents/$slug'
     | '/gov/forms/$slug'
     | '/work/job/$id'
@@ -1159,7 +1135,6 @@ export interface FileRouteTypes {
     | '/translator'
     | '/voice'
     | '/work'
-    | '/.mcp/list-tools'
     | '/.well-known/oauth-protected-resource'
     | '/api/ai'
     | '/api/chat'
@@ -1207,7 +1182,6 @@ export interface FileRouteTypes {
     | '/tools/'
     | '/work/'
     | '/.lovable/oauth/consent'
-    | '/.mcp/invoke-tool/$tool'
     | '/gov/documents/$slug'
     | '/gov/forms/$slug'
     | '/work/job/$id'
@@ -1262,7 +1236,6 @@ export interface RootRouteChildren {
   TranslatorRoute: typeof TranslatorRoute
   VoiceRoute: typeof VoiceRoute
   WorkRoute: typeof WorkRouteWithChildren
-  Char91DotmcpChar93ListToolsRoute: typeof Char91DotmcpChar93ListToolsRoute
   Char91DotwellKnownChar93OauthProtectedResourceRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   ApiAiRoute: typeof ApiAiRoute
   ApiChatRoute: typeof ApiChatRoute
@@ -1271,7 +1244,6 @@ export interface RootRouteChildren {
   ApiTranscribeRoute: typeof ApiTranscribeRoute
   CareerIndexRoute: typeof CareerIndexRoute
   DotlovableOauthConsentRoute: typeof DotlovableOauthConsentRoute
-  Char91DotmcpChar93InvokeToolToolRoute: typeof Char91DotmcpChar93InvokeToolToolRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -1596,13 +1568,6 @@ declare module '@tanstack/react-router' {
       path: '/work'
       fullPath: '/work'
       preLoaderRoute: typeof WorkRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/.mcp/list-tools': {
-      id: '/.mcp/list-tools'
-      path: '/.mcp/list-tools'
-      fullPath: '/.mcp/list-tools'
-      preLoaderRoute: typeof Char91DotmcpChar93ListToolsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/.well-known/oauth-protected-resource': {
@@ -1934,13 +1899,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DotlovableOauthConsentRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/.mcp/invoke-tool/$tool': {
-      id: '/.mcp/invoke-tool/$tool'
-      path: '/.mcp/invoke-tool/$tool'
-      fullPath: '/.mcp/invoke-tool/$tool'
-      preLoaderRoute: typeof Char91DotmcpChar93InvokeToolToolRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/gov/documents/': {
       id: '/gov/documents/'
       path: '/'
@@ -2185,7 +2143,6 @@ const rootRouteChildren: RootRouteChildren = {
   TranslatorRoute: TranslatorRoute,
   VoiceRoute: VoiceRoute,
   WorkRoute: WorkRouteWithChildren,
-  Char91DotmcpChar93ListToolsRoute: Char91DotmcpChar93ListToolsRoute,
   Char91DotwellKnownChar93OauthProtectedResourceRoute:
     Char91DotwellKnownChar93OauthProtectedResourceRoute,
   ApiAiRoute: ApiAiRoute,
@@ -2195,7 +2152,6 @@ const rootRouteChildren: RootRouteChildren = {
   ApiTranscribeRoute: ApiTranscribeRoute,
   CareerIndexRoute: CareerIndexRoute,
   DotlovableOauthConsentRoute: DotlovableOauthConsentRoute,
-  Char91DotmcpChar93InvokeToolToolRoute: Char91DotmcpChar93InvokeToolToolRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

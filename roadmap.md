@@ -19,6 +19,11 @@
 - [x] Fix the signed-in homepage 500 caused by notification channel reuse and verify repeated menu remounts without a crash.
 - [x] Replace poster demo checkout with the owner's Paytm QR, ₹29 UPI link and manual WhatsApp payment confirmation.
 
+## Dependency security (December 2026)
+- [x] Update listed dependency chains using scanner commands; install fixed MCP parent, PDF.js and Zod, and official SheetJS 0.20.3 tarball.
+- [x] Verify all 70 regression tests, browser PDF/Excel uploads, homepage, anonymous MCP denial, generated four-tool manifest and latest build after dependency updates. Lockfile versions meet all listed floors; SheetJS tarball declares 0.20.3 (registry scanner skips URL dependencies).
+- [ ] Remaining upstream blocker: pptxgenjs 4.0.1 requires image-size ^1.2.1; no published pptxgenjs release accepts the fixed image-size >2.0.2. Do not bypass ranges with overrides.
+
 ## AdSense readiness (Nov 2026)
 - [x] Legal pages: refund policy (new), /privacy-policy alias, privacy policy covering AdSense/cookies/AI/payments, footer + header links
 - [x] Contact form: Name/Email/Message (phone optional), support@bharataisathi.com

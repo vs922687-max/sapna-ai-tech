@@ -36,3 +36,4 @@
 - Share sample-inspired poster artwork through poster-styles.ts and controls through PosterStyleControls across all modes; keep original renderers and local-only photo processing so previews and downloads match without paid AI.
 
 - Keep sitemap, robots, canonical, Open Graph and structured-data origins aligned with the primary public domain; preserve route eligibility and omit lastmod without a page-specific content timestamp.
+- Install xlsx from the official versioned SheetJS CDN tarball, not the stale npm release; verify the tarball package version because registry dependency scans skip URL dependencies.
