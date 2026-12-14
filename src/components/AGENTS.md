@@ -1,0 +1,1 @@
+- Enable Adsterra native ads only through opted-in tool footers, after advertising permission from the shared consent module; a layout-contained, imperatively owned host prevents React reconciliation from touching provider content and is cleared on unmount or refusal.

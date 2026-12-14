@@ -513,7 +513,7 @@ function ShortsAgentPage() {
           Existing full Creator Studio tools are also available in <Link to="/creator" className="font-medium text-primary hover:underline">Creator Studio</Link>.
         </p>
       </main>
-      <SiteFooter />
+      <SiteFooter nativeAd />
     </div>
   );
 }

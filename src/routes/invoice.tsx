@@ -373,7 +373,7 @@ function InvoicePage() {
           </div>
         </div>
       </section>
-      <SiteFooter />
+      <SiteFooter nativeAd />
     </div>
   );
 }

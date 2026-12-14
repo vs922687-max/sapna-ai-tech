@@ -279,7 +279,7 @@ function WorkLanding() {
           </div>
         </section>
       </main>
-      <SiteFooter />
+      <SiteFooter nativeAd />
     </div>
   );
 }

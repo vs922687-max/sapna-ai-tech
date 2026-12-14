@@ -78,7 +78,7 @@ export function ToolLayout({ tool, children }: { tool: UtilityTool; children: Re
           </section>
         )}
       </section>
-      <SiteFooter />
+      <SiteFooter nativeAd />
     </div>
   );
 }

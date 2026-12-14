@@ -55,6 +55,11 @@
 - [x] Match the compact opening layout, space artwork, phone and six featured cards without changing other pages.
 - [x] Desktop/phone opening, search, no horizontal overflow and installation dialog checked.
 
+## Native tool-page advertisement
+- [x] Add the supplied Adsterra native banner above opted-in tool footers with advertising consent and React cleanup.
+- [x] Check desktop/mobile placement, refusal/revocation, React navigation and script failure with a controlled test creative; live script request returns 200 with an empty body. Build, 70 tests and independent review passed.
+- [ ] Confirm real ad fill after publishing; the supplied provider endpoint returns an empty script in this environment.
+
 ## LCP improvement
 - [x] Measure real visitor p75 by page; sitewide LCP is 4.65s across 68 readings, and no individual page yet has 30 LCP readings.
 - [x] Compress the unchanged homepage artwork from 2,308,971 to 156,050 bytes and preload it in the homepage head only.

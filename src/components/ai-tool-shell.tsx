@@ -27,7 +27,7 @@ export function AiToolShell({ slug, children }: { slug: string; children: ReactN
         </div>
         <div className="mt-8">{children}</div>
       </section>
-      <SiteFooter />
+      <SiteFooter nativeAd />
     </div>
   );
 }

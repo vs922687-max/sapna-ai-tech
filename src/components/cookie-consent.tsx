@@ -101,8 +101,8 @@ export function CookieConsent() {
               {settings ? "Cookie settings" : "Your privacy choices"}
             </h2>
             <p className="mt-1 text-xs text-muted-foreground">
-              We count visits without cookies. If you accept, we also measure clicks, and our
-              advertising partner may use cookies to show and measure ads. Read our{" "}
+              We count visits. If you accept, we also measure clicks, and our
+              advertising partners may use cookies to show and measure ads. Read our{" "}
               <Link to="/privacy" className="text-primary hover:underline">
                 Privacy Policy
               </Link>{" "}
@@ -135,7 +135,7 @@ export function CookieConsent() {
                 />
                 <SwitchRow
                   id="consent-advertising"
-                  label="Advertising, provided by Google AdSense"
+                  label="Advertising, provided by Google AdSense and Adsterra"
                   desc="Lets ads use cookies to personalise and measure ads."
                   checked={!gpc && advertising}
                   disabled={gpc}
