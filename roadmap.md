@@ -60,6 +60,11 @@
 - [x] Check desktop/mobile placement, refusal/revocation, React navigation and script failure with a controlled test creative; live script request returns 200 with an empty body. Build, 70 tests and independent review passed.
 - [ ] Confirm real ad fill after publishing; the supplied provider endpoint returns an empty script in this environment.
 
+## Social Bar advertisement
+- [x] Add the supplied global Social Bar at the body end, requiring an explicit advertising grant and reloading on withdrawal to stop provider code.
+- [x] Check explicit advertising consent, analytics-only refusal, navigation, withdrawal reload, rejection and GPC in the browser; all 74 tests and build passed.
+- [ ] Confirm real Social Bar ad display after publishing; the provider returned HTTP 200 with an empty script here.
+
 ## LCP improvement
 - [x] Measure real visitor p75 by page; sitewide LCP is 4.65s across 68 readings, and no individual page yet has 30 LCP readings.
 - [x] Compress the unchanged homepage artwork from 2,308,971 to 156,050 bytes and preload it in the homepage head only.

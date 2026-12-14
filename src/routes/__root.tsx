@@ -11,6 +11,7 @@ import {
 import { useEffect, type ReactNode } from "react";
 import { CookieConsent } from "@/components/cookie-consent";
 import { AdSenseLoader } from "@/components/adsense-loader";
+import { SocialBar } from "@/components/social-bar";
 import { CONSENT_DEFAULTS_SCRIPT } from "@/lib/consent-defaults";
 
 import appCss from "../styles.css?url";
@@ -188,6 +189,7 @@ function RootShell({ children }: { children: ReactNode }) {
       <body>
         {children}
         <Scripts />
+        <SocialBar />
       </body>
     </html>
   );

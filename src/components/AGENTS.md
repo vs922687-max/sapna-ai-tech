@@ -1,1 +1,2 @@
 - Enable Adsterra native ads only through opted-in tool footers, after advertising permission from the shared consent module; a layout-contained, imperatively owned host prevents React reconciliation from touching provider content and is cleared on unmount or refusal.
+- Mount the Social Bar once in the document shell and append its script to the body only on an explicit advertising grant; reload on withdrawal because removing a global provider script cannot stop its already-running code.
