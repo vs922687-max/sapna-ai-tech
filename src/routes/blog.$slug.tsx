@@ -60,7 +60,7 @@ export const Route = createFileRoute("/blog/$slug")({
             headline: post.title,
             description: post.description,
             datePublished: post.date,
-            dateModified: post.date,
+            dateModified: post.updated ?? post.date,
             articleSection: post.category,
             image: [ogImage],
             inLanguage: "en-IN",
@@ -219,6 +219,8 @@ function BlogPostPage() {
             <span className="flex items-center gap-1"><Clock className="h-3 w-3" /> {post.readMinutes} min read</span>
           </div>
 
+          {post.updated && <p className="mt-3 text-xs text-muted-foreground">Content revised <time dateTime={post.updated}>{new Date(post.updated).toLocaleDateString("en-IN", { year: "numeric", month: "long", day: "numeric" })}</time>. Worked examples are illustrative, not measured results or real applications.</p>}
+
           <ShareButtons
             url={`${BASE}/blog/${post.slug}`}
             title={post.title}
@@ -239,6 +241,7 @@ function BlogPostPage() {
           <article className="mt-8 text-sm text-muted-foreground [&_h2]:text-foreground [&_h3]:text-foreground [&_strong]:text-foreground">
             {renderBody(post.body)}
           </article>
+          {post.sources && post.sources.length > 0 && <section aria-label="Sources and further reading" className="mt-8 rounded-xl border border-border/60 p-4 text-sm"><h2 className="font-semibold">Sources and further reading</h2><p className="mt-2 text-muted-foreground">Use the linked primary sources for the relevant facts and current instructions. Examples and suggested workflows are editorial guidance, not official decisions. A revision date does not mean every rule on an external website was verified.</p><ul className="mt-3 space-y-2">{post.sources.map((source) => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer" className="break-words text-primary underline">{source.title}</a></li>)}</ul></section>}
           {post.slug.startsWith("aadhaar-update") && <section aria-label="Official sources" className="mt-8 rounded-xl border border-border/60 p-4 text-sm"><h2 className="mb-2 font-semibold">Official UIDAI sources</h2><p className="mb-3 text-muted-foreground">Fee and web-service corrections checked on 20 December 2026. Confirm current rules before applying.</p><div className="flex flex-wrap gap-4 text-primary"><a href="https://www.uidai.gov.in/images/Aadhaar_Enrolment__and__Update__-__English.pdf" target="_blank" rel="noopener noreferrer" className="underline">Aadhaar update fee sheet</a><a href="https://uidai.gov.in/en/my-aadhaar" target="_blank" rel="noopener noreferrer" className="underline">My Aadhaar services</a></div></section>}
 
           <section

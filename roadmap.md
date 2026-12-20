@@ -86,3 +86,10 @@
 - [x] Add practical guidance to Resume/PDF/Translator, identify 256 incomplete government entries as directories rather than verified application guides (noindex, not removed), and align ad-provider policy disclosures without disabling existing ads. Examples are explicitly illustrative. Advertising refusal/grant/withdrawal and GPC regression checks passed with controlled ads, not live creatives.
 - [x] Check browser behaviour, tests, latest build and independent review (no actionable findings); save the changes in the project commit.
 - [ ] Publishing and AdSense resubmission require the owner's action; approval is Google's decision. A full editorial rewrite of short blog posts and remaining directory entries is not included in this high-priority technical pass.
+
+## Remaining editorial improvements (20 December 2026)
+- [x] Rewrite 28 remaining short core articles with task-specific worked examples; remove invented studies, fixed timings, universal tax rules and unverified platform/payment claims. Keep published URLs and dates.
+- [x] Add readable primary-source references and revision dates to revised articles.
+- [x] Correct remaining principal government guides and add service-specific preparation examples; leave unverified directory entries clearly labelled and excluded from indexing.
+- [x] Check all 30 revised core articles and 19 principal services at 1280px and 360px, directory labelling/noindex, 84 regression tests and the latest build. Live external application submissions and every linked department page were not tested.
+- [ ] Publish revised content and request Google's AdSense review; approval cannot be guaranteed.
