@@ -52,6 +52,7 @@
   --color-india-green-foreground: var(--india-green-foreground);
   --color-royal: var(--royal);
   --color-royal-foreground: var(--royal-foreground);
+  --color-neon-cyan: var(--neon-cyan);
   --color-poster: var(--poster);
   --color-poster-foreground: var(--poster-foreground);
 
@@ -68,28 +69,32 @@
 :root {
   --radius: 0.875rem;
 
-  /* Deep ink base with a hint of royal blue */
-  --background: oklch(0.16 0.028 265);
+  /* Neutral ink keeps the restrained neon accents crisp. */
+  --background: oklch(0.145 0.008 265);
   --foreground: oklch(0.97 0.01 90);
 
-  --card: oklch(0.2 0.028 265 / 70%);
+  --card: oklch(0.205 0.012 265 / 85%);
   --card-foreground: oklch(0.97 0.01 90);
-  --popover: oklch(0.19 0.028 265);
+  --popover: oklch(0.19 0.012 265);
   --popover-foreground: oklch(0.97 0.01 90);
 
   /* Saffron as primary — the signature Bharat accent */
-  --saffron: oklch(0.76 0.17 55);
+  --saffron: oklch(0.79 0.17 55);
   --saffron-foreground: oklch(0.18 0.03 60);
-  --primary: oklch(0.76 0.17 55);
+  --primary: var(--saffron);
   --primary-foreground: oklch(0.18 0.03 60);
 
   /* Ashoka green */
-  --india-green: oklch(0.66 0.16 155);
+  --india-green: oklch(0.77 0.17 155);
   --india-green-foreground: oklch(0.15 0.02 155);
 
   /* Royal navy accent (chakra blue) */
   --royal: oklch(0.62 0.19 260);
   --royal-foreground: oklch(0.98 0.005 260);
+  --neon-cyan: oklch(0.82 0.12 195);
+  --neon-edge: color-mix(in oklab, var(--neon-cyan) 22%, transparent);
+  --shadow-neon-edge: 0 1px 0 var(--neon-edge), 0 5px 24px -16px var(--neon-cyan);
+  --glass-strong-bg: oklch(0.19 0.012 265 / 92%);
 
   /* Festival Poster Maker saffron — #FF6B00 */
   --poster: #FF6B00;
@@ -125,29 +130,15 @@
   /* Signature gradients */
   --gradient-tricolor: linear-gradient(
     135deg,
-    oklch(0.76 0.17 55) 0%,
-    oklch(0.97 0.01 90) 50%,
-    oklch(0.66 0.16 155) 100%
+    var(--saffron) 0%,
+    var(--foreground) 50%,
+    var(--india-green) 100%
   );
-  --gradient-hero: radial-gradient(
-      1200px 600px at 15% 10%,
-      oklch(0.76 0.17 55 / 25%),
-      transparent 60%
-    ),
-    radial-gradient(
-      1000px 500px at 85% 20%,
-      oklch(0.62 0.19 260 / 28%),
-      transparent 60%
-    ),
-    radial-gradient(
-      900px 500px at 50% 100%,
-      oklch(0.66 0.16 155 / 20%),
-      transparent 65%
-    );
+  --gradient-hero: linear-gradient(180deg, var(--background), oklch(0.17 0.012 265));
   --gradient-primary: linear-gradient(
     135deg,
-    oklch(0.76 0.17 55),
-    oklch(0.68 0.2 30)
+    var(--saffron),
+    oklch(0.74 0.18 42)
   );
   --gradient-accent: linear-gradient(
     135deg,
@@ -156,9 +147,9 @@
   );
 
   /* Glass + shadow */
-  --glass-bg: oklch(1 0 0 / 5%);
-  --glass-border: oklch(1 0 0 / 12%);
-  --shadow-glow: 0 0 60px -10px oklch(0.76 0.17 55 / 40%);
+  --glass-bg: oklch(0.23 0.012 265 / 55%);
+  --glass-border: color-mix(in oklab, var(--neon-cyan) 15%, transparent);
+  --shadow-glow: 0 0 24px -8px color-mix(in oklab, var(--saffron) 35%, transparent);
   --shadow-elegant: 0 20px 60px -20px oklch(0 0 0 / 60%);
 }
 
@@ -186,7 +177,7 @@
   h3,
   h4 {
     font-family: var(--font-display);
-    letter-spacing: -0.02em;
+    letter-spacing: 0;
   }
 
   ::selection {
@@ -202,9 +193,27 @@
 }
 
 @utility glass-strong {
-  background: oklch(0.2 0.028 265 / 65%);
+  background: var(--glass-strong-bg);
   backdrop-filter: blur(28px) saturate(160%);
   border: 1px solid var(--glass-border);
+}
+
+@utility bg-gradient-tricolor {
+  background-image: var(--gradient-tricolor);
+}
+
+@utility bg-gradient-primary {
+  background-image: var(--gradient-primary);
+}
+
+@utility neon-header {
+  box-shadow: var(--shadow-neon-edge);
+
+  & a:focus-visible,
+  & button:focus-visible {
+    outline: 2px solid var(--neon-cyan);
+    outline-offset: 3px;
+  }
 }
 
 @utility text-gradient-tricolor {

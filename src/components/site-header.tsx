@@ -94,11 +94,11 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 w-full">
       <AppInstallBanner />
-      <div className="glass-strong border-b border-border/50">
+      <div className="glass-strong neon-header border-b border-border/50">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
           <Link to="/" className="flex shrink-0 items-center gap-2">
-            <div className="relative grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-[oklch(0.76_0.17_55)] via-white to-[oklch(0.66_0.16_155)] shadow-glow">
-              <Sparkles className="h-4 w-4 text-[oklch(0.18_0.03_60)]" />
+            <div className="relative grid h-9 w-9 place-items-center rounded-xl bg-gradient-tricolor shadow-glow">
+              <Sparkles className="h-4 w-4 text-primary-foreground" />
             </div>
             <div className="flex flex-col leading-none">
               <span className="font-display text-base font-bold tracking-tight">
@@ -199,7 +199,7 @@ export function SiteHeader() {
             {user ? (
               <>
                 <WorkNotifications user={user} />
-                <Button asChild size="sm" className="bg-gradient-to-r from-primary to-[oklch(0.68_0.2_30)] text-primary-foreground shadow-glow hover:opacity-90">
+                <Button asChild size="sm" className="bg-gradient-primary text-primary-foreground shadow-glow hover:opacity-90">
                   <Link to="/dashboard">Dashboard</Link>
                 </Button>
               </>
@@ -208,21 +208,23 @@ export function SiteHeader() {
                 <Button asChild size="sm" variant="ghost">
                   <Link to="/auth">Login</Link>
                 </Button>
-                <Button asChild size="sm" className="bg-gradient-to-r from-primary to-[oklch(0.68_0.2_30)] text-primary-foreground shadow-glow hover:opacity-90">
+                <Button asChild size="sm" className="bg-gradient-primary text-primary-foreground shadow-glow hover:opacity-90">
                   <Link to="/auth" search={{ mode: "signup" }}>Get started</Link>
                 </Button>
               </>
             )}
           </div>
 
-          <button
-            className="rounded-lg p-2 2xl:hidden"
+          <Button
+            variant="ghost"
+            size="icon"
+            className="2xl:hidden"
             onClick={() => setOpen((v) => !v)}
             aria-label="Toggle menu"
             aria-expanded={open}
           >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-          </button>
+          </Button>
         </div>
 
         {open && (

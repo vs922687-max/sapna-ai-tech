@@ -42,3 +42,5 @@
 - Scope futuristic homepage styling under .home-future in styles.css; this prevents the sample-inspired palette and header treatment from changing other routes.
 
 - Keep homepage space artwork as a high-priority CDN image behind real controls, with featured links pointing to existing tools; this preserves interaction and avoids embedding a screenshot as the page.
+
+- Keep neon styling in shared CSS tokens/utilities; preserve feature behavior.
