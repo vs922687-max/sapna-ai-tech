@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { onConsentChange, readChoice } from "@/lib/consent";
-import { mountSocialBar } from "@/lib/social-bar";
+import { mountSocialBar, requestAdvertisingReload } from "@/lib/social-bar";
 
 const SCRIPT_SRC = "https://bauval.org/14/36201817804d90b2aaa6fe67efb50391";
 
@@ -18,7 +18,7 @@ export function SocialBar() {
       document.body.appendChild(script);
       return () => script.remove();
     },
-    reload: () => window.location.reload(),
+    reload: requestAdvertisingReload,
   }), []);
   return null;
 }

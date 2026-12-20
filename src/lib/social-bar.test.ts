@@ -1,6 +1,6 @@
 import { describe, it as test } from "node:test";
 import assert from "node:assert/strict";
-import { mountSocialBar } from "./social-bar";
+import { mountSocialBar, requestAdvertisingReload } from "./social-bar";
 
 function setup(initial: boolean) {
   let granted = initial;
@@ -29,6 +29,13 @@ function setup(initial: boolean) {
 }
 
 describe("Social Bar advertising consent", () => {
+  test("simultaneous ad-provider withdrawals request only one page refresh", () => {
+    let reloads = 0;
+    const reload = () => { reloads++; };
+    requestAdvertisingReload(reload);
+    requestAdvertisingReload(reload);
+    assert.equal(reloads, 1);
+  });
   test("does not insert without advertising permission", () => {
     const bar = setup(false);
     bar.change(false);

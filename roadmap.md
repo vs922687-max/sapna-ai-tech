@@ -65,6 +65,10 @@
 - [x] Check explicit advertising consent, analytics-only refusal, navigation, withdrawal reload, rejection and GPC in the browser; all 74 tests and build passed.
 - [ ] Confirm real Social Bar ad display after publishing; the provider returned HTTP 200 with an empty script here.
 
+## Advertising preferences
+- [x] Add a permanent advertising preferences entry with saved consent status, an advertising-only switch and withdrawal without changing analytics.
+- [x] Check saved choices, withdrawal and Social Bar/native/Google ad shutdown with controlled ads, mobile layout, original Cookie settings, and browser privacy signals. Share one page-refresh request across global ad providers.
+
 ## LCP improvement
 - [x] Measure real visitor p75 by page; sitewide LCP is 4.65s across 68 readings, and no individual page yet has 30 LCP readings.
 - [x] Compress the unchanged homepage artwork from 2,308,971 to 156,050 bytes and preload it in the homepage head only.

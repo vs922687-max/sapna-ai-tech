@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Sparkles } from "lucide-react";
-import { openCookiePreferences } from "@/components/cookie-consent";
+import { openAdvertisingPreferences, openCookiePreferences } from "@/components/cookie-consent";
 import { LiveVisitors } from "@/components/live-visitors";
 import { NativeBanner } from "@/components/native-banner";
 
@@ -81,6 +81,11 @@ export function SiteFooter({ nativeAd = false }: { nativeAd?: boolean }) {
                 className="text-left hover:text-primary"
               >
                 Cookie settings
+              </button>
+            </li>
+            <li>
+              <button type="button" onClick={openAdvertisingPreferences} className="text-left hover:text-primary">
+                Advertising preferences
               </button>
             </li>
           </ul>

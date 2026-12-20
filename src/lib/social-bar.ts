@@ -1,3 +1,12 @@
+let reloadRequested = false;
+
+/** Multiple global ad providers can revoke together; request only one navigation. */
+export function requestAdvertisingReload(reload = () => window.location.reload()) {
+  if (reloadRequested) return;
+  reloadRequested = true;
+  reload();
+}
+
 /** A global provider has no teardown API: reload after revocation to stop its timers and injected UI. */
 export function mountSocialBar({
   isGranted,
