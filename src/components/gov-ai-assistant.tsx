@@ -98,12 +98,12 @@ export function GovAiAssistant({ service }: { service: GovService }) {
 
   return (
     <div className="rounded-2xl border border-border/60 bg-card/40 p-4 sm:p-5">
-      <div className="mb-3 flex items-center justify-between gap-2">
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2">
           <Sparkles className="h-4 w-4 text-primary" />
           <h2 className="font-display text-base font-bold">AI Assistant</h2>
         </div>
-        <div className="flex gap-1">
+        <div className="flex flex-wrap gap-1">
           {(["hi", "en", "hinglish"] as Lang[]).map((l) => (
             <button
               key={l}
@@ -154,7 +154,7 @@ export function GovAiAssistant({ service }: { service: GovService }) {
                 </button>
               )}
             </div>
-            <pre className="whitespace-pre-wrap font-sans text-sm leading-relaxed">{m.content}</pre>
+            <pre className="whitespace-pre-wrap break-words font-sans text-sm leading-relaxed">{m.content}</pre>
           </div>
         ))}
         {loading && (
@@ -189,7 +189,7 @@ export function GovAiAssistant({ service }: { service: GovService }) {
           value={input}
           onChange={(e) => setInput(e.target.value)}
           placeholder={lang === "hi" ? "अपना सवाल लिखें…" : lang === "hinglish" ? "Apna sawaal likhein…" : "Type your question…"}
-          className="flex-1 rounded-lg border border-border/60 bg-background/60 px-3 py-2 text-sm outline-none focus:border-primary/60 focus:ring-1 focus:ring-primary/30"
+          className="min-w-0 flex-1 rounded-lg border border-border/60 bg-background/60 px-3 py-2 text-sm outline-none focus:border-primary/60 focus:ring-1 focus:ring-primary/30"
         />
         <button
           type="button"

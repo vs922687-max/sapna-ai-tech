@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { toast } from "sonner";
 import { cn } from "@/lib/utils";
+import { openAdvertisingPreferences, openCookiePreferences } from "@/components/cookie-consent";
 
 export const Route = createFileRoute("/chat")({
   head: () => ({
@@ -155,7 +156,7 @@ function ChatPage() {
             </div>
           ) : (
             <Button asChild size="sm" variant="outline">
-              <Link to="/auth">Sign in to save chats</Link>
+              <Link to="/auth">Sign in to chat</Link>
             </Button>
           )}
         </div>
@@ -251,6 +252,11 @@ function ChatPage() {
           <p className="mt-2 text-center text-[10px] text-muted-foreground">
             Bharat AI Sathi can make mistakes. Verify important information.
           </p>
+          <div className="mt-2 flex flex-wrap justify-center gap-4 text-xs text-muted-foreground">
+            <button type="button" onClick={openCookiePreferences} className="hover:text-primary">Cookie settings</button>
+            <button type="button" onClick={openAdvertisingPreferences} className="hover:text-primary">Advertising preferences</button>
+            <Link to="/privacy" className="hover:text-primary">Privacy Policy</Link>
+          </div>
         </div>
       </div>
     </div>

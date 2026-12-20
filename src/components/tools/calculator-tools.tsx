@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { ActionBar, Field, Stat, copyText, inputCls } from "./ui-primitives";
+import { CURRENCIES, fetchCurrencyRate } from "@/lib/currency-rates";
 
 const I = inputCls();
 
@@ -315,27 +316,29 @@ export function CurrencyConverter() {
   const [from, setFrom] = useState("USD"); const [to, setTo] = useState("INR");
   const [amt, setAmt] = useState(100);
   const [rate, setRate] = useState<number | null>(null);
+  const [rateDate, setRateDate] = useState("");
   const [err, setErr] = useState(""); const [loading, setLoading] = useState(false);
   useEffect(() => {
-    setLoading(true); setErr("");
-    fetch(`https://api.frankfurter.app/latest?from=${from}&to=${to}`)
-      .then((r) => r.json())
-      .then((d) => { if (d?.rates?.[to]) setRate(d.rates[to]); else setErr("Rate unavailable"); })
-      .catch(() => setErr("Failed to fetch rates"))
-      .finally(() => setLoading(false));
+    const controller = new AbortController();
+    setLoading(true); setErr(""); setRate(null); setRateDate("");
+    void fetchCurrencyRate(from, to, controller.signal)
+      .then((result) => { if (!controller.signal.aborted) { setRate(result.rate); setRateDate(result.date); } })
+      .catch(() => { if (!controller.signal.aborted) setErr("Reference rate unavailable. Please try again later."); })
+      .finally(() => { if (!controller.signal.aborted) setLoading(false); });
+    return () => controller.abort();
   }, [from, to]);
-  const currencies = ["INR", "USD", "EUR", "GBP", "JPY", "AUD", "CAD", "CHF", "CNY", "SGD", "AED", "SAR", "HKD", "NZD", "ZAR"];
+  const currencies = CURRENCIES;
   return (
     <div>
       <div className="grid gap-3 sm:grid-cols-3">
         <Field label="Amount"><input type="number" className={I} value={amt} onChange={(e) => setAmt(+e.target.value)} /></Field>
-        <Field label="From"><select className={I} value={from} onChange={(e) => setFrom(e.target.value)}>{currencies.map(c => <option key={c}>{c}</option>)}</select></Field>
-        <Field label="To"><select className={I} value={to} onChange={(e) => setTo(e.target.value)}>{currencies.map(c => <option key={c}>{c}</option>)}</select></Field>
+        <Field label="From"><select aria-label="From currency" className={I} value={from} onChange={(e) => setFrom(e.target.value)}>{currencies.map(c => <option key={c}>{c}</option>)}</select></Field>
+        <Field label="To"><select aria-label="To currency" className={I} value={to} onChange={(e) => setTo(e.target.value)}>{currencies.map(c => <option key={c}>{c}</option>)}</select></Field>
       </div>
       <div className="mt-4">
-        <Stat label={loading ? "Loading…" : err || `1 ${from} = ${rate ?? "?"} ${to}`} value={rate ? (amt * rate).toLocaleString(undefined, { maximumFractionDigits: 2 }) + " " + to : "—"} />
+        <Stat label={loading ? "Loading…" : err || `1 ${from} = ${rate ?? "?"} ${to}`} value={!loading && !err && rate !== null ? (amt * rate).toLocaleString(undefined, { maximumFractionDigits: 2 }) + " " + to : "—"} />
       </div>
-      <p className="mt-2 text-xs text-muted-foreground">Rates via frankfurter.app (ECB reference rates)</p>
+      <p className="mt-2 text-xs text-muted-foreground">15 selectable currencies. Reference rates via <a href="https://frankfurter.dev/" target="_blank" rel="noopener noreferrer" className="underline">Frankfurter</a>{rateDate ? ` · Rate date: ${rateDate}` : ""}. Not a bank quote; conversion fees and exchange spreads are not included.</p>
     </div>
   );
 }

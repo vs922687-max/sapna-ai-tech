@@ -239,6 +239,7 @@ function BlogPostPage() {
           <article className="mt-8 text-sm text-muted-foreground [&_h2]:text-foreground [&_h3]:text-foreground [&_strong]:text-foreground">
             {renderBody(post.body)}
           </article>
+          {post.slug.startsWith("aadhaar-update") && <section aria-label="Official sources" className="mt-8 rounded-xl border border-border/60 p-4 text-sm"><h2 className="mb-2 font-semibold">Official UIDAI sources</h2><p className="mb-3 text-muted-foreground">Fee and web-service corrections checked on 20 December 2026. Confirm current rules before applying.</p><div className="flex flex-wrap gap-4 text-primary"><a href="https://www.uidai.gov.in/images/Aadhaar_Enrolment__and__Update__-__English.pdf" target="_blank" rel="noopener noreferrer" className="underline">Aadhaar update fee sheet</a><a href="https://uidai.gov.in/en/my-aadhaar" target="_blank" rel="noopener noreferrer" className="underline">My Aadhaar services</a></div></section>}
 
           <section
             aria-label="About the author"

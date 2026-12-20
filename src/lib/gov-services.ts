@@ -13,6 +13,7 @@ export type GovCategory =
   | "Police" | "Consumer";
 
 export type GovService = {
+  contentKind?: "directory" | "guide";
   slug: string;
   name: string;
   hindi: string;
@@ -52,7 +53,7 @@ const _BASE_GOV_SERVICES: GovService[] = [
       { title: "Collect acknowledgement", detail: "Note the 14-digit enrolment ID (EID) to track status." },
       { title: "Download e-Aadhaar", detail: "In 7-30 days, download the PDF from myaadhaar.uidai.gov.in." },
     ],
-    notes: ["Enrolment is free. Updates like address are ₹50, biometrics ₹100.", "Never share your Aadhaar OTP with anyone."],
+    notes: ["Checked against UIDAI guidance on 20 December 2026: enrolment is free; a separate demographic update costs ₹75; a standard biometric update costs ₹125. Age-based mandatory biometric exemptions apply. Document update on myAadhaar is free until 14 June 2027; at a centre it costs ₹75. Check the official fee sheet before paying.", "Never share your Aadhaar OTP with anyone."],
     faqs: [
       { q: "Is Aadhaar mandatory?", a: "It is required for many government subsidies, PAN linking and welfare schemes, but not for private services by law." },
       { q: "How to update address online?", a: "Log in to myaadhaar.uidai.gov.in with your registered mobile OTP and upload a valid address proof." },

@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { ADSENSE_PUBLISHER_ID, ADSENSE_SLOTS, type AdSlotName } from "@/lib/adsense";
+import { canTrack, onConsentChange } from "@/lib/consent";
 
 declare global {
   interface Window {
@@ -38,18 +39,32 @@ export function AdSlot({
   const ref = useRef<HTMLModElement>(null);
   const pushed = useRef(false);
   const [mounted, setMounted] = useState(false);
+  const [allowed, setAllowed] = useState(false);
 
   useEffect(() => setMounted(true), []);
 
   useEffect(() => {
-    if (!mounted || !slot || pushed.current) return;
+    let active = true;
+    let revision = 0;
+    const sync = async () => {
+      const current = ++revision;
+      const permitted = await canTrack("advertising");
+      if (active && current === revision) setAllowed(permitted);
+    };
+    const unsubscribe = onConsentChange(() => void sync());
+    void sync();
+    return () => { active = false; unsubscribe(); };
+  }, []);
+
+  useEffect(() => {
+    if (!mounted || !allowed || !slot || pushed.current) return;
     try {
       (window.adsbygoogle = window.adsbygoogle || []).push({});
       pushed.current = true;
     } catch {
       /* ad blocker or script not ready */
     }
-  }, [mounted, slot]);
+  }, [mounted, allowed, slot]);
 
   if (!slot) {
     if (!placeholder) return null;
@@ -65,7 +80,7 @@ export function AdSlot({
       </aside>
     );
   }
-  if (!mounted) return null;
+  if (!mounted || !allowed) return null;
 
   return (
     <aside

@@ -74,13 +74,18 @@ function InvoicePage() {
   const [biz, setBiz] = useState({ name: "", address: "", gstin: "" });
   const [client, setClient] = useState({ name: "", address: "", gstin: "" });
   const [logo, setLogo] = useState<string>("");
-  const [invNo, setInvNo] = useState(genInvoiceNo());
-  const [invDate, setInvDate] = useState(new Date().toISOString().slice(0, 10));
+  const [invNo, setInvNo] = useState("");
+  const [invDate, setInvDate] = useState("");
   const [gstRate, setGstRate] = useState<number>(18);
   const [notes, setNotes] = useState("");
   const [items, setItems] = useState<LineItem[]>([
-    { id: uid(), description: "", qty: 1, rate: 0 },
+    { id: "first-item", description: "", qty: 1, rate: 0 },
   ]);
+
+  useEffect(() => {
+    setInvNo(genInvoiceNo());
+    setInvDate(new Date().toISOString().slice(0, 10));
+  }, []);
 
   const [signedIn, setSignedIn] = useState(false);
   const [showSignInPrompt, setShowSignInPrompt] = useState(false);
@@ -221,11 +226,11 @@ function InvoicePage() {
               <div className="grid gap-3 sm:grid-cols-3">
                 <div>
                   <label className={labelCls}>{L.invoiceNo}</label>
-                  <input className={inputCls} value={invNo} onChange={(e) => setInvNo(e.target.value)} />
+                  <input aria-label={L.invoiceNo} className={inputCls} value={invNo} onChange={(e) => setInvNo(e.target.value)} />
                 </div>
                 <div>
                   <label className={labelCls}>{L.date}</label>
-                  <input type="date" className={inputCls} value={invDate} onChange={(e) => setInvDate(e.target.value)} />
+                  <input aria-label={L.date} type="date" className={inputCls} value={invDate} onChange={(e) => setInvDate(e.target.value)} />
                 </div>
                 <div>
                   <label className={labelCls}>{L.gst} %</label>

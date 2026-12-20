@@ -46,7 +46,7 @@ const CORE_POSTS: BlogPost[] = [
     `AI is no longer a Silicon Valley toy. Kirana stores in Jaipur, boutique tailors in Surat and export-first SaaS founders in Bengaluru are all using AI every day — often without calling it that.
 
 ## Where the time actually goes
-Before you add any tool, spend one week noting where your day disappears. In every small business we've audited, the same buckets show up: customer replies, quotes and invoices, social posts, hiring, and vendor follow-ups.
+Before you add any tool, spend one week noting where your day disappears. Useful tasks to measure include customer replies, quotes and invoices, social posts, hiring, and vendor follow-ups. The title describes a possible goal, not a measured result or guaranteed saving.
 
 ## Replies and enquiries
 Use an AI chat assistant to draft first responses to common WhatsApp and email enquiries. Keep a saved prompt with your business name, working hours, delivery areas and pricing bands. The AI drafts a reply in Hindi or English; you approve and send.
@@ -62,7 +62,7 @@ Do not feed customer bank details, KYC documents or private employee data into a
   ),
   T(
     "Aadhaar update online: the complete 2026 walkthrough",
-    "Step-by-step instructions for updating your Aadhaar name, address, mobile number and photo through the official UIDAI portal, plus common rejection reasons.",
+    "Understand the myAadhaar address-update flow, how centre-based updates differ, current sourced fees, document preparation and common rejection reasons.",
     "Government Services",
     "2026-07-12",
     `Aadhaar remains the single most-used identity document in India. This guide walks through the online update flow end-to-end.
@@ -73,9 +73,9 @@ Keep a soft copy of a valid proof of identity and proof of address in PDF or JPE
 ## Online update flow
 1. Visit the official myAadhaar portal at uidai.gov.in.
 2. Log in with your Aadhaar number and OTP.
-3. Choose "Update Aadhaar Online" and pick the fields you need to change.
+3. Choose the address update service. Do not assume name, date of birth, mobile number or biometrics can be changed through this web flow; check UIDAI's current options or visit an authorised centre.
 4. Upload the supporting document. File name should be simple — no special characters.
-5. Pay the applicable fee (₹50 as of writing) and note the URN.
+5. A separate demographic update costs ₹75 under UIDAI's current fee sheet. Note the acknowledgement/reference number provided by the portal. Do not confuse an address change with the document-update service, which is free online until 14 June 2027.
 
 ## Common rejection reasons
 Illegible scans, mismatched name spellings across ID and address proof, and expired documents. Fix these before re-submitting to avoid another fee.
@@ -83,23 +83,57 @@ Illegible scans, mismatched name spellings across ID and address proof, and expi
 ## Offline fallback
 If the online flow rejects your document twice, book a slot at your nearest Aadhaar Seva Kendra. Take original documents.
 
-Bharat AI Sathi is not affiliated with UIDAI. Always cross-check the latest fee and document list on uidai.gov.in.`,
+## Choose the correct service before paying
+An address change edits your enrolled address. Document update submits proofs supporting the information already in your Aadhaar. These are different requests with different fees. If your address has changed, do not assume that simply uploading identity and address documents in the document-update service will change the address field.
+
+For a name, date-of-birth, mobile or biometric change, consult UIDAI's current service options and the authorised centre process. Do not follow an unofficial website that promises every update through one online form. For a standard biometric update, the current fee is ₹125; demographic changes made together with it do not carry a separate demographic charge under the fee sheet.
+
+## Prepare a readable document
+Use the current UIDAI acceptable-document list for your request, not a generic list from a third-party site. Check whether the document must prove identity, address, date of birth or relationship. Read the current portal's file-size and format instructions before uploading. Keep all relevant text, seals and document edges visible; a cropped screenshot can omit information needed for verification.
+
+Compare your name and requested address with the document before you submit. For a Head of Family address request, follow the separate relationship and consent instructions shown by UIDAI. Do not alter a proof to make it match your requested details.
+
+## Keep the acknowledgement and check status
+Save the receipt and the reference number the portal or operator gives you. Use UIDAI's official status service and enter the reference type it requests. Processing time is not guaranteed by Bharat AI Sathi. If a request is rejected, read the stated reason before paying for a new request; uploading the same unreadable document again will not resolve the issue.
+
+## Protect your OTP and payment
+Type the official portal address yourself or use the source links below. Do not send an Aadhaar OTP, downloaded identity file or payment screenshot to someone who promises instant approval. At a centre, ask for the official receipt and compare the charge with UIDAI's fee sheet. For a fee or service complaint, use UIDAI's published contact options, including helpline 1947.
+
+Bharat AI Sathi is not affiliated with UIDAI. Always cross-check the latest fee and document list on uidai.gov.in. Correction checked on 20 December 2026 against UIDAI's Aadhaar Enrolment and Update fee sheet. Standard biometric updates cost ₹125; age-based mandatory update exemptions apply.`,
   ),
   T(
     "Hindi prompts vs English prompts: which gets better AI answers?",
-    "We ran 500 identical questions in Hindi and English through three leading AI models. The winner isn't as obvious as you think.",
+    "A practical way to choose Hindi, English or Hinglish prompts, with illustrative examples and a comparison checklist — not a claimed research study.",
     "Artificial Intelligence",
     "2026-07-08",
-    `We ran a controlled test: 500 identical prompts across three categories — general knowledge, code, and creative writing — in Hindi and in English.
+    `The right prompt language depends on the task, the model and the person who will read the answer. There is no universal winner. This guide contains illustrative prompts you can try; it does not report a controlled benchmark or a 500-question study.
 
-## The headline result
-English still wins on code and technical answers by a noticeable margin. On creative writing and cultural questions ("write a Diwali message for my in-laws"), Hindi prompts produced warmer, more idiomatic output.
+## Start with the language your reader uses
+If you are drafting a message for a Hindi-speaking customer, ask for Hindi output explicitly. If your colleague works in English, request English. You can describe the problem in Hinglish and still ask for a formal Hindi answer. Input language and output language do not have to match.
 
-## Why the gap exists
-Frontier models are trained on a lot more English than Hindi. The gap is closing fast — the same test in 2024 showed a much larger English advantage.
+For example: "Kal ki appointment cancel karni hai. Customer ko simple Hindi mein 40 words ka polite message likho. Nayi date ka placeholder rakho. Koi refund promise mat karo." This is an invented practice scenario, not a real customer case. It gives the task, audience, length and an important boundary.
 
-## What to do today
-Write technical prompts in English. Write cultural, marketing and customer-facing prompts in the language your reader speaks. For Indian audiences, Hinglish often out-performs both pure Hindi and pure English.`,
+## Keep the information equal when comparing
+To compare languages fairly, keep the facts and instructions the same. Ask both versions to write the same number of sentences, use the same tone and avoid the same unsupported promises. Comparing a detailed English request with a vague Hindi sentence tests the amount of context, not just the language.
+
+An English version of the example is: "Write a polite 40-word message in Hindi cancelling tomorrow's appointment. Leave a placeholder for the new date. Do not promise a refund." Run one version at a time and compare the results yourself.
+
+## Technical tasks need exact identifiers
+For code, paste the exact error message and relevant function. Do not translate a variable name, package name or command that the program expects literally. You can ask for the explanation in Hindi while leaving those identifiers in English. Remove passwords, API keys and private customer information before pasting an example.
+
+## Use a small review checklist
+1. Are all dates, amounts and names copied correctly?
+2. Does the response answer the question instead of adding unrelated advice?
+3. Would the intended reader naturally use these words?
+4. Has the model added a promise, qualification or fact you never supplied?
+5. Does the output meet the requested length and format?
+
+For translation, read numbers and deadlines separately from the rest of the sentence. A fluent answer can still contain a factual error. For government, medical, legal or financial decisions, check the relevant primary source rather than treating either language's AI answer as authority.
+
+## Improve one thing at a time
+If a Hindi reply feels too formal, ask for everyday words without changing the facts. If a Hinglish answer has too much English, specify which terms should remain untranslated. If an English answer is lengthy, ask for three bullets. Keep a prompt only after you have reviewed its output on your actual task.
+
+Correction on 20 December 2026: the unsupported claim of an in-house 500-prompt study and comparative model results has been removed. These examples are guidance, not measured research.`,
   ),
   T(
     "PAN card apply online in 2026: NSDL vs UTIITSL, fees, and timelines",

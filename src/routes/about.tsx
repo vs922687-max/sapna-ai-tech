@@ -96,7 +96,7 @@ function AboutPage() {
               270+ Central & State services with eligibility, documents and step-by-step guides.
             </Feature>
             <Feature icon={<FileText className="h-5 w-5" />} title="Government Forms" to="/gov/forms">
-              Auto-fill forms with your saved profile and download ready-to-submit PDFs.
+              Prepare PDF drafts with your details. Check the department's official form and requirements before submitting; our drafts are not government-approved forms.
             </Feature>
             <Feature icon={<Sparkles className="h-5 w-5" />} title="Government Schemes" to="/gov">
               Discover schemes you're eligible for with the AI Eligibility Checker.

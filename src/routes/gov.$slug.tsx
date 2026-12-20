@@ -25,8 +25,9 @@ export const Route = createFileRoute("/gov/$slug")({
     }
     const s = getGovService(loaderData.slug)!;
     const url = `https://www.bharataisathi.com/gov/${params.slug}`;
-    const title = `${s.name} (${s.hindi}) — Eligibility, Documents & How to Apply | Bharat AI Sathi`;
-    const desc = `${s.tagline} Complete guide to ${s.name}: eligibility, required documents, step-by-step application and official links.`;
+    const directory = s.contentKind === "directory";
+    const title = directory ? `${s.name} — Official Service Directory | Bharat AI Sathi` : `${s.name} (${s.hindi}) — Eligibility, Documents & How to Apply | Bharat AI Sathi`;
+    const desc = directory ? `${s.tagline} Find the official portal for ${s.name}. This is a directory entry, not a verified application guide.` : `${s.tagline} Read eligibility, document preparation, application steps and official links; confirm current requirements with the department.`;
     return {
       meta: [
         { title },
@@ -35,6 +36,8 @@ export const Route = createFileRoute("/gov/$slug")({
         { property: "og:description", content: desc },
         { property: "og:type", content: "article" },
         { property: "og:url", content: url },
+        { name: "twitter:card", content: "summary_large_image" },
+        ...(directory ? [{ name: "robots", content: "noindex, follow" }] : []),
       ],
       links: [{ rel: "canonical", href: url }],
       scripts: [
@@ -183,11 +186,13 @@ function GovDetail() {
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-5xl gap-6 px-4 py-10 sm:px-6 lg:grid-cols-3">
-        <div className="space-y-6 lg:col-span-2">
+      <section className="mx-auto grid max-w-5xl grid-cols-1 gap-6 px-4 py-10 sm:px-6 lg:grid-cols-3">
+        <div className="min-w-0 space-y-6 lg:col-span-2">
           <div id="gov-ai-assistant">
             <GovAiAssistant service={s} />
           </div>
+          {s.contentKind === "directory" && <div role="note" className="rounded-2xl border border-border/60 bg-card/40 p-5 text-sm text-muted-foreground"><h2 className="mb-2 font-display text-base font-bold text-foreground">Official service directory</h2><p>This entry identifies {s.name} ({s.hindi}), managed by {s.ministry}. It is not a verified application guide. We do not confirm eligibility, a universal document list, fees or processing times here. Use the official portal to select the correct service and state, and follow its current instructions. Never send an OTP or make a payment to a third-party person claiming to guarantee approval.</p></div>}
+          {s.contentKind !== "directory" && <>
           <Card icon={<CheckCircle2 className="h-4 w-4" />} title="Eligibility">
             <ul className="space-y-2 text-sm">
               {s.eligibility.map((e) => (
@@ -238,15 +243,17 @@ function GovDetail() {
               ))}
             </div>
           </Card>
+          </>}
+          {(s.slug === "aadhaar" || s.slug === "aadhaar-update") && <Card title="Current UIDAI sources"><p className="text-sm text-muted-foreground">Checked on 20 December 2026. Separate demographic update: ₹75. Standard biometric update: ₹125, with age-based exemptions. Document update online is free until 14 June 2027. Confirm the fee and available service before paying.</p><div className="mt-3 flex flex-wrap gap-4 text-sm text-primary"><a href="https://www.uidai.gov.in/images/Aadhaar_Enrolment__and__Update__-__English.pdf" target="_blank" rel="noopener noreferrer" className="underline">UIDAI update fee sheet</a><a href="https://uidai.gov.in/en/my-aadhaar" target="_blank" rel="noopener noreferrer" className="underline">My Aadhaar services</a></div></Card>}
         </div>
 
-        <aside className="space-y-6">
+        <aside className="min-w-0 space-y-6">
           <Card icon={<Sparkles className="h-4 w-4" />} title="AI Explanation">
             <div className="mb-3 flex gap-2">
               <button onClick={() => setAiLang("hi")} className={cn("rounded-full border px-3 py-1 text-xs", aiLang === "hi" ? "border-primary/60 bg-primary/15 text-primary" : "border-border/60 text-muted-foreground")}>हिंदी</button>
               <button onClick={() => setAiLang("en")} className={cn("rounded-full border px-3 py-1 text-xs", aiLang === "en" ? "border-primary/60 bg-primary/15 text-primary" : "border-border/60 text-muted-foreground")}>English</button>
             </div>
-            <Button onClick={explain} disabled={aiLoading} size="sm" className="w-full">
+            <Button onClick={explain} disabled={aiLoading} size="sm" className="h-auto min-h-8 w-full whitespace-normal py-2">
               {aiLoading ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Sparkles className="mr-2 h-4 w-4" />}
               {aiLoading ? "Generating…" : `Explain ${s.name} simply`}
             </Button>
@@ -293,7 +300,7 @@ function GovDetail() {
 
 function Card({ icon, title, children }: { icon?: React.ReactNode; title: string; children: React.ReactNode }) {
   return (
-    <div className="rounded-2xl border border-border/60 bg-card/40 p-5">
+    <div className="min-w-0 rounded-2xl border border-border/60 bg-card/40 p-5">
       <div className="mb-3 flex items-center gap-2">
         {icon && <span className="text-primary">{icon}</span>}
         <h2 className="font-display text-base font-bold">{title}</h2>

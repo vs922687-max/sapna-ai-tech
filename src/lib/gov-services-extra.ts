@@ -75,21 +75,19 @@ type Mini = {
 };
 
 function s(m: Mini): GovService {
-  const eligibility = m.eligibility ?? ["Eligible Indian citizens as per official guidelines"];
-  const documents = m.documents ?? ["Aadhaar", "Address proof", "Passport-size photograph", "Category-specific supporting documents"];
+  const eligibility = m.eligibility ?? ["Check the current eligibility rules on the official portal; this directory entry does not confirm eligibility."];
+  const documents = m.documents ?? ["Use the department's current document checklist; requirements depend on the service and applicant."];
   const steps = m.steps ?? [
-    { title: "Visit official portal", detail: `Open ${m.official} and register / login.` },
-    { title: "Fill application form", detail: "Enter personal, address and category-specific details accurately." },
-    { title: "Upload documents", detail: "Attach scanned copies of required proofs within size limits." },
-    { title: "Pay applicable fees", detail: "Pay online via UPI / net banking / card if any fee is applicable." },
-    { title: "Track & download", detail: "Track status with application ID and download digitally signed certificate." },
+    { title: "Read the official service information", detail: `Open ${m.official}. Select the relevant service and state, where applicable.` },
+    { title: "Confirm the correct process", detail: "Read the department's current instructions. Some services are information portals or apps, not applications, and some require a visit in person." },
   ];
   const notes = m.notes ?? ["Always apply only on the official government website listed above.", "Keep the application ID safe for tracking and future reference."];
   const faqs = m.faqs ?? [
     { q: "Is there any fee?", a: "Fees vary by service and state. Refer to the official portal for the exact amount." },
-    { q: "How long does it take?", a: "Typical processing is 7-30 days depending on verification and department workload." },
+    { q: "How long does it take?", a: "This directory does not provide a verified processing time. Check the department's current service instructions." },
   ];
   return {
+    contentKind: m.eligibility && m.documents && m.steps && m.faqs ? "guide" : "directory",
     slug: m.slug,
     name: m.name,
     hindi: m.hindi,
@@ -118,8 +116,8 @@ export const EXTRA_GOV_SERVICES: GovService[] = [
   s({ slug: "oci-card", name: "OCI Card (Overseas Citizen of India)", hindi: "ओसीआई कार्ड", category: "Identity", tagline: "Lifelong visa & entry rights for PIOs.", official: "https://ociservices.gov.in", ministry: "MHA / Bureau of Immigration", icon: Globe }),
   s({ slug: "npr-registration", name: "NPR Registration", hindi: "एनपीआर पंजीकरण", category: "Identity", tagline: "National Population Register enrolment.", official: "https://censusindia.gov.in", ministry: "Office of the RGI, MHA", icon: Users }),
   s({ slug: "ration-card", name: "Ration Card (PDS)", hindi: "राशन कार्ड", category: "Welfare", tagline: "Subsidised foodgrain entitlement card.", official: "https://nfsa.gov.in", ministry: "Department of Food & Public Distribution", icon: ShoppingBag }),
-  s({ slug: "one-nation-one-ration-card", name: "One Nation One Ration Card", hindi: "वन नेशन वन राशन कार्ड", category: "Welfare", tagline: "Portable PDS across all states.", official: "https://nfsa.gov.in/portal/onorc_state", ministry: "DFPD", icon: ShoppingBag }),
-  s({ slug: "maadhaar-app", name: "mAadhaar App", hindi: "एम-आधार", category: "Identity", tagline: "Aadhaar on mobile with offline features.", official: "https://uidai.gov.in/en/ecosystem/authentication-devices-documents/maadhaar.html", ministry: "UIDAI", icon: Phone }),
+  s({ slug: "one-nation-one-ration-card", name: "One Nation One Ration Card", hindi: "वन नेशन वन राशन कार्ड", category: "Welfare", tagline: "Portable PDS across all states.", official: "https://nfsa.gov.in/", ministry: "DFPD", icon: ShoppingBag }),
+  s({ slug: "maadhaar-app", name: "mAadhaar App", hindi: "एम-आधार", category: "Identity", tagline: "Aadhaar on mobile with offline features.", official: "https://uidai.gov.in/en/my-aadhaar", ministry: "UIDAI", icon: Phone }),
   s({ slug: "aadhaar-update", name: "Aadhaar Update / Correction", hindi: "आधार अपडेट", category: "Identity", tagline: "Update address, mobile, name in Aadhaar.", official: "https://myaadhaar.uidai.gov.in", ministry: "UIDAI", icon: UserCog }),
   s({ slug: "esign", name: "eSign (Aadhaar OTP)", hindi: "ई-साइन", category: "Digital", tagline: "Legally valid digital signature via Aadhaar.", official: "https://cca.gov.in/esign.html", ministry: "CCA, MeitY", icon: Fingerprint }),
   s({ slug: "dsc", name: "Digital Signature Certificate (DSC)", hindi: "डिजिटल हस्ताक्षर", category: "Business", tagline: "Class 3 DSC for MCA, GST, ITR filings.", official: "https://cca.gov.in", ministry: "Controller of Certifying Authorities", icon: Fingerprint }),
@@ -212,7 +210,7 @@ export const EXTRA_GOV_SERVICES: GovService[] = [
   s({ slug: "pmkvy", name: "PM Kaushal Vikas Yojana (PMKVY)", hindi: "पीएमकेवीवाई", category: "Jobs", tagline: "Short-term skill training with certification.", official: "https://www.pmkvyofficial.org", ministry: "MSDE", icon: Wrench }),
   s({ slug: "naps-apprenticeship", name: "NAPS Apprenticeship", hindi: "एनएपीएस", category: "Jobs", tagline: "National Apprenticeship Promotion Scheme.", official: "https://www.apprenticeshipindia.gov.in", ministry: "MSDE", icon: Wrench }),
   s({ slug: "skill-india-portal", name: "Skill India Digital", hindi: "स्किल इंडिया", category: "Jobs", tagline: "Unified skilling & jobs discovery portal.", official: "https://www.skillindiadigital.gov.in", ministry: "MSDE", icon: Wrench }),
-  s({ slug: "rozgar-mela", name: "Rozgar Mela", hindi: "रोज़गार मेला", category: "Jobs", tagline: "PM's recruitment drive for central posts.", official: "https://ncs.gov.in/RozgarMela", ministry: "Ministry of Personnel / DoPT", icon: Briefcase }),
+  s({ slug: "rozgar-mela", name: "Rozgar Mela", hindi: "रोज़गार मेला", category: "Jobs", tagline: "PM's recruitment drive for central posts.", official: "https://dopt.gov.in/", ministry: "Ministry of Personnel / DoPT", icon: Briefcase }),
   s({ slug: "mgnrega", name: "MGNREGA", hindi: "मनरेगा", category: "Jobs", tagline: "100 days guaranteed rural employment.", official: "https://nrega.nic.in", ministry: "Ministry of Rural Development", icon: HardHat }),
 
   // ================= BANKING / FINANCE =================
@@ -260,10 +258,10 @@ export const EXTRA_GOV_SERVICES: GovService[] = [
   s({ slug: "mca-company-registration", name: "Company Registration (MCA)", hindi: "कंपनी पंजीकरण", category: "Business", tagline: "Register a Pvt Ltd / OPC / Public company.", official: "https://www.mca.gov.in", ministry: "Ministry of Corporate Affairs", icon: Building2 }),
   s({ slug: "llp-registration", name: "LLP Registration", hindi: "एलएलपी पंजीकरण", category: "Business", tagline: "Register a Limited Liability Partnership.", official: "https://www.mca.gov.in", ministry: "MCA", icon: Building2 }),
   s({ slug: "din-registration", name: "DIN Application", hindi: "डीआईएन", category: "Business", tagline: "Director Identification Number.", official: "https://www.mca.gov.in", ministry: "MCA", icon: IdCard }),
-  s({ slug: "trademark-registration", name: "Trademark Registration", hindi: "ट्रेडमार्क", category: "Business", tagline: "Protect your brand name and logo.", official: "https://ipindia.gov.in/trade-marks.htm", ministry: "IP India / DPIIT", icon: Award }),
-  s({ slug: "patent-registration", name: "Patent Filing", hindi: "पेटेंट", category: "Business", tagline: "Register inventions with IP India.", official: "https://ipindia.gov.in/patents.htm", ministry: "IP India / DPIIT", icon: Award }),
+  s({ slug: "trademark-registration", name: "Trademark Registration", hindi: "ट्रेडमार्क", category: "Business", tagline: "Protect your brand name and logo.", official: "https://www.ipindia.gov.in/pages/e-services", ministry: "IP India / DPIIT", icon: Award }),
+  s({ slug: "patent-registration", name: "Patent Filing", hindi: "पेटेंट", category: "Business", tagline: "Register inventions with IP India.", official: "https://www.ipindia.gov.in/pages/e-services", ministry: "IP India / DPIIT", icon: Award }),
   s({ slug: "copyright-registration", name: "Copyright Registration", hindi: "कॉपीराइट", category: "Business", tagline: "Protect literary, artistic and software works.", official: "https://copyright.gov.in", ministry: "Copyright Office / DPIIT", icon: Palette }),
-  s({ slug: "design-registration", name: "Design Registration", hindi: "डिज़ाइन पंजीकरण", category: "Business", tagline: "Protect industrial designs.", official: "https://ipindia.gov.in/designs.htm", ministry: "IP India", icon: Palette }),
+  s({ slug: "design-registration", name: "Design Registration", hindi: "डिज़ाइन पंजीकरण", category: "Business", tagline: "Protect industrial designs.", official: "https://www.ipindia.gov.in/pages/e-services", ministry: "IP India", icon: Palette }),
   s({ slug: "fssai-license", name: "FSSAI Food License", hindi: "एफएसएसएआई लाइसेंस", category: "Business", tagline: "Basic/State/Central food business licence.", official: "https://foscos.fssai.gov.in", ministry: "FSSAI", icon: ShoppingBag }),
   s({ slug: "bis-registration", name: "BIS ISI / CRS Registration", hindi: "बीआईएस पंजीकरण", category: "Business", tagline: "ISI mark & compulsory registration scheme.", official: "https://www.bis.gov.in", ministry: "BIS / Ministry of Consumer Affairs", icon: ShieldCheck }),
   s({ slug: "iec-code", name: "Import Export Code (IEC)", hindi: "आईईसी कोड", category: "Business", tagline: "10-digit code for importers & exporters.", official: "https://www.dgft.gov.in", ministry: "DGFT", icon: Ship }),
@@ -280,9 +278,9 @@ export const EXTRA_GOV_SERVICES: GovService[] = [
   s({ slug: "hsrp", name: "High-Security Registration Plate (HSRP)", hindi: "एचएसआरपी", category: "Vehicle", tagline: "Tamper-proof number plate for vehicles.", official: "https://bookmyhsrp.com", ministry: "MoRTH", icon: Car }),
   s({ slug: "puc-certificate", name: "PUC Certificate", hindi: "पीयूसी", category: "Vehicle", tagline: "Pollution Under Control certificate.", official: "https://vahan.parivahan.gov.in/puc/", ministry: "MoRTH", icon: Wrench }),
   s({ slug: "fitness-certificate", name: "Vehicle Fitness Certificate", hindi: "फिटनेस प्रमाण पत्र", category: "Vehicle", tagline: "Mandatory fitness test for commercial vehicles.", official: "https://parivahan.gov.in", ministry: "MoRTH", icon: Wrench }),
-  s({ slug: "learner-licence", name: "Learner's Licence (LL)", hindi: "लर्नर लाइसेंस", category: "Vehicle", tagline: "Apply for learner's licence online.", official: "https://parivahan.gov.in/sarathiservice", ministry: "MoRTH", icon: Car }),
-  s({ slug: "dl-renewal", name: "DL Renewal / Duplicate", hindi: "डीएल रिन्यूअल", category: "Vehicle", tagline: "Renew or reissue driving licence.", official: "https://parivahan.gov.in/sarathiservice", ministry: "MoRTH", icon: Car }),
-  s({ slug: "international-dl", name: "International Driving Permit (IDP)", hindi: "आईडीपी", category: "Vehicle", tagline: "Drive abroad with Indian DL + IDP.", official: "https://parivahan.gov.in/sarathiservice", ministry: "MoRTH", icon: Globe }),
+  s({ slug: "learner-licence", name: "Learner's Licence (LL)", hindi: "लर्नर लाइसेंस", category: "Vehicle", tagline: "Apply for learner's licence online.", official: "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do", ministry: "MoRTH", icon: Car }),
+  s({ slug: "dl-renewal", name: "DL Renewal / Duplicate", hindi: "डीएल रिन्यूअल", category: "Vehicle", tagline: "Renew or reissue driving licence.", official: "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do", ministry: "MoRTH", icon: Car }),
+  s({ slug: "international-dl", name: "International Driving Permit (IDP)", hindi: "आईडीपी", category: "Vehicle", tagline: "Drive abroad with Indian DL + IDP.", official: "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do", ministry: "MoRTH", icon: Globe }),
   s({ slug: "e-challan", name: "e-Challan Payment", hindi: "ई-चालान", category: "Vehicle", tagline: "Check & pay traffic violation fines online.", official: "https://echallan.parivahan.gov.in", ministry: "MoRTH", icon: Receipt }),
   s({ slug: "vahan-search", name: "Vahan Vehicle Details Search", hindi: "वाहन खोज", category: "Vehicle", tagline: "Look up any vehicle by registration number.", official: "https://vahan.parivahan.gov.in/nrservices/", ministry: "MoRTH", icon: Search }),
 

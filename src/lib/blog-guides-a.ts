@@ -121,28 +121,25 @@ Agar aapko yeh confirm karna hai ki aap eligible hain ya nahi, hamare AI Eligibi
     "Government Services",
     "2026-07-27",
     13,
-    `Aadhaar aaj India ka sabse zyada istemal hone wala identity document hai — bank account se lekar school admission, SIM card se lekar pension tak. Isliye jab Aadhaar mein koi detail galat ho, to woh ek chhoti si galti nahi rehti; woh har jagah rukavat ban jaati hai. Achhi baat yeh hai ki zyadatar updates aap ghar baithe kar sakte hain.
+    `Aadhaar bank account, school admission aur pension jaise kaamon mein istemal hota hai. Isliye galat detail ko sahi karana zaroori hai. Har update ghar se nahi hota: web portal ki address aur document-update services ko centre ki demographic aur biometric services se alag samjhein.
 
 ## Pehle yeh samajhiye: kaunsa update online ho sakta hai
 
 UIDAI do tarah ke updates alag karta hai — **demographic** (naam, janm-tithi, address, gender, mobile, email) aur **biometric** (fingerprint, iris, photo).
 
-Online (myAadhaar portal se) sirf yeh ho sakta hai:
+myAadhaar web portal par yeh services dekhein:
 
 - Address update — supporting document ke saath
-- Naam mein chhota correction — spelling level, life mein 2 baar tak
-- Date of birth — sirf ek baar, valid proof ke saath
-- Gender — sirf ek baar
-- Language preference
+- Document update — existing details ke support mein identity/address documents dobara dena; yeh address change se alag service hai
 
 Enrolment / Aadhaar Seva Kendra jaana zaroori hai in cases mein:
 
-- Mobile number ya email add ya change karna
+- Naam, date of birth, gender ya mobile number badalna: authorised centre ka process aur UIDAI ke current app options check karein; web address-update form ko in sab ke liye na samjhein
 - Photo update
 - Fingerprint ya iris update
 - 5 aur 15 saal ki umar par bachchon ka mandatory biometric update (MBU)
 
-Yeh distinction bahut important hai. Internet par bahut se blogs kehte hain "mobile number online update kariye" — yeh galat hai. Mobile update ke liye biometric authentication chahiye, jo sirf centre par hoti hai.
+Yeh distinction bahut important hai. Kisi unofficial website ko mobile-update fee ya OTP na dein. UIDAI app aur centre ki services badal sakti hain; latest available option official UIDAI site se hi confirm karein.
 
 ## Online address update: step by step
 
@@ -151,7 +148,7 @@ Yeh distinction bahut important hai. Internet par bahut se blogs kehte hain "mob
 3. "Address" select karke Proceed kariye.
 4. Naya address English aur apni local language dono mein bhariye. Portal transliteration suggest karta hai — usse verify zaroor kariye, kyunki auto-transliteration aksar naam-gaon galat likh deta hai.
 5. Proof of Address (PoA) upload kariye — original scanned colour copy, 2 MB se kam, JPEG/PNG/PDF.
-6. ₹50 fee online pay kariye.
+6. Alag demographic/address update ki ₹75 fee portal par confirm karke pay kariye.
 7. **URN (Update Request Number)** note kar lijiye. Yahi aapka tracking number hai.
 
 Processing normally 7 se 30 din leti hai. Update hone par SMS aata hai, aur aap naya e-Aadhaar download kar sakte hain.
@@ -175,9 +172,9 @@ Mobile number Aadhaar ka sabse critical field hai, kyunki har OTP wahin jaata ha
 1. Nazdeeki Aadhaar Seva Kendra ya authorised bank/post office centre par jaaiye.
 2. Aadhaar update form bhariye ya operator ko details bataiye.
 3. Fingerprint se biometric authentication kariye — koi document zaroori nahi.
-4. ₹50 fee dijiye aur acknowledgement slip lijiye.
+4. Alag demographic update ki ₹75 fee confirm karke dijiye aur acknowledgement slip lijiye.
 
-Yeh update aksar 24 se 72 ghante mein reflect ho jaata hai.
+Acknowledgement par diya reference sambhal kar rakhein. Completion time ki guarantee nahi hai; UIDAI status service par progress check karein.
 
 ## Bachchon ka Aadhaar aur MBU
 
@@ -189,11 +186,14 @@ UIDAI ne salaah di hai ki agar aapka Aadhaar 10 saal se update nahi hua hai, to 
 
 ## Fees, ek nazar mein
 
-- Demographic update (online ya centre): ₹50
-- Biometric update: ₹100
-- Bachchon ka MBU (samay par): free
+- Alag demographic update: ₹75
+- Standard biometric update: ₹125; biometric update ke saath demographic update ki alag fee nahi
+- Pehla MBU age 5–7 aur pehla/dooosra MBU age 15–17: UIDAI ki conditions ke mutabik free; age 7–15 wali temporary waiver 30 September 2026 ko khatam ho chuki hai
+- Document update: myAadhaar par 14 June 2027 tak free; centre par ₹75
 - e-Aadhaar download: free
-- PVC Aadhaar card order: ₹50
+- PVC Aadhaar card order: ₹75
+
+Fees aur web-service correction 20 December 2026 ko UIDAI ki current fee sheet aur My Aadhaar page se check ki gayi. Payment se pehle official amount aur exemptions phir confirm karein.
 
 Agar koi operator isse zyada maange, to receipt maangiye aur UIDAI helpline 1947 par shikayat kariye.
 

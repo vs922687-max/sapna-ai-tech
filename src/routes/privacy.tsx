@@ -4,7 +4,7 @@ import { LegalShell } from "@/components/legal-shell";
 const TITLE = "Privacy Policy — Bharat AI Sathi";
 const DESCRIPTION = "How Bharat AI Sathi collects, uses and protects your data — Google AdSense and cookies, visitor analytics, Gemini AI, UPI payments, third-party services and your rights.";
 const URL = "https://www.bharataisathi.com/privacy";
-const UPDATED = "4 December 2026";
+const UPDATED = "20 December 2026";
 
 export const Route = createFileRoute("/privacy")({
   head: () => ({
@@ -45,7 +45,7 @@ function PrivacyPage() {
 
       <h2>2. Cookies and browser storage</h2>
       <p>
-        We use necessary browser storage to keep you signed in and secure, and to remember your cookie choices. Some tools save your work in your browser's local storage (for example Creator Studio projects, government profile drafts, poster details and a one-time visit counter flag). Advertising cookies are set by Google AdSense as described in section 5. You can change your choices any time with <strong>Cookie settings</strong> in the site footer. See our <a href="/cookies">Cookie Policy</a>.
+        We use necessary browser storage to keep you signed in and secure, and to remember your cookie choices. Some tools save your work in your browser's local storage (for example Creator Studio projects, government profile drafts, poster details and a one-time visit counter flag). Google AdSense and Adsterra advertising placements are described in section 5. You can change your choices any time with <strong>Cookie settings</strong> or <strong>Advertising preferences</strong> in the site footer. See our <a href="/cookies">Cookie Policy</a>.
       </p>
 
       <h2>3. Visitor analytics (Lovable)</h2>
@@ -64,13 +64,15 @@ function PrivacyPage() {
         Accounts, sign-in (including "Sign in with Google") and saved data are handled by Lovable Cloud, our hosting and database provider. Each account's saved data is protected by access rules so only its owner (and, where a feature needs it, the other party in a job or application) can read it. Our site also records an anonymous total visit count.
       </p>
 
-      <h2>5. Google AdSense and advertising cookies</h2>
+      <h2>5. Google AdSense, Adsterra and advertising choices</h2>
       <ul>
         <li>We use <strong>Google AdSense</strong> to show advertisements. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website or other websites.</li>
         <li>Google's use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and/or other sites on the Internet.</li>
         <li>You may opt out of personalised advertising by visiting <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>, or opt out of some third-party vendors' cookies at <a href="https://www.aboutads.info/choices" target="_blank" rel="noopener noreferrer">aboutads.info</a>.</li>
         <li>Learn <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">how Google uses information from sites that use its services</a>.</li>
-        <li>Our cookie banner passes your advertising choice to Google using Google Consent Mode. If you reject advertising, Google is told not to use advertising cookies; ads may still appear but are not personalised.</li>
+        <li>Our cookie banner passes your advertising choice to Google using Google Consent Mode. We also hold back the Google advertising script when advertising permission is not allowed by our consent controls.</li>
+        <li>We include <strong>Adsterra Native Banner</strong> placements above selected tool-page footers and a global <strong>Adsterra Social Bar</strong>. The Social Bar requires an explicit advertising grant; Native Banner follows the advertising permission in our consent controls. These are third-party advertising scripts, not tool results or recommendations. This policy does not independently verify the provider's data retention or compliance claims; review <a href="https://adsterra.com/privacy-policy/" target="_blank" rel="noopener noreferrer">Adsterra's privacy policy</a> for its terms.</li>
+        <li>Use <strong>Advertising preferences</strong> in the footer (or below the chat input) to review or withdraw advertising consent without changing analytics. Withdrawal may refresh the page once to stop already-running advertising code. You can also review both purposes in Cookie settings. Browser Global Privacy Control blocks advertising permission.</li>
       </ul>
 
       <h2>6. AI features (Google Gemini and other AI models)</h2>

@@ -1,4 +1,5 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { minifyCode } from "@/lib/code-minify";
 import { ActionBar, Field, copyText, downloadText, inputCls, textareaCls } from "./ui-primitives";
 
 const I = inputCls();
@@ -98,16 +99,22 @@ export function HtmlFormatter() {
 
 function Minifier({ label }: { label: "CSS" | "JS" }) {
   const [t, setT] = useState("");
-  const out = useMemo(() => {
-    if (label === "CSS") return t.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*([{}:;,])\s*/g, "$1").replace(/\s+/g, " ").trim();
-    return t.replace(/\/\/.*$/gm, "").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*([{};,()=+*\-<>!])\s*/g, "$1").replace(/\s+/g, " ").trim();
+  const [out, setOut] = useState("");
+  const [error, setError] = useState("");
+  useEffect(() => {
+    let active = true;
+    setOut(""); setError("");
+    void minifyCode(t, label).then((code) => { if (active) setOut(code); })
+      .catch((e: unknown) => { if (active) setError(e instanceof Error ? e.message : "Unable to minify this code."); });
+    return () => { active = false; };
   }, [t, label]);
   return (
     <div>
       <div className="grid gap-3 sm:grid-cols-2">
-        <textarea className={T} placeholder={`Paste ${label} code…`} value={t} onChange={(e) => setT(e.target.value)} />
-        <textarea className={T} readOnly value={out} />
+        <textarea aria-label={`${label} source code`} className={T} placeholder={`Paste ${label} code…`} value={t} onChange={(e) => setT(e.target.value)} />
+        <textarea aria-label={`Minified ${label} code`} className={T} readOnly value={out} />
       </div>
+      {error && <p role="alert" className="mt-2 break-words text-sm text-destructive">{error}</p>}
       <div className="mt-2 text-xs text-muted-foreground">Original: {t.length} • Minified: {out.length} • Savings: {t.length ? Math.round((1 - out.length / t.length) * 100) : 0}%</div>
       <ActionBar onCopy={() => copyText(out)} />
     </div>

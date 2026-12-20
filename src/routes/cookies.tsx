@@ -1,12 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { LegalShell } from "@/components/legal-shell";
 import { Button } from "@/components/ui/button";
-import { openCookiePreferences } from "@/components/cookie-consent";
+import { openAdvertisingPreferences, openCookiePreferences } from "@/components/cookie-consent";
 
 const TITLE = "Cookie Policy — Bharat AI Sathi";
 const DESCRIPTION = "How Bharat AI Sathi uses essential, analytics, preference and third-party cookies — and how you can manage or change your consent at any time.";
 const URL = "https://www.bharataisathi.com/cookies";
-const UPDATED = "12 November 2026";
+const UPDATED = "20 December 2026";
 
 export const Route = createFileRoute("/cookies")({
   head: () => ({
@@ -39,10 +39,12 @@ export const Route = createFileRoute("/cookies")({
         Our visitor analytics, provided by Lovable, uses no cookies and stores nothing on your device. It counts page visits, time on page, page speed and errors for every visitor without identifying anyone. Click measurement follows your Analytics choice in Cookie settings. Details are in our <a href="/privacy">Privacy Policy</a>.
       </p>
 
-      <h2>3. Advertising cookies (Google AdSense)</h2>
+      <h2>3. Advertising (Google AdSense and Adsterra)</h2>
       <p>
         We show ads through Google AdSense. Google and its partners may use cookies to show and measure ads, including ads based on your visits to this and other websites. Your Advertising choice in Cookie settings is passed to Google through Google Consent Mode. You can also manage ad personalisation at <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>.
       </p>
+
+      <p>Selected tools include Adsterra Native Banner above the footer; Adsterra Social Bar is a global advertising placement. The Social Bar loads only after an explicit advertising grant. Native Banner and Google advertising follow the advertising permission in our consent controls. Refusal or your browser's Global Privacy Control blocks these scripts. Withdrawing permission may refresh the page once to stop advertising code that was already running; it does not change your analytics choice. See <a href="/privacy">Privacy Policy</a> for the provider disclosure.</p>
 
       <h2>4. Other third-party cookies</h2>
       <ul>
@@ -54,8 +56,9 @@ export const Route = createFileRoute("/cookies")({
       <p>
         You can Accept all, Reject all or choose per purpose at any time using the button below or the Cookie settings link in the footer. Clearing your browser storage also resets your choice.
       </p>
-      <div className="not-prose mt-3">
+      <div className="not-prose mt-3 flex flex-wrap gap-3">
         <Button size="sm" onClick={openCookiePreferences}>Cookie settings</Button>
+        <Button size="sm" variant="outline" onClick={openAdvertisingPreferences}>Advertising preferences</Button>
       </div>
 
       <h2>6. Browser controls</h2>

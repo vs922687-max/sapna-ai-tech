@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, useHydrated } from "@tanstack/react-router";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Play, Square, Loader2, Sparkles } from "lucide-react";
 import { toast } from "sonner";
@@ -44,7 +44,8 @@ function VoiceOverPage() {
   const [pitch, setPitch] = useState(1);
   const [speaking, setSpeaking] = useState(false);
   const [loading, setLoading] = useState(false);
-  const supported = typeof window !== "undefined" && "speechSynthesis" in window;
+  const hydrated = useHydrated();
+  const supported = hydrated && "speechSynthesis" in window;
   const utterRef = useRef<SpeechSynthesisUtterance | null>(null);
 
   const text = project.outputs.voiceover ?? project.outputs.script ?? "";

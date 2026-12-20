@@ -10,10 +10,12 @@ export const Route = createFileRoute("/tools/")({
   head: () => ({
     meta: [
       { title: "AI & Utility Tools Directory — 100+ Free Tools | Bharat AI Sathi" },
-      { name: "description", content: "100+ free AI, text, calculator, SEO, developer, image and utility tools. Everything in one place, no signup required." },
+      { name: "description", content: "Browse AI, text, calculator, SEO, developer, image and utility tools. Browser utilities need no account; AI generation requires sign-in and may have plan limits." },
       { property: "og:title", content: "100+ Free AI & Utility Tools — Bharat AI Sathi" },
       { property: "og:description", content: "PDF, image, text, calculators, SEO, developer and utility tools — all free." },
       { property: "og:url", content: "https://www.bharataisathi.com/tools" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [{ rel: "canonical", href: "https://www.bharataisathi.com/tools" }],
   }),
@@ -37,7 +39,7 @@ function ToolsPage() {
           <h1 className="mt-2 font-display text-4xl font-bold sm:text-5xl">
             100+ free tools, <span className="text-gradient-tricolor">all in one place.</span>
           </h1>
-          <p className="mt-4 text-muted-foreground">AI, text, calculators, SEO, developer, image and utility tools — no signup, works on mobile.</p>
+          <p className="mt-4 text-muted-foreground">AI, text, calculators, SEO, developer, image and utility tools. Browser utilities work without an account. Sign in before using AI generation; usage and paid-plan limits may apply.</p>
         </div>
 
         {/* AI tools */}

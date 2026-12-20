@@ -78,3 +78,11 @@
 ## Neon style preview draft
 - [x] Apply restrained shared neon tokens and header polish without changing content or application rules.
 - [x] Verify desktop/mobile rendering and existing main navigation in this draft.
+
+## High-priority AdSense audit fixes (20 December 2026)
+- [x] Correct JS/CSS minifiers and currency conversion, including stale/error states; 84 regression tests, controlled browser conversions and a live browser AED rate passed.
+- [x] Correct Aadhaar fees/web-flow claims in all three affected guides, remove unsupported research claims, replace obsolete links on nine government pages, and align contact/form claims. IP India E-Services is confirmed in current official search results but blocks sandbox requests with 403; its three destination pages could not be opened directly here. Four other replacement destinations return 200.
+- [x] Fix government assistant mobile overflow, Invoice/Voice-over first-load mismatches, up-front AI sign-in guidance and chat consent access; 24 mobile pages and desktop interaction checks passed.
+- [x] Add practical guidance to Resume/PDF/Translator, identify 256 incomplete government entries as directories rather than verified application guides (noindex, not removed), and align ad-provider policy disclosures without disabling existing ads. Examples are explicitly illustrative. Advertising refusal/grant/withdrawal and GPC regression checks passed with controlled ads, not live creatives.
+- [x] Check browser behaviour, tests, latest build and independent review (no actionable findings); save the changes in the project commit.
+- [ ] Publishing and AdSense resubmission require the owner's action; approval is Google's decision. A full editorial rewrite of short blog posts and remaining directory entries is not included in this high-priority technical pass.
