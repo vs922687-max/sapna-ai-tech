@@ -92,7 +92,7 @@ export function CreatorShell({
           </div>
         </section>
       </section>
-      <SiteFooter nativeAd />
+      <SiteFooter />
     </div>
   );
 }
