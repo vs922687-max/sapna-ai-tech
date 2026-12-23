@@ -37,6 +37,7 @@ export function SiteFooter() {
             <li><Link to="/gov" className="hover:text-primary">Government</Link></li>
             <li><Link to="/mera-haq-checker" className="hover:text-primary">Mera Haq Checker</Link></li>
             <li><Link to="/photo-signature-size" className="hover:text-primary">Photo/Signature Size</Link></li>
+            <li><Link to="/deadline-reminder" className="hover:text-primary">Deadline Reminder</Link></li>
             <li><Link to="/chat" className="hover:text-primary">AI Chat</Link></li>
             <li><Link to="/work" className="hover:text-primary">Work & Earn</Link></li>
             <li><Link to="/pricing" className="hover:text-primary">Pricing</Link></li>
