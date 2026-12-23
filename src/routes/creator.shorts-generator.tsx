@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { CreatorShell, creatorSchema } from "@/components/creator/creator-shell";
 import { CreatorBrief } from "@/components/creator/creator-brief";
 import { OutputPanel } from "@/components/creator/output-panel";
+import { ShortsQuickPack } from "@/components/creator/shorts-quick-pack";
 import { useCreatorProject } from "@/hooks/use-creator-project";
 import { askAi } from "@/lib/ai-client";
 import { VIRAL_HOOK_ENGINE, briefLine, creatorTool } from "@/lib/creator-studio";
@@ -78,6 +79,7 @@ function ShortsGeneratorPage() {
       }
     >
       <CreatorBrief project={project} patch={patch} />
+      <ShortsQuickPack topic={project.topic} />
       <div className="mt-4">
         <Button onClick={generate} disabled={loading} className="bg-gradient-to-r from-primary to-[oklch(0.68_0.2_30)] text-primary-foreground shadow-glow hover:opacity-90">
           {loading ? <Loader2 className="mr-1 h-4 w-4 animate-spin" /> : <Sparkles className="mr-1 h-4 w-4" />}

@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
-import { PartyPopper, Shield } from "lucide-react";
+import { LayoutTemplate, PartyPopper, Shield } from "lucide-react";
 import { FootballPoster } from "@/components/football-poster";
+import { ModernPosterMaker } from "@/components/modern-poster-maker";
 import { PosterMaker } from "@/components/poster-maker";
 import { ShopPosterMaker } from "@/components/shop-poster-maker";
 import { SiteFooter } from "@/components/site-footer";
@@ -9,7 +10,7 @@ import { SiteHeader } from "@/components/site-header";
 import { cn } from "@/lib/utils";
 
 const TITLE = "AI Dukaan Festival Poster Maker - Apni Dukaan Ka Poster 5 Sec Me";
-const DESCRIPTION = "Festival, football, sale, grand opening, menu, birthday aur new arrival posters browser mein free banayein. Shop posters ke liye square aur story sizes.";
+const DESCRIPTION = "Modern templates ke saath festival, sale, birthday, quote aur business posters free banayein — Instagram post, WhatsApp status, story aur A4 sizes, photo aur color themes ke saath, sab browser mein.";
 
 export const Route = createFileRoute("/poster-maker")({
   head: () => ({
@@ -32,7 +33,7 @@ export const Route = createFileRoute("/poster-maker")({
 });
 
 function PosterMakerPage() {
-  const [mode, setMode] = useState<"festival" | "football" | "shop">("festival");
+  const [mode, setMode] = useState<"modern" | "festival" | "football" | "shop">("modern");
   return (
     <div className="min-h-screen">
       <SiteHeader />
@@ -45,6 +46,14 @@ function PosterMakerPage() {
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-sm text-muted-foreground sm:text-base">Festival aur football ke saath sale, opening, menu, wishes aur new arrival posters bhi banayein. Sab kuch browser mein, koi photo server par upload nahi hoti.</p>
           <div className="mt-6 inline-flex flex-wrap justify-center rounded-2xl border border-poster/30 bg-card/60 p-1">
+            <button
+              type="button"
+              onClick={() => setMode("modern")}
+              className={cn("inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition-colors", mode === "modern" ? "bg-poster text-poster-foreground" : "text-muted-foreground hover:text-foreground")}
+            >
+              <LayoutTemplate className="h-4 w-4" /> Modern Poster
+              <span className="rounded bg-poster px-1.5 py-0.5 text-[9px] font-bold text-poster-foreground">NEW</span>
+            </button>
             <button
               type="button"
               onClick={() => setMode("festival")}
@@ -63,7 +72,7 @@ function PosterMakerPage() {
             <button type="button" onClick={() => setMode("shop")} className={cn("inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition-colors", mode === "shop" ? "bg-poster text-poster-foreground" : "text-muted-foreground hover:text-foreground")}>Shop & Celebration Posters <span className="rounded bg-poster px-1.5 py-0.5 text-[9px] font-bold text-poster-foreground">NEW</span></button>
           </div>
         </header>
-        {mode === "festival" ? <PosterMaker /> : mode === "football" ? <FootballPoster /> : <ShopPosterMaker />}
+        {mode === "modern" ? <ModernPosterMaker /> : mode === "festival" ? <PosterMaker /> : mode === "football" ? <FootballPoster /> : <ShopPosterMaker />}
       </main>
       <SiteFooter />
     </div>
