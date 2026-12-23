@@ -37,7 +37,9 @@ import { Route as InvoiceRouteImport } from './routes/invoice'
 import { Route as LetterRouteImport } from './routes/letter'
 import { Route as McpRouteImport } from './routes/mcp'
 import { Route as MeetingNotesRouteImport } from './routes/meeting-notes'
+import { Route as MeraHaqCheckerRouteImport } from './routes/mera-haq-checker'
 import { Route as PdfRouteImport } from './routes/pdf'
+import { Route as PhotoSignatureSizeRouteImport } from './routes/photo-signature-size'
 import { Route as PmayRouteImport } from './routes/pmay'
 import { Route as PosterMakerRouteImport } from './routes/poster-maker'
 import { Route as PresentationRouteImport } from './routes/presentation'
@@ -248,9 +250,19 @@ const MeetingNotesRoute = MeetingNotesRouteImport.update({
   path: '/meeting-notes',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MeraHaqCheckerRoute = MeraHaqCheckerRouteImport.update({
+  id: '/mera-haq-checker',
+  path: '/mera-haq-checker',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PdfRoute = PdfRouteImport.update({
   id: '/pdf',
   path: '/pdf',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PhotoSignatureSizeRoute = PhotoSignatureSizeRouteImport.update({
+  id: '/photo-signature-size',
+  path: '/photo-signature-size',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PmayRoute = PmayRouteImport.update({
@@ -630,7 +642,9 @@ export interface FileRoutesByFullPath {
   '/letter': typeof LetterRoute
   '/mcp': typeof McpRoute
   '/meeting-notes': typeof MeetingNotesRoute
+  '/mera-haq-checker': typeof MeraHaqCheckerRoute
   '/pdf': typeof PdfRoute
+  '/photo-signature-size': typeof PhotoSignatureSizeRoute
   '/pmay': typeof PmayRoute
   '/poster-maker': typeof PosterMakerRoute
   '/presentation': typeof PresentationRoute
@@ -726,7 +740,9 @@ export interface FileRoutesByTo {
   '/letter': typeof LetterRoute
   '/mcp': typeof McpRoute
   '/meeting-notes': typeof MeetingNotesRoute
+  '/mera-haq-checker': typeof MeraHaqCheckerRoute
   '/pdf': typeof PdfRoute
+  '/photo-signature-size': typeof PhotoSignatureSizeRoute
   '/pmay': typeof PmayRoute
   '/poster-maker': typeof PosterMakerRoute
   '/presentation': typeof PresentationRoute
@@ -823,7 +839,9 @@ export interface FileRoutesById {
   '/letter': typeof LetterRoute
   '/mcp': typeof McpRoute
   '/meeting-notes': typeof MeetingNotesRoute
+  '/mera-haq-checker': typeof MeraHaqCheckerRoute
   '/pdf': typeof PdfRoute
+  '/photo-signature-size': typeof PhotoSignatureSizeRoute
   '/pmay': typeof PmayRoute
   '/poster-maker': typeof PosterMakerRoute
   '/presentation': typeof PresentationRoute
@@ -925,7 +943,9 @@ export interface FileRouteTypes {
     | '/letter'
     | '/mcp'
     | '/meeting-notes'
+    | '/mera-haq-checker'
     | '/pdf'
+    | '/photo-signature-size'
     | '/pmay'
     | '/poster-maker'
     | '/presentation'
@@ -1021,7 +1041,9 @@ export interface FileRouteTypes {
     | '/letter'
     | '/mcp'
     | '/meeting-notes'
+    | '/mera-haq-checker'
     | '/pdf'
+    | '/photo-signature-size'
     | '/pmay'
     | '/poster-maker'
     | '/presentation'
@@ -1117,7 +1139,9 @@ export interface FileRouteTypes {
     | '/letter'
     | '/mcp'
     | '/meeting-notes'
+    | '/mera-haq-checker'
     | '/pdf'
+    | '/photo-signature-size'
     | '/pmay'
     | '/poster-maker'
     | '/presentation'
@@ -1218,7 +1242,9 @@ export interface RootRouteChildren {
   LetterRoute: typeof LetterRoute
   McpRoute: typeof McpRoute
   MeetingNotesRoute: typeof MeetingNotesRoute
+  MeraHaqCheckerRoute: typeof MeraHaqCheckerRoute
   PdfRoute: typeof PdfRoute
+  PhotoSignatureSizeRoute: typeof PhotoSignatureSizeRoute
   PmayRoute: typeof PmayRoute
   PosterMakerRoute: typeof PosterMakerRoute
   PresentationRoute: typeof PresentationRoute
@@ -1444,11 +1470,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MeetingNotesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/mera-haq-checker': {
+      id: '/mera-haq-checker'
+      path: '/mera-haq-checker'
+      fullPath: '/mera-haq-checker'
+      preLoaderRoute: typeof MeraHaqCheckerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/pdf': {
       id: '/pdf'
       path: '/pdf'
       fullPath: '/pdf'
       preLoaderRoute: typeof PdfRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/photo-signature-size': {
+      id: '/photo-signature-size'
+      path: '/photo-signature-size'
+      fullPath: '/photo-signature-size'
+      preLoaderRoute: typeof PhotoSignatureSizeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/pmay': {
@@ -2125,7 +2165,9 @@ const rootRouteChildren: RootRouteChildren = {
   LetterRoute: LetterRoute,
   McpRoute: McpRoute,
   MeetingNotesRoute: MeetingNotesRoute,
+  MeraHaqCheckerRoute: MeraHaqCheckerRoute,
   PdfRoute: PdfRoute,
+  PhotoSignatureSizeRoute: PhotoSignatureSizeRoute,
   PmayRoute: PmayRoute,
   PosterMakerRoute: PosterMakerRoute,
   PresentationRoute: PresentationRoute,
