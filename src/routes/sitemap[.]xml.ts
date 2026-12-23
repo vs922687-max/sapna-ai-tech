@@ -64,6 +64,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/gov", changefreq: "weekly", priority: "0.9" },
           { path: "/mera-haq-checker", changefreq: "weekly", priority: "0.9" },
           { path: "/photo-signature-size", changefreq: "weekly", priority: "0.8" },
+          { path: "/deadline-reminder", changefreq: "weekly", priority: "0.8" },
           { path: "/gov/forms", changefreq: "weekly", priority: "0.8" },
           { path: "/gov/documents", changefreq: "monthly", priority: "0.7" },
           { path: "/gov/eligibility", changefreq: "monthly", priority: "0.7" },

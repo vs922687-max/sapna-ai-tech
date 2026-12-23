@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowRight, Check, Sparkles, Zap, Shield, Globe, UserPlus, MousePointerClick, Download, ChevronDown, Search, Mic, FileText, Languages, Image, Briefcase, Landmark, Grid2X2, Palette, Play, Users } from "lucide-react";
+import { ArrowRight, Check, Sparkles, Zap, Shield, Globe, UserPlus, MousePointerClick, Download, ChevronDown, Search, Mic, FileText, Languages, Image, Briefcase, Landmark, Grid2X2, BellRing, Palette, Play, Users } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
@@ -119,6 +119,7 @@ function Hero({ query, onQuery }: { query: string; onQuery: (value: string) => v
               <Button asChild size="lg" className="future-start"><Link to="/mera-haq-checker">Mera Haq Checker <ArrowRight className="h-4 w-4" /></Link></Button>
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/gov"><Landmark className="h-4 w-4" /> Sarkari Guide</Link></Button>
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/tools"><Grid2X2 className="h-4 w-4" /> Free Tools</Link></Button>
+              <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/deadline-reminder"><BellRing className="h-4 w-4" /> Deadline Reminder</Link></Button>
             </div>
             <p className="mt-3 text-sm text-muted-foreground">2 minute mein check karo aapko kaun si sarkari yojana mil sakti hai — bina login, Aadhaar/bank/OTP nahi maangte.</p>
 
