@@ -463,7 +463,7 @@ function MyWork() {
           nahi hai; payment terms client aur worker ko pehle clear karne chahiye.
         </p>
       </section>
-      <SiteFooter nativeAd />
+      <SiteFooter />
     </div>
   );
 }

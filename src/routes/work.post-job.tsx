@@ -266,7 +266,7 @@ function PostJob() {
           )}
         </div>
       </section>
-      <SiteFooter nativeAd />
+      <SiteFooter />
     </div>
   );
 }

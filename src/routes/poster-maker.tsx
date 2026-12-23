@@ -65,7 +65,7 @@ function PosterMakerPage() {
         </header>
         {mode === "festival" ? <PosterMaker /> : mode === "football" ? <FootballPoster /> : <ShopPosterMaker />}
       </main>
-      <SiteFooter nativeAd />
+      <SiteFooter />
     </div>
   );
 }

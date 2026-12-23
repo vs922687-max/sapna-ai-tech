@@ -220,7 +220,7 @@ function Marketplace() {
           )}
         </div>
       </section>
-      <SiteFooter nativeAd />
+      <SiteFooter />
     </div>
   );
 }
