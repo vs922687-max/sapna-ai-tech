@@ -38,11 +38,22 @@ export function AdSenseLoader() {
       }
     };
     const unsubscribe = onConsentChange(() => void sync());
-    void sync();
+    // Defer the (heavy) ad script until the browser is idle so it does not
+    // compete with first paint / hydration. Consent is still checked inside
+    // sync() before anything loads, and consent changes re-run it at once.
+    let idleId: number | undefined;
+    let timerId: ReturnType<typeof setTimeout> | undefined;
+    if (typeof window.requestIdleCallback === "function") {
+      idleId = window.requestIdleCallback(() => void sync(), { timeout: 2500 });
+    } else {
+      timerId = setTimeout(() => void sync(), 1200);
+    }
     return () => {
       disposed = true;
       revision++;
       unsubscribe();
+      if (idleId !== undefined) window.cancelIdleCallback?.(idleId);
+      if (timerId !== undefined) clearTimeout(timerId);
       script?.remove();
     };
   }, []);
