@@ -51,6 +51,12 @@ describe("plan payment submission", () => {
     assert.equal(r.rows[0]?.user_email, "user@example.com");
   });
 
+  it("Starter is charged ₹99 whatever amount the browser sends", async () => {
+    await resetUser(USER);
+    const r = await pay(USER, "Starter", { amount: 1 });
+    assert.equal(Number(r.rows[0]?.amount), 99);
+  });
+
   it("Team is charged ₹1,499", async () => {
     await resetUser(USER);
     const r = await pay(USER, "Team", { amount: 5 });

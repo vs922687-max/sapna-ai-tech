@@ -8,7 +8,7 @@ export const PLAN_PAYMENT = {
   whatsappNumber: POSTER_PAYMENT.whatsappNumber,
 } as const;
 
-export type PaidPlanName = "Pro" | "Team";
+export type PaidPlanName = "Starter" | "Pro" | "Team";
 
 export const utrSchema = z
   .string()

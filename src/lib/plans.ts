@@ -28,6 +28,22 @@ export const PLANS: Plan[] = [
     highlight: false,
   },
   {
+    name: "Starter",
+    price: "₹99",
+    priceNumber: 99,
+    period: "/month",
+    tag: "For heavy tool users",
+    features: [
+      "Everything in Free",
+      "100 messages per day (resets every 24h)",
+      "Priority access to AI tools",
+      "Hindi + English + 9 languages",
+    ],
+    cta: "Upgrade to Starter",
+    to: "/pricing",
+    highlight: false,
+  },
+  {
     name: "Pro",
     price: "₹499",
     priceNumber: 499,

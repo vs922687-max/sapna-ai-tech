@@ -21,7 +21,11 @@ export function floodFillRemove(data: Uint8ClampedArray, width: number, height: 
   const corners = [0, width - 1, (height - 1) * width, height * width - 1].map((i) => [data[i*4], data[i*4+1], data[i*4+2]]);
   const bg = [0,1,2].map((c) => corners.reduce((sum, p) => sum + p[c], 0) / corners.length);
   const seen = new Uint8Array(width * height);
-  const queue: number[] = [0, width - 1, (height - 1) * width, height * width - 1];
+  // Seed from every border pixel (not just corners) so backgrounds that
+  // touch any edge are reached even when corners are shadowed/uneven.
+  const queue: number[] = [];
+  for (let x = 0; x < width; x++) queue.push(x, (height - 1) * width + x);
+  for (let y = 0; y < height; y++) queue.push(y * width, y * width + width - 1);
   const near = (i: number) => colorDistance([data[i*4], data[i*4+1], data[i*4+2]], bg) <= tolerance;
   while (queue.length) {
     const i = queue.pop()!;
