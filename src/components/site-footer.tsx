@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Sparkles } from "lucide-react";
+import { Sparkles, Youtube, Facebook } from "lucide-react";
 import { openAdvertisingPreferences, openCookiePreferences } from "@/components/cookie-consent";
 import { LiveVisitors } from "@/components/live-visitors";
 import { NativeBanner } from "@/components/native-banner";
@@ -24,6 +24,11 @@ export function SiteFooter({ nativeAd = false }: { nativeAd?: boolean }) {
           <p className="mt-3 text-sm text-muted-foreground">
             <a href="mailto:support@bharataisathi.com" className="hover:text-primary">support@bharataisathi.com</a>
           </p>
+          <p className="mt-4 flex flex-wrap items-center gap-4 text-sm">
+            <a href="https://youtube.com/@bharataisathi" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-primary" aria-label="Bharat AI Sathi on YouTube"><Youtube className="h-5 w-5" /> YouTube</a>
+            <a href="https://www.facebook.com/share/1DuY1EByqk/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-primary" aria-label="Bharat AI Sathi on Facebook"><Facebook className="h-5 w-5" /> Facebook</a>
+          </p>
+          <p className="mt-2 text-xs text-muted-foreground">Roz ki jaankari ke liye hamara YouTube aur Facebook follow karo.</p>
         </div>
 
         <div>
@@ -33,6 +38,8 @@ export function SiteFooter({ nativeAd = false }: { nativeAd?: boolean }) {
           <ul className="space-y-2 text-sm">
             <li><Link to="/tools" className="hover:text-primary">All AI tools</Link></li>
             <li><Link to="/gov" className="hover:text-primary">Government</Link></li>
+            <li><Link to="/mera-haq-checker" className="hover:text-primary">Mera Haq Checker</Link></li>
+            <li><Link to="/photo-signature-size" className="hover:text-primary">Photo/Signature Size</Link></li>
             <li><Link to="/chat" className="hover:text-primary">AI Chat</Link></li>
             <li><Link to="/work" className="hover:text-primary">Work & Earn</Link></li>
             <li><Link to="/pricing" className="hover:text-primary">Pricing</Link></li>
