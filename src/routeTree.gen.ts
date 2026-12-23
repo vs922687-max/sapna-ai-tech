@@ -15,6 +15,7 @@ import { Route as AdminRouteImport } from './routes/admin'
 import { Route as AgreementRouteImport } from './routes/agreement'
 import { Route as AiPolicyRouteImport } from './routes/ai-policy'
 import { Route as AuthRouteImport } from './routes/auth'
+import { Route as BackgroundRemoverRouteImport } from './routes/background-remover'
 import { Route as BlogRouteImport } from './routes/blog'
 import { Route as BlogWriterRouteImport } from './routes/blog-writer'
 import { Route as BusinessRouteImport } from './routes/business'
@@ -31,6 +32,7 @@ import { Route as DisclaimerRouteImport } from './routes/disclaimer'
 import { Route as DocumentPdfMakerRouteImport } from './routes/document-pdf-maker'
 import { Route as EditorialPolicyRouteImport } from './routes/editorial-policy'
 import { Route as EmailRouteImport } from './routes/email'
+import { Route as EnglishSpeakingPracticeRouteImport } from './routes/english-speaking-practice'
 import { Route as FaqRouteImport } from './routes/faq'
 import { Route as GovRouteImport } from './routes/gov'
 import { Route as GrammarRouteImport } from './routes/grammar'
@@ -58,6 +60,7 @@ import { Route as TermsRouteImport } from './routes/terms'
 import { Route as ToolsRouteImport } from './routes/tools'
 import { Route as TranslatorRouteImport } from './routes/translator'
 import { Route as VoiceRouteImport } from './routes/voice'
+import { Route as VoiceToTextNotesRouteImport } from './routes/voice-to-text-notes'
 import { Route as WorkRouteImport } from './routes/work'
 import { Route as Char91DotwellKnownChar93OauthProtectedResourceRouteImport } from './routes/[.well-known]/oauth-protected-resource'
 import { Route as ApiAiRouteImport } from './routes/api/ai'
@@ -142,6 +145,11 @@ const AuthRoute = AuthRouteImport.update({
   path: '/auth',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BackgroundRemoverRoute = BackgroundRemoverRouteImport.update({
+  id: '/background-remover',
+  path: '/background-remover',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BlogRoute = BlogRouteImport.update({
   id: '/blog',
   path: '/blog',
@@ -220,6 +228,11 @@ const EditorialPolicyRoute = EditorialPolicyRouteImport.update({
 const EmailRoute = EmailRouteImport.update({
   id: '/email',
   path: '/email',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnglishSpeakingPracticeRoute = EnglishSpeakingPracticeRouteImport.update({
+  id: '/english-speaking-practice',
+  path: '/english-speaking-practice',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FaqRoute = FaqRouteImport.update({
@@ -355,6 +368,11 @@ const TranslatorRoute = TranslatorRouteImport.update({
 const VoiceRoute = VoiceRouteImport.update({
   id: '/voice',
   path: '/voice',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VoiceToTextNotesRoute = VoiceToTextNotesRouteImport.update({
+  id: '/voice-to-text-notes',
+  path: '/voice-to-text-notes',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WorkRoute = WorkRouteImport.update({
@@ -632,6 +650,7 @@ export interface FileRoutesByFullPath {
   '/agreement': typeof AgreementRoute
   '/ai-policy': typeof AiPolicyRoute
   '/auth': typeof AuthRoute
+  '/background-remover': typeof BackgroundRemoverRoute
   '/blog': typeof BlogRouteWithChildren
   '/blog-writer': typeof BlogWriterRoute
   '/business': typeof BusinessRouteWithChildren
@@ -648,6 +667,7 @@ export interface FileRoutesByFullPath {
   '/document-pdf-maker': typeof DocumentPdfMakerRoute
   '/editorial-policy': typeof EditorialPolicyRoute
   '/email': typeof EmailRoute
+  '/english-speaking-practice': typeof EnglishSpeakingPracticeRoute
   '/faq': typeof FaqRoute
   '/gov': typeof GovRouteWithChildren
   '/grammar': typeof GrammarRoute
@@ -675,6 +695,7 @@ export interface FileRoutesByFullPath {
   '/tools': typeof ToolsRouteWithChildren
   '/translator': typeof TranslatorRoute
   '/voice': typeof VoiceRoute
+  '/voice-to-text-notes': typeof VoiceToTextNotesRoute
   '/work': typeof WorkRouteWithChildren
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   '/api/ai': typeof ApiAiRoute
@@ -736,6 +757,7 @@ export interface FileRoutesByTo {
   '/agreement': typeof AgreementRoute
   '/ai-policy': typeof AiPolicyRoute
   '/auth': typeof AuthRoute
+  '/background-remover': typeof BackgroundRemoverRoute
   '/blog-writer': typeof BlogWriterRoute
   '/chat': typeof ChatRoute
   '/coder': typeof CoderRoute
@@ -749,6 +771,7 @@ export interface FileRoutesByTo {
   '/document-pdf-maker': typeof DocumentPdfMakerRoute
   '/editorial-policy': typeof EditorialPolicyRoute
   '/email': typeof EmailRoute
+  '/english-speaking-practice': typeof EnglishSpeakingPracticeRoute
   '/faq': typeof FaqRoute
   '/grammar': typeof GrammarRoute
   '/hr-assistant': typeof HrAssistantRoute
@@ -774,6 +797,7 @@ export interface FileRoutesByTo {
   '/terms': typeof TermsRoute
   '/translator': typeof TranslatorRoute
   '/voice': typeof VoiceRoute
+  '/voice-to-text-notes': typeof VoiceToTextNotesRoute
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   '/api/ai': typeof ApiAiRoute
   '/api/chat': typeof ApiChatRoute
@@ -833,6 +857,7 @@ export interface FileRoutesById {
   '/agreement': typeof AgreementRoute
   '/ai-policy': typeof AiPolicyRoute
   '/auth': typeof AuthRoute
+  '/background-remover': typeof BackgroundRemoverRoute
   '/blog': typeof BlogRouteWithChildren
   '/blog-writer': typeof BlogWriterRoute
   '/business': typeof BusinessRouteWithChildren
@@ -849,6 +874,7 @@ export interface FileRoutesById {
   '/document-pdf-maker': typeof DocumentPdfMakerRoute
   '/editorial-policy': typeof EditorialPolicyRoute
   '/email': typeof EmailRoute
+  '/english-speaking-practice': typeof EnglishSpeakingPracticeRoute
   '/faq': typeof FaqRoute
   '/gov': typeof GovRouteWithChildren
   '/grammar': typeof GrammarRoute
@@ -876,6 +902,7 @@ export interface FileRoutesById {
   '/tools': typeof ToolsRouteWithChildren
   '/translator': typeof TranslatorRoute
   '/voice': typeof VoiceRoute
+  '/voice-to-text-notes': typeof VoiceToTextNotesRoute
   '/work': typeof WorkRouteWithChildren
   '/.well-known/oauth-protected-resource': typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   '/api/ai': typeof ApiAiRoute
@@ -939,6 +966,7 @@ export interface FileRouteTypes {
     | '/agreement'
     | '/ai-policy'
     | '/auth'
+    | '/background-remover'
     | '/blog'
     | '/blog-writer'
     | '/business'
@@ -955,6 +983,7 @@ export interface FileRouteTypes {
     | '/document-pdf-maker'
     | '/editorial-policy'
     | '/email'
+    | '/english-speaking-practice'
     | '/faq'
     | '/gov'
     | '/grammar'
@@ -982,6 +1011,7 @@ export interface FileRouteTypes {
     | '/tools'
     | '/translator'
     | '/voice'
+    | '/voice-to-text-notes'
     | '/work'
     | '/.well-known/oauth-protected-resource'
     | '/api/ai'
@@ -1043,6 +1073,7 @@ export interface FileRouteTypes {
     | '/agreement'
     | '/ai-policy'
     | '/auth'
+    | '/background-remover'
     | '/blog-writer'
     | '/chat'
     | '/coder'
@@ -1056,6 +1087,7 @@ export interface FileRouteTypes {
     | '/document-pdf-maker'
     | '/editorial-policy'
     | '/email'
+    | '/english-speaking-practice'
     | '/faq'
     | '/grammar'
     | '/hr-assistant'
@@ -1081,6 +1113,7 @@ export interface FileRouteTypes {
     | '/terms'
     | '/translator'
     | '/voice'
+    | '/voice-to-text-notes'
     | '/.well-known/oauth-protected-resource'
     | '/api/ai'
     | '/api/chat'
@@ -1139,6 +1172,7 @@ export interface FileRouteTypes {
     | '/agreement'
     | '/ai-policy'
     | '/auth'
+    | '/background-remover'
     | '/blog'
     | '/blog-writer'
     | '/business'
@@ -1155,6 +1189,7 @@ export interface FileRouteTypes {
     | '/document-pdf-maker'
     | '/editorial-policy'
     | '/email'
+    | '/english-speaking-practice'
     | '/faq'
     | '/gov'
     | '/grammar'
@@ -1182,6 +1217,7 @@ export interface FileRouteTypes {
     | '/tools'
     | '/translator'
     | '/voice'
+    | '/voice-to-text-notes'
     | '/work'
     | '/.well-known/oauth-protected-resource'
     | '/api/ai'
@@ -1244,6 +1280,7 @@ export interface RootRouteChildren {
   AgreementRoute: typeof AgreementRoute
   AiPolicyRoute: typeof AiPolicyRoute
   AuthRoute: typeof AuthRoute
+  BackgroundRemoverRoute: typeof BackgroundRemoverRoute
   BlogRoute: typeof BlogRouteWithChildren
   BlogWriterRoute: typeof BlogWriterRoute
   BusinessRoute: typeof BusinessRouteWithChildren
@@ -1260,6 +1297,7 @@ export interface RootRouteChildren {
   DocumentPdfMakerRoute: typeof DocumentPdfMakerRoute
   EditorialPolicyRoute: typeof EditorialPolicyRoute
   EmailRoute: typeof EmailRoute
+  EnglishSpeakingPracticeRoute: typeof EnglishSpeakingPracticeRoute
   FaqRoute: typeof FaqRoute
   GovRoute: typeof GovRouteWithChildren
   GrammarRoute: typeof GrammarRoute
@@ -1287,6 +1325,7 @@ export interface RootRouteChildren {
   ToolsRoute: typeof ToolsRouteWithChildren
   TranslatorRoute: typeof TranslatorRoute
   VoiceRoute: typeof VoiceRoute
+  VoiceToTextNotesRoute: typeof VoiceToTextNotesRoute
   WorkRoute: typeof WorkRouteWithChildren
   Char91DotwellKnownChar93OauthProtectedResourceRoute: typeof Char91DotwellKnownChar93OauthProtectedResourceRoute
   ApiAiRoute: typeof ApiAiRoute
@@ -1340,6 +1379,13 @@ declare module '@tanstack/react-router' {
       path: '/auth'
       fullPath: '/auth'
       preLoaderRoute: typeof AuthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/background-remover': {
+      id: '/background-remover'
+      path: '/background-remover'
+      fullPath: '/background-remover'
+      preLoaderRoute: typeof BackgroundRemoverRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog': {
@@ -1452,6 +1498,13 @@ declare module '@tanstack/react-router' {
       path: '/email'
       fullPath: '/email'
       preLoaderRoute: typeof EmailRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/english-speaking-practice': {
+      id: '/english-speaking-practice'
+      path: '/english-speaking-practice'
+      fullPath: '/english-speaking-practice'
+      preLoaderRoute: typeof EnglishSpeakingPracticeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/faq': {
@@ -1641,6 +1694,13 @@ declare module '@tanstack/react-router' {
       path: '/voice'
       fullPath: '/voice'
       preLoaderRoute: typeof VoiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/voice-to-text-notes': {
+      id: '/voice-to-text-notes'
+      path: '/voice-to-text-notes'
+      fullPath: '/voice-to-text-notes'
+      preLoaderRoute: typeof VoiceToTextNotesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/work': {
@@ -2183,6 +2243,7 @@ const rootRouteChildren: RootRouteChildren = {
   AgreementRoute: AgreementRoute,
   AiPolicyRoute: AiPolicyRoute,
   AuthRoute: AuthRoute,
+  BackgroundRemoverRoute: BackgroundRemoverRoute,
   BlogRoute: BlogRouteWithChildren,
   BlogWriterRoute: BlogWriterRoute,
   BusinessRoute: BusinessRouteWithChildren,
@@ -2199,6 +2260,7 @@ const rootRouteChildren: RootRouteChildren = {
   DocumentPdfMakerRoute: DocumentPdfMakerRoute,
   EditorialPolicyRoute: EditorialPolicyRoute,
   EmailRoute: EmailRoute,
+  EnglishSpeakingPracticeRoute: EnglishSpeakingPracticeRoute,
   FaqRoute: FaqRoute,
   GovRoute: GovRouteWithChildren,
   GrammarRoute: GrammarRoute,
@@ -2226,6 +2288,7 @@ const rootRouteChildren: RootRouteChildren = {
   ToolsRoute: ToolsRouteWithChildren,
   TranslatorRoute: TranslatorRoute,
   VoiceRoute: VoiceRoute,
+  VoiceToTextNotesRoute: VoiceToTextNotesRoute,
   WorkRoute: WorkRouteWithChildren,
   Char91DotwellKnownChar93OauthProtectedResourceRoute:
     Char91DotwellKnownChar93OauthProtectedResourceRoute,
