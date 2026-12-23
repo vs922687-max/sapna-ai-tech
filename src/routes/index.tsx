@@ -42,7 +42,7 @@ export const Route = createFileRoute("/")({
               name: "Bharat AI Sathi",
               url: HOME_URL,
               logo: HOME_URL + "app-icon-512.png",
-              sameAs: [],
+              sameAs: ["https://youtube.com/@bharataisathi", "https://www.facebook.com/share/1DuY1EByqk/"],
               areaServed: "IN",
             },
             {
@@ -108,17 +108,19 @@ function Hero({ query, onQuery }: { query: string; onQuery: (value: string) => v
         <div className="future-hero-grid">
           <div className="relative z-10 min-w-0">
             <div className="future-badge"><Sparkles className="h-4 w-4" /> Powered by AI · Made for Bharat</div>
-            <h1 className="future-heading font-display font-bold">Bharat ka<br /><span>Future AI Sathi</span></h1>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">AI tools, government guides, career support and creative tools — all in one place. Simple. Useful. Made for every Indian.</p>
+            <h1 className="future-heading font-display font-bold">Sarkari kaam ki jaankari<br /><span>aur free AI tools</span></h1>
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">Hindi, Punjabi aur Hinglish mein — yojana ki jaankari, documents checklist aur free AI tools, sab ek jagah. Shuruaat bilkul free hai.</p>
             <form className="future-search mt-7" onSubmit={(event) => { event.preventDefault(); document.getElementById("tools")?.scrollIntoView({ behavior: "smooth" }); }}>
               <button type="submit" aria-label="Search homepage tools"><Search className="h-5 w-5" /></button>
               <input aria-label="Aap kya karna chahte hain?" placeholder="Aap kya karna chahte hain?" value={query} onChange={(event) => onQuery(event.target.value)} />
               <Link to="/voice" aria-label="Open Voice Assistant" className="future-mic"><Mic className="h-6 w-6" /></Link>
             </form>
             <div className="mt-5 flex flex-wrap gap-4">
-              <Button asChild size="lg" className="future-start"><Link to="/chat">Start free <ArrowRight className="h-4 w-4" /></Link></Button>
-              <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/tools"><Grid2X2 className="h-4 w-4" /> Explore tools</Link></Button>
+              <Button asChild size="lg" className="future-start"><Link to="/mera-haq-checker">Mera Haq Checker <ArrowRight className="h-4 w-4" /></Link></Button>
+              <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/gov"><Landmark className="h-4 w-4" /> Sarkari Guide</Link></Button>
+              <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/tools"><Grid2X2 className="h-4 w-4" /> Free Tools</Link></Button>
             </div>
+            <p className="mt-3 text-sm text-muted-foreground">2 minute mein check karo aapko kaun si sarkari yojana mil sakti hai — bina login, Aadhaar/bank/OTP nahi maangte.</p>
 
           </div>
           <div className="future-showcase" aria-label="Preview of Hindi AI chat">
@@ -140,7 +142,7 @@ function Hero({ query, onQuery }: { query: string; onQuery: (value: string) => v
           </div>
         </div>
         <div className="future-stats">
-          {[{ icon: Users, value: "110+", label: "AI Tools", detail: "From content to creativity — all in one place" }, { icon: Landmark, value: "270+", label: "Govt Guides", detail: "Schemes, jobs, exams and more" }, { icon: () => <span className="text-3xl">₹</span>, value: "₹0", label: "To Start", detail: "Powerful tools. No cost to begin." }].map((stat) => <div key={stat.label} className="future-stat"><div className="future-stat-icon"><stat.icon /></div><div><strong>{stat.value}</strong><p>{stat.label}</p></div><p className="future-stat-detail">{stat.detail}</p></div>)}
+          {[{ icon: Users, value: "98", label: "Free Tools", detail: "From content to creativity — all in one place" }, { icon: Landmark, value: "275", label: "Govt Guides", detail: "Schemes, jobs, exams and more" }, { icon: () => <span className="text-3xl">₹</span>, value: "₹0", label: "To Start", detail: "Powerful tools. No cost to begin." }].map((stat) => <div key={stat.label} className="future-stat"><div className="future-stat-icon"><stat.icon /></div><div><strong>{stat.value}</strong><p>{stat.label}</p></div><p className="future-stat-detail">{stat.detail}</p></div>)}
         </div>
       </div>
     </section>
@@ -314,7 +316,7 @@ function AboutIntro() {
           festival poster for your shop, and plan YouTube Shorts — without needing any technical skills.
         </p>
         <p>
-          Alongside the tools, we publish step-by-step guides for 270+ central and state government
+          Alongside the tools, we publish step-by-step guides for 275 central and state government
           services — Aadhaar, PAN, passport, PM Kisan, Ayushman Bharat, PM Awas Yojana and more — with
           eligibility, documents and links to the official portals. Bharat AI Sathi is an independent
           platform, not a government website: we explain the process, and you apply on the official site.

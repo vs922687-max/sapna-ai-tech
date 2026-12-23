@@ -97,6 +97,9 @@ function GovIndex() {
                 aria-label="Search government services"
               />
             </div>
+            <Link to="/mera-haq-checker" className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground transition hover:opacity-90">
+              <Sparkles className="h-4 w-4" /> Mera Haq Checker
+            </Link>
             <Link to="/gov/eligibility" className="inline-flex items-center justify-center gap-2 rounded-xl border border-primary/40 bg-primary/10 px-4 py-3 text-sm font-semibold text-primary transition hover:bg-primary/20">
               <Sparkles className="h-4 w-4" /> Check Eligibility
             </Link>
