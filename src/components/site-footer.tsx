@@ -2,12 +2,9 @@ import { Link } from "@tanstack/react-router";
 import { Sparkles, Youtube, Facebook } from "lucide-react";
 import { openAdvertisingPreferences, openCookiePreferences } from "@/components/cookie-consent";
 import { LiveVisitors } from "@/components/live-visitors";
-import { NativeBanner } from "@/components/native-banner";
 
-export function SiteFooter({ nativeAd = false }: { nativeAd?: boolean }) {
+export function SiteFooter() {
   return (
-    <>
-    {nativeAd && <NativeBanner />}
     <footer className="mt-24 border-t border-border/50 bg-background/40">
       <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-5">
         <div className="md:col-span-2">
@@ -110,6 +107,5 @@ export function SiteFooter({ nativeAd = false }: { nativeAd?: boolean }) {
         </div>
       </div>
     </footer>
-    </>
   );
 }

@@ -116,7 +116,7 @@ export function CookieConsent() {
             </h2>
             <p className="mt-1 text-xs text-muted-foreground">
               {advertisingOnly
-                ? "One advertising choice controls the Adsterra Social Bar, native banners and Google AdSense. Advertising partners may use cookies to show and measure ads. Your analytics choice is unchanged. Read our "
+                ? "One advertising choice controls Google AdSense advertising. Google and its partners may use cookies to show and measure ads. Your analytics choice is unchanged. Read our "
                 : "We count visits. If you accept, we also measure clicks, and our advertising partners may use cookies to show and measure ads. Read our "}
               <Link to="/privacy" className="text-primary hover:underline">
                 Privacy Policy
@@ -135,7 +135,7 @@ export function CookieConsent() {
                     <p className="font-medium text-foreground">
                       {gpc ? "Advertising blocked by your browser" : advertisingChoice === "granted" ? "Advertising consent: allowed" : advertisingChoice === "denied" ? "Advertising consent: withdrawn / not allowed" : "No advertising consent saved"}
                     </p>
-                    <p className="text-muted-foreground">The Social Bar loads only after explicit permission. Withdrawing consent stops advertising and refreshes this page if the Social Bar or Google ads have loaded. Save any unfinished work first.</p>
+                    <p className="text-muted-foreground">Google ads load only when advertising permission allows it. Withdrawing consent stops advertising and refreshes this page if Google ads have loaded. Save any unfinished work first.</p>
                   </div>
                 )}
                 {gpc && (
@@ -158,7 +158,7 @@ export function CookieConsent() {
                 />}
                 <SwitchRow
                   id="consent-advertising"
-                  label="Advertising, provided by Google AdSense and Adsterra"
+                  label="Advertising, provided by Google AdSense"
                   desc="Lets ads use cookies to personalise and measure ads."
                   checked={!gpc && advertising}
                   disabled={gpc}

@@ -1,6 +1,14 @@
 import { useEffect } from "react";
 import { canTrack, onConsentChange } from "@/lib/consent";
-import { requestAdvertisingReload } from "@/lib/social-bar";
+
+let reloadRequested = false;
+
+/** Reload once after consent withdrawal: removing the tag cannot stop already-running Google ad code. */
+function requestAdvertisingReload() {
+  if (reloadRequested) return;
+  reloadRequested = true;
+  window.location.reload();
+}
 
 const SCRIPT_SRC = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4119150710486933";
 
