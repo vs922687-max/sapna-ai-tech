@@ -11,7 +11,7 @@ import type { PaidPlanName } from "@/lib/plan-payment";
 
 const PRICING_URL = "https://www.bharataisathi.com/pricing";
 const PRICING_TITLE = "Pricing — Bharat AI Sathi";
-const PRICING_DESC = "Simple, transparent pricing in ₹ INR. Free forever plan plus Pro (₹499/mo) and Team (₹1,499/mo).";
+const PRICING_DESC = "Simple, transparent pricing in ₹ INR. Free forever plan plus Starter (₹99/mo), Pro (₹499/mo) and Team (₹1,499/mo).";
 
 export const Route = createFileRoute("/pricing")({
   head: () => ({
@@ -39,6 +39,14 @@ export const Route = createFileRoute("/pricing")({
               "@type": "Offer",
               name: "Free",
               price: "0",
+              priceCurrency: "INR",
+              url: PRICING_URL,
+              availability: "https://schema.org/InStock",
+            },
+            {
+              "@type": "Offer",
+              name: "Starter",
+              price: "99",
               priceCurrency: "INR",
               url: PRICING_URL,
               availability: "https://schema.org/InStock",
@@ -132,7 +140,7 @@ function PricingPage() {
           </div>
         )}
 
-        <div className="mx-auto mt-12 grid max-w-5xl gap-6 lg:grid-cols-3">
+        <div className="mx-auto mt-12 grid max-w-7xl gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {tiers.map((t) => (
             <div
               key={t.name}

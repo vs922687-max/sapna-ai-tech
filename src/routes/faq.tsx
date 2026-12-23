@@ -9,7 +9,7 @@ const FAQS = [
   },
   {
     q: "Kya Bharat AI Sathi free hai?",
-    a: "Haan, Free plan hamesha ke liye free hai — 20 messages per day AI chat aur 10+ Indian languages ke saath. Pro plan ₹499/month se shuru hota hai.",
+    a: "Haan, Free plan hamesha ke liye free hai — 20 messages per day AI chat aur 10+ Indian languages ke saath. Paid plans Starter ₹99/month se shuru hote hain (100 messages per day), Pro ₹499/month hai.",
   },
   {
     q: "Kaunsa AI model use hota hai?",

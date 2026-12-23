@@ -29,16 +29,36 @@ const BG_COLORS: Record<Exclude<BgChoice, "transparent">, string> = { white: "#f
 async function removeWithAi(file: File, onProgress: (msg: string) => void): Promise<Blob> {
   // Lazy-load the AI model only when the user clicks Remove. The model runs
   // in the browser; the photo is never uploaded to any server.
-  const url = "https://esm.sh/@imgly/background-removal@1.7.0";
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const mod: any = await import(/* @vite-ignore */ url);
-  const removeBackground = mod.removeBackground ?? mod.default;
-  if (typeof removeBackground !== "function") throw new Error("AI model unavailable");
-  return removeBackground(file, {
+  // Explicit publicPath: model/WASM chunks live on IMG.LY's CDN under the
+  // matching data-package version. proxyToWorker:false avoids cross-origin
+  // worker failures when the library itself is imported from a CDN.
+  const config = {
+    publicPath: "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/",
+    model: "isnet_fp16",
+    device: "cpu",
+    proxyToWorker: false,
+    output: { format: "image/png", quality: 1, type: "foreground" },
     progress: (key: string, current: number, total: number) => {
       if (total > 0) onProgress(`Loading AI model… ${Math.round((current / total) * 100)}% (first time only, model is large)`);
     },
-  }) as Promise<Blob>;
+  };
+  const cdns = [
+    "https://esm.sh/@imgly/background-removal@1.7.0",
+    "https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.7.0/+esm",
+  ];
+  let lastError: unknown;
+  for (const url of cdns) {
+    try {
+      // eslint-disable-next-line @typescript-eslint/no-explicit-any
+      const mod: any = await import(/* @vite-ignore */ url);
+      const removeBackground = mod.removeBackground ?? mod.default;
+      if (typeof removeBackground !== "function") throw new Error("AI model unavailable");
+      return (await removeBackground(file, config)) as Blob;
+    } catch (e) {
+      lastError = e;
+    }
+  }
+  throw lastError instanceof Error ? lastError : new Error("AI model unavailable");
 }
 
 async function removePlainBackground(file: File): Promise<Blob> {
@@ -80,9 +100,10 @@ function BgPage() {
     try {
       const blob = await removeWithAi(file, setStatus);
       setResultUrl(URL.createObjectURL(blob)); setMethod("ai"); setStatus("Done! Background removed with AI.");
-    } catch {
+    } catch (aiError) {
       try {
-        setStatus("AI model could not load (slow network?). Trying plain-background mode…");
+        const reason = aiError instanceof Error ? aiError.message : "";
+        setStatus(`AI mode failed${reason ? ` (${reason.slice(0, 120)})` : ""}. Trying plain-background mode…`);
         const blob = await removePlainBackground(file);
         setResultUrl(URL.createObjectURL(blob)); setMethod("plain");
         setStatus("Done with plain-background mode — this works best when the background is one plain colour. For busy backgrounds, try again on a faster connection for AI mode.");

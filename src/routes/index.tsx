@@ -1,12 +1,11 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { motion } from "framer-motion";
 import { ArrowRight, Check, Sparkles, Zap, Shield, Globe, UserPlus, MousePointerClick, Download, ChevronDown, Search, Mic, FileText, Languages, Image, Briefcase, Landmark, Grid2X2, BellRing, Palette, Play, Users } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
 import { CORE_TOOLS, OFFICE_TOOLS, accentClass, type AiTool } from "@/lib/ai-tools";
-import { BLOG_POSTS } from "@/lib/blog-posts";
+import { LATEST_ARTICLES } from "@/lib/latest-articles";
 import { PLANS } from "@/lib/plans";
 import spaceBharat from "@/assets/space-bharat.webp.asset.json";
 
@@ -101,7 +100,7 @@ function HomePage() {
 function Hero({ query, onQuery }: { query: string; onQuery: (value: string) => void }) {
   return (
     <section className="future-hero relative overflow-hidden">
-      <img src={spaceBharat.url} width={1792} height={1008} fetchPriority="high" alt="" className="future-space-art" />
+      <img src={spaceBharat.url} width={1792} height={1008} fetchPriority="high" decoding="async" alt="" className="future-space-art" />
       <div className="future-stars" aria-hidden="true" />
       {/* The artwork stays behind real, interactive controls. */}
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
@@ -178,14 +177,9 @@ function Features() {
   );
 }
 
-function ToolCard({ tool, i }: { tool: AiTool; i: number }) {
+function ToolCard({ tool }: { tool: AiTool; i: number }) {
   return (
-    <motion.div
-      initial={false}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-50px" }}
-      transition={{ duration: 0.4, delay: i * 0.04 }}
-    >
+    <div>
       <Link
         to={tool.to}
         className={`future-tool future-tool-${tool.accent} group relative block h-full overflow-hidden rounded-2xl border border-border/60 bg-card/40 p-6 backdrop-blur-xl transition-all hover:border-primary/40 hover:shadow-glow`}
@@ -214,7 +208,7 @@ function ToolCard({ tool, i }: { tool: AiTool; i: number }) {
           Open <ArrowRight className="h-3 w-3" />
         </div>
       </Link>
-    </motion.div>
+    </div>
   );
 }
 
@@ -380,7 +374,7 @@ function HowItWorks() {
 }
 
 function PricingPreview() {
-  const plans = PLANS.filter((p) => p.name === "Free" || p.name === "Pro");
+  const plans = PLANS.filter((p) => p.name === "Free" || p.name === "Starter" || p.name === "Pro");
   return (
     <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6">
       <div className="mx-auto max-w-2xl text-center">
@@ -389,7 +383,7 @@ function PricingPreview() {
           Free to start. <span className="text-gradient-tricolor">Pro when you need more.</span>
         </h2>
       </div>
-      <div className="mx-auto mt-10 grid max-w-4xl gap-6 sm:grid-cols-2">
+      <div className="mx-auto mt-10 grid max-w-6xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {plans.map((p) => (
           <div
             key={p.name}
@@ -423,7 +417,7 @@ function PricingPreview() {
 }
 
 function LatestArticles() {
-  const posts = [...BLOG_POSTS].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 3);
+  const posts = LATEST_ARTICLES;
   return (
     <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6">
       <div className="flex flex-wrap items-end justify-between gap-4">
