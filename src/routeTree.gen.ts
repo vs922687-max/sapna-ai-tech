@@ -28,6 +28,7 @@ import { Route as DashboardRouteImport } from './routes/dashboard'
 import { Route as DataAnalyzerRouteImport } from './routes/data-analyzer'
 import { Route as DeadlineReminderRouteImport } from './routes/deadline-reminder'
 import { Route as DisclaimerRouteImport } from './routes/disclaimer'
+import { Route as DocumentPdfMakerRouteImport } from './routes/document-pdf-maker'
 import { Route as EditorialPolicyRouteImport } from './routes/editorial-policy'
 import { Route as EmailRouteImport } from './routes/email'
 import { Route as FaqRouteImport } from './routes/faq'
@@ -204,6 +205,11 @@ const DeadlineReminderRoute = DeadlineReminderRouteImport.update({
 const DisclaimerRoute = DisclaimerRouteImport.update({
   id: '/disclaimer',
   path: '/disclaimer',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DocumentPdfMakerRoute = DocumentPdfMakerRouteImport.update({
+  id: '/document-pdf-maker',
+  path: '/document-pdf-maker',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EditorialPolicyRoute = EditorialPolicyRouteImport.update({
@@ -639,6 +645,7 @@ export interface FileRoutesByFullPath {
   '/data-analyzer': typeof DataAnalyzerRoute
   '/deadline-reminder': typeof DeadlineReminderRoute
   '/disclaimer': typeof DisclaimerRoute
+  '/document-pdf-maker': typeof DocumentPdfMakerRoute
   '/editorial-policy': typeof EditorialPolicyRoute
   '/email': typeof EmailRoute
   '/faq': typeof FaqRoute
@@ -739,6 +746,7 @@ export interface FileRoutesByTo {
   '/data-analyzer': typeof DataAnalyzerRoute
   '/deadline-reminder': typeof DeadlineReminderRoute
   '/disclaimer': typeof DisclaimerRoute
+  '/document-pdf-maker': typeof DocumentPdfMakerRoute
   '/editorial-policy': typeof EditorialPolicyRoute
   '/email': typeof EmailRoute
   '/faq': typeof FaqRoute
@@ -838,6 +846,7 @@ export interface FileRoutesById {
   '/data-analyzer': typeof DataAnalyzerRoute
   '/deadline-reminder': typeof DeadlineReminderRoute
   '/disclaimer': typeof DisclaimerRoute
+  '/document-pdf-maker': typeof DocumentPdfMakerRoute
   '/editorial-policy': typeof EditorialPolicyRoute
   '/email': typeof EmailRoute
   '/faq': typeof FaqRoute
@@ -943,6 +952,7 @@ export interface FileRouteTypes {
     | '/data-analyzer'
     | '/deadline-reminder'
     | '/disclaimer'
+    | '/document-pdf-maker'
     | '/editorial-policy'
     | '/email'
     | '/faq'
@@ -1043,6 +1053,7 @@ export interface FileRouteTypes {
     | '/data-analyzer'
     | '/deadline-reminder'
     | '/disclaimer'
+    | '/document-pdf-maker'
     | '/editorial-policy'
     | '/email'
     | '/faq'
@@ -1141,6 +1152,7 @@ export interface FileRouteTypes {
     | '/data-analyzer'
     | '/deadline-reminder'
     | '/disclaimer'
+    | '/document-pdf-maker'
     | '/editorial-policy'
     | '/email'
     | '/faq'
@@ -1245,6 +1257,7 @@ export interface RootRouteChildren {
   DataAnalyzerRoute: typeof DataAnalyzerRoute
   DeadlineReminderRoute: typeof DeadlineReminderRoute
   DisclaimerRoute: typeof DisclaimerRoute
+  DocumentPdfMakerRoute: typeof DocumentPdfMakerRoute
   EditorialPolicyRoute: typeof EditorialPolicyRoute
   EmailRoute: typeof EmailRoute
   FaqRoute: typeof FaqRoute
@@ -1418,6 +1431,13 @@ declare module '@tanstack/react-router' {
       path: '/disclaimer'
       fullPath: '/disclaimer'
       preLoaderRoute: typeof DisclaimerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/document-pdf-maker': {
+      id: '/document-pdf-maker'
+      path: '/document-pdf-maker'
+      fullPath: '/document-pdf-maker'
+      preLoaderRoute: typeof DocumentPdfMakerRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/editorial-policy': {
@@ -2176,6 +2196,7 @@ const rootRouteChildren: RootRouteChildren = {
   DataAnalyzerRoute: DataAnalyzerRoute,
   DeadlineReminderRoute: DeadlineReminderRoute,
   DisclaimerRoute: DisclaimerRoute,
+  DocumentPdfMakerRoute: DocumentPdfMakerRoute,
   EditorialPolicyRoute: EditorialPolicyRoute,
   EmailRoute: EmailRoute,
   FaqRoute: FaqRoute,
