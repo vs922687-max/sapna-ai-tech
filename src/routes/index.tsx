@@ -120,6 +120,7 @@ function Hero({ query, onQuery }: { query: string; onQuery: (value: string) => v
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/gov"><Landmark className="h-4 w-4" /> Sarkari Guide</Link></Button>
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/tools"><Grid2X2 className="h-4 w-4" /> Free Tools</Link></Button>
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/deadline-reminder"><BellRing className="h-4 w-4" /> Deadline Reminder</Link></Button>
+              <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/document-pdf-maker"><FileText className="h-4 w-4" /> Document PDF Maker</Link></Button>
             </div>
             <p className="mt-3 text-sm text-muted-foreground">2 minute mein check karo aapko kaun si sarkari yojana mil sakti hai — bina login, Aadhaar/bank/OTP nahi maangte.</p>
 
