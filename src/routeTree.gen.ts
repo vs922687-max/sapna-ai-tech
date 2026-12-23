@@ -26,6 +26,7 @@ import { Route as CookiesRouteImport } from './routes/cookies'
 import { Route as CreatorRouteImport } from './routes/creator'
 import { Route as DashboardRouteImport } from './routes/dashboard'
 import { Route as DataAnalyzerRouteImport } from './routes/data-analyzer'
+import { Route as DeadlineReminderRouteImport } from './routes/deadline-reminder'
 import { Route as DisclaimerRouteImport } from './routes/disclaimer'
 import { Route as EditorialPolicyRouteImport } from './routes/editorial-policy'
 import { Route as EmailRouteImport } from './routes/email'
@@ -193,6 +194,11 @@ const DashboardRoute = DashboardRouteImport.update({
 const DataAnalyzerRoute = DataAnalyzerRouteImport.update({
   id: '/data-analyzer',
   path: '/data-analyzer',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DeadlineReminderRoute = DeadlineReminderRouteImport.update({
+  id: '/deadline-reminder',
+  path: '/deadline-reminder',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DisclaimerRoute = DisclaimerRouteImport.update({
@@ -631,6 +637,7 @@ export interface FileRoutesByFullPath {
   '/creator': typeof CreatorRouteWithChildren
   '/dashboard': typeof DashboardRoute
   '/data-analyzer': typeof DataAnalyzerRoute
+  '/deadline-reminder': typeof DeadlineReminderRoute
   '/disclaimer': typeof DisclaimerRoute
   '/editorial-policy': typeof EditorialPolicyRoute
   '/email': typeof EmailRoute
@@ -730,6 +737,7 @@ export interface FileRoutesByTo {
   '/cookies': typeof CookiesRoute
   '/dashboard': typeof DashboardRoute
   '/data-analyzer': typeof DataAnalyzerRoute
+  '/deadline-reminder': typeof DeadlineReminderRoute
   '/disclaimer': typeof DisclaimerRoute
   '/editorial-policy': typeof EditorialPolicyRoute
   '/email': typeof EmailRoute
@@ -828,6 +836,7 @@ export interface FileRoutesById {
   '/creator': typeof CreatorRouteWithChildren
   '/dashboard': typeof DashboardRoute
   '/data-analyzer': typeof DataAnalyzerRoute
+  '/deadline-reminder': typeof DeadlineReminderRoute
   '/disclaimer': typeof DisclaimerRoute
   '/editorial-policy': typeof EditorialPolicyRoute
   '/email': typeof EmailRoute
@@ -932,6 +941,7 @@ export interface FileRouteTypes {
     | '/creator'
     | '/dashboard'
     | '/data-analyzer'
+    | '/deadline-reminder'
     | '/disclaimer'
     | '/editorial-policy'
     | '/email'
@@ -1031,6 +1041,7 @@ export interface FileRouteTypes {
     | '/cookies'
     | '/dashboard'
     | '/data-analyzer'
+    | '/deadline-reminder'
     | '/disclaimer'
     | '/editorial-policy'
     | '/email'
@@ -1128,6 +1139,7 @@ export interface FileRouteTypes {
     | '/creator'
     | '/dashboard'
     | '/data-analyzer'
+    | '/deadline-reminder'
     | '/disclaimer'
     | '/editorial-policy'
     | '/email'
@@ -1231,6 +1243,7 @@ export interface RootRouteChildren {
   CreatorRoute: typeof CreatorRouteWithChildren
   DashboardRoute: typeof DashboardRoute
   DataAnalyzerRoute: typeof DataAnalyzerRoute
+  DeadlineReminderRoute: typeof DeadlineReminderRoute
   DisclaimerRoute: typeof DisclaimerRoute
   EditorialPolicyRoute: typeof EditorialPolicyRoute
   EmailRoute: typeof EmailRoute
@@ -1391,6 +1404,13 @@ declare module '@tanstack/react-router' {
       path: '/data-analyzer'
       fullPath: '/data-analyzer'
       preLoaderRoute: typeof DataAnalyzerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/deadline-reminder': {
+      id: '/deadline-reminder'
+      path: '/deadline-reminder'
+      fullPath: '/deadline-reminder'
+      preLoaderRoute: typeof DeadlineReminderRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/disclaimer': {
@@ -2154,6 +2174,7 @@ const rootRouteChildren: RootRouteChildren = {
   CreatorRoute: CreatorRouteWithChildren,
   DashboardRoute: DashboardRoute,
   DataAnalyzerRoute: DataAnalyzerRoute,
+  DeadlineReminderRoute: DeadlineReminderRoute,
   DisclaimerRoute: DisclaimerRoute,
   EditorialPolicyRoute: EditorialPolicyRoute,
   EmailRoute: EmailRoute,
