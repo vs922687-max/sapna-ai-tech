@@ -39,6 +39,9 @@ export function SiteFooter() {
             <li><Link to="/photo-signature-size" className="hover:text-primary">Photo/Signature Size</Link></li>
             <li><Link to="/deadline-reminder" className="hover:text-primary">Deadline Reminder</Link></li>
             <li><Link to="/document-pdf-maker" className="hover:text-primary">Document PDF Maker</Link></li>
+            <li><Link to="/background-remover" className="hover:text-primary">Background Remover</Link></li>
+            <li><Link to="/english-speaking-practice" className="hover:text-primary">English Speaking Practice</Link></li>
+            <li><Link to="/voice-to-text-notes" className="hover:text-primary">Voice to Text Notes</Link></li>
             <li><Link to="/chat" className="hover:text-primary">AI Chat</Link></li>
             <li><Link to="/work" className="hover:text-primary">Work & Earn</Link></li>
             <li><Link to="/pricing" className="hover:text-primary">Pricing</Link></li>
