@@ -1,0 +1,309 @@
+// Bharat AI Sathi — long-form editorial guides (part F).
+// Each article is 900+ words, written for Indian readers, with
+// H2 (##) and H3 (###) structure in simple Hinglish.
+
+import type { BlogPost } from "./blog-posts";
+
+const G = (
+  title: string,
+  description: string,
+  category: BlogPost["category"],
+  date: string,
+  readMinutes: number,
+  body: string,
+  author = "Bharat AI Sathi Editorial",
+): BlogPost => ({
+  slug: title
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, ""),
+  title,
+  description,
+  category,
+  author,
+  date,
+  readMinutes,
+  body: body.trim(),
+});
+
+export const GUIDE_POSTS_F: BlogPost[] = [
+  G(
+    "Sarkari yojana ke liye documents taiyar karne ki poori checklist: Aadhaar, bank, aay praman aur aam galtiyaan",
+    "Kisi bhi sarkari yojana ka form bharne se pehle Aadhaar, bank account, aay praman, niwas aur category certificate kaise jaanchein, naam ki spelling mismatch kaise pakdein aur rejection ki aam wajahen kaise taalain.",
+    "Government Services",
+    "2026-12-26",
+    11,
+    `Bahut se log sarkari yojana ke liye eligible hote hain, phir bhi unka form atak jaata hai. Wajah aksar yojana ki shartein nahi hoti, balki documents ki chhoti-chhoti galtiyaan hoti hain: Aadhaar mein naam ki spelling ek tarah ki, bank passbook mein doosri tarah ki; aay praman patra purana; photo dhundhli; ya bank account band ya inactive. Form bharne ki jaldi mein yeh cheezein nazarandaaz ho jaati hain, aur baad mein "documents incomplete" ya "verification pending" dekhkar pareshani hoti hai.
+
+Is guide mein hum ek practical checklist denge jo zyaadatar kendriya aur rajya sarkari yojanaon, scholarship, pension, ration se jude kaam aur doosre sarkari forms mein kaam aati hai. Dhyaan dein: har yojana ke documents, eligibility aur shartein alag hoti hain aur samay ke saath badal bhi sakti hain. Isliye yeh checklist sirf taiyari ka tareeka hai. Final list, last date aur niyam hamesha us yojana ke official portal ya official notification par hi check karein. Bharat AI Sathi kisi sarkari vibhaag se juda nahi hai aur kisi yojana mein selection ya payment ki guarantee nahi deta.
+
+## Pehla step: yojana ki official jaankari se apni list banayein
+
+Documents jama karne se pehle yeh pakka karein ki aap sahi yojana ke liye sahi jagah apply kar rahe hain. Social media post, video ya kisi ke bheje hue message mein aksar purani ya adhoori jaankari hoti hai.
+
+### Official source kaise pehchaanein
+
+- Yojana ka naam likhkar uske official portal par jaayein. Sarkari websites ka domain aam taur par gov.in ya nic.in hota hai, lekin kuchh yojanaon ke official portal alag domain par bhi hote hain, isliye sambandhit vibhaag ki website se diya gaya link hi sabse bharosemand hai.
+- Portal par "Guidelines", "Eligibility" ya "Documents Required" wala section padhein.
+- Agar form offline bharna hai, toh apne ilaake ke sambandhit sarkari daftar, panchayat, nagar palika ya Common Service Centre (CSC) se sahi form aur document list confirm karein.
+- Koi vyakti agar form bharne ke badle "pakka approval" ka vaada kare ya aapka OTP maange, toh wahan ruk jaayein. OTP kabhi kisi ko na dein.
+
+### Apni personal checklist kaagaz par likhein
+
+Official list dekhkar ek saaf list banayein: kaunsa document chahiye, original chahiye ya photocopy, self-attested chahiye ya nahi, aur upload karna hai toh kis format mein. Isi list ke saamne tick lagate jaayein. Yeh chhota sa kaam aakhri samay ki bhaag-daud khatm kar deta hai.
+
+Agar aapko yeh samajhna hai ki aapki umar, parivaar ki sthiti aur kaam ke hisaab se kaunsi yojanaen dekhni chahiye, toh shuruaati idea ke liye Bharat AI Sathi ka free Mera Haq Checker (/mera-haq-checker) dekh sakte hain. Yeh sirf disha deta hai; eligibility ka final faisla official portal aur sambandhit vibhaag hi karta hai.
+
+## Aadhaar: sabse pehle yeh jaanch karein
+
+Zyaadatar yojanaon mein Aadhaar pehchaan ka mukhya document hota hai. Form bharne se pehle apna Aadhaar card dhyaan se padhein.
+
+### Naam, janm tithi aur pata
+
+- Naam ki spelling bilkul waise note karein jaise Aadhaar par chhapi hai. Form mein wahi spelling likhein, chahe aap roz-marra mein naam doosre tareeke se likhte hon.
+- Janm tithi din, mahina aur saal ke kram mein check karein. Sirf janm ka saal likha ho toh kuchh forms mein dikkat aa sakti hai; aise mein official nirdesh dekhein.
+- Pata purana ho gaya ho, jaise shaadi ya naukri ke kaaran sheher badal gaya ho, toh pehle yeh samjhein ki yojana mein vartamaan pata chahiye ya Aadhaar wala pata. Dono alag hone par niwas praman jaise extra document ki zaroorat pad sakti hai.
+
+### Mobile number linked hai ya nahi
+
+Kai online forms mein Aadhaar se linked mobile number par OTP aata hai. Agar woh number band ho chuka hai ya kisi aur ke paas hai, toh form beech mein atak sakta hai. Aisi sthiti mein pehle Aadhaar mein mobile number update karwane ki official prakriya samjhein. Yeh kaam aam taur par Aadhaar seva kendra se hota hai; kisi anjaan website ya vyakti ko apna Aadhaar number aur OTP dekar "online update" karwane ki koshish na karein. Sahi prakriya aur vartamaan niyam UIDAI ke official portal uidai.gov.in par check karein.
+
+### Aadhaar ki copy surakshit rakhein
+
+Aadhaar ki photocopy har jagah bina soche na dein. Jahan copy deni zaroori ho, wahan copy par kaam ka naam aur tareekh likhne ki aadat achhi maani jaati hai, taaki copy ka galat istemal mushkil ho. Apna Aadhaar number kisi bhi AI chat, social media message ya anjaan form mein na likhein.
+
+## Bank account: payment atakne ki sabse aam wajah
+
+Bahut si yojanaon mein labh seedha bank account mein bheja jaata hai, jise aam bhasha mein DBT kaha jaata hai. Isliye bank details ki galti sabse mehngi padti hai: form approve ho jaaye, phir bhi paisa na pahunche.
+
+### Yeh cheezein bank se confirm karein
+
+- Account chalu (active) hai ya lambe samay se istemal na hone ke kaaran dormant ho gaya hai. Shak ho toh bank branch ya official bank app se sthiti jaanchein.
+- Account mein naam ki spelling Aadhaar wale naam se milti hai ya nahi. Chhota sa antar, jaise beech ka naam ek jagah hai aur doosri jagah nahi, verification mein dikkat de sakta hai.
+- IFSC code sahi hai. Bank ki shakha badalne ya bank merge hone par IFSC badal sakta hai, isliye purani passbook par chhapa code bina jaanche form mein na bharein. Passbook ya cheque par diya gaya vartamaan code, ya bank ki official jaankari, hi istemal karein.
+- Account number ke ank ek-ek karke padhein. Ek ank idhar-udhar hone se payment fail ho sakta hai.
+
+### Aadhaar aur bank ka sambandh
+
+Kuchh yojanaon mein payment Aadhaar se jude bank account mein bheja jaata hai, jabki kuchh mein form mein diya gaya account istemal hota hai. Dono mein farak hai. Isliye official nirdesh padhkar samjhein ki aapki yojana mein kaunsa tareeka laagu hai. Agar Aadhaar seeding ya NPCI mapper jaisi baat nirdeshon mein aaye aur samajh na aaye, toh apni bank branch se seedha poochhein. Kisi agent ko is kaam ke liye apna PIN, OTP ya internet banking password kabhi na dein; bank kabhi yeh nahi maangta.
+
+## Aay praman patra (income certificate)
+
+Jin yojanaon mein parivaar ki aay ke aadhaar par eligibility tay hoti hai, wahan aay praman patra maanga jaata hai. Ismein teen baatein khaas dhyaan dein.
+
+### Kiski aay aur kis avadhi ki
+
+Kuchh yojanaon mein sirf aavedak ki aay dekhi jaati hai, kuchh mein poore parivaar ki. Certificate banwate samay yahi spasht karein ki praman patra kis kaam ke liye chahiye, taaki usmein sahi jaankari darj ho. Galat jaankari dekar certificate banwana baad mein aavedan radd hone ki wajah ban sakta hai, isliye aay hamesha sach-sach batayein.
+
+### Certificate kitna purana chalega
+
+Har yojana aur har rajya ke niyam alag hote hain ki aay praman patra kitna purana maanya hoga. Isliye purana certificate almari se nikaalkar seedha laga dene se pehle official nirdesh mein iski validity check karein. Agar naya banwana pade, toh usmein samay lag sakta hai, isliye yeh kaam sabse pehle shuru karein, form ki last date ke paas nahi.
+
+### Naam aur parivaar ke sadasya
+
+Certificate mein naam ki spelling aur parivaar ke sadasyon ki jaankari apne baaki documents se milakar dekhein. Agar ration card ya parivaar register mein koi sadasya judaa ya hata hai, toh woh badlaav pehle sambandhit jagah par sahi karwana behtar rehta hai.
+
+## Niwas, jaati aur doosre praman patra
+
+### Niwas praman (domicile/residence certificate)
+
+Rajya ki yojanaon mein aksar usi rajya ka niwasi hona zaroori hota hai. Niwas praman patra banwane ke niyam aur documents rajya ke hisaab se alag hote hain. Apne rajya ke official seva portal ya sambandhit daftar se sahi jaankari lein.
+
+### Jaati praman patra (caste certificate)
+
+Agar yojana mein category ke hisaab se chhoot ya aarakshan hai, toh jaati praman patra sahi format mein hona chahiye. Kendriya aur rajya star ki yojanaon mein format alag ho sakta hai. Purana certificate hone par bhi yeh check karein ki woh usi yojana ke liye maanya hai ya nahi. Naam ki spelling yahan bhi Aadhaar aur shiksha ke documents se milni chahiye.
+
+### Shiksha aur umar ke documents
+
+Scholarship aur kuchh doosri yojanaon mein marksheet, school/college ka praman ya janm praman patra maanga jaata hai. Bachchon ke aavedan mein mata-pita ke documents bhi lag sakte hain. Marksheet par naam ki spelling aur janm tithi form se milakar dekhein; farak ho toh pehle use sahi karwane ki prakriya samjhein, kyunki baad mein sudhaar mushkil ho sakta hai.
+
+### Photo aur hastakshar
+
+Haal ki saaf photo rakhein jismein chehra spasht dikhe. Purani, dhundhli ya group photo se kaati gayi tasveer aksar reject hoti hai. Online form ke liye photo aur signature ka size badalna ho toh Bharat AI Sathi ka free Photo/Signature Size tool (/photo-signature-size) istemal kar sakte hain, lekin size hamesha official nirdesh mein diya gaya hi rakhein, andaze se nahi.
+
+## Naam ki spelling mismatch: chhoti galti, badi rukawat
+
+Documents taiyar karte samay sabse kaam ki jaanch yeh hai: saare documents saamne rakhkar naam ki spelling ek-ek akshar karke milayein. Aadhaar, bank passbook, marksheet, ration card aur praman patron mein naam ek jaisa hona chahiye. "Mohd" aur "Mohammad", ya beech ke naam ka hona-na-hona, jaise antar verification mein sawal khade kar sakte hain.
+
+Agar antar mil jaaye toh ghabrayein nahi, lekin use chhupayein bhi nahi. Pehle yeh tay karein ki kaunsa document sabse mukhya hai aur kis document mein sudhaar aasaan hai. Sudhaar ki prakriya har document ke liye alag hoti hai aur usmein samay lag sakta hai, isliye yeh jaanch form bharne se hafton pehle kar lena samajhdari hai. Kisi document ko khud edit karke ya nakli copy banakar milaan karne ki koshish kabhi na karein; yeh aavedan radd hone ke saath-saath kanooni pareshani bhi la sakta hai.
+
+## Copies, scan aur file taiyar karna
+
+### Photocopy aur self-attestation
+
+- Har document ki saaf photocopy karwayein jismein saara text, photo aur mohar (seal) padhne yogya ho. Aadhi kati hui copy na lagayein.
+- Jahan self-attested likha ho, wahan copy par apne hastakshar karein. Jahan gazetted officer ya sambandhit adhikari se attestation maanga gaya ho, wahan sirf apne hastakshar kaafi nahi honge; nirdesh dhyaan se padhein.
+- Original documents verification ke samay maange ja sakte hain, isliye unhein surakshit rakhein aur form jama karte samay saath le jaayein, jab tak nirdesh kuchh aur na kahein.
+
+### Online upload ke liye scan
+
+Mobile se scan karte samay document ko samtal jagah par rakhein, achhi roshni mein seedhi photo lein aur kinare kaatne (crop) ke baad zoom karke padhein ki har shabd saaf hai ya nahi. Kai documents ko ek PDF mein jodna ho toh Bharat AI Sathi ka free Document PDF Maker (/document-pdf-maker) kaam aa sakta hai. File ka size aur format official portal ke nirdesh ke hisaab se hi rakhein. Upload ke baad preview mein har page kholkar dekhein; galat file ya ulta page upload hona aam galti hai.
+
+## Samay ka plan: last date ka intezaar na karein
+
+Documents, khaaskar naye praman patra, banne mein samay lagta hai. Isliye jaise hi yojana ki jaankari mile, pehle document list banayein aur jo document naya banwana hai uske liye turant aavedan karein. Form bharne ki antim tareekh aur documents jama karne ki tareekh alag-alag ho sakti hai, isliye dono official portal se note karein.
+
+Tareekhein bhoolna aasaan hai, khaaskar jab ghar ke kai sadasyon ke form ek saath chal rahe hon. Apni yaad ke liye Bharat AI Sathi ka free Deadline Reminder (/deadline-reminder) istemal karke apni note ki hui tareekh ka reminder laga sakte hain. Yaad rakhein, reminder sirf aapki sahayata ke liye hai; asli last date hamesha official portal par hi confirm karein, kyunki tareekhein badhai ya badli bhi ja sakti hain.
+
+## Aam galtiyaan jo aavedan atakati hain
+
+1. Social media par dekhi purani document list par bharosa karna, official list na padhna.
+2. Aadhaar aur bank mein naam ki spelling alag hona aur use pehle na jaanchna.
+3. Band ya dormant bank account ka number form mein bhar dena.
+4. Purana aay ya jaati praman patra bina validity jaanche laga dena.
+5. Dhundhli photo, ulti scan copy ya galat file upload karna.
+6. Mobile number galat bharna, jisse OTP aur status ke message hi na aayein.
+7. Form bharne ke baad acknowledgement ya application number sambhaal kar na rakhna.
+8. Kisi anjaan vyakti ko OTP, PIN ya original documents de dena.
+
+## Form jama karne ke baad kya sambhaalein
+
+Form online bhara ho ya offline, acknowledgement slip, application ya registration number, aur jama kiye gaye documents ki ek copy apne paas rakhein. Status check karne ke liye yahi number kaam aayega. Agar koi kami (objection) aaye toh use dhyaan se padhein aur sirf wahi document dobara dein jo maanga gaya hai, woh bhi diye gaye samay ke andar aur official tareeke se. Status aur sudhaar ki jaankari ke liye hamesha official portal ya sambandhit daftar hi dekhein.
+
+## Nishkarsh
+
+Sarkari yojana ka form bharna mushkil nahi hai; mushkil tab hoti hai jab documents aakhri samay par jama kiye jaayein. Official list se apni checklist banayein, Aadhaar aur bank mein naam ka milaan karein, praman patron ki validity jaanchein, saaf copies aur scan taiyar rakhein, aur acknowledgement sambhaal kar rakhein. Aur sabse zaroori baat: documents, eligibility, last date aur niyam har yojana ke alag hote hain aur badal sakte hain, isliye apply karne se pehle official portal ya sambandhit sarkari daftar se vartamaan jaankari zaroor confirm karein. Sahi taiyari hi aapke haq tak pahunchne ka pehla kadam hai.`,
+  ),
+  G(
+    "Mobile se sarkari form ke liye photo, signature aur document PDF sahi size mein kaise banayein",
+    "Phone se hi form wali photo aur signature ka size kam-zyada karna, documents ko saaf scan karke ek PDF banana, file size aur format jaanchna aur upload rejection ki aam wajahen taalna — bina computer ke, step-by-step.",
+    "Online Forms",
+    "2026-12-26",
+    10,
+    `Sarkari naukri, scholarship, admission ya kisi yojana ka online form bharte samay sabse zyada log ek hi jagah atakte hain: photo upload nahi hoti. Kabhi file size zyada hota hai, kabhi photo ke dimensions galat hote hain, kabhi signature ki file itni chhoti ho jaati hai ki portal use accept hi nahi karta. Phir log cyber cafe bhaagte hain, ya baar-baar wahi galti dohrate hain, aur aakhri din server ki bheed mein form adhoora reh jaata hai.
+
+Achhi baat yeh hai ki yeh saara kaam aap apne mobile se hi kar sakte hain, agar tareeka sahi ho. Is guide mein hum samjhenge ki photo aur signature kaise taiyar karein, documents ko scan karke saaf PDF kaise banayein, aur upload se pehle kya-kya jaanchein. Ek baat pehle hi spasht kar dein: har form ke photo, signature aur document ke size, format aur dimensions alag hote hain. Is guide mein koi fixed size nahi diya gaya hai, kyunki sahi size wahi hai jo aapke form ke official notification ya portal par likha hai. Hamesha wahi padhkar kaam karein.
+
+## Pehle official nirdesh padhein, andaza na lagayein
+
+Photo banane se pehle form ke notification ya portal ke upload section mein yeh teen cheezein note karein.
+
+### Teen cheezein jo note karni hain
+
+- File size: photo aur signature ki file kitne KB ke beech honi chahiye. Aksar nyoonatam aur adhiktam dono seema di hoti hai; file usse chhoti ho tab bhi upload fail ho sakta hai.
+- Dimensions: photo ki chaudai aur unchai pixels ya centimeter mein kitni honi chahiye.
+- Format: file JPG/JPEG mein chahiye ya PNG mein, aur documents PDF mein chahiye ya image mein.
+
+Yeh jaankari kaagaz par likh lein. Bahut se log purane form ka size yaad karke naya form bharte hain aur wahin galti hoti hai, kyunki har bharti aur har portal ke niyam alag hote hain. Agar nirdesh samajh na aaye toh portal ke FAQ ya helpdesk ki jaankari dekhein, kisi video ke bataye size par aankh band karke bharosa na karein.
+
+## Achhi photo kaise lein ya chunein
+
+Size sahi karne se pehle photo ka sahi hona zaroori hai. Galat photo ko chhota kar dene se woh sahi nahi ho jaati.
+
+### Photo lete samay dhyaan dein
+
+- Haal ki rangeen photo istemal karein jismein aapka vartamaan chehra saaf pehchana jaaye.
+- Background saaf aur halke rang ka rakhein, jaisa nirdesh mein kaha gaya ho. Kuchh forms mein safed background spasht roop se maanga jaata hai.
+- Chehra camera ki taraf seedha rakhein, aankhein khuli rakhein aur chehre par parchhai na padne dein.
+- Selfie lete samay phone ko chehre se thoda door aur aankhon ke star par rakhein, taaki chehra bigda hua na lage. Kisi doosre se photo khinchwana aur bhi behtar rehta hai.
+- Filter, beauty mode ya zyada editing wali photo na lagayein. Exam hall ya verification mein chehra photo se milna chahiye.
+- Kuchh forms mein photo par naam aur tareekh likhi honi chahiye hoti hai, kuchh mein nahi. Yeh nirdesh padhkar hi tay karein; bina maange naam-tareekh jodna bhi galti ho sakti hai.
+- Topi, kaala chashma ya chehra dhakne wali cheez photo mein na ho, jab tak nirdesh mein koi khaas chhoot na di gayi ho.
+
+### Purani studio photo ka istemal
+
+Agar aapke paas studio se khinchwai hui achhi photo hai, toh use mobile se scan karke bhi istemal kar sakte hain. Photo ko samtal jagah par rakhein, upar se seedhi photo lein taaki tedhapan na aaye, aur kinare crop kar dein. Roshni aisi ho ki photo par chamak (glare) na pade. Scan ke baad zoom karke dekhein ki chehra dhundhla toh nahi ho gaya.
+
+## Signature sahi tareeke se banayein
+
+Signature ki galti bhi rejection ki badi wajah hai, aur iska asar baad tak rehta hai kyunki wahi signature exam hall aur joining ke samay bhi karna padta hai.
+
+### Signature karte samay
+
+- Safed saade kaagaz par kaale ya neele pen se, jaisa nirdesh mein kaha gaya ho, apna asli signature karein.
+- Capital aksharon mein poora naam likh dena aam taur par signature nahi maana jaata.
+- Signature itna bada karein ki scan ke baad saaf dikhe, lekin kaagaz ke kinaron se chipka hua na ho.
+- Ek hi kaagaz par do-teen baar signature karke sabse saaf wala chunein, phir sirf usi hisse ko crop karein.
+- Signature ke aas-paas zyada khaali jagah na chhodein, warna upload ke baad signature bahut chhota dikhega.
+
+Apna signature kisi ko bhejkar ya kisi aur se karwakar upload na karein. Baad mein milaan ke samay yahi sabse badi dikkat banti hai.
+
+## Photo aur signature ka size mobile se sahi karein
+
+Ab aata hai asal kaam: file ko nirdesh ke size aur dimensions mein laana. Iske liye Bharat AI Sathi ka free Photo/Signature Size tool (/photo-signature-size) istemal kar sakte hain, jo mobile browser mein hi chalta hai. Aam tareeka yeh hai.
+
+### Step-by-step tareeka
+
+1. Tool kholkar apni photo ya signature ki image chunein.
+2. Official nirdesh mein diya gaya size aur dimensions wahan bharein. Apne man se koi purana size na daalein.
+3. Crop karte samay chehra beech mein rakhein aur sir ke upar thodi jagah chhodein, taaki chehra kata hua na lage.
+4. Taiyar file download karke phone ki gallery ya Files mein uska size jaanchein. File par long-press karke ya details mein jaakar KB mein size dekha ja sakta hai.
+5. Photo ko zoom karke dekhein: chehra saaf hai, aankhein dikh rahi hain, aur image zyada dhundhli toh nahi ho gayi.
+
+### Size kam karne par quality ka dhyaan
+
+File size bahut zyada kam karne se photo dhundhli ho jaati hai, aur bahut zyada bada rakhne se portal upload nahi karta. Isliye hamesha nirdesh ki seema ke beech ka size rakhein, sabse chhota sambhav size nahi. Agar photo baar-baar resize karne se kharab ho gayi ho, toh mool (original) photo se dobara shuru karein; kharab ho chuki copy ko aur chhota karne se quality aur bigdegi. Original photo hamesha alag se surakshit rakhein, usi par overwrite na karein.
+
+### File ka naam saaf rakhein
+
+Download ki gayi file ka naam simple rakhein, jaise photo.jpg aur signature.jpg. Naam mein khaas chinh (special characters) ya bahut lamba naam kuchh portals par dikkat de sakta hai. Photo aur signature ki file alag-alag pehchan mein rakhein taaki upload ke samay ulta-pulta na ho jaaye; photo ki jagah signature lag jaana aam aur mehngi galti hai.
+
+## Documents ko scan karke PDF banayein
+
+Marksheet, praman patra, Aadhaar ya doosre documents aksar PDF mein maange jaate hain. Mobile se saaf PDF banana mushkil nahi hai, bas kuchh aadatien chahiye.
+
+### Scan karte samay
+
+- Document ko samtal, saaf jagah par rakhein aur kinare seedhe karein.
+- Din ki roshni ya achhi safed roshni mein photo lein. Parachhai aur chamak se bachein, khaaskar laminated documents par.
+- Phone ko document ke bilkul upar, samaantar (parallel) rakhein taaki text tedha na aaye.
+- Poora document frame mein aana chahiye: chaaron kinare, mohar aur hastakshar samet. Aadha kata document reject ho sakta hai.
+- Har page ki alag saaf image lein, phir unhein sahi kram mein jodein.
+
+### PDF banana aur size jaanchna
+
+Kai pages ko ek PDF mein jodne ke liye Bharat AI Sathi ka free Document PDF Maker (/document-pdf-maker) istemal kar sakte hain. PDF banane ke baad use kholkar har page dekhein: page ulta toh nahi, kram sahi hai, text padhne yogya hai. Phir file ka size jaanchein aur official nirdesh ki seema se milayein. Agar PDF bahut badi hai toh scan ki quality thodi kam karke dobara banayein, lekin itni kam bhi na karein ki mohar aur chhota text padhna mushkil ho jaaye. Agar portal har document ki alag PDF maangta hai toh sabko ek file mein na jodein; nirdesh jaisa kahe waisa hi karein.
+
+### Kaunsa document, kaunsi file
+
+Upload se pehle ek chhoti list bana lein: kis section mein kaunsi file lagegi. Files ke naam bhi usi hisaab se rakhein, jaise marksheet.pdf ya aay-praman.pdf, taaki galat document galat jagah upload na ho. Yeh chhoti si savdhani verification ke samay badi pareshani se bachati hai.
+
+## Upload karte samay ki jaanch
+
+Files taiyar hone ke baad bhi upload ke samay galti ho sakti hai. Final submit se pehle yeh jaanch zaroor karein.
+
+- Preview mein photo aur signature kholkar dekhein: sahi jagah par hain, ulte nahi lage, chehra saaf dikh raha hai.
+- Har document ka preview kholkar pehla aur aakhri page dekhein.
+- Form mein bhara naam, janm tithi aur category documents se milayein.
+- Mobile number aur email sahi bharein, kyunki aage ki jaankari wahin aayegi.
+- Internet connection sthir ho tab upload karein. Beech mein page band ya refresh na karein.
+- Submit ke baad confirmation page ya application number ka screenshot aur PDF sambhaal kar rakhein.
+
+Agar upload baar-baar fail ho raha ho, toh pehle file ka size, format aur dimensions nirdesh se dobara milayein. Phir bhi na ho toh portal ke helpdesk ya FAQ mein di gayi jaankari dekhein. Aakhri din ka intezaar karne se server par bheed badh jaati hai, isliye form samay rehte bharna hi sabse surakshit tareeka hai. Apni note ki hui antim tareekh yaad rakhne ke liye Bharat AI Sathi ka free Deadline Reminder (/deadline-reminder) laga sakte hain, lekin asli last date hamesha official portal par hi confirm karein.
+
+## Suraksha ki kuchh zaroori baatein
+
+Photo, signature aur documents aapki pehchaan hain. Inhein har website ya har vyakti ko na bhejein.
+
+- Sirf official portal par hi documents upload karein. Form ke naam par bani nakli websites documents aur paise dono chura sakti hain. Website ka pata notification se milayein.
+- Apna Aadhaar number, OTP, bank PIN ya password kisi ko na dein, chahe woh form bharne mein madad ke naam par hi kyun na maange.
+- Cyber cafe ya kisi aur ke phone se form bhara ho, toh kaam ke baad apni files wahan se hata dein aur account se log out kar dein.
+- Apne documents ki original files apne phone mein ek surakshit folder mein rakhein, taaki agle form mein dobara mehnat na karni pade.
+
+## Aam galtiyaan aur unka hal
+
+### File size seema se zyada hai
+
+Photo ko nirdesh ke dimensions mein resize karke dobara download karein aur size jaanchkar upload karein. Sirf file ka naam badalne se size nahi badalta.
+
+### File size seema se kam hai
+
+Kuchh portals nyoonatam size bhi maangte hain. Aise mein original photo se dobara, behtar quality par file banayein taaki size seema ke andar aaye aur chehra bhi saaf rahe.
+
+### Photo dhundhli dikh rahi hai
+
+Mool photo hi dhundhli hai ya baar-baar resize hua hai. Nayi saaf photo lekar ek hi baar sahi size mein banayein.
+
+### Signature bahut chhota dikh raha hai
+
+Crop mein zyada khaali jagah aa gayi hai. Signature ke chaaron or ki faltu jagah kaatkar dobara file banayein.
+
+### PDF upload nahi ho rahi
+
+File ka format aur size nirdesh se milayein. Kuchh portals sirf PDF lete hain, kuchh sirf image. Galat format ki file naam badalkar PDF nahi ban jaati; use sahi tareeke se dobara banayein.
+
+## Nishkarsh
+
+Mobile se sarkari form ke liye photo, signature aur document PDF banana bilkul sambhav hai. Shart sirf itni hai ki pehle official nirdesh mein diya gaya size, dimensions aur format padhein, saaf photo aur asli signature lein, documents ko seedha aur poora scan karein, aur upload ke baad preview mein har file jaanch lein. Bharat AI Sathi ke free tools — Photo/Signature Size (/photo-signature-size), Document PDF Maker (/document-pdf-maker) aur Deadline Reminder (/deadline-reminder) — is kaam ko aasaan bana sakte hain, lekin size aur niyam hamesha official notification ke hi laagu honge. Form samay par bharein, confirmation sambhaalein, aur apne documents ki suraksha ka dhyaan rakhein.`,
+  ),
+];

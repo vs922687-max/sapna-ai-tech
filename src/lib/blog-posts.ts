@@ -816,6 +816,7 @@ import { GUIDE_POSTS_B } from "./blog-guides-b";
 import { GUIDE_POSTS_C } from "./blog-guides-c";
 import { GUIDE_POSTS_D } from "./blog-guides-d";
 import { GUIDE_POSTS_E } from "./blog-guides-e";
+import { GUIDE_POSTS_F } from "./blog-guides-f";
 
 const SOURCE_LINKS = {
   ai: { title: "OpenAI: prompt design guidance", url: "https://developers.openai.com/api/docs/guides/prompt-engineering" },
@@ -870,6 +871,7 @@ function reviewCorePost(post: BlogPost): BlogPost {
 }
 
 export const BLOG_POSTS: BlogPost[] = [
+  ...GUIDE_POSTS_F,
   ...GUIDE_POSTS_E,
   ...GUIDE_POSTS_C,
   ...GUIDE_POSTS_D,
@@ -882,4 +884,19 @@ export const BLOG_CATEGORIES = Array.from(new Set(BLOG_POSTS.map((p) => p.catego
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
   return BLOG_POSTS.find((p) => p.slug === slug);
+}
+
+// Thin posts stay readable for visitors but are kept out of search indexes
+// and the sitemap until their body is expanded, so short pages do not drag
+// down the site's content quality in AdSense/Search reviews. The post route
+// (robots meta) and the sitemap share this threshold so they cannot drift.
+export const BLOG_INDEX_MIN_WORDS = 400;
+
+export function blogBodyWordCount(body: string): number {
+  const trimmed = body.trim();
+  return trimmed ? trimmed.split(/\s+/).length : 0;
+}
+
+export function isIndexableBlogPost(post: Pick<BlogPost, "body">): boolean {
+  return blogBodyWordCount(post.body) >= BLOG_INDEX_MIN_WORDS;
 }
