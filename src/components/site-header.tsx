@@ -26,7 +26,8 @@ const nav: NavItem[] = [
   { to: "/shorts-agent", label: "Shorts Agent" },
   { to: "/career", label: "Career Hub" },
   { to: "/work", label: "Work & Earn" },
-  { to: "/poster-maker", label: "Poster Maker", badge: "NEW" },
+  { to: "/poster-maker", label: "Poster Maker" },
+  { to: "/services", label: "Services", badge: "NEW" },
   {
     to: "/gov",
     label: "Government",
