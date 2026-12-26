@@ -2,7 +2,7 @@ import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { ArrowLeft, ArrowRight, Calendar, Clock, Home, PenLine, User } from "lucide-react";
-import { BLOG_POSTS, getPostBySlug, type BlogPost } from "@/lib/blog-posts";
+import { BLOG_POSTS, getPostBySlug, isIndexableBlogPost, type BlogPost } from "@/lib/blog-posts";
 import { AdSlot } from "@/components/ad-slot";
 import { ShareButtons } from "@/components/share-buttons";
 import { coverImageForPost, ogImageForPost } from "@/lib/og-image";
@@ -30,6 +30,9 @@ export const Route = createFileRoute("/blog/$slug")({
     return {
       meta: [
         { title: `${post.title} — Bharat AI Sathi` },
+        // Short posts remain accessible to readers but stay out of search
+        // indexes (thin-content risk); follow keeps their links crawlable.
+        ...(isIndexableBlogPost(post) ? [] : [{ name: "robots", content: "noindex, follow" }]),
         { name: "description", content: post.description },
         { name: "author", content: post.author },
         { property: "article:published_time", content: post.date },

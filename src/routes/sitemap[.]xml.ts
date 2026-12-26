@@ -1,7 +1,7 @@
 // @ts-nocheck
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
-import { BLOG_POSTS } from "@/lib/blog-posts";
+import { BLOG_POSTS, isIndexableBlogPost } from "@/lib/blog-posts";
 
 const BASE_URL = "https://www.bharataisathi.com";
 
@@ -80,7 +80,13 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/refund-policy", changefreq: "yearly", priority: "0.3" },
           { path: "/ai-policy", changefreq: "yearly", priority: "0.4" },
           { path: "/editorial-policy", changefreq: "yearly", priority: "0.4" },
-          ...BLOG_POSTS.map((p) => ({ path: `/blog/${p.slug}`, changefreq: "monthly" as const, priority: "0.6" })),
+          // Only substantial posts are submitted for indexing; short posts
+          // are noindex (see blog.$slug) and stay out of the sitemap too.
+          ...BLOG_POSTS.filter(isIndexableBlogPost).map((p) => ({
+            path: `/blog/${p.slug}`,
+            changefreq: "monthly" as const,
+            priority: "0.6",
+          })),
         ];
 
         const urls = entries
