@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { ArrowRight, Check, Sparkles, Zap, Shield, Globe, UserPlus, MousePointerClick, Download, ChevronDown, Search, Mic, FileText, Languages, Image, Briefcase, Landmark, Grid2X2, BellRing, Palette, Play, Users } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
+import { NewYearGreeting } from "@/components/new-year-greeting";
 import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
 import { CORE_TOOLS, OFFICE_TOOLS, accentClass, type AiTool } from "@/lib/ai-tools";
@@ -82,6 +83,7 @@ function HomePage() {
   return (
     <div className="home-future min-h-screen">
       <SiteHeader />
+      <NewYearGreeting />
       <Hero query={query} onQuery={setQuery} />
       <ToolsGrid query={query} />
       <AboutIntro />
