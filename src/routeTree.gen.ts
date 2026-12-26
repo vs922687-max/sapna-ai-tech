@@ -52,6 +52,7 @@ import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as RefundPolicyRouteImport } from './routes/refund-policy'
 import { Route as ResumeRouteImport } from './routes/resume'
+import { Route as SathiAgentRouteImport } from './routes/sathi-agent'
 import { Route as ServicesRouteImport } from './routes/services'
 import { Route as ShortsAgentRouteImport } from './routes/shorts-agent'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
@@ -68,6 +69,7 @@ import { Route as ApiAiRouteImport } from './routes/api/ai'
 import { Route as ApiChatRouteImport } from './routes/api/chat'
 import { Route as ApiCreatorNarrationRouteImport } from './routes/api/creator-narration'
 import { Route as ApiCreatorSceneImageRouteImport } from './routes/api/creator-scene-image'
+import { Route as ApiSathiAgentRouteImport } from './routes/api/sathi-agent'
 import { Route as ApiTranscribeRouteImport } from './routes/api/transcribe'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
@@ -331,6 +333,11 @@ const ResumeRoute = ResumeRouteImport.update({
   path: '/resume',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SathiAgentRoute = SathiAgentRouteImport.update({
+  id: '/sathi-agent',
+  path: '/sathi-agent',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServicesRoute = ServicesRouteImport.update({
   id: '/services',
   path: '/services',
@@ -410,6 +417,11 @@ const ApiCreatorNarrationRoute = ApiCreatorNarrationRouteImport.update({
 const ApiCreatorSceneImageRoute = ApiCreatorSceneImageRouteImport.update({
   id: '/api/creator-scene-image',
   path: '/api/creator-scene-image',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiSathiAgentRoute = ApiSathiAgentRouteImport.update({
+  id: '/api/sathi-agent',
+  path: '/api/sathi-agent',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiTranscribeRoute = ApiTranscribeRouteImport.update({
@@ -693,6 +705,7 @@ export interface FileRoutesByFullPath {
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/refund-policy': typeof RefundPolicyRoute
   '/resume': typeof ResumeRoute
+  '/sathi-agent': typeof SathiAgentRoute
   '/services': typeof ServicesRoute
   '/shorts-agent': typeof ShortsAgentRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -709,6 +722,7 @@ export interface FileRoutesByFullPath {
   '/api/chat': typeof ApiChatRoute
   '/api/creator-narration': typeof ApiCreatorNarrationRoute
   '/api/creator-scene-image': typeof ApiCreatorSceneImageRoute
+  '/api/sathi-agent': typeof ApiSathiAgentRoute
   '/api/transcribe': typeof ApiTranscribeRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/business/fssai': typeof BusinessFssaiRoute
@@ -797,6 +811,7 @@ export interface FileRoutesByTo {
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/refund-policy': typeof RefundPolicyRoute
   '/resume': typeof ResumeRoute
+  '/sathi-agent': typeof SathiAgentRoute
   '/services': typeof ServicesRoute
   '/shorts-agent': typeof ShortsAgentRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -811,6 +826,7 @@ export interface FileRoutesByTo {
   '/api/chat': typeof ApiChatRoute
   '/api/creator-narration': typeof ApiCreatorNarrationRoute
   '/api/creator-scene-image': typeof ApiCreatorSceneImageRoute
+  '/api/sathi-agent': typeof ApiSathiAgentRoute
   '/api/transcribe': typeof ApiTranscribeRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/business/fssai': typeof BusinessFssaiRoute
@@ -902,6 +918,7 @@ export interface FileRoutesById {
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/refund-policy': typeof RefundPolicyRoute
   '/resume': typeof ResumeRoute
+  '/sathi-agent': typeof SathiAgentRoute
   '/services': typeof ServicesRoute
   '/shorts-agent': typeof ShortsAgentRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -918,6 +935,7 @@ export interface FileRoutesById {
   '/api/chat': typeof ApiChatRoute
   '/api/creator-narration': typeof ApiCreatorNarrationRoute
   '/api/creator-scene-image': typeof ApiCreatorSceneImageRoute
+  '/api/sathi-agent': typeof ApiSathiAgentRoute
   '/api/transcribe': typeof ApiTranscribeRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/business/fssai': typeof BusinessFssaiRoute
@@ -1012,6 +1030,7 @@ export interface FileRouteTypes {
     | '/privacy-policy'
     | '/refund-policy'
     | '/resume'
+    | '/sathi-agent'
     | '/services'
     | '/shorts-agent'
     | '/sitemap.xml'
@@ -1028,6 +1047,7 @@ export interface FileRouteTypes {
     | '/api/chat'
     | '/api/creator-narration'
     | '/api/creator-scene-image'
+    | '/api/sathi-agent'
     | '/api/transcribe'
     | '/blog/$slug'
     | '/business/fssai'
@@ -1116,6 +1136,7 @@ export interface FileRouteTypes {
     | '/privacy-policy'
     | '/refund-policy'
     | '/resume'
+    | '/sathi-agent'
     | '/services'
     | '/shorts-agent'
     | '/sitemap.xml'
@@ -1130,6 +1151,7 @@ export interface FileRouteTypes {
     | '/api/chat'
     | '/api/creator-narration'
     | '/api/creator-scene-image'
+    | '/api/sathi-agent'
     | '/api/transcribe'
     | '/blog/$slug'
     | '/business/fssai'
@@ -1220,6 +1242,7 @@ export interface FileRouteTypes {
     | '/privacy-policy'
     | '/refund-policy'
     | '/resume'
+    | '/sathi-agent'
     | '/services'
     | '/shorts-agent'
     | '/sitemap.xml'
@@ -1236,6 +1259,7 @@ export interface FileRouteTypes {
     | '/api/chat'
     | '/api/creator-narration'
     | '/api/creator-scene-image'
+    | '/api/sathi-agent'
     | '/api/transcribe'
     | '/blog/$slug'
     | '/business/fssai'
@@ -1329,6 +1353,7 @@ export interface RootRouteChildren {
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   RefundPolicyRoute: typeof RefundPolicyRoute
   ResumeRoute: typeof ResumeRoute
+  SathiAgentRoute: typeof SathiAgentRoute
   ServicesRoute: typeof ServicesRoute
   ShortsAgentRoute: typeof ShortsAgentRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
@@ -1345,6 +1370,7 @@ export interface RootRouteChildren {
   ApiChatRoute: typeof ApiChatRoute
   ApiCreatorNarrationRoute: typeof ApiCreatorNarrationRoute
   ApiCreatorSceneImageRoute: typeof ApiCreatorSceneImageRoute
+  ApiSathiAgentRoute: typeof ApiSathiAgentRoute
   ApiTranscribeRoute: typeof ApiTranscribeRoute
   CareerIndexRoute: typeof CareerIndexRoute
   DotlovableOauthConsentRoute: typeof DotlovableOauthConsentRoute
@@ -1653,6 +1679,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResumeRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sathi-agent': {
+      id: '/sathi-agent'
+      path: '/sathi-agent'
+      fullPath: '/sathi-agent'
+      preLoaderRoute: typeof SathiAgentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services': {
       id: '/services'
       path: '/services'
@@ -1763,6 +1796,13 @@ declare module '@tanstack/react-router' {
       path: '/api/creator-scene-image'
       fullPath: '/api/creator-scene-image'
       preLoaderRoute: typeof ApiCreatorSceneImageRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/sathi-agent': {
+      id: '/api/sathi-agent'
+      path: '/api/sathi-agent'
+      fullPath: '/api/sathi-agent'
+      preLoaderRoute: typeof ApiSathiAgentRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/transcribe': {
@@ -2300,6 +2340,7 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   RefundPolicyRoute: RefundPolicyRoute,
   ResumeRoute: ResumeRoute,
+  SathiAgentRoute: SathiAgentRoute,
   ServicesRoute: ServicesRoute,
   ShortsAgentRoute: ShortsAgentRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
@@ -2317,6 +2358,7 @@ const rootRouteChildren: RootRouteChildren = {
   ApiChatRoute: ApiChatRoute,
   ApiCreatorNarrationRoute: ApiCreatorNarrationRoute,
   ApiCreatorSceneImageRoute: ApiCreatorSceneImageRoute,
+  ApiSathiAgentRoute: ApiSathiAgentRoute,
   ApiTranscribeRoute: ApiTranscribeRoute,
   CareerIndexRoute: CareerIndexRoute,
   DotlovableOauthConsentRoute: DotlovableOauthConsentRoute,
