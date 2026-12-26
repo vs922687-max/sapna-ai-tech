@@ -4,7 +4,8 @@ import { aiResponseHeaders, createAiRunIdFetch, incomingAiRunId } from "./ai-run
 const GATEWAY_URL = "https://ai.gateway.lovable.dev/v1";
 const DEFAULT_MODEL = "openai/gpt-6-astra";
 const GEMINI_MODEL = "gemini-2.5-flash";
-const GEMINI_STREAM_URL = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:streamGenerateContent?alt=sse`;
+const geminiStreamUrl = (model: string) =>
+  `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:streamGenerateContent?alt=sse`;
 
 export type GatewayMessage = {
   role: "system" | "user" | "assistant";
@@ -131,13 +132,13 @@ export function geminiStreamToResponses(body: ReadableStream<Uint8Array>, signal
   });
 }
 
-async function streamGeminiChat(messages: GatewayMessage[], request: Request | undefined, key: string): Promise<Response> {
+async function streamGeminiChat(messages: GatewayMessage[], request: Request | undefined, key: string, model = GEMINI_MODEL): Promise<Response> {
   const payload = geminiPayload(messages);
   if (payload.contents.length === 0) return Response.json({ error: "AI request needs a user message." }, { status: 400 });
 
   let upstream: Response;
   try {
-    upstream = await fetch(GEMINI_STREAM_URL, {
+    upstream = await fetch(geminiStreamUrl(model), {
       method: "POST",
       signal: request?.signal,
       redirect: "manual",
@@ -162,6 +163,44 @@ async function streamGeminiChat(messages: GatewayMessage[], request: Request | u
     status: 200,
     headers: aiResponseHeaders(upstream.headers, "text/event-stream; charset=utf-8"),
   });
+}
+
+/**
+ * Sathi Agent path: Gemini (Google AI Studio) ONLY.
+ * Deliberately never falls back to the Lovable gateway, so this helper
+ * cannot spend Lovable credits. The owner adds GEMINI_API_KEY as a
+ * server-side secret himself; without it the site shows a friendly
+ * "coming soon" message instead of breaking.
+ */
+export async function streamGeminiOnlyChat(
+  messages: GatewayMessage[],
+  request?: Request,
+): Promise<Response> {
+  const key = process.env["GEMINI_API_KEY"]?.trim();
+  if (!key) {
+    return Response.json(
+      {
+        code: "agent_not_configured",
+        error: "Sathi Agent jald aa reha hai. Thodi der baad phir try karo, ja website de free tools use karo.",
+      },
+      { status: 503, headers: { "Cache-Control": "no-store" } },
+    );
+  }
+  const model =
+    process.env["SATHI_AGENT_MODEL"]?.trim() ||
+    process.env["GEMINI_FLASH_LITE_MODEL"]?.trim() ||
+    "gemini-2.5-flash-lite";
+  const response = await streamGeminiChat(messages, request, key, model);
+  if (response.status === 429) {
+    return Response.json(
+      {
+        code: "agent_limit",
+        error: "Ajj di free limit khatam ho gayi hai. Kal phir try karo, ja Starter plan vekho.",
+      },
+      { status: 429, headers: { "Cache-Control": "no-store" } },
+    );
+  }
+  return response;
 }
 
 export async function streamGatewayChat(
