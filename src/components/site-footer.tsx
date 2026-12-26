@@ -35,6 +35,7 @@ export function SiteFooter() {
           <ul className="space-y-2 text-sm">
             <li><Link to="/tools" className="hover:text-primary">All AI tools</Link></li>
             <li><Link to="/gov" className="hover:text-primary">Government</Link></li>
+            <li><Link to="/sathi-agent" className="font-semibold text-primary hover:opacity-80">Sathi Agent — 10 sawal FREE</Link></li>
             <li><Link to="/mera-haq-checker" className="hover:text-primary">Mera Haq Checker</Link></li>
             <li><Link to="/photo-signature-size" className="hover:text-primary">Photo/Signature Size</Link></li>
             <li><Link to="/deadline-reminder" className="hover:text-primary">Deadline Reminder</Link></li>

@@ -20,6 +20,7 @@ type NavItem = {
 
 const nav: NavItem[] = [
   { to: "/", label: "Home" },
+  { to: "/sathi-agent", label: "Sathi Agent", badge: "NEW" },
   { to: "/tools", label: "AI Tools" },
   { to: "/tools", label: "Office Tools", hash: "office-tools" },
   { to: "/creator", label: "Creator Studio" },
@@ -27,7 +28,7 @@ const nav: NavItem[] = [
   { to: "/career", label: "Career Hub" },
   { to: "/work", label: "Work & Earn" },
   { to: "/poster-maker", label: "Poster Maker" },
-  { to: "/services", label: "Services", badge: "NEW" },
+  { to: "/services", label: "Services" },
   {
     to: "/gov",
     label: "Government",
