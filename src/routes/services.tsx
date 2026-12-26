@@ -90,7 +90,7 @@ const SERVICES = [
     icon: ImageIcon,
     name: "YouTube Thumbnail",
     tagline: "Click laane wala bada, saaf thumbnail",
-    price: 49,
+    price: 99,
     unit: "1 thumbnail",
     popular: false,
     features: [
@@ -201,7 +201,7 @@ function ServicesPage() {
         <section className="mt-10 rounded-2xl border bg-muted/40 p-6 text-center sm:p-8">
           <h2 className="text-xl font-bold sm:text-2xl">Combo pack — teeno ek saath ₹499</h2>
           <p className="mx-auto mt-2 max-w-2xl text-sm text-muted-foreground sm:text-base">
-            1 AI video (30 second) + 1 reel editing + 1 YouTube thumbnail. Alag-alag ₹547,
+            1 AI video (30 second) + 1 reel editing + 1 YouTube thumbnail. Alag-alag ₹597,
             combo mein sirf ₹499. Naye channel ya dukaan ki shuruaat ke liye best.
           </p>
           <Button asChild className="mt-5" size="lg">
