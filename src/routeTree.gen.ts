@@ -52,6 +52,7 @@ import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as RefundPolicyRouteImport } from './routes/refund-policy'
 import { Route as ResumeRouteImport } from './routes/resume'
+import { Route as ServicesRouteImport } from './routes/services'
 import { Route as ShortsAgentRouteImport } from './routes/shorts-agent'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SocialRouteImport } from './routes/social'
@@ -328,6 +329,11 @@ const RefundPolicyRoute = RefundPolicyRouteImport.update({
 const ResumeRoute = ResumeRouteImport.update({
   id: '/resume',
   path: '/resume',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesRoute = ServicesRouteImport.update({
+  id: '/services',
+  path: '/services',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ShortsAgentRoute = ShortsAgentRouteImport.update({
@@ -687,6 +693,7 @@ export interface FileRoutesByFullPath {
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/refund-policy': typeof RefundPolicyRoute
   '/resume': typeof ResumeRoute
+  '/services': typeof ServicesRoute
   '/shorts-agent': typeof ShortsAgentRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/social': typeof SocialRoute
@@ -790,6 +797,7 @@ export interface FileRoutesByTo {
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/refund-policy': typeof RefundPolicyRoute
   '/resume': typeof ResumeRoute
+  '/services': typeof ServicesRoute
   '/shorts-agent': typeof ShortsAgentRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/social': typeof SocialRoute
@@ -894,6 +902,7 @@ export interface FileRoutesById {
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/refund-policy': typeof RefundPolicyRoute
   '/resume': typeof ResumeRoute
+  '/services': typeof ServicesRoute
   '/shorts-agent': typeof ShortsAgentRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/social': typeof SocialRoute
@@ -1003,6 +1012,7 @@ export interface FileRouteTypes {
     | '/privacy-policy'
     | '/refund-policy'
     | '/resume'
+    | '/services'
     | '/shorts-agent'
     | '/sitemap.xml'
     | '/social'
@@ -1106,6 +1116,7 @@ export interface FileRouteTypes {
     | '/privacy-policy'
     | '/refund-policy'
     | '/resume'
+    | '/services'
     | '/shorts-agent'
     | '/sitemap.xml'
     | '/social'
@@ -1209,6 +1220,7 @@ export interface FileRouteTypes {
     | '/privacy-policy'
     | '/refund-policy'
     | '/resume'
+    | '/services'
     | '/shorts-agent'
     | '/sitemap.xml'
     | '/social'
@@ -1317,6 +1329,7 @@ export interface RootRouteChildren {
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   RefundPolicyRoute: typeof RefundPolicyRoute
   ResumeRoute: typeof ResumeRoute
+  ServicesRoute: typeof ServicesRoute
   ShortsAgentRoute: typeof ShortsAgentRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SocialRoute: typeof SocialRoute
@@ -1638,6 +1651,13 @@ declare module '@tanstack/react-router' {
       path: '/resume'
       fullPath: '/resume'
       preLoaderRoute: typeof ResumeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services': {
+      id: '/services'
+      path: '/services'
+      fullPath: '/services'
+      preLoaderRoute: typeof ServicesRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/shorts-agent': {
@@ -2280,6 +2300,7 @@ const rootRouteChildren: RootRouteChildren = {
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   RefundPolicyRoute: RefundPolicyRoute,
   ResumeRoute: ResumeRoute,
+  ServicesRoute: ServicesRoute,
   ShortsAgentRoute: ShortsAgentRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SocialRoute: SocialRoute,
