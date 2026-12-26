@@ -189,7 +189,7 @@ export async function streamGeminiOnlyChat(
   const model =
     process.env["SATHI_AGENT_MODEL"]?.trim() ||
     process.env["GEMINI_FLASH_LITE_MODEL"]?.trim() ||
-    "gemini-2.5-flash-lite";
+    "gemini-3.5-flash-lite";
   const response = await streamGeminiChat(messages, request, key, model);
   if (response.status === 429) {
     return Response.json(
