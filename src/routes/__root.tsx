@@ -8,7 +8,7 @@ import {
   Scripts,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
+import { Suspense, lazy, useEffect, useState, type ReactNode } from "react";
 import { CookieConsent } from "@/components/cookie-consent";
 import { AdSenseLoader } from "@/components/adsense-loader";
 import { CONSENT_DEFAULTS_SCRIPT } from "@/lib/consent-defaults";
@@ -193,14 +193,33 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+// Lazy-loaded after the page is idle so the floating agent never slows
+// the homepage or first paint.
+const SathiAgentWidget = lazy(() => import("@/components/sathi-agent-widget"));
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const [showAgent, setShowAgent] = useState(false);
+  useEffect(() => {
+    const idle = window.requestIdleCallback?.bind(window);
+    if (idle) {
+      const id = idle(() => setShowAgent(true), { timeout: 2500 });
+      return () => window.cancelIdleCallback?.(id);
+    }
+    const t = window.setTimeout(() => setShowAgent(true), 1500);
+    return () => window.clearTimeout(t);
+  }, []);
   return (
     <QueryClientProvider client={queryClient}>
       <Outlet />
       <Toaster position="top-right" richColors />
       <CookieConsent />
       <AdSenseLoader />
+      {showAgent && (
+        <Suspense fallback={null}>
+          <SathiAgentWidget />
+        </Suspense>
+      )}
     </QueryClientProvider>
   );
 }

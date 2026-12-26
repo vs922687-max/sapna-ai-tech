@@ -115,7 +115,8 @@ function Hero({ query, onQuery }: { query: string; onQuery: (value: string) => v
               <Link to="/voice" aria-label="Open Voice Assistant" className="future-mic"><Mic className="h-6 w-6" /></Link>
             </form>
             <div className="mt-5 flex flex-wrap gap-4">
-              <Button asChild size="lg" className="future-start"><Link to="/mera-haq-checker">Mera Haq Checker <ArrowRight className="h-4 w-4" /></Link></Button>
+              <Button asChild size="lg" className="future-start"><Link to="/sathi-agent"><Sparkles className="h-4 w-4" /> Sathi Agent — 10 sawal FREE <ArrowRight className="h-4 w-4" /></Link></Button>
+              <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/mera-haq-checker">Mera Haq Checker</Link></Button>
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/gov"><Landmark className="h-4 w-4" /> Sarkari Guide</Link></Button>
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/tools"><Grid2X2 className="h-4 w-4" /> Free Tools</Link></Button>
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/deadline-reminder"><BellRing className="h-4 w-4" /> Deadline Reminder</Link></Button>
@@ -124,7 +125,7 @@ function Hero({ query, onQuery }: { query: string; onQuery: (value: string) => v
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/english-speaking-practice">English Speaking Practice</Link></Button>
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/voice-to-text-notes">Voice to Text Notes</Link></Button>
             </div>
-            <p className="mt-3 text-sm text-muted-foreground">2 minute mein check karo aapko kaun si sarkari yojana mil sakti hai — bina login, Aadhaar/bank/OTP nahi maangte.</p>
+            <p className="mt-3 text-sm text-muted-foreground">Kise kamm vich agent di help chahidi hai taan Sathi Agent use karo — sirf 10 sawalan de jawab free vich. Bina login, Aadhaar/bank/OTP nahi maangte.</p>
 
           </div>
           <div className="future-showcase" aria-label="Preview of Hindi AI chat">
