@@ -54,6 +54,8 @@ const nav: NavItem[] = [
       { to: "/terms", label: "Terms & Conditions" },
       { to: "/disclaimer", label: "Disclaimer" },
       { to: "/refund-policy", label: "Refund Policy" },
+      { to: "/editorial-policy", label: "Editorial Policy" },
+      { to: "/ai-policy", label: "AI Usage Policy" },
     ],
   },
 ];
