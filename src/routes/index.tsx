@@ -85,6 +85,7 @@ function HomePage() {
       <SiteHeader />
       <NewYearGreeting />
       <Hero query={query} onQuery={setQuery} />
+      <WebsiteVideo />
       <ToolsGrid query={query} />
       <AboutIntro />
       <Features />
@@ -150,6 +151,33 @@ function Hero({ query, onQuery }: { query: string; onQuery: (value: string) => v
         </div>
         <div className="future-stats">
           {[{ icon: Users, value: "98", label: "Free Tools", detail: "From content to creativity — all in one place" }, { icon: Landmark, value: "275", label: "Govt Guides", detail: "Schemes, jobs, exams and more" }, { icon: () => <span className="text-3xl">₹</span>, value: "₹0", label: "To Start", detail: "Powerful tools. No cost to begin." }].map((stat) => <div key={stat.label} className="future-stat"><div className="future-stat-icon"><stat.icon /></div><div><strong>{stat.value}</strong><p>{stat.label}</p></div><p className="future-stat-detail">{stat.detail}</p></div>)}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function WebsiteVideo() {
+  return (
+    <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6">
+      <div className="mx-auto max-w-2xl text-center">
+        <p className="text-xs font-semibold uppercase tracking-widest text-primary">Video</p>
+        <h2 className="mt-2 font-display text-3xl font-bold sm:text-4xl">Sadi website bare video vekho</h2>
+        <p className="mt-3 text-sm text-muted-foreground sm:text-base">
+          Sarkari kaam te FREE AI tools — sab kuch ek hi website te, video vich vekho.
+        </p>
+      </div>
+      <div className="mx-auto mt-8 w-full max-w-[340px] overflow-hidden rounded-2xl border border-border/60 bg-card/40 shadow-glow">
+        <div className="relative aspect-[9/16] w-full">
+          <iframe
+            src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2067438110601127%2F&show_text=false&width=340"
+            title="Bharat AI Sathi website bare Facebook video"
+            loading="lazy"
+            allowFullScreen
+            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            className="absolute inset-0 h-full w-full border-0"
+          />
         </div>
       </div>
     </section>
