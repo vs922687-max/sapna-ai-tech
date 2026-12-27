@@ -6,6 +6,7 @@ import { POSTER_PAYMENT } from "@/lib/poster-payment";
 import {
   Check,
   Clapperboard,
+  Facebook,
   Image as ImageIcon,
   MessageCircle,
   Scissors,
@@ -194,6 +195,27 @@ function ServicesPage() {
                 playsInline
                 preload="metadata"
                 aria-label="Bharat AI Sathi services video"
+              />
+            </div>
+            <Button asChild className="mt-3 w-full" size="lg" variant="outline">
+              <a
+                href="https://www.facebook.com/share/r/1GQHBXKzZM/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Facebook className="mr-2 h-4 w-4" /> Facebook te vekho
+              </a>
+            </Button>
+            <p className="mt-6 text-center text-sm font-semibold">YouTube te vi vekho</p>
+            <div className="relative mt-2 aspect-[9/16] w-full overflow-hidden rounded-2xl border bg-black shadow-sm">
+              <iframe
+                className="absolute inset-0 h-full w-full"
+                src="https://www.youtube.com/embed/iq2kVUs_ZLY"
+                title="1 Website = Sare FREE AI Tools! — Bharat AI Sathi YouTube Short"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowFullScreen
+                referrerPolicy="strict-origin-when-cross-origin"
               />
             </div>
           </div>
