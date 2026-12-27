@@ -161,6 +161,43 @@ function ServicesPage() {
           </div>
         </section>
 
+        <section
+          className="mx-auto mt-12 grid max-w-4xl items-center gap-8 sm:grid-cols-2"
+          aria-labelledby="services-video-heading"
+        >
+          <div>
+            <h2 id="services-video-heading" className="text-2xl font-bold sm:text-3xl">
+              Pehle sadi video vekho, phir order karo
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
+              Eh reel vekh ke tuhanu andaza ho javega ke asi kida di AI video te reel
+              banande haan. Pasand aave ta WhatsApp te order kar deo — pehle sample,
+              phir payment.
+            </p>
+            <Button asChild className="mt-5" size="lg">
+              <a
+                href={whatsappUrl("Namaste! Mujhe AI Video / Reel banwana hai. Details bhej raha/rahi hoon.")}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <MessageCircle className="mr-2 h-4 w-4" /> WhatsApp par order karein
+              </a>
+            </Button>
+          </div>
+          <div className="mx-auto w-full max-w-[320px]">
+            <div className="relative aspect-[9/16] w-full overflow-hidden rounded-2xl border bg-black shadow-sm">
+              <iframe
+                title="Bharat AI Sathi services Facebook reel"
+                src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1514398580837248%2F&show_text=false&width=320"
+                className="absolute inset-0 h-full w-full"
+                loading="lazy"
+                allow="encrypted-media; picture-in-picture; web-share"
+                allowFullScreen
+              />
+            </div>
+          </div>
+        </section>
+
         <section className="mt-12 grid gap-6 md:grid-cols-3" aria-label="Services aur rates">
           {SERVICES.map((s) => (
             <article
