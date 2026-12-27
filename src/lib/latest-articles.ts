@@ -4,6 +4,13 @@
 // BLOG_POSTS, so update it whenever a newer post is published.
 export const LATEST_ARTICLES = [
   {
+    slug: "ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka",
+    title: "Ration card mein naam jodna, naam katwana aur correction kaise karein: documents aur poora tareeka",
+    description:
+      "Bachche ya nayi bahu ka naam ration card mein jodna ho, kisi sadasya ka naam katwana ho ya naam ki spelling theek karni ho — kaunse documents lagenge, online aur offline apply kaise karein aur application reject kyun hoti hai, poori jaankari simple Hinglish mein.",
+    category: "Government Services",
+  },
+  {
     slug: "mobile-se-sarkari-form-ke-liye-photo-signature-aur-document-pdf-sahi-size-mein-kaise-banayein",
     title: "Mobile se sarkari form ke liye photo, signature aur document PDF sahi size mein kaise banayein",
     description:
@@ -16,12 +23,5 @@ export const LATEST_ARTICLES = [
     description:
       "Kisi bhi sarkari yojana ka form bharne se pehle Aadhaar, bank account, aay praman, niwas aur category certificate kaise jaanchein, naam ki spelling mismatch kaise pakdein aur rejection ki aam wajahen kaise taalain.",
     category: "Government Services",
-  },
-  {
-    slug: "upi-payment-fail-ho-gaya-par-paise-kat-gaye-refund-complaint-aur-galat-upi-transfer-ka-poora-tareeka",
-    title: "UPI payment fail ho gaya par paise kat gaye? Refund, complaint aur galat UPI transfer ka poora tareeka",
-    description:
-      "Account se paise kat gaye par saamne wale ko nahi mile, ya galti se galat UPI ID par bhej diye? Kitna intezaar karein, app aur bank mein complaint kaise karein aur RBI tak kab jaayein.",
-    category: "Finance",
   },
 ] as const;

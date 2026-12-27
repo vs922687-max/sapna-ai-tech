@@ -28,6 +28,157 @@ const G = (
 
 export const GUIDE_POSTS_F: BlogPost[] = [
   G(
+    "Ration card mein naam jodna, naam katwana aur correction kaise karein: documents aur poora tareeka",
+    "Bachche ya nayi bahu ka naam ration card mein jodna ho, kisi sadasya ka naam katwana ho ya naam ki spelling theek karni ho — kaunse documents lagenge, online aur offline apply kaise karein aur application reject kyun hoti hai, poori jaankari simple Hinglish mein.",
+    "Government Services",
+    "2026-12-27",
+    10,
+    `Ghar mein bachcha paida ho, shaadi ke baad nayi bahu aaye, kisi sadasya ka nidhan ho jaaye ya ration card par naam ki spelling galat chhap jaaye — in sab haalaton mein ration card update karwana padta hai. Agar naam samay par na jodein toh naye sadasya ko rashan ka hissa nahi milta, aur agar purana naam kata na ho toh eKYC aur jaanch ke samay dikkat aa sakti hai. Bahut se log isliye pareshan hote hain kyunki unhein yeh nahi pata hota ki apply kahan karna hai aur kaunse kagaz lagenge.
+
+Is guide mein hum teenon kaam samjhayenge: naam jodna, naam katwana aur correction. Ek baat pehle saaf kar dein — ration card ka kaam har rajya ki apni Food and Civil Supplies vibhaag aur uske portal se hota hai. Form ka naam, online suvidha aur documents rajya ke hisaab se thode alag ho sakte hain. Isliye yeh guide aapko sahi disha aur taiyari degi, lekin final niyam apne rajya ke official portal ya nazdeeki supply daftar se hi confirm karein. Bharat AI Sathi kisi sarkari vibhaag se juda nahi hai aur naam jodne ya approval ki guarantee nahi deta.
+
+## Pehle samjhein: naam jodna, katwana aur correction alag-alag kaam hain
+
+- Naam jodna (addition): jab parivaar mein naya sadasya aaye — navjaat bachcha, shaadi ke baad patni ya bahu, ya koi sadasya jo pehle chhoot gaya tha.
+- Naam katwana (deletion): jab kisi sadasya ka nidhan ho jaaye, beti ki shaadi ke baad woh doosre parivaar ke card mein jaaye, ya koi sadasya hamesha ke liye parivaar se alag ho jaaye.
+- Correction: jab naam, janam tithi, ling ya pata galat darj ho aur use theek karna ho.
+
+Teenon ke form aur documents alag hote hain, isliye pehle yeh tay karein ki aapko kaunsa kaam karwana hai. Galat form bharne se application wahin atak jaati hai.
+
+## Apply kahan karein: apne rajya ka official portal
+
+Ration card kendra sarkar ki National Food Security Act (NFSA) ke tahat rajyon ke zariye chalta hai. Isliye correction ya naam jodne ka kaam bhi rajya ke portal par hota hai, kisi ek kendriya website par nahi.
+
+### Sahi portal kaise dhoondhein
+
+- NFSA ki official website nfsa.gov.in par jaayein. Wahan rajyon ke ration card portals ke link diye hote hain; apna rajya chunein aur usi link se aage badhein.
+- Punjab ke liye ration card se jude kaam Food, Civil Supplies and Consumer Affairs Department, Punjab ke zariye hote hain. Online services ke liye ERCMS portal (ercms.punjab.gov.in) aur eServices Punjab dekhein, aur jaankari ke liye vibhaag ki website foodsuppb.gov.in hai. Punjab mein kai online services parivaar ki mukhiya mahila sadasya ke login se hoti hain, isliye portal par di gayi shartein dhyaan se padhein.
+- Agar aapke rajya mein online suvidha uplabdh nahi hai ya portal par woh service nahi dikh rahi, toh nazdeeki Common Service Centre (CSC), Sewa Kendra, block supply office ya apni Fair Price Shop (rashan ki dukaan) par jaakar sahi form aur process confirm karein.
+
+Kisi bhi anjaan website ya video mein diye gaye link par apna Aadhaar number, OTP ya bank details na bharein. Sarkari portal ka pata hamesha official website se milakar hi kholein, aur OTP kabhi kisi ko na dein.
+
+## Kaunse documents lagenge
+
+Documents rajya ke hisaab se badal sakte hain, lekin aam taur par neeche wale kagaz maange jaate hain. Original ke saath ek saaf photocopy ya scan taiyar rakhein.
+
+### Navjaat bachche ka naam jodne ke liye
+
+- Bachche ka janam praman patra (birth certificate).
+- Bachche ka Aadhaar, agar ban gaya ho. Chhote bachchon ke liye Bal Aadhaar banta hai; kai rajya naam jodne ke liye Aadhaar seeding maangte hain.
+- Parivaar ke mukhiya ka Aadhaar aur maujooda ration card ki copy.
+
+### Shaadi ke baad patni ya bahu ka naam jodne ke liye
+
+- Vivah praman patra (marriage certificate). Kuchh jagah gram pradhan ya sambandhit adhikari ka praman bhi maanga jaata hai.
+- Patni ya bahu ka Aadhaar card.
+- Maayke ke ration card se naam katne ka praman, jise deletion certificate ya surrender certificate kehte hain. Yeh sabse zaroori kagaz hai, kyunki ek hi vyakti ka naam do ration cardon mein nahi reh sakta. Pehle maayke wale card se naam katwayein, phir sasural wale card mein jodein.
+
+### Naam katwane ke liye
+
+- Nidhan ki haalat mein mrityu praman patra (death certificate) aur us sadasya ka Aadhaar.
+- Shaadi ke kaaran naam katwana ho toh vivah praman patra aur naye parivaar ki jaankari maangi ja sakti hai.
+- Parivaar se alag hone ya doosri jagah basne par sambandhit ghoshna ya praman rajya ke niyam ke hisaab se lag sakta hai.
+
+### Naam ya janam tithi correction ke liye
+
+- Us sadasya ka Aadhaar card jismein sahi naam aur janam tithi ho.
+- Janam praman patra, voter ID ya school ka record jaise samarthan document.
+- Agar Aadhaar mein hi naam galat hai, toh pehle Aadhaar theek karwayein. Ration card portal aapki jaankari Aadhaar se milata hai, isliye Aadhaar galat hoga toh correction phir atak sakta hai.
+
+Documents ki scan copy saaf aur poori honi chahiye. Mobile se documents ko sahi size ki PDF mein badalne ke liye Bharat AI Sathi ka free Document PDF Maker (/document-pdf-maker) use kar sakte hain, lekin file ka size aur format hamesha portal ke nirdesh ke hisaab se rakhein.
+
+## Online apply karne ka aam tareeka
+
+Har rajya ke portal ka design alag hai, lekin kadam aam taur par yahi hote hain:
+
+1. Apne rajya ke official ration card portal par jaayein aur citizen login karein. Login aksar ration card number, registered mobile number par OTP ya Aadhaar OTP se hota hai.
+2. Services mein se sahi vikalp chunein — naam jodna, naam katwana ya correction/modification. Naam rajya ke hisaab se alag ho sakta hai.
+3. Apna ration card number daalkar maujooda sadasyon ki list jaanch lein, taaki galat card par apply na ho.
+4. Naye sadasya ki jaankari bilkul waisi bharein jaisi uske Aadhaar par hai — naam ki spelling, janam tithi aur ling mein ek akshar ka farak bhi jaanch mein rukawat ban sakta hai.
+5. Maange gaye documents upload karein. File ka format aur size portal ke nirdesh ke andar rakhein aur upload ke baad preview mein har page jaanch lein.
+6. Form submit karke acknowledgement ya application number sambhaal kar rakhein. Isi number se aap status dekh sakenge.
+
+Submit karne ke baad sambandhit adhikari documents ki jaanch karta hai. Kuchh mamlo mein kshetra jaanch bhi ho sakti hai. Samay rajya aur kaam ke hisaab se alag hota hai, isliye kisi ke bataye hue pakke dinon par bharosa na karein; status portal par hi dekhein.
+
+## Offline tareeka: CSC, Sewa Kendra ya supply office
+
+Agar online apply na ho paaye, mobile number Aadhaar se link na ho, ya portal par service band dikhe, toh offline raasta apnayein:
+
+- Apne ilaake ke CSC, Sewa Kendra, block supply office ya Fair Price Shop par jaayein aur apna kaam saaf shabdon mein batayein — naam jodna hai, katwana hai ya correction hai.
+- Wahan se sahi form lein. Form ka naam aur number rajya ke hisaab se alag hota hai, isliye daftar se mila form hi bharein.
+- Form ke saath documents ki copy lagayein, original jaanch ke liye saath le jaayein.
+- Jama karne par raseed ya acknowledgement zaroor lein aur uski photo apne phone mein sambhaal lein.
+
+Koi vyakti agar naam jodne ke badle zyada paise ya pakka approval ka vaada kare, toh savdhaan rahein. Sarkari fees jo bhi ho, woh official raseed ke saath hi dein.
+
+## eKYC aur Aadhaar seeding kyun zaroori hai
+
+Aaj kal ration card ke sadasyon ki Aadhaar seeding aur eKYC par zor diya ja raha hai, taaki duplicate aur galat naam hataye ja sakein aur sahi parivaar ko rashan mile. Iska matlab hai ki parivaar ke sadasyon ka Aadhaar ration card se juda hona chahiye aur samay-samay par eKYC poora karna pad sakta hai.
+
+- Naya naam jodte samay us sadasya ka Aadhaar sahi aur sakriya rakhein.
+- Agar kisi sadasya ka eKYC baaki hai, toh pehle use poora karne ka tareeka apni Fair Price Shop ya rajya portal se confirm karein.
+- Aadhaar mein mobile number purana hai toh OTP nahi aayega; pehle Aadhaar mein mobile number update karwana pad sakta hai.
+
+Naam jodne se pehle apne baaki documents bhi jaanch lein. Iske liye hamari documents checklist wali guide padh sakte hain: /blog/sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan
+
+## Application reject ya pending kyun rehti hai
+
+### Naam do cardon mein hai
+
+Patni ya bahu ka naam maayke ke card se kate bina sasural ke card mein jodne ki koshish sabse aam wajah hai. Pehle deletion certificate lein, phir jodne ke liye apply karein.
+
+### Naam ki spelling Aadhaar se alag hai
+
+Form mein naam waisa hi likhein jaisa Aadhaar par hai. Agar Aadhaar par hi galti hai, toh pehle Aadhaar correction karwayein.
+
+### Documents dhundhle ya adhoore hain
+
+Scan mein kinare kate hue, photo dhundhli ya page aadha dikh raha ho toh jaanch adhikari use asweekar kar sakta hai. Saaf, poora aur seedha scan upload karein.
+
+### Galat form ya galat service chuni gayi
+
+Naam jodne ke liye correction wala form bharne se kaam nahi hoga. Service chunte samay apna kaam dobara padh lein.
+
+### eKYC ya Aadhaar seeding baaki hai
+
+Parivaar ke kisi sadasya ka eKYC adhoora ho toh nayi application bhi atak sakti hai. Pehle woh poora karein.
+
+## Status kaise dekhein aur aage kya karein
+
+- Portal par acknowledgement ya application number se status dekhein. Kuchh rajyon mein registered mobile par SMS bhi aata hai.
+- Status mein agar documents dobara maange gaye hon, toh wahi document saaf copy mein dobara upload karein; poori nayi application bharne se pehle portal ke nirdesh padhein.
+- Naam jud jaane ke baad nayi sadasya list portal par jaanch lein aur agle rashan vitran mein Fair Price Shop par bhi confirm kar lein ki naya naam dikh raha hai.
+- Agar lambe samay tak koi pragati na ho, toh acknowledgement lekar block supply office ya jila food and supplies daftar mein poochhein. Rajya ke grievance portal ya helpline ki jaankari official website par milti hai.
+
+Apne parivaar ke liye kaunsi sarkari yojanaen dekhni chahiye, iska shuruaati idea Bharat AI Sathi ke free Mera Haq Checker (/mera-haq-checker) se le sakte hain. Yeh sirf disha deta hai; eligibility ka final faisla official portal aur sambandhit vibhaag hi karta hai.
+
+## Aam sawaal
+
+### Bachche ka naam kitni umar mein jod sakte hain?
+
+Janam praman patra banne ke baad aam taur par naam jodne ke liye apply kiya ja sakta hai. Kuchh rajya bachche ke Aadhaar ki shart rakhte hain, isliye apne rajya ke portal par documents ki list pehle dekh lein.
+
+### Kya naam jodne ke liye paise lagte hain?
+
+Fees rajya aur service ke hisaab se alag ho sakti hai; kai jagah yeh kaam bina fees ya mamuli fees mein hota hai. Jo bhi fees dein, official raseed zaroor lein aur kisi ko nakad paise bina raseed ke na dein.
+
+### Patni ka naam maayke ke card se katwana kyun zaroori hai?
+
+Ek vyakti ek hi ration card ka sadasya reh sakta hai. Do jagah naam hone se duplicate entry maani jaati hai aur dono jagah dikkat aa sakti hai. Isliye pehle purane card se naam katwayein, deletion certificate lein, phir naye card mein jodein.
+
+### Naam ki spelling sirf ek akshar galat hai, kya correction zaroori hai?
+
+Haan, chhoti galti bhi eKYC aur doosri yojanaon ke milaan mein rukawat ban sakti hai. Aadhaar ke hisaab se correction karwa lena hi surakshit hai.
+
+### Online apply nahi ho raha, kya karoon?
+
+Pehle yeh jaanchein ki aap sahi rajya ke official portal par hain, mobile number Aadhaar se link hai aur documents ka size-format sahi hai. Phir bhi na ho toh CSC, Sewa Kendra ya block supply office se offline apply karein.
+
+## Nishkarsh
+
+Ration card mein naam jodna, katwana ya correction mushkil kaam nahi hai, bas sahi kram zaroori hai: pehle tay karein ki kaam kaunsa hai, phir uske documents taiyar karein, Aadhaar ki jaankari sahi rakhein, aur apne rajya ke official portal ya nazdeeki supply daftar se hi apply karein. Patni ke mamle mein deletion certificate aur bachche ke mamle mein janam praman patra sabse zaroori kagaz hain. Acknowledgement sambhaal kar rakhein aur status portal par dekhte rahein. Sahi taiyari se aapka kaam bina bhaag-daud ke ho sakta hai, aur parivaar ke har sadasya ko uska haq milta rahega.`,
+  ),
+  G(
     "Sarkari yojana ke liye documents taiyar karne ki poori checklist: Aadhaar, bank, aay praman aur aam galtiyaan",
     "Kisi bhi sarkari yojana ka form bharne se pehle Aadhaar, bank account, aay praman, niwas aur category certificate kaise jaanchein, naam ki spelling mismatch kaise pakdein aur rejection ki aam wajahen kaise taalain.",
     "Government Services",
