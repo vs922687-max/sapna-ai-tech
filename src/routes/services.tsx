@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
@@ -9,6 +10,7 @@ import {
   Facebook,
   Image as ImageIcon,
   MessageCircle,
+  Play,
   Scissors,
   ShieldCheck,
   Sparkles,
@@ -133,6 +135,46 @@ const FAQS = [
   },
 ];
 
+function YoutubeFacade() {
+  const [playing, setPlaying] = useState(false);
+  return (
+    <div className="relative mt-2 aspect-[9/16] w-full overflow-hidden rounded-2xl border bg-black shadow-sm">
+      {playing ? (
+        <iframe
+          className="absolute inset-0 h-full w-full"
+          src="https://www.youtube.com/embed/iq2kVUs_ZLY?autoplay=1&rel=0"
+          title="1 Website = Sare FREE AI Tools! — Bharat AI Sathi YouTube Short"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowFullScreen
+          referrerPolicy="strict-origin-when-cross-origin"
+        />
+      ) : (
+        <button
+          type="button"
+          onClick={() => setPlaying(true)}
+          className="group absolute inset-0 h-full w-full cursor-pointer"
+          aria-label="YouTube video chalao: 1 Website = Sare FREE AI Tools!"
+        >
+          <img
+            src="https://i.ytimg.com/vi/iq2kVUs_ZLY/hqdefault.jpg"
+            alt="1 Website = Sare FREE AI Tools! — Bharat AI Sathi"
+            className="absolute inset-0 h-full w-full object-cover"
+            loading="lazy"
+          />
+          <span className="absolute inset-x-0 top-0 bg-gradient-to-b from-black/70 to-transparent p-3 text-left text-sm font-semibold text-white">
+            1 Website = Sare FREE AI Tools!
+          </span>
+          <span className="absolute inset-0 flex items-center justify-center">
+            <span className="flex h-16 w-16 items-center justify-center rounded-full bg-red-600 shadow-lg transition-transform group-hover:scale-110">
+              <Play className="ml-1 h-8 w-8 fill-white text-white" />
+            </span>
+          </span>
+        </button>
+      )}
+    </div>
+  );
+}
+
 function ServicesPage() {
   return (
     <div className="flex min-h-screen flex-col">
@@ -207,17 +249,7 @@ function ServicesPage() {
               </a>
             </Button>
             <p className="mt-6 text-center text-sm font-semibold">YouTube te vi vekho</p>
-            <div className="relative mt-2 aspect-[9/16] w-full overflow-hidden rounded-2xl border bg-black shadow-sm">
-              <iframe
-                className="absolute inset-0 h-full w-full"
-                src="https://www.youtube.com/embed/iq2kVUs_ZLY"
-                title="1 Website = Sare FREE AI Tools! — Bharat AI Sathi YouTube Short"
-                loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowFullScreen
-                referrerPolicy="strict-origin-when-cross-origin"
-              />
-            </div>
+            <YoutubeFacade />
           </div>
         </section>
 
