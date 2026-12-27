@@ -184,15 +184,16 @@ function ServicesPage() {
               </a>
             </Button>
           </div>
-          <div className="mx-auto w-full max-w-[320px]">
+          <div className="mx-auto w-full max-w-[340px]">
             <div className="relative aspect-[9/16] w-full overflow-hidden rounded-2xl border bg-black shadow-sm">
-              <iframe
-                title="Bharat AI Sathi services Facebook reel"
-                src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1514398580837248%2F&show_text=false&width=320"
-                className="absolute inset-0 h-full w-full"
-                loading="lazy"
-                allow="encrypted-media; picture-in-picture; web-share"
-                allowFullScreen
+              <video
+                className="absolute inset-0 h-full w-full object-cover"
+                src="/services-promo-reel.mp4"
+                poster="/services-promo-reel-poster.jpg"
+                controls
+                playsInline
+                preload="metadata"
+                aria-label="Bharat AI Sathi services video"
               />
             </div>
           </div>
