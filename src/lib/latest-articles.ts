@@ -4,6 +4,13 @@
 // BLOG_POSTS, so update it whenever a newer post is published.
 export const LATEST_ARTICLES = [
   {
+    slug: "janam-praman-patra-birth-certificate-kaise-banayein-21-din-ka-niyam-late-registration-aur-correction",
+    title: "Janam praman patra (birth certificate) kaise banayein: 21 din ka niyam, late registration aur correction",
+    description:
+      "Bachche ka janam praman patra samay par kaise banwayein, 21 din ke andar muft registration, der ho jaane par late registration ke niyam, naam baad mein jodna aur galti sudharna — poori jaankari simple Hinglish mein.",
+    category: "Government Services",
+  },
+  {
     slug: "ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka",
     title: "Ration card mein naam jodna, naam katwana aur correction kaise karein: documents aur poora tareeka",
     description:
@@ -16,12 +23,5 @@ export const LATEST_ARTICLES = [
     description:
       "Phone se hi form wali photo aur signature ka size kam-zyada karna, documents ko saaf scan karke ek PDF banana, file size aur format jaanchna aur upload rejection ki aam wajahen taalna — bina computer ke, step-by-step.",
     category: "Online Forms",
-  },
-  {
-    slug: "sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan",
-    title: "Sarkari yojana ke liye documents taiyar karne ki poori checklist: Aadhaar, bank, aay praman aur aam galtiyaan",
-    description:
-      "Kisi bhi sarkari yojana ka form bharne se pehle Aadhaar, bank account, aay praman, niwas aur category certificate kaise jaanchein, naam ki spelling mismatch kaise pakdein aur rejection ki aam wajahen kaise taalain.",
-    category: "Government Services",
   },
 ] as const;

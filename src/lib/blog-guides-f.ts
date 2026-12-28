@@ -28,6 +28,104 @@ const G = (
 
 export const GUIDE_POSTS_F: BlogPost[] = [
   G(
+    "Janam praman patra (birth certificate) kaise banayein: 21 din ka niyam, late registration aur correction",
+    "Bachche ka janam praman patra samay par kaise banwayein, 21 din ke andar muft registration, der ho jaane par late registration ke niyam, naam baad mein jodna aur galti sudharna — poori jaankari simple Hinglish mein.",
+    "Government Services",
+    "2026-12-28",
+    9,
+    `Bachche ke janam ke baad sabse pehla sarkari kagaz jo banta hai, woh hai janam praman patra, jise aam bol-chaal mein birth certificate kehte hain. School admission, Aadhaar, ration card mein naam jodna, passport — har jagah yahi kagaz janam tithi aur janam sthan ka saboot banta hai. Phir bhi bahut se parivaar ise banwana taal dete hain, aur jab school ya kisi form ke samay zaroorat padti hai, tab pata chalta hai ki der ho chuki hai aur process lamba ho gaya hai.
+
+Is guide mein hum samjhayenge ki janam praman patra kahan aur kaise banta hai, 21 din ka niyam kya hai, agar der ho jaaye toh late registration kaise hota hai, naam baad mein kaise jodein, aur galti ho jaaye toh correction kaise karwayein. Ek baat pehle saaf kar dein — janam ka panjikaran (registration) usi jagah ke Registrar ke paas hota hai jahan bachche ka janam hua tha, aur fees aur documents rajya ke niyamon ke hisaab se thode alag ho sakte hain. Yeh guide aapko sahi disha aur taiyari degi, lekin final niyam apne rajya ke official portal ya sthaniya Registrar daftar se hi confirm karein. Bharat AI Sathi kisi sarkari vibhaag se juda nahi hai aur certificate milne ki guarantee nahi deta.
+
+## Janam praman patra kyun zaroori hai
+
+- 1 October 2023 ya uske baad paida hue bachchon ke liye janam praman patra hi janam tithi aur janam sthan ka ekmaatra sarkari saboot mana jaata hai — school admission, Aadhaar, passport, driving licence, voter list aur sarkari naukri jaise kaamon mein.
+- Ration card mein navjaat ka naam jodne ke liye bhi aksar janam praman patra maanga jaata hai. Is vishay par hamari guide "Ration card mein naam jodna, naam katwana aur correction kaise karein" (/blog/ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka) padh sakte hain.
+- Bina registration ke baad mein har kaam mein affidavit aur daftar ke chakkar badh jaate hain, isliye samay par banwana hi sabse aasaan raasta hai.
+
+## 21 din ka niyam: samay par registration bilkul muft
+
+Registration of Births and Deaths Act ke tahat har janam ki soochna 21 din ke andar us kshetra ke Registrar ko deni hoti hai jahan janam hua tha. 21 din ke andar registration muft hota hai, aur registration poora hone ke baad pehla certificate bhi muft milta hai — niyamon ke hisaab se saat din ke andar, kagaz par ya electronic roop mein.
+
+### Aspataal mein janam ho toh
+
+Agar bachcha aspataal ya nursing home mein paida hua hai, toh aam taur par aspataal khud janam ki soochna Registrar ko bhej deta hai. Aapko bas itna karna hai:
+
+- Aspataal mein mata-pita ke naam ki spelling, pata aur mobile number sahi-sahi likhwayein, kyunki certificate par wahi chhapega.
+- Discharge ke samay poochhein ki janam registration bhej diya gaya hai ya nahi, aur koi registration number ya SMS aaya ho toh use sambhaal kar rakhein.
+- Certificate milne par naam, janam tithi, janam sthan aur mata-pita ke naam dhyaan se jaanchein. Galti dikhe toh turant sudhar ke liye kahein — shuru mein sudhar aasaan hota hai.
+
+### Ghar par janam ho toh
+
+Ghar par janam hone par parivaar ke mukhiya ya mata-pita ko khud soochna deni hoti hai. Kai rajyon mein yeh kaam kendriya Civil Registration System (CRS) portal dc.crsorgi.gov.in par "General Public Signup" karke online ho jaata hai; kuchh rajya aur bade shahar apna alag portal chalate hain. Agar online suvidha na mile, toh nagar palika, gram panchayat ya apne kshetra ke Registrar daftar mein jaakar form bharein. Nazdeeki Common Service Centre (CSC) ya Sewa Kendra se bhi sahi process confirm kar sakte hain.
+
+## Kaunse documents lagenge
+
+Documents rajya ke hisaab se badal sakte hain, lekin aam taur par yeh taiyar rakhein:
+
+- Aspataal ka discharge card ya janam soochna ki copy, agar aspataal mein janam hua ho.
+- Mata-pita dono ke Aadhaar card ki copy.
+- Pata praman — Aadhaar, voter card, ration card ya bijli bill jaisa koi kagaz jo rajya maange.
+- Vivah praman patra, agar maanga jaaye.
+- Ghar par janam ki haalat mein rajya ke niyam ke hisaab se ghoshna ya gawah ki jaankari maangi ja sakti hai.
+
+Documents ki saaf scan copy ya PDF pehle se taiyar rakhne se online form bharte samay rukawat nahi aati. Mobile se saaf PDF banana ho toh Bharat AI Sathi ka free Document PDF Maker (/document-pdf-maker) istemal kar sakte hain. Kaunse kagaz kis yojana mein lagte hain, iski poori taiyari ke liye hamari documents checklist wali guide (/blog/sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan) bhi kaam aayegi.
+
+## Agar 21 din nikal jaayein: late registration
+
+Der ho jaane par bhi registration ho sakta hai, bas process dheere-dheere lamba hota jaata hai. Aam taur par niyam is prakar hain:
+
+- 22 se 30 din ke beech: nirdharit late fee dekar registration ho jaata hai.
+- 30 din se 1 saal ke beech: District Registrar ya nirdharit adhikari ki likhit anumati, late fee aur self-attested document lagta hai.
+- 1 saal se zyada der: magistrate ke aadesh ke baad hi registration hota hai, aur adhikari ka star der ke hisaab se badhta hai. 1 October 2026 se laagu hue badlaav ke baad do saal se zyada purane janam ke liye Judicial Magistrate ka aadesh chahiye hota hai.
+
+Late fee ki raashi har rajya apne niyamon se tay karta hai, isliye koi ek raashi sab jagah laagu nahi hoti — apne rajya ke portal ya Registrar daftar se sahi fees confirm karein. Der jitni zyada hogi, kagaz aur jaanch utni hi zyada hogi, isliye jaise hi yaad aaye, process shuru kar dein. Bade bachchon ya vayaskon ka janam praman patra banwana ho toh pehle Registrar daftar se yeh confirm karein ki janam pehle se darj toh nahi hai; kai baar purana record mil jaata hai aur sirf copy nikalwani padti hai.
+
+## Bachche ka naam baad mein jodna
+
+Kai baar registration ke samay bachche ka naam tay nahi hota aur certificate bina naam ke ban jaata hai. Aisi haalat mein naam baad mein joda ja sakta hai — model niyamon ke hisaab se registration ke 12 mahine ke andar naam jodna muft hota hai, uske baad rajya ke niyam ke hisaab se fees lag sakti hai. Naam jodne ke liye wahi Registrar daftar ya portal istemal hota hai jahan registration hua tha. Naam ki spelling Aadhaar aur school record mein ek jaisi rakhein, warna aage har form mein mismatch ki dikkat aayegi.
+
+## Galti ho jaaye toh correction kaise karein
+
+Naam ki spelling, janam tithi ya mata-pita ke naam mein galti ho toh sudhar usi Registrar ke paas hota hai jahan registration darj hai. Aam taur par yeh kagaz lagte hain:
+
+- Galat certificate ki copy.
+- Sahi jaankari ka saboot — aspataal record, Aadhaar, school record ya jo document rajya maange.
+- Sudhar ke liye aavedan form aur nirdharit fees.
+
+Ek baat dhyaan rakhein: janam tithi jaise mool tathya badalna aasaan nahi hota aur uske liye majboot saboot aur adhikari ki jaanch lagti hai. Isliye certificate milte hi har jaankari jaanch lena sabse badi bachat hai. Agar Registrar ka faisla aapke paksh mein na ho, toh niyamon ke tahat District Registrar ke paas appeal ka praavdhaan bhi hai; uski samay-seema aur process daftar se confirm karein.
+
+## Certificate download aur copy kaise milegi
+
+Registration ke baad certificate CRS portal dc.crsorgi.gov.in ya apne rajya ke portal se registration number aur OTP ke zariye download ho sakta hai, jahan yeh suvidha uplabdh ho. Extra copy chahiye ho toh rajya ke niyam ke hisaab se chhoti fees lag sakti hai. Download ki gayi PDF ko phone mein surakshit folder mein rakhein aur ek print ghar par bhi rakhein, taaki school ya form ke samay dhoondhna na pade.
+
+## Aam galtiyaan jinse bachein
+
+- 21 din ka samay nikal jaana: sabse aam aur sabse mehengi galti. Janam ke turant baad calendar mein reminder laga lein.
+- Mata-pita ke naam ki spelling Aadhaar se alag likhwana: baad mein har jagah mismatch hota hai.
+- Galat jagah apply karna: registration janam sthan ke Registrar ke paas hota hai, vartamaan pate wale daftar mein nahi. Doosre shahar mein janam hua ho toh wahi ke record se certificate milega.
+- Nakli website par fees bharna: janam praman patra sirf sarkari Registrar aur official portal (dc.crsorgi.gov.in ya rajya ka gov.in portal) se banta hai. Kisi anjaan website ya vyakti ko Aadhaar number, OTP ya paise na dein.
+- Certificate milne par jaanch na karna: chhoti spelling galti baad mein badi pareshaani banti hai.
+
+## Aam sawaal (FAQ)
+
+### Kya janam praman patra online ban sakta hai?
+Kai rajyon mein ghar par hue janam ki soochna aur certificate download CRS portal ya rajya portal se online ho jaata hai. Aspataal janam mein soochna aam taur par aspataal bhejta hai. Late registration aur correction ke liye aksar Registrar daftar jaana padta hai.
+
+### Fees kitni lagti hai?
+21 din ke andar registration aur pehla certificate muft hai. Uske baad late fee aur extra copy ki fees rajya ke niyamon se tay hoti hai, isliye sahi raashi official portal ya daftar se confirm karein.
+
+### Bachcha doosre shahar mein paida hua tha, ab hum kahin aur rehte hain. Certificate kahan se milega?
+Record janam sthan ke Registrar ke paas hota hai. Online download uplabdh ho toh kahin se bhi mil sakta hai, warna janam sthan ke daftar ya wahan ke portal se hi copy/correction hoga.
+
+### Naam tay nahi hai, kya registration ruk jaayega?
+Nahi. Bina naam ke registration ho sakta hai aur naam baad mein nirdharit samay ke andar joda ja sakta hai. Registration samay par karwana naam tay hone se zyada zaroori hai.
+
+## Nishkarsh
+
+Janam praman patra bachche ka sabse pehla aur sabse kaam ka sarkari kagaz hai. 21 din ke andar registration muft aur aasaan hai; der hone par fees, anumati aur magistrate tak ke chakkar badh jaate hain. Aspataal janam mein discharge ke samay registration confirm karein, ghar par janam ho toh CRS portal ya sthaniya Registrar se samay par soochna dein, certificate milte hi har jaankari jaanchein, aur PDF surakshit rakhein. Sarkari yojanaon ke liye apni paatrata aur documents ki taiyari jaanchni ho toh Bharat AI Sathi ka free Mera Haq Checker (/mera-haq-checker) bhi dekh sakte hain. Final niyam, fees aur documents hamesha apne rajya ke official portal ya Registrar daftar se confirm karein.`,
+  ),
+  G(
     "Ration card mein naam jodna, naam katwana aur correction kaise karein: documents aur poora tareeka",
     "Bachche ya nayi bahu ka naam ration card mein jodna ho, kisi sadasya ka naam katwana ho ya naam ki spelling theek karni ho — kaunse documents lagenge, online aur offline apply kaise karein aur application reject kyun hoti hai, poori jaankari simple Hinglish mein.",
     "Government Services",
