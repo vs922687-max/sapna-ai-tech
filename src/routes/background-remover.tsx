@@ -4,7 +4,7 @@ import { Copy, Download, Eraser, ImagePlus, Share2, ShieldCheck } from "lucide-r
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
-import { BG_PAGE_URL, bgShareText, cleanAlpha, fitSize, floodFillRemove, outputFilename, pickModel } from "@/lib/background-remover";
+import { BG_PAGE_URL, bgShareText, fitSize, refineAlpha, floodFillRemove, outputFilename, pickModel } from "@/lib/background-remover";
 
 const TITLE = "Free Image Background Remover — Transparent PNG Online | Bharat AI Sathi";
 const DESCRIPTION = "Remove image background free online and download a transparent PNG. No login, no watermark, and your photo never leaves your device.";
@@ -42,7 +42,7 @@ async function cleanEdges(blob: Blob): Promise<Blob> {
   const ctx = canvas.getContext("2d"); if (!ctx) return blob;
   ctx.drawImage(bitmap, 0, 0);
   const img = ctx.getImageData(0, 0, canvas.width, canvas.height);
-  img.data.set(cleanAlpha(img.data));
+  img.data.set(refineAlpha(img.data, canvas.width, canvas.height));
   ctx.putImageData(img, 0, 0);
   return new Promise((resolve) => canvas.toBlob((b) => resolve(b ?? blob), "image/png"));
 }
@@ -50,15 +50,14 @@ async function cleanEdges(blob: Blob): Promise<Blob> {
 async function removeWithAi(file: File, onProgress: (msg: string) => void): Promise<Blob> {
   // Lazy-load the AI model only when the user clicks Remove. The model runs
   // in the browser; the photo is never uploaded to any server.
-  // Phones get the smaller quint8 model: the fp16 model (~88MB) often
-  // fails or runs out of memory on phones, which used to drop users to the
-  // weak plain-colour fallback and bad results. If the first model fails,
-  // retry with the other model before giving up.
+  // Quality first: fp16 keeps subject parts (phone in hand, hair) that the
+  // smaller quint8 model drops. If fp16 fails/OOMs, retry quint8 before
+  // giving up to the plain-colour fallback.
   const nav = navigator as Navigator & { deviceMemory?: number; connection?: { saveData?: boolean } };
   const mobile = /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
   const first = pickModel({ mobile, deviceMemory: nav.deviceMemory, saveData: nav.connection?.saveData });
   const models = first === "isnet_fp16" ? ["isnet_fp16", "isnet_quint8"] : ["isnet_quint8", "isnet_fp16"];
-  const input = await downscale(file, mobile ? 1280 : 1600);
+  const input = await downscale(file, mobile ? 1600 : 2048);
   const cdns = [
     "https://esm.sh/@imgly/background-removal@1.7.0",
     "https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.7.0/+esm",
