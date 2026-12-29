@@ -50,6 +50,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/work", changefreq: "weekly", priority: "0.9" },
           { path: "/work/marketplace", changefreq: "weekly", priority: "0.8" },
 
+          { path: "/sathi-agent", changefreq: "weekly", priority: "0.95" },
           { path: "/services", changefreq: "weekly", priority: "0.9" },
           { path: "/pricing", changefreq: "monthly", priority: "0.8" },
           { path: "/blog", changefreq: "weekly", priority: "0.6" },
@@ -68,6 +69,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/deadline-reminder", changefreq: "weekly", priority: "0.8" },
           { path: "/document-pdf-maker", changefreq: "weekly", priority: "0.8" },
           { path: "/background-remover", changefreq: "weekly", priority: "0.8" },
+          { path: "/thumbnail-maker", changefreq: "weekly", priority: "0.9" },
           { path: "/english-speaking-practice", changefreq: "weekly", priority: "0.8" },
           { path: "/voice-to-text-notes", changefreq: "weekly", priority: "0.8" },
           { path: "/gov/forms", changefreq: "weekly", priority: "0.8" },
