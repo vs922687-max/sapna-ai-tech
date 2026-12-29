@@ -126,6 +126,7 @@ function Hero({ query, onQuery }: { query: string; onQuery: (value: string) => v
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/document-pdf-maker"><FileText className="h-4 w-4" /> Document PDF Maker</Link></Button>
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/background-remover">Background Remover</Link></Button>
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/thumbnail-maker"><Image className="h-4 w-4" /> Thumbnail Maker <span className="rounded bg-primary px-1.5 py-0.5 text-[9px] font-bold text-primary-foreground">NEW</span></Link></Button>
+              <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/banner-maker"><Image className="h-4 w-4" /> Banner Maker <span className="rounded bg-primary px-1.5 py-0.5 text-[9px] font-bold text-primary-foreground">NEW</span></Link></Button>
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/english-speaking-practice">English Speaking Practice</Link></Button>
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/voice-to-text-notes">Voice to Text Notes</Link></Button>
             </div>
