@@ -28,6 +28,106 @@ const G = (
 
 export const GUIDE_POSTS_F: BlogPost[] = [
   G(
+    "Voter ID card kaise banayein: Form 6 se naya naam, Form 8 se correction aur e-EPIC download",
+    "18 saal ke baad voter list mein naam kaise jodein, Form 6 aur Form 8 mein kya farak hai, kaunse documents lagenge, application status kaise dekhein aur e-EPIC card phone par kaise download karein — poori jaankari simple Hinglish mein.",
+    "Government Services",
+    "2026-12-29",
+    9,
+    `Chunaav ke din polling booth par jaakar pata chale ki voter list mein naam hi nahi hai, toh us din kuchh nahi ho sakta. Voter ID card (EPIC) haath mein hona hi kaafi nahi hai — asal baat yeh hai ki aapka naam us kshetra ki voter list (electoral roll) mein darj ho jahan aap rehte hain. 18 saal poore karne wale naujawan, nayi jagah shift hue parivaar, aur shaadi ke baad sasuraal aayi ladkiyaan — in sabke liye naam judwana ya theek karwana zaroori hota hai, aur yeh kaam bilkul muft hota hai.
+
+Is guide mein hum samjhayenge ki naya voter registration Form 6 se kaise hota hai, naam ya pata theek karna ho toh Form 8 kab bharna hai, kaunse documents taiyar rakhein, application ka status kaise dekhein, aur digital voter card yani e-EPIC phone par kaise download karein. Ek baat pehle saaf kar dein — Bharat AI Sathi kisi sarkari vibhaag ya Chunaav Aayog se juda nahi hai aur naam judne ki guarantee nahi deta. Final jaanch aur faisla Electoral Registration Officer (ERO) aur aapke kshetra ke Booth Level Officer (BLO) ke paas hota hai. Apply hamesha sirf official portal voters.eci.gov.in ya ECINet app par karein, kisi agent ko paise na dein.
+
+## Pehle yeh jaanchein: naam list mein hai ya nahi
+
+Apply karne se pehle do minute nikaal kar yeh jaanch lein ki aapka naam pehle se voter list mein toh nahi hai. Official portal voters.eci.gov.in par "Search in Electoral Roll" ka option milta hai, jahan EPIC number ya naam, umar aur rajya daal kar search kar sakte hain. Agar naam mil jaaye aur details sahi hon, toh dobara apply karne ki zaroorat nahi — bas e-EPIC download karke sambhaal lein. Agar naam kisi purane pate par darj hai, toh naya Form 6 bharne ke bajaye Form 8 se pata shift karwayein. Ek hi vyakti ke do jagah naam hona galat hai aur baad mein pareshani ban sakta hai.
+
+## Kaunsa form kab bharna hai
+
+- **Form 6** — pehli baar voter banne ke liye. Jo nagrik 18 saal ke ho gaye hain ya qualifying date (1 January, 1 April, 1 July ya 1 October) tak 18 ke ho jaayenge, woh pehle se apply kar sakte hain.
+- **Form 8** — pehle se voter hain aur kuchh badalna hai: ghar shift hua (usi kshetra mein ya dusre kshetra mein), naam ki spelling, janam tithi, photo ya rishtedaar ke naam mein galti, mobile number update, ya khoya/kharaab card dobara chahiye (replacement EPIC).
+- **Form 7** — kisi naam ko list se hatane ke liye aapatti ya darkhast, jaise kisi sadasya ki mrityu ho gayi ho ya naam do jagah darj ho.
+- **Form 6A** — videsh mein rehne wale Bharatiya nagrikon ke liye, jinhone kisi aur desh ki nagrikta nahi li hai.
+
+Sabse aam galti yahi hoti hai ki pata badalne par log naya Form 6 bhar dete hain. Isse purani entry bhi rehti hai aur nayi darkhast bhi atak sakti hai. Shift ya correction hamesha Form 8 se karein.
+
+## Documents pehle taiyar rakhein
+
+Online form bharte samay photo aur documents upload karne padte hain, isliye pehle taiyari kar lein:
+
+- **Photo** — haal ki saaf passport-size photo, safed ya halki background par, chehra saaf dikhna chahiye.
+- **Umar ka saboot** — janam praman patra, 10th ki marksheet, Aadhaar ya PAN jaise documents mein se jo portal maange. Janam praman patra banwana ho toh hamari guide "Janam praman patra (birth certificate) kaise banayein" (/blog/janam-praman-patra-birth-certificate-kaise-banayein-21-din-ka-niyam-late-registration-aur-correction) padh sakte hain.
+- **Pate ka saboot** — Aadhaar, ration card, bank passbook, bijli/paani ka bill ya kiraye ka agreement jaisa koi document jismein vartamaan pata saaf likha ho. Ration card se juda kaam ho toh "Ration card mein naam jodna, naam katwana aur correction kaise karein" (/blog/ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka) guide kaam aayegi.
+- **Mobile number** — apna chalu mobile number, kyunki login, OTP aur e-EPIC download sab isi se judta hai.
+
+Photo ya document ki file badi ho ya size match na kare, toh hamare muft tools kaam aayenge — photo ka size theek karne ke liye Photo/Signature Size tool (/photo-signature-size) aur kagazon ki ek saaf PDF banane ke liye Document PDF Maker (/document-pdf-maker) use kar sakte hain. Documents ki taiyari ki poori checklist ke liye "Sarkari yojana ke liye documents taiyar karne ki poori checklist" (/blog/sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan) bhi padhein.
+
+## Form 6 step-by-step: naya voter registration
+
+1. Phone ya computer par official portal **voters.eci.gov.in** kholein, ya ECINet app download karein. Dhyaan dein — address mein "eci.gov.in" zaroor ho, milte-julte nakli address par apni jaankari na dein.
+2. Mobile number se sign up / login karein. OTP sirf official portal par hi daalein, kisi vyakti ko phone par OTP kabhi na batayein.
+3. **Form 6** chunein — "New registration for general electors" jaisa option dikhega.
+4. Apna naam, janam tithi, ling, mata-pita ya pati/patni ka naam aur vartamaan pata bilkul waisa likhein jaisa documents mein hai. Naam ki spelling mein ek akshar ka farak bhi baad mein correction ka chakkar ban jaata hai.
+5. Photo, umar ka saboot aur pate ka saboot upload karein. Tasveer dhundli ya kati hui na ho.
+6. Form submit karne se pehle poora preview dhyaan se padhein, phir submit karein.
+7. Submit hone par jo **reference number** mile, use screenshot karke aur kagaz par likh kar sambhaal lein. Status dekhne ke liye yahi number chahiye hoga.
+
+Offline tareeka bhi hai — apne kshetra ke BLO ya ERO daftar se form lekar bhara ja sakta hai. Jo log online mein sahaj nahi hain, unke liye BLO se milna sabse aasaan raasta hai.
+
+## Form 8: correction, shift aur replacement card
+
+Naam ki spelling galat hai, photo purani hai, ghar badal gaya hai ya card kho gaya hai — yeh sab Form 8 se hota hai. Portal par login karke Form 8 chunein, apna EPIC number daalein, phir woh option chunein jo aapke kaam ka hai: shifting of residence, correction of entries, replacement EPIC ya mobile number update. Jo badlaav maang rahe hain, uska saboot upload karein — jaise naya pata ho toh naye pate ka document, janam tithi theek karni ho toh janam praman patra ya marksheet. Bina saboot ke correction ki darkhast aksar wapas aa jaati hai.
+
+## Submit ke baad kya hota hai: BLO jaanch aur status
+
+Form submit hona hi antim kadam nahi hai. Aapke kshetra ka BLO aam taur par ghar aakar ya phone par jaankari ki jaanch karta hai, isliye form mein diya mobile number chalu rakhein aur ghar par koi mile iska dhyaan rakhein. Jaanch ke baad ERO darkhast manzoor ya asweekar karta hai.
+
+Status dekhne ke liye portal par "Track Application" mein apna reference number daalein. Wahan dikhega ki darkhast kis stage par hai. Naam manzoor hone ke baad voter list mein jud jaata hai, EPIC card aam taur par dak (speed post) se pate par bheja jaata hai, aur digital e-EPIC turant download ho sakta hai. Is poori seva ke liye koi fees nahi lagti — koi paise maange toh samjhein kuchh galat hai.
+
+## e-EPIC download: digital voter card phone mein
+
+e-EPIC voter card ki official digital PDF hai, jo phone mein rakh sakte hain aur zaroorat par print bhi kar sakte hain. Download ke liye portal par login karke "Download e-EPIC" chunein, apna EPIC number aur rajya daalein. OTP us mobile number par jaayega jo voter record se juda hai. Agar OTP na aaye ya number purana ho gaya ho, toh pehle Form 8 se mobile number update karein, manzoor hone ke baad dobara download karein. Card ki PDF kisi anjaan vyakti ko WhatsApp par na bhejein — ismein aapki personal jaankari hoti hai.
+
+## Aam galtiyaan jinse darkhast atakti hai
+
+- Pata badalne par Form 8 ki jagah naya Form 6 bhar dena, jisse do entry ban jaati hain.
+- Naam ya janam tithi documents se alag likhna — khaaskar angrezi spelling mein farak.
+- Dhundli photo ya purani photo upload karna, jismein chehra pehchanna mushkil ho.
+- Pate ka saboot kisi aur ke naam ka ya purane pate ka laga dena.
+- Reference number sambhaal kar na rakhna, phir status dekhne mein pareshani.
+- BLO ki jaanch ke samay ghar band milna ya phone band rehna.
+- Kisi agent ya nakli website ko paise de dena — yeh seva muft hai, sirf official portal use karein.
+
+## Aksar poochhe jaane wale sawal
+
+### Kya voter ID banwane ki koi fees lagti hai?
+
+Nahi. Form 6, Form 8, voter card aur e-EPIC download — sab muft hain. Koi fees maange toh woh official seva nahi hai.
+
+### 18 saal poore hone se pehle apply kar sakte hain kya?
+
+Haan. Qualifying dates 1 January, 1 April, 1 July aur 1 October hain. Agar aap inmein se kisi date tak 18 ke ho jaayenge, toh pehle se Form 6 bhar sakte hain. Naam usi qualifying date ke hisaab se list mein judega.
+
+### Card kho gaya hai, kya dobara Form 6 bharna padega?
+
+Nahi. Card kho jaaye ya kharaab ho jaaye toh Form 8 mein replacement EPIC ka option chunein. Tab tak e-EPIC download karke kaam chala sakte hain.
+
+### Shaadi ke baad ladki ka naam sasuraal ki list mein kaise judega?
+
+Agar pehle se voter hai, toh Form 8 se pata shift karwayein aur zaroorat ho toh naam/rishtedaar ki jaankari bhi theek karwayein. Naya Form 6 na bharein, warna do jagah naam ho jaayega.
+
+### Naam list mein hai par card nahi mila, vote daal sakte hain kya?
+
+Vote ke liye asal shart voter list mein naam hona hai. Chunaav ke samay polling booth par pehchaan ke liye jo documents maane jaate hain, unki soochi Chunaav Aayog us samay jaari karta hai — isliye chunaav se pehle apna naam list mein jaanch lein aur e-EPIC sambhaal kar rakhein.
+
+### Madad kahan milegi?
+
+Official portal voters.eci.gov.in, ECINet app, apne kshetra ke BLO/ERO daftar, aur voter helpline 1950 (mobile se dial karte samay pehle apne shahar ka STD code lagayein). Koi bhi jaankari sirf inhi official zariyon se confirm karein.
+
+## Aakhri salah
+
+Voter list mein naam judwana ek baar ka kaam hai, lekin chunaav ke aas-paas bheed aur samay ki kami ho jaati hai. 18 saal poore hote hi, ya ghar shift hote hi, Form 6 ya Form 8 bhar dein, reference number sambhaal lein, aur manzoori ke baad e-EPIC phone mein rakh lein. Documents ki taiyari aur photo-size jaise chhote kaamon ke liye Bharat AI Sathi ke muft tools (/photo-signature-size aur /document-pdf-maker) aapka samay bacha sakte hain — lekin apply hamesha official portal par hi karein.`,
+  ),
+  G(
     "Janam praman patra (birth certificate) kaise banayein: 21 din ka niyam, late registration aur correction",
     "Bachche ka janam praman patra samay par kaise banwayein, 21 din ke andar muft registration, der ho jaane par late registration ke niyam, naam baad mein jodna aur galti sudharna — poori jaankari simple Hinglish mein.",
     "Government Services",

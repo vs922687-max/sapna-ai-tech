@@ -4,6 +4,13 @@
 // BLOG_POSTS, so update it whenever a newer post is published.
 export const LATEST_ARTICLES = [
   {
+    slug: "voter-id-card-kaise-banayein-form-6-se-naya-naam-form-8-se-correction-aur-e-epic-download",
+    title: "Voter ID card kaise banayein: Form 6 se naya naam, Form 8 se correction aur e-EPIC download",
+    description:
+      "18 saal ke baad voter list mein naam kaise jodein, Form 6 aur Form 8 mein kya farak hai, kaunse documents lagenge, application status kaise dekhein aur e-EPIC card phone par kaise download karein — poori jaankari simple Hinglish mein.",
+    category: "Government Services",
+  },
+  {
     slug: "janam-praman-patra-birth-certificate-kaise-banayein-21-din-ka-niyam-late-registration-aur-correction",
     title: "Janam praman patra (birth certificate) kaise banayein: 21 din ka niyam, late registration aur correction",
     description:
@@ -16,12 +23,5 @@ export const LATEST_ARTICLES = [
     description:
       "Bachche ya nayi bahu ka naam ration card mein jodna ho, kisi sadasya ka naam katwana ho ya naam ki spelling theek karni ho — kaunse documents lagenge, online aur offline apply kaise karein aur application reject kyun hoti hai, poori jaankari simple Hinglish mein.",
     category: "Government Services",
-  },
-  {
-    slug: "mobile-se-sarkari-form-ke-liye-photo-signature-aur-document-pdf-sahi-size-mein-kaise-banayein",
-    title: "Mobile se sarkari form ke liye photo, signature aur document PDF sahi size mein kaise banayein",
-    description:
-      "Phone se hi form wali photo aur signature ka size kam-zyada karna, documents ko saaf scan karke ek PDF banana, file size aur format jaanchna aur upload rejection ki aam wajahen taalna — bina computer ke, step-by-step.",
-    category: "Online Forms",
   },
 ] as const;
