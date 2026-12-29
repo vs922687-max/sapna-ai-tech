@@ -16,6 +16,7 @@ import { Route as AgreementRouteImport } from './routes/agreement'
 import { Route as AiPolicyRouteImport } from './routes/ai-policy'
 import { Route as AuthRouteImport } from './routes/auth'
 import { Route as BackgroundRemoverRouteImport } from './routes/background-remover'
+import { Route as BannerMakerRouteImport } from './routes/banner-maker'
 import { Route as BlogRouteImport } from './routes/blog'
 import { Route as BlogWriterRouteImport } from './routes/blog-writer'
 import { Route as BusinessRouteImport } from './routes/business'
@@ -152,6 +153,11 @@ const AuthRoute = AuthRouteImport.update({
 const BackgroundRemoverRoute = BackgroundRemoverRouteImport.update({
   id: '/background-remover',
   path: '/background-remover',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BannerMakerRoute = BannerMakerRouteImport.update({
+  id: '/banner-maker',
+  path: '/banner-maker',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogRoute = BlogRouteImport.update({
@@ -675,6 +681,7 @@ export interface FileRoutesByFullPath {
   '/ai-policy': typeof AiPolicyRoute
   '/auth': typeof AuthRoute
   '/background-remover': typeof BackgroundRemoverRoute
+  '/banner-maker': typeof BannerMakerRoute
   '/blog': typeof BlogRouteWithChildren
   '/blog-writer': typeof BlogWriterRoute
   '/business': typeof BusinessRouteWithChildren
@@ -786,6 +793,7 @@ export interface FileRoutesByTo {
   '/ai-policy': typeof AiPolicyRoute
   '/auth': typeof AuthRoute
   '/background-remover': typeof BackgroundRemoverRoute
+  '/banner-maker': typeof BannerMakerRoute
   '/blog-writer': typeof BlogWriterRoute
   '/chat': typeof ChatRoute
   '/coder': typeof CoderRoute
@@ -890,6 +898,7 @@ export interface FileRoutesById {
   '/ai-policy': typeof AiPolicyRoute
   '/auth': typeof AuthRoute
   '/background-remover': typeof BackgroundRemoverRoute
+  '/banner-maker': typeof BannerMakerRoute
   '/blog': typeof BlogRouteWithChildren
   '/blog-writer': typeof BlogWriterRoute
   '/business': typeof BusinessRouteWithChildren
@@ -1003,6 +1012,7 @@ export interface FileRouteTypes {
     | '/ai-policy'
     | '/auth'
     | '/background-remover'
+    | '/banner-maker'
     | '/blog'
     | '/blog-writer'
     | '/business'
@@ -1114,6 +1124,7 @@ export interface FileRouteTypes {
     | '/ai-policy'
     | '/auth'
     | '/background-remover'
+    | '/banner-maker'
     | '/blog-writer'
     | '/chat'
     | '/coder'
@@ -1217,6 +1228,7 @@ export interface FileRouteTypes {
     | '/ai-policy'
     | '/auth'
     | '/background-remover'
+    | '/banner-maker'
     | '/blog'
     | '/blog-writer'
     | '/business'
@@ -1329,6 +1341,7 @@ export interface RootRouteChildren {
   AiPolicyRoute: typeof AiPolicyRoute
   AuthRoute: typeof AuthRoute
   BackgroundRemoverRoute: typeof BackgroundRemoverRoute
+  BannerMakerRoute: typeof BannerMakerRoute
   BlogRoute: typeof BlogRouteWithChildren
   BlogWriterRoute: typeof BlogWriterRoute
   BusinessRoute: typeof BusinessRouteWithChildren
@@ -1438,6 +1451,13 @@ declare module '@tanstack/react-router' {
       path: '/background-remover'
       fullPath: '/background-remover'
       preLoaderRoute: typeof BackgroundRemoverRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/banner-maker': {
+      id: '/banner-maker'
+      path: '/banner-maker'
+      fullPath: '/banner-maker'
+      preLoaderRoute: typeof BannerMakerRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/blog': {
@@ -2324,6 +2344,7 @@ const rootRouteChildren: RootRouteChildren = {
   AiPolicyRoute: AiPolicyRoute,
   AuthRoute: AuthRoute,
   BackgroundRemoverRoute: BackgroundRemoverRoute,
+  BannerMakerRoute: BannerMakerRoute,
   BlogRoute: BlogRouteWithChildren,
   BlogWriterRoute: BlogWriterRoute,
   BusinessRoute: BusinessRouteWithChildren,
