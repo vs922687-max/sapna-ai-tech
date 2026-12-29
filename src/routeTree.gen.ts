@@ -59,6 +59,7 @@ import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SocialRouteImport } from './routes/social'
 import { Route as SummarizerRouteImport } from './routes/summarizer'
 import { Route as TermsRouteImport } from './routes/terms'
+import { Route as ThumbnailMakerRouteImport } from './routes/thumbnail-maker'
 import { Route as ToolsRouteImport } from './routes/tools'
 import { Route as TranslatorRouteImport } from './routes/translator'
 import { Route as VoiceRouteImport } from './routes/voice'
@@ -366,6 +367,11 @@ const SummarizerRoute = SummarizerRouteImport.update({
 const TermsRoute = TermsRouteImport.update({
   id: '/terms',
   path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ThumbnailMakerRoute = ThumbnailMakerRouteImport.update({
+  id: '/thumbnail-maker',
+  path: '/thumbnail-maker',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ToolsRoute = ToolsRouteImport.update({
@@ -712,6 +718,7 @@ export interface FileRoutesByFullPath {
   '/social': typeof SocialRoute
   '/summarizer': typeof SummarizerRoute
   '/terms': typeof TermsRoute
+  '/thumbnail-maker': typeof ThumbnailMakerRoute
   '/tools': typeof ToolsRouteWithChildren
   '/translator': typeof TranslatorRoute
   '/voice': typeof VoiceRoute
@@ -818,6 +825,7 @@ export interface FileRoutesByTo {
   '/social': typeof SocialRoute
   '/summarizer': typeof SummarizerRoute
   '/terms': typeof TermsRoute
+  '/thumbnail-maker': typeof ThumbnailMakerRoute
   '/translator': typeof TranslatorRoute
   '/voice': typeof VoiceRoute
   '/voice-to-text-notes': typeof VoiceToTextNotesRoute
@@ -925,6 +933,7 @@ export interface FileRoutesById {
   '/social': typeof SocialRoute
   '/summarizer': typeof SummarizerRoute
   '/terms': typeof TermsRoute
+  '/thumbnail-maker': typeof ThumbnailMakerRoute
   '/tools': typeof ToolsRouteWithChildren
   '/translator': typeof TranslatorRoute
   '/voice': typeof VoiceRoute
@@ -1037,6 +1046,7 @@ export interface FileRouteTypes {
     | '/social'
     | '/summarizer'
     | '/terms'
+    | '/thumbnail-maker'
     | '/tools'
     | '/translator'
     | '/voice'
@@ -1143,6 +1153,7 @@ export interface FileRouteTypes {
     | '/social'
     | '/summarizer'
     | '/terms'
+    | '/thumbnail-maker'
     | '/translator'
     | '/voice'
     | '/voice-to-text-notes'
@@ -1249,6 +1260,7 @@ export interface FileRouteTypes {
     | '/social'
     | '/summarizer'
     | '/terms'
+    | '/thumbnail-maker'
     | '/tools'
     | '/translator'
     | '/voice'
@@ -1360,6 +1372,7 @@ export interface RootRouteChildren {
   SocialRoute: typeof SocialRoute
   SummarizerRoute: typeof SummarizerRoute
   TermsRoute: typeof TermsRoute
+  ThumbnailMakerRoute: typeof ThumbnailMakerRoute
   ToolsRoute: typeof ToolsRouteWithChildren
   TranslatorRoute: typeof TranslatorRoute
   VoiceRoute: typeof VoiceRoute
@@ -1726,6 +1739,13 @@ declare module '@tanstack/react-router' {
       path: '/terms'
       fullPath: '/terms'
       preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/thumbnail-maker': {
+      id: '/thumbnail-maker'
+      path: '/thumbnail-maker'
+      fullPath: '/thumbnail-maker'
+      preLoaderRoute: typeof ThumbnailMakerRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/tools': {
@@ -2347,6 +2367,7 @@ const rootRouteChildren: RootRouteChildren = {
   SocialRoute: SocialRoute,
   SummarizerRoute: SummarizerRoute,
   TermsRoute: TermsRoute,
+  ThumbnailMakerRoute: ThumbnailMakerRoute,
   ToolsRoute: ToolsRouteWithChildren,
   TranslatorRoute: TranslatorRoute,
   VoiceRoute: VoiceRoute,
