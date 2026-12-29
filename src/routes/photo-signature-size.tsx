@@ -252,6 +252,28 @@ function PhotoSizePage() {
             safed ya halke background par aur bina chashme ke ho to sabse achha rehta hai. Signature
             safed kagaz par kaale pen se karke photo lein.
           </p>
+
+          <p>
+            <strong className="text-foreground">Photo reject kyun hoti hai?</strong> Sarkari
+            formon mein photo sabse zyada teen karanon se reject hoti hai — size ya KB limit se
+            zyada hona, background rang-biranga ya andhera hona, aur chehra bahut chhota ya kata
+            hua dikhna. Is tool mein exam chunte hi sahi size aur KB limit apne aap lag jati hai,
+            isliye pehli galti yahin ruk jati hai. Background saaf karna ho to pehle{" "}
+            <Link to="/background-remover" className="text-primary hover:underline">
+              Background Remover
+            </Link>{" "}
+            se safed background kar lo.
+          </p>
+          <p>
+            <strong className="text-foreground">Signature saaf kaise lein?</strong> Safed kagaz par
+            kaale pen se bada signature karo, phir din ki roshni mein seedhi photo lo — parchaai
+            nahi padni chahiye. Signature wahi rakho jo aap har jagah karte ho, kyunki pariksha
+            kendra par milan hota hai. Documents ki PDF banani ho to{" "}
+            <Link to="/document-pdf-maker" className="text-primary hover:underline">
+              Document PDF Maker
+            </Link>{" "}
+            bhi free hai.
+          </p>
           <p>
             Sarkari yojana check karni hai?{" "}
             <Link to="/mera-haq-checker" className="text-primary hover:underline">
@@ -259,6 +281,41 @@ function PhotoSizePage() {
             </Link>{" "}
             par 2 minute mein apni yojana aur documents checklist dekhein.
           </p>
+        </section>
+
+        <section className="mt-12">
+          <h2 className="font-display text-xl font-bold text-foreground sm:text-2xl">Aam sawal</h2>
+          <div className="mt-5 space-y-3">
+            {[
+              {
+                q: "Kaun-kaun se exam ke size milte hain?",
+                a: "SSC, IBPS, SBI, RRB, UPSC, NEET-JEE, PAN card aur passport jaise aam formon ke taiyaar size milte hain. Apna exam chuno, photo aur signature daalo — size aur KB limit apne aap sahi ho jayegi.",
+              },
+              {
+                q: "Kya ye tool free hai? Photo kahan jati hai?",
+                a: "Bilkul free hai aur login bhi nahi chahiye. Photo aapke browser mein hi taiyaar hoti hai, kisi server par upload nahi hoti.",
+              },
+              {
+                q: "Photo ka background kaisa hona chahiye?",
+                a: "Safed ya halka background sabse sahi rehta hai. Chehra saaf dikhe, chashma aur topi na ho, aur photo haal ki ho — zyada purani photo pariksha kendra par dikkat de sakti hai.",
+              },
+              {
+                q: "Form mein size alag likha hai, kya karoon?",
+                a: "Har exam ka size uske notification ke hisaab se thoda alag ho sakta hai. Form bharne se pehle official notification mein diya gaya size zaroor mila lo — wahi aakhri sach hai.",
+              },
+              {
+                q: "Signature kaale pen se hi kyun?",
+                a: "Kaala pen scan mein sabse saaf aata hai. Neela pen halka pad sakta hai aur signature dhundla dikh sakta hai, jisse form mein dikkat aa sakti hai.",
+              },
+            ].map((f) => (
+              <details key={f.q} className="glass rounded-2xl border border-border/60 p-5">
+                <summary className="cursor-pointer list-none text-sm font-semibold sm:text-base">
+                  {f.q}
+                </summary>
+                <p className="mt-2 text-sm text-muted-foreground">{f.a}</p>
+              </details>
+            ))}
+          </div>
         </section>
       </main>
       <SiteFooter />

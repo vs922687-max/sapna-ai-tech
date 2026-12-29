@@ -6,7 +6,7 @@ import { SiteHeader } from "@/components/site-header";
 
 const TITLE = "Free Channel Banner Maker — YouTube, Facebook te X Layi";
 const DESCRIPTION =
-  "24 ready templates (Gaming, Vlog, Horror, News, Comedy hor vi) naal Canva-style channel banner banao: YouTube safe-area guide, apni photo, bold Hindi/Punjabi/English text, stickers, te ik click vich PNG/JPG download. Bina login, bilkul free, photo server te upload nahi hundi.";
+  "25 ready templates (Gaming, Vlog, Horror, News, Comedy hor vi) naal Canva-style channel banner banao: YouTube safe-area guide, apni photo, bold Hindi/Punjabi/English text, stickers, te ik click vich PNG/JPG download. Bina login, bilkul free, photo server te upload nahi hundi.";
 const URL = "https://www.bharataisathi.com/banner-maker";
 
 const FAQS = [
@@ -102,7 +102,7 @@ function BannerMakerPage() {
             </span>
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-sm text-muted-foreground sm:text-base">
-            Canva varga asaan editor — 24 ready templates, YouTube safe-area guide, apni photo, bold
+            Canva varga asaan editor — 25 ready templates, YouTube safe-area guide, apni photo, bold
             Hindi/Punjabi/English text te stickers. YouTube, Facebook te Twitter/X, teeno size
             ready.
           </p>

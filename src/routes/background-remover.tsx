@@ -211,6 +211,86 @@ function BgPage() {
           <Button variant="outline" onClick={async () => { await navigator.clipboard.writeText(BG_PAGE_URL); setCopied(true); }}><Copy className="mr-2 h-4 w-4" /> {copied ? "Copied!" : "Copy link"}</Button>
         </div>
 
+
+        <section className="mt-14">
+          <h2 className="font-display text-2xl font-bold sm:text-3xl">
+            Background saaf hatane ke 5 asaan niyam
+          </h2>
+          <div className="mt-5 space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
+            <p>
+              <strong className="text-foreground">1. Photo saaf aur roshan rakho.</strong> Jitni
+              saaf photo, utna saaf result. Chehra aur baal background se alag dikhne chahiye —
+              deewar ke bilkul saamne khade hokar li gayi photo sabse achhi chalti hai.
+            </p>
+            <p>
+              <strong className="text-foreground">2. Pehli baar thoda samay lagega.</strong> AI
+              model pehli baar aapke browser mein download hota hai, isliye slow internet par ek
+              minute tak lag sakta hai. Uske baad wahi model browser mein rehta hai aur agli photo
+              jaldi banti hai. Photo kisi server par upload nahi hoti.
+            </p>
+            <p>
+              <strong className="text-foreground">3. Transparent PNG hi download karo.</strong>{" "}
+              Agar photo ko poster, thumbnail ya form mein lagana hai to transparent PNG lo — phir
+              woh kisi bhi rang ke upar saaf baithegi. Safed ya neela background chahiye to upar
+              diye rang chun kar JPG bhi le sakte ho.
+            </p>
+            <p>
+              <strong className="text-foreground">4. Sarkari form ke liye safed background.</strong>{" "}
+              SSC, bank aur dusre sarkari formon mein aam taur par safed ya halka background maanga
+              jata hai. Background hatakar safed rang chun lo, phir sahi size ke liye hamara{" "}
+              <Link to="/photo-signature-size" className="text-primary hover:underline">
+                Photo / Signature Size
+              </Link>{" "}
+              tool use karo.
+            </p>
+            <p>
+              <strong className="text-foreground">5. Thumbnail aur poster mein lagao.</strong>{" "}
+              Background hati hui photo ko{" "}
+              <Link to="/thumbnail-maker" className="text-primary hover:underline">
+                Thumbnail Maker
+              </Link>{" "}
+              ya{" "}
+              <Link to="/poster-maker" className="text-primary hover:underline">
+                Poster Maker
+              </Link>{" "}
+              mein daalo — chehra bada aur saaf dikhega, jo click ke liye sabse zaroori hai.
+            </p>
+          </div>
+
+          <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">Aam sawal</h2>
+          <div className="mt-5 space-y-3">
+            {[
+              {
+                q: "Kya ye tool bilkul free hai? Login chahiye?",
+                a: "Haan, bilkul free hai aur login ki koi zaroorat nahi. Photo chuno, Remove background dabao aur PNG download kar lo. Koi watermark bhi nahi lagta.",
+              },
+              {
+                q: "Meri photo kahan jati hai? Kya woh server par upload hoti hai?",
+                a: "Nahi. Background aapke apne phone ya computer ke browser mein hataya jata hai. Photo hamare server par nahi bheji jati, isliye aapki private photo private hi rehti hai.",
+              },
+              {
+                q: "Pehli baar itna samay kyun lag raha hai?",
+                a: "Pehli baar AI model browser mein download hota hai, jo bada hota hai. Slow internet par ek minute tak lag sakta hai. Agli baar wahi model browser mein milega, isliye kaam jaldi hoga.",
+              },
+              {
+                q: "Kaun si photo sabse achhi chalti hai?",
+                a: "JPG, PNG ya WebP photo chalegi. Saaf, roshan photo jismein chehra aur baal background se alag dikhein, sabse achha result deti hai. iPhone ki HEIC photo ke liye screenshot le lo ya camera format Most Compatible kar lo.",
+              },
+              {
+                q: "AI mode fail ho jaye to kya hoga?",
+                a: "Tool apne aap plain-background mode try karta hai, jo ek rang ke saade background par achha kaam karta hai. Bheed-bhaad wale background ke liye tez internet par dobara try karo taaki AI mode chal sake.",
+              },
+            ].map((f) => (
+              <details key={f.q} className="glass rounded-2xl border border-border/60 p-5">
+                <summary className="cursor-pointer list-none text-sm font-semibold sm:text-base">
+                  {f.q}
+                </summary>
+                <p className="mt-2 text-sm text-muted-foreground">{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
         <nav className="mt-8 flex flex-wrap gap-3 text-sm">
           <Link className="underline" to="/english-speaking-practice">English Speaking Practice</Link>
           <Link className="underline" to="/photo-signature-size">Photo / Signature Size</Link>
