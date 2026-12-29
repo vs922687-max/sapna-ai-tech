@@ -4,7 +4,7 @@ import { Copy, Download, Eraser, ImagePlus, Share2, ShieldCheck } from "lucide-r
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
-import { BG_PAGE_URL, bgShareText, floodFillRemove, outputFilename } from "@/lib/background-remover";
+import { BG_PAGE_URL, bgShareText, cleanAlpha, fitSize, floodFillRemove, outputFilename, pickModel } from "@/lib/background-remover";
 
 const TITLE = "Free Image Background Remover — Transparent PNG Online | Bharat AI Sathi";
 const DESCRIPTION = "Remove image background free online and download a transparent PNG. No login, no watermark, and your photo never leaves your device.";
@@ -26,37 +26,69 @@ export const Route = createFileRoute("/background-remover")({
 type BgChoice = "transparent" | "white" | "blue" | "green";
 const BG_COLORS: Record<Exclude<BgChoice, "transparent">, string> = { white: "#ffffff", blue: "#2563eb", green: "#16a34a" };
 
+async function downscale(file: File, maxSide: number): Promise<Blob> {
+  const bitmap = await createImageBitmap(file);
+  const { width, height } = fitSize(bitmap.width, bitmap.height, maxSide);
+  if (width === bitmap.width && height === bitmap.height) return file;
+  const canvas = document.createElement("canvas"); canvas.width = width; canvas.height = height;
+  const ctx = canvas.getContext("2d"); if (!ctx) return file;
+  ctx.drawImage(bitmap, 0, 0, width, height);
+  return new Promise((resolve) => canvas.toBlob((b) => resolve(b ?? file), "image/png"));
+}
+
+async function cleanEdges(blob: Blob): Promise<Blob> {
+  const bitmap = await createImageBitmap(blob);
+  const canvas = document.createElement("canvas"); canvas.width = bitmap.width; canvas.height = bitmap.height;
+  const ctx = canvas.getContext("2d"); if (!ctx) return blob;
+  ctx.drawImage(bitmap, 0, 0);
+  const img = ctx.getImageData(0, 0, canvas.width, canvas.height);
+  img.data.set(cleanAlpha(img.data));
+  ctx.putImageData(img, 0, 0);
+  return new Promise((resolve) => canvas.toBlob((b) => resolve(b ?? blob), "image/png"));
+}
+
 async function removeWithAi(file: File, onProgress: (msg: string) => void): Promise<Blob> {
   // Lazy-load the AI model only when the user clicks Remove. The model runs
   // in the browser; the photo is never uploaded to any server.
-  // Explicit publicPath: model/WASM chunks live on IMG.LY's CDN under the
-  // matching data-package version. proxyToWorker:false avoids cross-origin
-  // worker failures when the library itself is imported from a CDN.
-  const config = {
-    publicPath: "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/",
-    model: "isnet_fp16",
-    device: "cpu",
-    proxyToWorker: false,
-    output: { format: "image/png", quality: 1, type: "foreground" },
-    progress: (key: string, current: number, total: number) => {
-      if (total > 0) onProgress(`Loading AI model… ${Math.round((current / total) * 100)}% (first time only, model is large)`);
-    },
-  };
+  // Phones get the smaller quint8 model: the fp16 model (~88MB) often
+  // fails or runs out of memory on phones, which used to drop users to the
+  // weak plain-colour fallback and bad results. If the first model fails,
+  // retry with the other model before giving up.
+  const nav = navigator as Navigator & { deviceMemory?: number; connection?: { saveData?: boolean } };
+  const mobile = /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent);
+  const first = pickModel({ mobile, deviceMemory: nav.deviceMemory, saveData: nav.connection?.saveData });
+  const models = first === "isnet_fp16" ? ["isnet_fp16", "isnet_quint8"] : ["isnet_quint8", "isnet_fp16"];
+  const input = await downscale(file, mobile ? 1280 : 1600);
   const cdns = [
     "https://esm.sh/@imgly/background-removal@1.7.0",
     "https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.7.0/+esm",
   ];
   let lastError: unknown;
-  for (const url of cdns) {
-    try {
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      const mod: any = await import(/* @vite-ignore */ url);
-      const removeBackground = mod.removeBackground ?? mod.default;
-      if (typeof removeBackground !== "function") throw new Error("AI model unavailable");
-      return (await removeBackground(file, config)) as Blob;
-    } catch (e) {
-      lastError = e;
+  for (const model of models) {
+    const config = {
+      publicPath: "https://staticimgly.com/@imgly/background-removal-data/1.7.0/dist/",
+      model,
+      device: "cpu",
+      proxyToWorker: false,
+      output: { format: "image/png", quality: 1, type: "foreground" },
+      progress: (key: string, current: number, total: number) => {
+        if (total > 0 && current < total) onProgress(`AI model load ho reha hai… ${Math.round((current / total) * 100)}% (sirf pehli vaar, model vadda hai)`);
+        else onProgress("Background hataya ja reha hai… thoda sabar karo");
+      },
+    };
+    for (const url of cdns) {
+      try {
+        // eslint-disable-next-line @typescript-eslint/no-explicit-any
+        const mod: any = await import(/* @vite-ignore */ url);
+        const removeBackground = mod.removeBackground ?? mod.default;
+        if (typeof removeBackground !== "function") throw new Error("AI model unavailable");
+        const blob = (await removeBackground(input, config)) as Blob;
+        return await cleanEdges(blob);
+      } catch (e) {
+        lastError = e;
+      }
     }
+    onProgress("Ik hor tareeka try kar reha haan…");
   }
   throw lastError instanceof Error ? lastError : new Error("AI model unavailable");
 }
