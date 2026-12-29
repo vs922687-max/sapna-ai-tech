@@ -50,6 +50,36 @@ export function floodFillRemove(data: Uint8ClampedArray, width: number, height: 
   }
   return out;
 }
+/**
+ * Clean the AI mask edges: kill faint background halo (alpha < 28),
+ * solidify the subject (alpha > 225), and stretch the in-between band
+ * so hair/edge detail stays but looks crisp instead of washed out.
+ */
+export function cleanAlpha(data: Uint8ClampedArray): Uint8ClampedArray {
+  const out = new Uint8ClampedArray(data);
+  for (let i = 3; i < out.length; i += 4) {
+    const a = out[i];
+    if (a < 28) out[i] = 0;
+    else if (a > 225) out[i] = 255;
+    else out[i] = Math.round(((a - 28) / (225 - 28)) * 255);
+  }
+  return out;
+}
+/** Pick model by device strength: phones/low-RAM get the ~44MB quint8 model
+ *  (the ~88MB fp16 model often fails/OOMs on phones, dropping users to the
+ *  weak plain-colour fallback); stronger devices get fp16 for finer edges. */
+export function pickModel(opts: { mobile: boolean; deviceMemory?: number; saveData?: boolean }): "isnet_fp16" | "isnet_quint8" {
+  if (opts.saveData) return "isnet_quint8";
+  if (opts.mobile) return "isnet_quint8";
+  if (opts.deviceMemory !== undefined && opts.deviceMemory <= 4) return "isnet_quint8";
+  return "isnet_fp16";
+}
+/** Longest side we feed the model. The mask is computed at 1024px anyway,
+ *  so huge phone photos only waste memory and crash tabs. */
+export function fitSize(width: number, height: number, maxSide: number): { width: number; height: number } {
+  const scale = Math.min(1, maxSide / Math.max(width, height));
+  return { width: Math.max(1, Math.round(width * scale)), height: Math.max(1, Math.round(height * scale)) };
+}
 export function outputFilename(name: string, ext: "png" | "jpg"): string {
   const base = name.replace(/\.[^.]+$/, "").replace(/[^\w-]+/g, "-").replace(/^-+|-+$/g, "") || "image";
   return `${base}-no-background.${ext}`;
