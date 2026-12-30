@@ -28,6 +28,129 @@ const G = (
 
 export const GUIDE_POSTS_F: BlogPost[] = [
   G(
+    "Driving licence kaise banayein: learning licence se permanent licence tak poora tareeka",
+    "Pehle learning licence, phir 30 din baad permanent driving licence — umar ki shart, kaunse documents lagenge, Sarathi portal par online apply, learner test aur driving test ki taiyari, aam galtiyaan aur FAQ simple Hinglish mein.",
+    "Government Services",
+    "2026-12-30",
+    10,
+    `Bike ya car chalana aata ho, phir bhi bina driving licence ke sadak par gaadi chalana kanoonan galat hai aur challan ke saath-saath haadse ki haalat mein insurance aur kanooni pareshani bhi badh jaati hai. Bahut se log licence isliye nahi banwa paate kyunki unhein lagta hai ki RTO ke chakkar, agent ke paise aur test ka jhanjhat bahut bada hai. Asliyat yeh hai ki process do saaf kadmon mein hota hai: pehle learning licence (learner's licence), phir kuchh samay baad permanent driving licence. Dono ke liye online apply official Sarathi portal se hota hai.
+
+Is guide mein hum poora tareeka samjhayenge: kis umar mein kaunsa licence mil sakta hai, kaunse documents taiyar rakhein, online form kaise bharein, learner test mein kya poochha jaata hai, learning licence milne ke baad kaunse niyam hain, aur permanent licence ke driving test ki taiyari kaise karein. Ek baat pehle saaf kar dein — Bharat AI Sathi kisi sarkari vibhaag ya RTO se juda nahi hai aur licence milne ki guarantee nahi deta. Test pass karna aur licence jaari karna sambandhit RTO aur rajya ke Transport Department ka faisla hota hai. Apply hamesha sirf official portal sarathi.parivahan.gov.in par karein, aur jaankari ke liye parivahan.gov.in dekhein. Kisi agent ko bina raseed ke paise na dein aur apna OTP kisi ko na batayein.
+
+## Pehle samjhein: do kadam, learning licence phir permanent licence
+
+Seedha permanent licence nahi banta. Pehle learning licence banta hai, jo aapko seekhne aur practice karne ki anumati deta hai. Learning licence aam taur par 6 mahine ke liye maanya hota hai. Iske jaari hone ke 30 din poore hone ke baad aap permanent driving licence ke liye apply kar sakte hain, aur yeh apply learning licence ki validity khatm hone se pehle karna hota hai. Isliye samay ka hisaab bahut zaroori hai: learning licence milte hi calendar mein do tareekhein note kar lein — ek 30 din poore hone ki, aur dusri 6 mahine ki validity khatm hone ki. Agar validity nikal jaaye toh aam taur par naya learning licence dobara banwana padta hai, kyunki learning licence renew nahi hota. Tareekh bhoolne se bachne ke liye hamara muft Deadline Reminder (/deadline-reminder) tool istemal kar sakte hain.
+
+## Umar ki shart: kaunsa licence kab mil sakta hai
+
+- **16 saal** — bina gear wali motorcycle (motorcycle without gear) ke liye, mata-pita ya sanrakshak ki likhit sahmati ke saath.
+- **18 saal** — gear wali motorcycle aur car jaise halke vahan (Light Motor Vehicle) ke liye.
+- **20 saal** — transport vahan, jaise bus ya truck, ke licence ke liye. Iske liye aksar pehle se halke vahan ka licence aur sambandhit prashikshan ki shartein bhi hoti hain, jo rajya ke niyamon se confirm karein.
+
+Umar ka hisaab janam tithi se hota hai, isliye documents mein janam tithi sahi honi chahiye. Janam praman patra na ho ya usmein galti ho, toh hamari guide "Janam praman patra (birth certificate) kaise banayein" (/blog/janam-praman-patra-birth-certificate-kaise-banayein-21-din-ka-niyam-late-registration-aur-correction) kaam aayegi.
+
+## Documents pehle taiyar rakhein
+
+Online form bharte samay photo, signature aur documents upload karne pad sakte hain, aur RTO jaane par original bhi dikhane padte hain. Rajya ke hisaab se list thodi alag ho sakti hai, lekin aam taur par yeh taiyar rakhein:
+
+- **Umar ka saboot** — janam praman patra, 10th ki marksheet, Aadhaar ya PAN jaise documents mein se jo portal maange.
+- **Pate ka saboot** — Aadhaar, voter ID, ration card, bank passbook ya bijli/paani ka bill jaisa document jismein vartamaan pata saaf likha ho. Ration card se juda kaam ho toh hamari ration card wali guide (/blog/ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka) padh sakte hain.
+- **Photo aur signature** — haal ki saaf photo aur signature ki file, portal ke bataye size mein.
+- **Form 1** — swasthya sambandhi self-declaration, jo aam taur par form ke saath hi bhara jaata hai.
+- **Form 1A (medical certificate)** — 40 saal ya usse zyada umar ke aavedakon ke liye aam taur par doctor ka medical certificate lagta hai. Transport licence ke liye medical shartein aur sakht ho sakti hain.
+
+Naam ki spelling saare documents mein ek jaisi honi chahiye. Photo ya signature ka size theek karna ho toh hamara muft Photo/Signature Size tool (/photo-signature-size) aur kagazon ki ek saaf PDF banani ho toh Document PDF Maker (/document-pdf-maker) kaam aayega. Documents ki taiyari ki poori checklist ke liye "Sarkari yojana ke liye documents taiyar karne ki poori checklist" (/blog/sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan) bhi padhein.
+
+## Step 1: Learning licence ke liye online apply
+
+1. Phone ya computer par official portal **sarathi.parivahan.gov.in** kholein aur apna rajya chunein. Dhyaan dein — address mein "parivahan.gov.in" zaroor ho, milte-julte nakli address par apni jaankari ya paise na dein.
+2. "Learner's Licence" ya "Apply for Learner Licence" jaisa option chunein. Har rajya ke portal ka design thoda alag ho sakta hai.
+3. Apna naam, janam tithi, pata aur mobile number bilkul waisa likhein jaisa documents mein hai. Gaadi ki shreni (vehicle class) dhyaan se chunein — bina gear motorcycle, gear wali motorcycle, ya car (LMV) — kyunki permanent licence usi shreni ka banega.
+4. Photo, signature aur maange gaye documents upload karein. Tasveer dhundli ya kati hui na ho.
+5. Fees portal par online bharein aur raseed sambhaal lein. Fees rajya aur shreni ke hisaab se alag hoti hai, isliye sahi raashi portal par dikhne wali hi maanein, kisi ke bataye hue rate par bharosa na karein.
+6. Submit hone par jo **application number** mile, use screenshot karke aur kagaz par likh kar rakhein. Status dekhne, test dene aur aage ke har kadam mein yahi number chahiye hoga.
+7. Agar portal appointment maange, toh RTO jaane ki tareekh chunein aur us din original documents aur fees ki raseed saath le jaayein. Kuchh rajyon mein Aadhaar-based pehchaan se bina RTO jaaye bhi kaam ho jaata hai — aapke rajya mein kya laagu hai, yeh portal par hi dikhega.
+
+## Learner test: traffic niyam aur nishaan
+
+Learning licence ke liye ek test dena padta hai jismein sadak ke niyam, traffic sign (nishaan), aur suraksha se jude sawal poochhe jaate hain. Kuchh rajyon mein yeh test online ghar baithe hota hai, kuchh mein RTO jaakar dena padta hai. Test se pehle portal par uplabdh sample questions se practice kar lein, khaaskar in cheezon par dhyaan dein:
+
+- Laal, peeli aur hari batti ka matlab aur chauraha paar karne ke niyam.
+- Rukne (stop), raasta dene (give way), gati seema, no parking aur one-way jaise nishaan.
+- Overtake kab karna hai aur kab bilkul nahi.
+- Helmet aur seat belt ke niyam, aur sharab peekar gaadi chalane ke kanooni parinaam.
+- Ambulance jaise aapatkaaleen vahan ko raasta dene ka niyam.
+
+Test fail ho jaaye toh ghabrayein nahi — aam taur par retest fees bharkar dobara appointment li ja sakti hai. Sahi niyam portal aur apne RTO se confirm karein.
+
+## Learning licence milne ke baad ke niyam
+
+Learning licence ka matlab hai ki aap seekh sakte hain, akele sadak par gaadi nahi chala sakte. Aam niyam yeh hain:
+
+- Gaadi par aage aur peeche laal rang mein **"L"** ka nishaan lagana hota hai.
+- Saath mein ek aisa vyakti baitha hona chahiye jiske paas usi shreni ka permanent driving licence ho aur jo aapko nirdesh de sake.
+- Learning licence hamesha saath rakhein, chahe kagaz par ho ya phone mein digital roop mein.
+- 30 din poore hone ke baad permanent licence ke liye apply karein, aur 6 mahine ki validity khatm hone se pehle driving test de dein.
+
+Is dauraan roz thodi practice karein — khaaskar dheere chalana, mod lena, brake ka sahi istemal, peeche dekhkar lane badalna, aur gaadi ko surakshit jagah khada karna. Yahi cheezein driving test mein dekhi jaati hain.
+
+## Step 2: Permanent driving licence aur driving test
+
+1. Learning licence ke 30 din poore hone ke baad portal par "Driving Licence" ya "Apply for New Driving Licence" option chunein.
+2. Apna learning licence number aur janam tithi daalein, jaankari jaanchein aur fees online bharein.
+3. Driving test ke liye RTO ki appointment tareekh chunein.
+4. Test wale din original documents, learning licence, appointment ki raseed aur jis shreni ka test hai usi shreni ki gaadi le jaayein. Gaadi ke kagaz (RC, insurance, PUC) sahi hone chahiye.
+5. Test mein adhikari aapki chalane ki kshamata dekhta hai — gaadi shuru karna, gear aur clutch ka santulan (car mein), mod, reverse, parking, nishaanon ka paalan aur aatm-vishwas. Ghabrahat mein jaldbazi na karein, nirdesh dhyaan se sunein.
+6. Pass hone par licence jaari karne ki prakriya shuru hoti hai. Kuchh rajyon mein card dak se ghar aata hai, kuchh mein digital licence pehle mil jaata hai. Status portal par application number se dekha ja sakta hai.
+
+Test fail ho jaaye toh dobara test ki tareekh aur fees ke niyam portal ya RTO se confirm karke phir se taiyari karein. Ek baar fail hona aam baat hai; kamzori samajhkar practice karna hi sahi raasta hai.
+
+## Digital licence phone mein rakhein
+
+Licence banne ke baad use sarkari DigiLocker ya mParivahan app mein rakhna suvidhajanak hota hai, taaki asal card ghar par surakshit rahe aur zaroorat par phone se dikha sakein. Digital copy kisi anjaan vyakti ko WhatsApp par na bhejein, kyunki ismein aapki personal jaankari hoti hai. Card kho jaaye toh duplicate licence ke liye bhi Sarathi portal par hi apply hota hai; police report jaise documents rajya ke niyam ke hisaab se lag sakte hain.
+
+## Aam galtiyaan jinse kaam atak jaata hai
+
+- Gaadi ki galat shreni chun lena — jaise car chalani hai par sirf motorcycle ka learning licence banwa lena.
+- Naam ya janam tithi documents se alag likhna, khaaskar angrezi spelling mein farak.
+- Learning licence ki 6 mahine wali validity nikal jaana aur phir se shuru karna padna.
+- 30 din poore hue bina permanent licence ke liye apply karne ki koshish.
+- Dhundli photo ya purane pate ka document upload karna.
+- Application number aur fees ki raseed sambhaal kar na rakhna.
+- Test wale din bina original documents ya bina sahi gaadi ke RTO pahunchna.
+- Nakli website ya agent ko paise de dena — apply sirf sarathi.parivahan.gov.in par karein aur fees ki official raseed lein.
+
+## Aksar poochhe jaane wale sawal
+
+### Kya learning licence bina RTO jaaye ban sakta hai?
+
+Kuchh rajyon mein Aadhaar-based pehchaan aur online test se learning licence ghar baithe ban jaata hai, jabki kuchh rajyon mein RTO jaana padta hai. Aapke rajya mein kaunsi suvidha hai, yeh Sarathi portal par rajya chunne ke baad saaf dikh jaata hai.
+
+### Fees kitni lagti hai?
+
+Fees rajya, gaadi ki shreni aur seva (learning licence, permanent licence, retest) ke hisaab se alag hoti hai. Sahi raashi hamesha portal par form bharte samay dikhti hai — wahi bharein aur raseed sambhaal lein. Koi isse zyada maange toh savdhaan rahein.
+
+### Learning licence ke kitne din baad permanent licence milega?
+
+Learning licence jaari hone ke 30 din poore hone ke baad permanent licence ke liye apply kar sakte hain. Driving test pass karne ke baad licence jaari hota hai, isliye kul samay aapki appointment aur test par nirbhar karta hai.
+
+### Car aur bike dono ka licence ek saath ban sakta hai kya?
+
+Haan, aavedan ke samay dono shreniyaan chuni ja sakti hain, basharte umar ki shart poori ho. Dono ka driving test dena pad sakta hai, isliye dono ki practice pehle se kar lein.
+
+### Dusre rajya mein shift ho jaayein toh licence chalega kya?
+
+Driving licence poore Bharat mein maanya hota hai. Pata badalne par licence mein pata update karwana aur lambe samay ke liye dusre rajya mein rehne par wahan ke RTO se sambandhit niyam confirm karna achha rehta hai.
+
+### Madad kahan milegi?
+
+Official portal sarathi.parivahan.gov.in aur parivahan.gov.in, apne ilaake ka RTO, aur rajya ke Transport Department ki website. Koi bhi jaankari sirf inhi official zariyon se confirm karein, social media ke daawon par bharosa na karein.
+
+## Aakhri salah
+
+Driving licence do kadmon ka kaam hai: pehle learning licence, phir 30 din ke baad driving test dekar permanent licence. Documents pehle taiyar rakhein, sahi gaadi shreni chunein, traffic nishaanon ki practice karein, aur validity ki tareekh bilkul na bhoolein. Photo-size aur document PDF jaise chhote kaamon ke liye Bharat AI Sathi ke muft tools (/photo-signature-size aur /document-pdf-maker) aapka samay bacha sakte hain — lekin apply aur fees hamesha official Sarathi portal par hi karein. Licence milne ke baad bhi helmet, seat belt aur gati seema ka paalan hi aapki asal suraksha hai.`,
+  ),
+  G(
     "Voter ID card kaise banayein: Form 6 se naya naam, Form 8 se correction aur e-EPIC download",
     "18 saal ke baad voter list mein naam kaise jodein, Form 6 aur Form 8 mein kya farak hai, kaunse documents lagenge, application status kaise dekhein aur e-EPIC card phone par kaise download karein — poori jaankari simple Hinglish mein.",
     "Government Services",

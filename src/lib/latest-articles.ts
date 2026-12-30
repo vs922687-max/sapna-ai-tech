@@ -4,6 +4,13 @@
 // BLOG_POSTS, so update it whenever a newer post is published.
 export const LATEST_ARTICLES = [
   {
+    slug: "driving-licence-kaise-banayein-learning-licence-se-permanent-licence-tak-poora-tareeka",
+    title: "Driving licence kaise banayein: learning licence se permanent licence tak poora tareeka",
+    description:
+      "Pehle learning licence, phir 30 din baad permanent driving licence — umar ki shart, kaunse documents lagenge, Sarathi portal par online apply, learner test aur driving test ki taiyari, aam galtiyaan aur FAQ simple Hinglish mein.",
+    category: "Government Services",
+  },
+  {
     slug: "voter-id-card-kaise-banayein-form-6-se-naya-naam-form-8-se-correction-aur-e-epic-download",
     title: "Voter ID card kaise banayein: Form 6 se naya naam, Form 8 se correction aur e-EPIC download",
     description:
@@ -15,13 +22,6 @@ export const LATEST_ARTICLES = [
     title: "Janam praman patra (birth certificate) kaise banayein: 21 din ka niyam, late registration aur correction",
     description:
       "Bachche ka janam praman patra samay par kaise banwayein, 21 din ke andar muft registration, der ho jaane par late registration ke niyam, naam baad mein jodna aur galti sudharna — poori jaankari simple Hinglish mein.",
-    category: "Government Services",
-  },
-  {
-    slug: "ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka",
-    title: "Ration card mein naam jodna, naam katwana aur correction kaise karein: documents aur poora tareeka",
-    description:
-      "Bachche ya nayi bahu ka naam ration card mein jodna ho, kisi sadasya ka naam katwana ho ya naam ki spelling theek karni ho — kaunse documents lagenge, online aur offline apply kaise karein aur application reject kyun hoti hai, poori jaankari simple Hinglish mein.",
     category: "Government Services",
   },
 ] as const;
