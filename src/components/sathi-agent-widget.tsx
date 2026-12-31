@@ -16,7 +16,7 @@ import { cn } from "@/lib/utils";
 const WELCOME: SathiMessage = {
   role: "assistant",
   content:
-    "Sat Sri Akal ji! Main Sathi Agent haan. Kise kamm vich meri help chahidi hai taan mainu use kar sakde ho — sirf 10 sawalan de jawab free vich milange. Form, yojana ja documents baare puchho.",
+    "Hello! I am the Sathi Agent. If you need help with any task, you can use me — answers to 10 questions are free. Ask about forms, schemes or documents. You may ask in English, Hindi, Punjabi or Hinglish.",
 };
 
 export function SathiAgentChat({ className }: { className?: string }) {
@@ -42,7 +42,7 @@ export function SathiAgentChat({ className }: { className?: string }) {
     if (containsSensitiveData(text)) {
       setMessages((m) => [...m, { role: "user", content: text }, {
         role: "assistant",
-        content: "Ruko ji — Aadhaar, bank account, OTP ya password kise naal share na karo, mere naal vi nahi. Bina eh jaankari de sawal phir likho.",
+        content: "Please stop — never share your Aadhaar, bank account details, OTP or password with anyone, not even with me. Please write your question again without that information.",
       }]);
       setInput("");
       return;
@@ -59,7 +59,7 @@ export function SathiAgentChat({ className }: { className?: string }) {
       });
       if (!res.ok || !res.body) {
         const data = (await res.json().catch(() => null)) as { error?: string } | null;
-        throw new Error(data?.error || "Agent hun jawab nahi de reha. Thodi der baad phir try karo.");
+        throw new Error(data?.error || "The agent is not responding right now. Please try again after a short while.");
       }
       // Count only a question the agent actually started answering.
       const newUsed = Math.min(SATHI_FREE_QUESTIONS, used + 1);
@@ -83,9 +83,9 @@ export function SathiAgentChat({ className }: { className?: string }) {
             try {
               const event = JSON.parse(rawData) as { type?: string; delta?: string; response?: { error?: { message?: string } } };
               if (event.type === "response.output_text.delta" && event.delta) answer += event.delta;
-              if (event.type === "response.failed") throw new Error(event.response?.error?.message || "Agent ruk gaya, phir try karo.");
+              if (event.type === "response.failed") throw new Error(event.response?.error?.message || "The agent stopped. Please try again.");
             } catch (e) {
-              if (e instanceof Error && e.message.includes("ruk gaya")) throw e;
+              if (e instanceof Error && e.message.includes("agent stopped")) throw e;
             }
           }
         }
@@ -95,9 +95,9 @@ export function SathiAgentChat({ className }: { className?: string }) {
         }
         if (done) break;
       }
-      if (!answer.trim()) throw new Error("Agent ne jawab nahi ditta. Phir try karo.");
+      if (!answer.trim()) throw new Error("The agent did not give an answer. Please try again.");
     } catch (error) {
-      const message = error instanceof Error ? error.message : "Kuch galat ho gaya. Phir try karo.";
+      const message = error instanceof Error ? error.message : "Something went wrong. Please try again.";
       setMessages((m) => [...m.slice(0, -1), { role: "assistant", content: message }]);
     } finally {
       setBusy(false);
@@ -112,10 +112,10 @@ export function SathiAgentChat({ className }: { className?: string }) {
           <span className="rounded-full bg-white/25 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide">New</span>
         </div>
         <p className="mt-1 text-sm opacity-95">
-          Kise kamm vich agent di help chahidi hai taan agent use kar sakde ho — sirf 10 sawalan de jawab free vich.
+          If you need the agent's help with any task, you can use it — answers to 10 questions are free. You may ask in English, Hindi, Punjabi or Hinglish.
         </p>
         <p className="mt-1 text-xs font-semibold opacity-95" aria-live="polite">
-          {exhausted ? "Free 10 sawal pure ho gaye ne." : `Free sawal bache: ${remaining} / ${SATHI_FREE_QUESTIONS}`}
+          {exhausted ? "Your 10 free questions are used up." : `Free questions left: ${remaining} / ${SATHI_FREE_QUESTIONS}`}
         </p>
       </div>
 
@@ -123,7 +123,7 @@ export function SathiAgentChat({ className }: { className?: string }) {
         {messages.map((m, i) => (
           <div key={i} className={cn("max-w-[88%] whitespace-pre-wrap rounded-2xl px-4 py-3 text-sm leading-relaxed",
             m.role === "user" ? "ml-auto bg-primary text-primary-foreground" : "bg-muted text-foreground")}>
-            {m.content || (busy ? "Soch reha haan…" : "")}
+            {m.content || (busy ? "Thinking…" : "")}
           </div>
         ))}
         {messages.length <= 1 && (
@@ -140,13 +140,13 @@ export function SathiAgentChat({ className }: { className?: string }) {
 
       {exhausted ? (
         <div className="border-t border-border px-5 py-4 text-sm">
-          <p className="font-semibold">10 free sawal pure ho gaye ne.</p>
+          <p className="font-semibold">Your 10 free questions are used up.</p>
           <p className="mt-1 text-muted-foreground">
-            Is ton upar sawal, form fill ja kise kamm layi agent chahida hai taan shulk dena pavega — Starter plan sirf ₹99/month.
-            Plan naal agent ton hor zyada kamm karwa sakde ho, roz di free limit de andar.
+            For more questions, form filling or any other task with the agent, a fee applies — the Starter plan is just ₹99/month.
+            With the plan, you can get more work done by the agent, within the daily free limit.
           </p>
           <Button asChild className="mt-3 w-full bg-gradient-primary text-primary-foreground hover:opacity-90">
-            <Link to="/pricing">Starter ₹99/month vekho</Link>
+            <Link to="/pricing">View Starter ₹99/month</Link>
           </Button>
         </div>
       ) : (
@@ -155,18 +155,18 @@ export function SathiAgentChat({ className }: { className?: string }) {
             value={input}
             onChange={(e) => setInput(e.target.value)}
             maxLength={1000}
-            placeholder="Apna sawal likho…"
-            aria-label="Sathi Agent nu sawal likho"
+            placeholder="Write your question…"
+            aria-label="Write a question for the Sathi Agent"
             className="min-w-0 flex-1 rounded-xl border border-input bg-background px-3 py-2.5 text-sm outline-none focus:ring-2 focus:ring-primary/50"
           />
-          <Button type="submit" disabled={busy || !input.trim()} aria-label="Sawal bhejo"
+          <Button type="submit" disabled={busy || !input.trim()} aria-label="Send question"
             className="bg-gradient-primary text-primary-foreground hover:opacity-90">
             <Send className="h-4 w-4" />
           </Button>
         </form>
       )}
       <p className="px-4 pb-3 text-[11px] leading-snug text-muted-foreground">
-        Eh AI helper hai, sarkari daftar nahi. Aadhaar/bank/OTP kade na bhejo. Final jaankari official sarkari portal te check karo.
+        This is an AI helper, not a government office. Never send Aadhaar, bank details or an OTP. Check final information on the official government portal.
       </p>
     </div>
   );
@@ -183,11 +183,11 @@ export default function SathiAgentWidget() {
         type="button"
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
-        aria-label={open ? "Sathi Agent band karo" : "Sathi Agent kholo — 10 sawal free"}
+        aria-label={open ? "Close Sathi Agent" : "Open Sathi Agent — 10 free questions"}
         className="flex items-center gap-2 rounded-full bg-gradient-primary px-5 py-3.5 font-display text-sm font-bold text-primary-foreground shadow-glow transition hover:opacity-90"
       >
         {open ? <X className="h-5 w-5" /> : <Sparkles className="h-5 w-5" />}
-        {open ? "Band karo" : "Sathi Agent · 10 sawal FREE"}
+        {open ? "Close" : "Sathi Agent · 10 questions FREE"}
         {!open && <span className="rounded-full bg-white/25 px-2 py-0.5 text-[10px] uppercase">New</span>}
       </button>
     </div>

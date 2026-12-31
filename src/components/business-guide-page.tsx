@@ -19,7 +19,7 @@ export function BusinessGuidePage({
   intro,
   keyPoints,
   officialUrl,
-  officialLabel = "Official Website par Jayein",
+  officialLabel = "Go to the official website",
 }: BusinessGuideProps) {
   return (
     <div className="min-h-dvh bg-background text-foreground">
@@ -46,7 +46,7 @@ export function BusinessGuidePage({
         </header>
 
         <section className="mt-10">
-          <h2 className="font-display text-xl font-bold sm:text-2xl">Zaroori Baatein</h2>
+          <h2 className="font-display text-xl font-bold sm:text-2xl">Key points</h2>
           <ul className="mt-5 space-y-3 rounded-2xl border border-border/60 bg-card/40 p-5 sm:p-6">
             {keyPoints.map((p, i) => (
               <li key={i} className="flex items-start gap-3 text-sm text-muted-foreground sm:text-base">
@@ -63,9 +63,10 @@ export function BusinessGuidePage({
             <div>
               <h3 className="font-display text-base font-semibold sm:text-lg">Important Note</h3>
               <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-                Ye site sirf jaankari ke liye hai. Registration, payment aur application jaisa kaam
-                sirf official government portal par hi karein. Kabhi bhi apna OTP, Aadhaar ya bank
-                details kisi third-party site par share na karein.
+                Bharat AI Sathi is an independent informational platform and is not affiliated
+                with any government body. This page is for information only. Apply, register or
+                make payments only on the official government portal linked below. Never share
+                your OTP, Aadhaar number or bank details on any third-party website.
               </p>
             </div>
           </div>
@@ -75,7 +76,7 @@ export function BusinessGuidePage({
           <div>
             <h2 className="font-display text-xl font-bold">{officialLabel}</h2>
             <p className="mt-1 text-sm text-muted-foreground">
-              Application aur latest updates ke liye hamesha official portal use karein.
+              Always use the official portal to apply and to check the latest updates.
             </p>
           </div>
           <a

@@ -18,7 +18,6 @@ export function ComingSoonPage({ slug }: { slug: string }) {
           <div className={`mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-gradient-to-br ring-1 ${accentClass[tool.accent]}`}>
             <Icon className="h-7 w-7" />
           </div>
-          <p className="mt-6 text-xs font-semibold uppercase tracking-widest text-primary">{tool.hindi}</p>
           <h1 className="mt-2 font-display text-4xl font-bold sm:text-5xl">
             {tool.title} — <span className="text-gradient-tricolor">coming soon</span>
           </h1>

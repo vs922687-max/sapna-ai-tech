@@ -25,7 +25,7 @@ export function SiteFooter() {
             <a href="https://youtube.com/@bharataisathi" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-primary" aria-label="Bharat AI Sathi on YouTube"><Youtube className="h-5 w-5" /> YouTube</a>
             <a href="https://www.facebook.com/share/1DuY1EByqk/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 hover:text-primary" aria-label="Bharat AI Sathi on Facebook"><Facebook className="h-5 w-5" /> Facebook</a>
           </p>
-          <p className="mt-2 text-xs text-muted-foreground">Roz ki jaankari ke liye hamara YouTube aur Facebook follow karo.</p>
+          <p className="mt-2 text-xs text-muted-foreground">Follow us on YouTube and Facebook for daily updates.</p>
         </div>
 
         <div>
@@ -35,8 +35,8 @@ export function SiteFooter() {
           <ul className="space-y-2 text-sm">
             <li><Link to="/tools" className="hover:text-primary">All AI tools</Link></li>
             <li><Link to="/gov" className="hover:text-primary">Government</Link></li>
-            <li><Link to="/sathi-agent" className="font-semibold text-primary hover:opacity-80">Sathi Agent — 10 sawal FREE</Link></li>
-            <li><Link to="/mera-haq-checker" className="hover:text-primary">Mera Haq Checker</Link></li>
+            <li><Link to="/sathi-agent" className="font-semibold text-primary hover:opacity-80">Sathi Agent — 10 free questions</Link></li>
+            <li><Link to="/mera-haq-checker" className="hover:text-primary">Scheme Eligibility Checker</Link></li>
             <li><Link to="/photo-signature-size" className="hover:text-primary">Photo/Signature Size</Link></li>
             <li><Link to="/deadline-reminder" className="hover:text-primary">Deadline Reminder</Link></li>
             <li><Link to="/document-pdf-maker" className="hover:text-primary">Document PDF Maker</Link></li>
@@ -61,7 +61,7 @@ export function SiteFooter() {
             <li><Link to="/contact" className="hover:text-primary">Contact</Link></li>
             <li>
               <a
-                href="https://wa.me/918146896118?text=Namaste%21%20Mujhe%20Bharat%20AI%20Sathi%20ke%20baare%20mein%20jaankari%20chahiye."
+                href="https://wa.me/918146896118?text=Hello%21%20I%20would%20like%20information%20about%20Bharat%20AI%20Sathi."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-primary"

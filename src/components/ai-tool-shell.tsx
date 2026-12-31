@@ -21,7 +21,7 @@ export function AiToolShell({ slug, children }: { slug: string; children: ReactN
             <Icon className="h-6 w-6" />
           </div>
           <div className="min-w-0">
-            <p className="text-[10px] font-semibold uppercase tracking-widest text-primary">{tool.hindi}</p>
+            <p className="text-[10px] font-semibold uppercase tracking-widest text-primary">Free AI Tool</p>
             <h1 className="font-display text-2xl font-bold sm:text-3xl">{tool.title}</h1>
             <p className="text-sm text-muted-foreground">{tool.description}</p>
           </div>

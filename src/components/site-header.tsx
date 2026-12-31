@@ -20,42 +20,50 @@ type NavItem = {
 
 const nav: NavItem[] = [
   { to: "/", label: "Home" },
-  { to: "/sathi-agent", label: "Sathi Agent", badge: "NEW" },
-  { to: "/tools", label: "AI Tools" },
-  { to: "/tools", label: "Office Tools", hash: "office-tools" },
-  { to: "/creator", label: "Creator Studio" },
-  { to: "/shorts-agent", label: "Shorts Agent" },
-  { to: "/career", label: "Career Hub" },
-  { to: "/work", label: "Work & Earn" },
-  { to: "/poster-maker", label: "Poster Maker" },
-  { to: "/services", label: "Services" },
+  {
+    to: "/tools",
+    label: "AI Tools",
+    children: [
+      { to: "/tools", label: "All AI Tools" },
+      { to: "/sathi-agent", label: "Sathi Agent (10 free questions)" },
+      { to: "/creator", label: "Creator Studio" },
+      { to: "/poster-maker", label: "Poster Maker" },
+      { to: "/thumbnail-maker", label: "Thumbnail Maker" },
+      { to: "/banner-maker", label: "Banner Maker" },
+      { to: "/background-remover", label: "Background Remover" },
+      { to: "/services", label: "Creator Services" },
+      { to: "/work", label: "Work & Earn" },
+      { to: "/career", label: "Career Hub" },
+    ],
+  },
   {
     to: "/gov",
-    label: "Government",
+    label: "Govt Guides",
     icon: Landmark,
     children: [
       { to: "/gov", label: "Government Services" },
-      { to: "/gov/eligibility", label: "Eligibility Checker" },
+      { to: "/mera-haq-checker", label: "Scheme Eligibility Checker" },
       { to: "/gov/forms", label: "AI Form Center" },
-      { to: "/gov/vault", label: "Document Vault" },
-      { to: "/gov/tracker", label: "Application Tracker" },
-      { to: "/gov/bookmarks", label: "Saved Bookmarks" },
+      { to: "/photo-signature-size", label: "Photo & Signature Size" },
+      { to: "/document-pdf-maker", label: "Document PDF Maker" },
+      { to: "/deadline-reminder", label: "Deadline Reminder" },
       { to: "/pmay", label: "PMAY Guide" },
     ],
   },
-  { to: "/business", label: "Business Services" },
-  { to: "/pricing", label: "Pricing" },
   { to: "/blog", label: "Blog" },
+  { to: "/pricing", label: "Pricing" },
   {
     to: "/about",
     label: "About",
     children: [
       { to: "/about", label: "About Us" },
       { to: "/contact", label: "Contact" },
+      { to: "/faq", label: "FAQ" },
       { to: "/privacy", label: "Privacy Policy" },
       { to: "/terms", label: "Terms & Conditions" },
       { to: "/disclaimer", label: "Disclaimer" },
       { to: "/refund-policy", label: "Refund Policy" },
+      { to: "/cookies", label: "Cookie Policy" },
       { to: "/editorial-policy", label: "Editorial Policy" },
       { to: "/ai-policy", label: "AI Usage Policy" },
     ],
@@ -109,12 +117,12 @@ export function SiteHeader() {
                 Bharat AI Sathi
               </span>
               <span className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
-                भारत का AI साथी
+                India's AI Companion
               </span>
             </div>
           </Link>
 
-          <nav className="hidden min-w-0 flex-1 items-center gap-1 overflow-x-auto 2xl:flex">
+          <nav className="hidden min-w-0 flex-1 items-center justify-center gap-1 lg:flex">
             {nav.map((item) => {
               const active =
                 item.to === "/" ? pathname === "/" : pathname.startsWith(item.to);
@@ -158,7 +166,7 @@ export function SiteHeader() {
                           {item.to === "/gov" && (
                             <>
                               <div className="px-3 py-2 text-[11px] leading-snug text-muted-foreground">
-                                AI help for 275+ Indian govt schemes, forms & documents.
+                                Guides for 275+ Indian government schemes, forms and documents. Bharat AI Sathi is independent and not affiliated with any government body.
                               </div>
                               <div className="mx-1 my-1 h-px bg-border/60" />
                             </>
@@ -199,7 +207,7 @@ export function SiteHeader() {
             })}
           </nav>
 
-          <div className="hidden shrink-0 items-center gap-2 2xl:flex">
+          <div className="hidden shrink-0 items-center gap-2 lg:flex">
             {user ? (
               <>
                 <WorkNotifications user={user} />
@@ -222,7 +230,7 @@ export function SiteHeader() {
           <Button
             variant="ghost"
             size="icon"
-            className="2xl:hidden"
+            className="lg:hidden"
             onClick={() => setOpen((v) => !v)}
             aria-label="Toggle menu"
             aria-expanded={open}
@@ -232,7 +240,7 @@ export function SiteHeader() {
         </div>
 
         {open && (
-          <div className="max-h-[80dvh] overflow-y-auto border-t border-border/50 2xl:hidden">
+          <div className="max-h-[80dvh] overflow-y-auto border-t border-border/50 lg:hidden">
             <div className="space-y-1 px-4 py-3">
               {nav.map((item) => {
                 const Icon = item.icon;
@@ -252,7 +260,7 @@ export function SiteHeader() {
                       <>
                         {item.to === "/gov" && (
                           <p className="px-3 pb-1 pt-0.5 text-[11px] leading-snug text-muted-foreground">
-                            AI help for 275+ Indian govt schemes, forms & documents.
+                            Guides for 275+ Indian government schemes, forms and documents. Bharat AI Sathi is independent and not affiliated with any government body.
                           </p>
                         )}
                         <div className="ml-6 space-y-1">

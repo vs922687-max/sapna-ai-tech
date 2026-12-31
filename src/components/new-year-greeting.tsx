@@ -10,7 +10,7 @@ const SHOW_FROM = new Date(2026, 11, 26);
 const SHOW_UNTIL = new Date(2027, 0, 11); // exclusive: last day shown is 10 Jan 2027
 
 const SHARE_TEXT =
-  "🎉 Happy New Year 2027! 🎆 Bharat AI Sathi walon tuhanu te tuhade parivaar nu nave saal diyan lakh-lakh shubhkamnavaan 🙏✨ Nave saal vich Sathi Agent ton 10 sawal FREE puchho te saare free AI tools use karo 👉 https://www.bharataisathi.com/";
+  "🎉 Happy New Year 2027! 🎆 Bharat AI Sathi wishes you and your family a very happy New Year 🙏✨ In the new year, ask Sathi Agent 10 questions FREE and use all the free AI tools 👉 https://www.bharataisathi.com/";
 
 const CONFETTI_COLORS = ["#ffb020", "#ff5d8f", "#22d3ee", "#34d399", "#a78bfa", "#facc15"];
 // Deterministic pieces (no Math.random) so prerender and hydration match.
@@ -67,19 +67,19 @@ export function NewYearGreeting() {
             />
           ))}
         </div>
-        <button type="button" onClick={dismiss} aria-label="Greeting band karo" className="ny2027-close">
+        <button type="button" onClick={dismiss} aria-label="Close greeting" className="ny2027-close">
           <X className="h-4 w-4" />
         </button>
         <div className="relative z-10 text-center">
           <p className="ny2027-kicker">
-            <PartyPopper className="h-4 w-4" /> Nava Saal, Navi Shuruaat <PartyPopper className="h-4 w-4" />
+            <PartyPopper className="h-4 w-4" /> New Year, New Beginning <PartyPopper className="h-4 w-4" />
           </p>
           <h2 className="ny2027-title">
             Happy New Year <span>2027</span>! 🎆
           </h2>
           <p className="mx-auto mt-2 max-w-2xl text-sm leading-relaxed text-white/90 sm:text-base">
-            Bharat AI Sathi walon tuhanu te tuhade parivaar nu nave saal diyan lakh-lakh
-            shubhkamnavaan! 🙏✨ Rabb kare eh saal tuhade layi khushiyan, sehat te kamyabi le ke aave.
+            Bharat AI Sathi wishes you and your family a very happy New Year! 🙏✨ May this
+            year bring you happiness, good health and success.
           </p>
           <div className="mt-4 flex flex-wrap items-center justify-center gap-3">
             <a
@@ -88,13 +88,13 @@ export function NewYearGreeting() {
               rel="noopener noreferrer"
               className="ny2027-btn ny2027-btn-whatsapp"
             >
-              <Share2 className="h-4 w-4" /> WhatsApp te share karo
+              <Share2 className="h-4 w-4" /> Share on WhatsApp
             </a>
             <Link to="/sathi-agent" className="ny2027-btn ny2027-btn-agent">
-              <Sparkles className="h-4 w-4" /> Sathi Agent — 10 sawal FREE
+              <Sparkles className="h-4 w-4" /> Sathi Agent — 10 FREE questions
             </Link>
             <Link to="/tools" className="ny2027-btn ny2027-btn-tools">
-              Free Tools vekho
+              View Free Tools
             </Link>
           </div>
         </div>
