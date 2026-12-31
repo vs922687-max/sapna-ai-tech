@@ -35,7 +35,7 @@ export const CREATOR_TOOLS: CreatorTool[] = [
     to: "/creator/auto-video",
     title: "Automatic Video Maker",
     hindi: "ऑटो वीडियो मेकर",
-    description: "Script se AI voice, scene visuals aur downloadable vertical MP4 banayein.",
+    description: "Create an AI voice, scene visuals and a downloadable vertical MP4 from your script.",
     icon: Film,
     needsAi: true,
   },

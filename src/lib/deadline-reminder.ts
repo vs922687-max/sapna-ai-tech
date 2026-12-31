@@ -1,4 +1,4 @@
-// Sarkari Deadline Reminder — pure logic, no browser APIs.
+// Government Deadline Reminder — pure logic, no browser APIs.
 // Reminders live only in the visitor's localStorage (see the route component);
 // nothing here talks to a server.
 
@@ -19,7 +19,7 @@ export type DeadlineStatus = "overdue" | "today" | "soon" | "upcoming" | "done";
 export const DEADLINE_STORAGE_KEY = "bharat-ai-sathi:deadline-reminders:v1";
 export const DEADLINE_PAGE_URL = "https://www.bharataisathi.com/deadline-reminder";
 
-/** Days within which a deadline counts as "soon" (jaldi hai). */
+/** Days within which a deadline counts as "soon". */
 export const SOON_DAYS = 7;
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
@@ -70,15 +70,15 @@ export function deadlineStatus(reminder: Pick<DeadlineReminder, "date" | "done">
   return "upcoming";
 }
 
-/** Easy Hinglish label for how much time is left. */
+/** Plain-English label for how much time is left. */
 export function daysLeftLabel(reminder: Pick<DeadlineReminder, "date" | "done">, today: string): string {
-  if (reminder.done) return "Ho gaya ✓";
+  if (reminder.done) return "Done ✓";
   const left = daysLeft(reminder.date, today);
-  if (left < -1) return `${-left} din pehle last date nikal gayi`;
-  if (left === -1) return "Kal last date nikal gayi";
-  if (left === 0) return "Aaj hi last date hai!";
-  if (left === 1) return "Kal last date hai";
-  return `${left} din bache hain`;
+  if (left < -1) return `Last date passed ${-left} days ago`;
+  if (left === -1) return "Last date passed yesterday";
+  if (left === 0) return "Today is the last date!";
+  if (left === 1) return "Tomorrow is the last date";
+  return `${left} days left`;
 }
 
 /** Pending reminders first (nearest date first), done ones last. */
@@ -118,14 +118,14 @@ export function formatDateLabel(date: string): string {
 
 export function reminderShareText(reminder: DeadlineReminder, today: string): string {
   const lines = [
-    `⏰ Sarkari form reminder: ${reminder.name}`,
+    `⏰ Government form reminder: ${reminder.name}`,
     `Last date: ${formatDateLabel(reminder.date)} (${daysLeftLabel(reminder, today)})`,
   ];
   if (reminder.documents.length > 0) {
     lines.push(`Documents: ${reminder.documents.join(", ")}`);
   }
   if (reminder.note.trim()) lines.push(`Note: ${reminder.note.trim()}`);
-  lines.push(`Apna reminder free banao: ${DEADLINE_PAGE_URL}`);
+  lines.push(`Create your own reminder for free: ${DEADLINE_PAGE_URL}`);
   return lines.join("\n");
 }
 
@@ -151,7 +151,7 @@ export function buildIcs(reminder: DeadlineReminder, now: Date = new Date()): st
     reminder.note.trim(),
     reminder.documents.length > 0 ? `Documents: ${reminder.documents.join(", ")}` : "",
     `Bharat AI Sathi Deadline Reminder: ${DEADLINE_PAGE_URL}`,
-    "Dhyaan dein: last date official website par zaroor confirm karein.",
+    "Please note: always confirm the last date on the official website.",
   ]
     .filter(Boolean)
     .join("\n");
@@ -168,7 +168,7 @@ export function buildIcs(reminder: DeadlineReminder, now: Date = new Date()): st
     `DESCRIPTION:${escapeIcsText(description)}`,
     "BEGIN:VALARM",
     "ACTION:DISPLAY",
-    `DESCRIPTION:${escapeIcsText(`Kal last date hai: ${reminder.name}`)}`,
+    `DESCRIPTION:${escapeIcsText(`Tomorrow is the last date: ${reminder.name}`)}`,
     "TRIGGER:-P1D",
     "END:VALARM",
     "END:VEVENT",

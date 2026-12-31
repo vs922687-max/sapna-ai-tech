@@ -1,4 +1,4 @@
-export const VOICE_NOTES_PAGE_URL = "https://bharataisathi.com/voice-to-text-notes";
+export const VOICE_NOTES_PAGE_URL = "https://www.bharataisathi.com/voice-to-text-notes";
 export interface VoiceNote { id: string; title: string; text: string; createdAt: string; updatedAt: string }
 export const VOICE_LANGS = [
   { code: "en-IN", label: "English (India)" },

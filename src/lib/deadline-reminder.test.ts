@@ -44,11 +44,11 @@ describe("Sarkari Deadline Reminder", () => {
     assert.equal(deadlineStatus(reminder({ date: "2026-12-20", done: true }), TODAY), "done");
   });
 
-  it("labels days left in easy Hinglish", () => {
-    assert.match(daysLeftLabel(reminder({ date: "2026-12-23" }), TODAY), /Aaj hi/);
-    assert.match(daysLeftLabel(reminder({ date: "2026-12-24" }), TODAY), /Kal last date/);
-    assert.match(daysLeftLabel(reminder({ date: "2027-01-02" }), TODAY), /10 din bache/);
-    assert.match(daysLeftLabel(reminder({ date: "2026-12-20" }), TODAY), /nikal gayi/);
+  it("labels days left in plain English", () => {
+    assert.match(daysLeftLabel(reminder({ date: "2026-12-23" }), TODAY), /Today is the last date/);
+    assert.match(daysLeftLabel(reminder({ date: "2026-12-24" }), TODAY), /Tomorrow is the last date/);
+    assert.match(daysLeftLabel(reminder({ date: "2027-01-02" }), TODAY), /10 days left/);
+    assert.match(daysLeftLabel(reminder({ date: "2026-12-20" }), TODAY), /passed/);
   });
 
   it("sorts pending by date first, done last", () => {

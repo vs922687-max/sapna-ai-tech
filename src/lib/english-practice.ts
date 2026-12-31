@@ -100,7 +100,7 @@ export function speechScore(expected: string, heard: string): number {
   if (!a.length) return 0;
   return Math.round((a.filter((w) => b.has(w)).length / a.length) * 100);
 }
-export const ENGLISH_PAGE_URL = "https://bharataisathi.com/english-speaking-practice";
+export const ENGLISH_PAGE_URL = "https://www.bharataisathi.com/english-speaking-practice";
 export function englishShareText(): string {
   return `Practice English speaking free with Punjabi and Hindi meanings: ${ENGLISH_PAGE_URL}`;
 }

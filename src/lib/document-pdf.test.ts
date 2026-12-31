@@ -90,6 +90,6 @@ describe("helpers", () => {
   it("formatBytes and filename", () => {
     assert.equal(formatBytes(150 * 1024), "150 KB");
     assert.equal(formatBytes(2 * 1024 * 1024), "2.00 MB");
-    assert.equal(pdfFilename(new Date(2026, 11, 23)), "sarkari-documents-2026-12-23.pdf");
+    assert.equal(pdfFilename(new Date(2026, 11, 23)), "government-documents-2026-12-23.pdf");
   });
 });

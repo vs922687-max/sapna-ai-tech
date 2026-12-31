@@ -4,6 +4,16 @@
 
 import type { BlogPost } from "./blog-posts";
 
+const SLUG_OVERRIDES: Record<string, string> = {
+  "PM Awas Yojana 2026: Eligibility, Documents and How to Apply": "pm-awas-yojana-2026-eligibility-documents-aur-apply-karne-ka-poora-tarika",
+  "Aadhaar Update 2026: How to Change Name, Address, Mobile Number and Photo": "aadhaar-update-2026-naam-address-mobile-aur-photo-badalne-ki-complete-guide",
+  "PAN Card Guide: Apply, Correct Details, Link Aadhaar and Download e-PAN": "pan-card-guide-apply-correction-aadhaar-linking-aur-e-pan-download",
+  "How to Apply for a Passport: Fresh, Tatkaal, Renewal and Police Verification": "passport-apply-kaise-karein-fresh-tatkaal-renewal-aur-police-verification",
+  "How to Build a Professional Resume with AI: A Practical 2026 Guide": "ai-se-professional-resume-kaise-banayein-2026-ka-practical-guide",
+  "How to Understand PDFs with AI: Contracts, Reports and Government Documents": "pdf-ko-ai-se-kaise-samjhein-contracts-reports-aur-sarkari-documents",
+  "AI in Hindi and Indian Languages: What Works and What Does Not": "hindi-aur-indian-languages-mein-ai-kya-kaam-karta-hai-kya-nahi",
+  "Digital India: 12 Government Apps and Portals That Save You Time": "digital-india-12-sarkari-apps-aur-portals-jo-aapka-samay-bachaate-hain",
+};
 const G = (
   title: string,
   description: string,
@@ -13,7 +23,7 @@ const G = (
   body: string,
   author = "Bharat AI Sathi Editorial",
 ): BlogPost => ({
-  slug: title
+  slug: SLUG_OVERRIDES[title] ?? title
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, ""),
@@ -28,8 +38,8 @@ const G = (
 
 export const GUIDE_POSTS_A: BlogPost[] = [
   G(
-    "PM Awas Yojana 2026: eligibility, documents aur apply karne ka poora tarika",
-    "PMAY-Urban 2.0 aur PMAY-Gramin ki poori guide — kaun eligible hai, kitni subsidy milti hai, kaunse documents chahiye, online application ke steps aur rejection se kaise bachein.",
+    "PM Awas Yojana 2026: Eligibility, Documents and How to Apply",
+    "A complete guide to PMAY-Urban 2.0 and PMAY-Gramin: who is eligible, how much subsidy is available, which documents are needed, the online application steps and how to avoid rejection.",
     "Government Services",
     "2026-07-28",
     15,
@@ -116,8 +126,8 @@ Agar aapko yeh confirm karna hai ki aap eligible hain ya nahi, hamare AI Eligibi
   ),
 
   G(
-    "Aadhaar update 2026: naam, address, mobile aur photo badalne ki complete guide",
-    "UIDAI portal par Aadhaar update karne ka step-by-step process — kaunse documents valid hain, fees kitni hai, online vs enrolment centre, aur rejection se bachne ke practical tips.",
+    "Aadhaar Update 2026: How to Change Name, Address, Mobile Number and Photo",
+    "A complete guide to updating Aadhaar details online and at an authorised centre, with documents, fees and common mistakes to avoid.",
     "Government Services",
     "2026-07-27",
     13,
@@ -214,8 +224,8 @@ Bharat AI Sathi ek independent platform hai, UIDAI se juda nahi. Hum sirf proces
   ),
 
   G(
-    "PAN card guide: apply, correction, Aadhaar linking aur e-PAN download",
-    "New PAN application se lekar name correction, Aadhaar-PAN linking, instant e-PAN aur duplicate PAN tak — fees, timelines aur common mistakes ke saath poori guide.",
+    "PAN Card Guide: Apply, Correct Details, Link Aadhaar and Download e-PAN",
+    "How to apply for a PAN card, correct details, link Aadhaar and download e-PAN through official channels, with documents and fees explained.",
     "Government Services",
     "2026-07-26",
     12,
@@ -304,8 +314,8 @@ Agar aapko ITR file karna hai ya PAN se judi kisi specific situation par salah c
   ),
 
   G(
-    "Passport apply kaise karein: fresh, tatkaal, renewal aur police verification",
-    "Passport Seva portal par online apply karne ki poori guide — appointment, documents, fees, tatkaal rules, police verification aur status tracking, sab kuch Hindi-English mein.",
+    "How to Apply for a Passport: Fresh, Tatkaal, Renewal and Police Verification",
+    "Step-by-step guidance for a fresh passport, Tatkaal application, renewal and police verification through the official Passport Seva portal.",
     "Government Services",
     "2026-07-25",
     14,
@@ -418,8 +428,8 @@ Bharat AI Sathi ek independent guidance platform hai — hum Ministry of Externa
   ),
 
   G(
-    "AI se professional resume kaise banayein: 2026 ka practical guide",
-    "ATS-friendly resume banane ka poora tarika — kaunse sections chahiye, AI ko kaise prompt karein, kya galtiyaan avoid karein, aur Indian job market ke liye specific tips.",
+    "How to Build a Professional Resume with AI: A Practical 2026 Guide",
+    "A practical guide to preparing a truthful, well-structured resume with AI help, including what to include, what to avoid and how to check the final draft.",
     "Jobs",
     "2026-07-24",
     12,
@@ -519,8 +529,8 @@ Bharat AI Sathi ka Resume Builder isi workflow par bana hai — aap apni details
   ),
 
   G(
-    "PDF ko AI se kaise samjhein: contracts, reports aur sarkari documents",
-    "Lambe PDF documents ko AI se padhne, summarise karne aur unse sawaal poochhne ka practical tareeka — accuracy kaise check karein aur kaunsi documents AI mein daalna khatarnaak hai.",
+    "How to Understand PDFs with AI: Contracts, Reports and Government Documents",
+    "How to use AI to read long PDFs, ask better questions and verify answers against the original document before relying on them.",
     "Productivity",
     "2026-07-23",
     11,
@@ -624,8 +634,8 @@ AI aapka pehla reader hai, aakhri nahi. Woh aapko document tak pahunchne ka rast
   ),
 
   G(
-    "Hindi aur Indian languages mein AI: kya kaam karta hai, kya nahi",
-    "Indian bhashaon mein AI tools ka realistic assessment — translation quality, Hinglish, code-mixing, transliteration aur apni bhasha mein behtar results paane ke practical tips.",
+    "AI in Hindi and Indian Languages: What Works and What Does Not",
+    "An honest look at where AI works well in Hindi and other Indian languages, where it still makes mistakes, and how to check its output.",
     "Artificial Intelligence",
     "2026-07-22",
     11,
@@ -708,8 +718,8 @@ Iska matlab hai ki agle kuch saal mein Level 2 aur Level 3 bhashaein kaafi upar 
   ),
 
   G(
-    "Digital India: 12 sarkari apps aur portals jo aapka samay bachaate hain",
-    "DigiLocker, UMANG, e-Shram, ABHA, FASTag, mParivahan aur baaki zaroori digital services — kya karte hain, kaise setup karein, aur real-life mein kahan kaam aate hain.",
+    "Digital India: 12 Government Apps and Portals That Save You Time",
+    "Twelve official Indian government apps and portals for documents, payments, certificates and services, and what each one is used for.",
     "Digital India",
     "2026-07-21",
     12,

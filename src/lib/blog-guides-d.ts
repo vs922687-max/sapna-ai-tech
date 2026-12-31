@@ -4,6 +4,13 @@
 
 import type { BlogPost } from "./blog-posts";
 
+const SLUG_OVERRIDES: Record<string, string> = {
+  "How to Prepare for an Interview with AI: Mock Interviews and Answer Frameworks": "ai-se-interview-ki-taiyari-kaise-karein-mock-interview-common-questions-aur-answers-ka-framework",
+  "How to Find and Apply for Scholarships: NSP, State Portals and Private Scholarships": "scholarship-kaise-dhoondhein-aur-apply-karein-nsp-state-portals-aur-private-scholarships-ki-guide",
+  "How to Make YouTube Shorts with AI: Ideas, Scripts, Voice-Over and Uploading": "youtube-shorts-banane-ka-poora-guide-ai-ke-saath-idea-script-voice-over-aur-upload",
+  "How to Keep Your Data Safe While Using AI Tools: 10 Privacy Rules": "ai-tools-use-karte-waqt-apna-data-kaise-surakshit-rakhein-privacy-ke-10-niyam",
+  "Festival Marketing for Small Shops on WhatsApp and Social Media": "festival-season-mein-chhoti-dukaan-ki-whatsapp-aur-social-media-marketing-poster-offers-aur-customer-replies",
+};
 const G = (
   title: string,
   description: string,
@@ -13,7 +20,7 @@ const G = (
   body: string,
   author = "Bharat AI Sathi Editorial",
 ): BlogPost => ({
-  slug: title
+  slug: SLUG_OVERRIDES[title] ?? title
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, ""),
@@ -28,8 +35,8 @@ const G = (
 
 export const GUIDE_POSTS_D: BlogPost[] = [
   G(
-    "AI se interview ki taiyari kaise karein: mock interview, common questions aur answers ka framework",
-    "AI ke saath interview practice ka practical guide: job description samjhein, sachche examples se answers banayein, mock rounds karein aur feedback ko samajhkar sudhaarein.",
+    "How to Prepare for an Interview with AI: Mock Interviews and Answer Frameworks",
+    "How to practise interviews with AI, prepare answers to common questions and avoid memorised, generic responses.",
     "Jobs",
     "2026-11-07",
     6,
@@ -98,8 +105,8 @@ Recruiter se role ki responsibilities, team expectations aur next steps ke baare
 AI ko practice partner banayein, apni jagah bolne wala expert nahi. Role samajhna, sachche examples taiyar karna, mock rounds karna aur feedback verify karna sabse useful routine hai. Aapka goal perfect script yaad karna nahi, balki apne experience ko imaandari aur clarity ke saath samjhana hai.`,
   ),
   G(
-    "Scholarship kaise dhoondhein aur apply karein: NSP, state portals aur private scholarships ki guide",
-    "National Scholarship Portal, state portals aur private scholarships par sahi scheme dhoondhne, eligibility jaanchne, documents taiyar karne aur application track karne ki guide.",
+    "How to Find and Apply for Scholarships: NSP, State Portals and Private Scholarships",
+    "Where to find genuine scholarships in India, how to apply on NSP and state portals, and documents to keep ready.",
     "Education",
     "2026-11-06",
     6,
@@ -168,8 +175,8 @@ Renewal ke liye marks, attendance, course continuation ya doosri conditions ho s
 Sahi scholarship search ka formula hai: apni profile samjhein, official scheme notice padhein, documents match karein aur submission ke baad status track karein. Koi amount ya deadline universal nahi hoti. Thoda organised kaam application ko zyada accurate bana sakta hai, lekin selection ka faisla hamesha relevant scheme ke rules aur verification par rahega.`,
   ),
   G(
-    "YouTube Shorts banane ka poora guide AI ke saath: idea, script, voice-over aur upload",
-    "AI ke saath YouTube Shorts ka practical workflow samjhein: audience ke liye idea chunein, script aur voice-over banayein, rights check karein aur upload ke baad seekhein.",
+    "How to Make YouTube Shorts with AI: Ideas, Scripts, Voice-Over and Uploading",
+    "A complete workflow for YouTube Shorts: finding ideas, writing a hook-first script, recording voice-over and uploading correctly.",
     "Technology",
     "2026-11-05",
     6,
@@ -238,8 +245,8 @@ Comments mein genuine questions ko next topic ka input bana sakte hain. Galti pa
 Useful Shorts ke liye clear audience, verified idea, bolne layak script aur readable editing par focus karein. AI ko drafting aur planning mein madadgar rakhein, final authority nahi. Rights, consent, privacy aur upload settings check karke publish karein; phir audience ke response se seekhein, bina views ya income ki guarantee maane.`,
   ),
   G(
-    "AI tools use karte waqt apna data kaise surakshit rakhein: privacy ke 10 niyam",
-    "AI privacy ke das practical niyam: sensitive details paste karne se bachein, app permissions aur settings jaanchein, fake AI apps pehchaanein aur galti par sahi action lein.",
+    "How to Keep Your Data Safe While Using AI Tools: 10 Privacy Rules",
+    "Ten simple privacy rules for AI tools: what never to paste, how to remove personal details and how to check a tool before trusting it.",
     "Cyber Security",
     "2026-11-04",
     6,
@@ -313,8 +320,8 @@ Sensitive detail share ho gayi ho toh pehle identify karein kya expose hua. Pass
 AI privacy ka practical rule hai: kam data dein, official service verify karein aur sensitive actions par rukkar review karein. Settings useful hain, par complete safety ka promise nahi. Aadhaar, PAN, banking secrets aur OTP ko general chat se door rakhna, permissions limit karna aur exposure par jaldi action lena achchi daily habits hain.`,
   ),
   G(
-    "Festival season mein chhoti dukaan ki WhatsApp aur social media marketing: poster, offers aur customer replies",
-    "Chhoti dukaan ke liye festival marketing guide: clear posters, imaandar offers, permission-based WhatsApp messages aur helpful customer replies se campaign ko organise karein.",
+    "Festival Marketing for Small Shops on WhatsApp and Social Media",
+    "How small shops can plan festival posters, offers and customer replies on WhatsApp and social media without spamming customers.",
     "Productivity",
     "2026-11-03",
     6,

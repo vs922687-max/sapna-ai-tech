@@ -5,23 +5,23 @@
 export const LATEST_ARTICLES = [
   {
     slug: "ayushman-card-kaise-banayein-pm-jay-eligibility-check-e-kyc-aur-card-download-ka-poora-tareeka",
-    title: "Ayushman card kaise banayein: PM-JAY eligibility check, e-KYC aur card download ka poora tareeka",
+    title: "How to Make an Ayushman Card: PM-JAY Eligibility Check, e-KYC and Card Download",
     description:
-      "Ayushman Bharat PM-JAY mein 5 lakh tak cashless ilaaj ke liye card kaise banayein — pehle eligibility list mein naam check karein, phir Aadhaar e-KYC karke card download karein. 70 saal se upar walon ke liye Vay Vandana card, documents, aam galtiyaan aur FAQ simple Hinglish mein.",
+      "How to check PM-JAY eligibility, complete Aadhaar e-KYC and download the Ayushman card for cashless treatment, including the Vay Vandana card for citizens above 70, documents, common mistakes and FAQs.",
     category: "Government Services",
   },
   {
     slug: "driving-licence-kaise-banayein-learning-licence-se-permanent-licence-tak-poora-tareeka",
-    title: "Driving licence kaise banayein: learning licence se permanent licence tak poora tareeka",
+    title: "How to Get a Driving Licence: From Learning Licence to Permanent Licence",
     description:
-      "Pehle learning licence, phir 30 din baad permanent driving licence — umar ki shart, kaunse documents lagenge, Sarathi portal par online apply, learner test aur driving test ki taiyari, aam galtiyaan aur FAQ simple Hinglish mein.",
+      "Age rules, documents, online application on the Sarathi portal, learner test and driving test preparation, common mistakes and FAQs.",
     category: "Government Services",
   },
   {
     slug: "voter-id-card-kaise-banayein-form-6-se-naya-naam-form-8-se-correction-aur-e-epic-download",
-    title: "Voter ID card kaise banayein: Form 6 se naya naam, Form 8 se correction aur e-EPIC download",
+    title: "How to Make a Voter ID Card: Form 6, Form 8 Corrections and e-EPIC Download",
     description:
-      "18 saal ke baad voter list mein naam kaise jodein, Form 6 aur Form 8 mein kya farak hai, kaunse documents lagenge, application status kaise dekhein aur e-EPIC card phone par kaise download karein — poori jaankari simple Hinglish mein.",
+      "How to add your name to the voter list after turning 18, the difference between Form 6 and Form 8, documents needed, status checks and e-EPIC download on your phone.",
     category: "Government Services",
   },
 ] as const;

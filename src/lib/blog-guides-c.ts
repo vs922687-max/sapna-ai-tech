@@ -2,6 +2,13 @@
 
 import type { BlogPost } from "./blog-posts";
 
+const SLUG_OVERRIDES: Record<string, string> = {
+  "How to Use AI in Hindi: A Step-by-Step Guide for Beginners": "ai-ko-hindi-mein-kaise-use-karein-beginners-ke-liye-step-by-step-guide",
+  "Best AI Tools for Students in India: Study, Notes and Exam Preparation (2026)": "students-ke-liye-best-ai-tools-india-mein-padhai-notes-aur-exam-prep-2026",
+  "How to Write a Resume with AI: Examples for Freshers and Job Switchers": "ai-se-resume-kaise-likhein-freshers-aur-job-switchers-ke-liye-examples-ke-saath",
+  "AI for Small Businesses: A Practical Playbook for Kirana Stores, Boutiques and Local Services": "small-business-ke-liye-ai-kirana-boutique-aur-local-services-ka-practical-playbook",
+  "Government Schemes Explained: PM Kisan, Ayushman Bharat, PMAY, Mudra and Sukanya Samriddhi": "sarkari-yojanayein-explained-pm-kisan-ayushman-bharat-pmay-mudra-aur-sukanya-samriddhi-ek-jagah",
+};
 const G = (
   title: string,
   description: string,
@@ -11,7 +18,7 @@ const G = (
   body: string,
   author = "Bharat AI Sathi Editorial",
 ): BlogPost => ({
-  slug: title
+  slug: SLUG_OVERRIDES[title] ?? title
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, ""),
@@ -26,8 +33,8 @@ const G = (
 
 export const GUIDE_POSTS_C: BlogPost[] = [
   G(
-    "AI ko Hindi mein kaise use karein: beginners ke liye step-by-step guide",
-    "Hindi mein AI use karna seekhein: simple prompts, clear follow-ups, privacy safeguards aur answer verification ke saath beginners ke liye practical step-by-step guide.",
+    "How to Use AI in Hindi: A Step-by-Step Guide for Beginners",
+    "A beginner-friendly guide to asking questions, writing messages and learning with AI in Hindi, with examples you can copy.",
     "Artificial Intelligence",
     "2026-11-12",
     6,
@@ -106,8 +113,8 @@ Har exercise ke baad poochhiye: kya is output ko bina samjhe bhejna safe hota? A
 Hindi mein AI use karna kisi special vocabulary ka test nahi hai. Saaf sawaal, enough context, chhote follow-ups aur independent verification se shuruaat kariye. Apni privacy bachaiye aur final answer ko apni samajh se approve kariye. Achha AI workflow wahi hai jo aapko zyada capable banaye, bina soche dependent nahi.`,
   ),
   G(
-    "Students ke liye best AI tools India mein: padhai, notes aur exam prep (2026)",
-    "Students ke liye AI tools chunne ka practical tareeka samjhein: concept clarity, verified notes, active recall, exam practice aur academic honesty par focused guide.",
+    "Best AI Tools for Students in India: Study, Notes and Exam Preparation (2026)",
+    "Useful AI tools for Indian students for study notes, summaries, practice and exam preparation, with honest limits for each.",
     "Education",
     "2026-11-11",
     6,
@@ -179,8 +186,8 @@ Apne progress ka measure generated pages nahi, independently solve hue questions
 Students ke liye best AI setup simple ho sakta hai: verified study material, ek explanation tool aur regular self-testing. Sources check kariye, academic rules follow kariye aur important work khud samajhkar complete kariye. AI tab useful hai jab aapki independent understanding badhe, sirf assignment jaldi submit na ho.`,
   ),
   G(
-    "AI se resume kaise likhein: freshers aur job switchers ke liye examples ke saath",
-    "Freshers aur job switchers ke liye verified experience ko strong resume bullets mein badlein, before/after examples, copy prompts, job tailoring aur final checklist ke saath.",
+    "How to Write a Resume with AI: Examples for Freshers and Job Switchers",
+    "Resume examples and a step-by-step method for freshers and job switchers, including how to describe projects and experience truthfully.",
     "Jobs",
     "2026-11-10",
     6,
@@ -257,8 +264,8 @@ Final pass mein spelling ke saath consistency bhi dekhiye: current role ke liye 
 AI se strong resume likhne ka tareeka fake achievements banana nahi, verified work ko clear language dena hai. Evidence bank banaiye, examples ko apni reality ke hisaab se rewrite kariye, job post ke liye emphasis badliye aur checklist se final version check kariye. Har line aisi ho jise aap interview mein confidently explain kar sakein.`,
   ),
   G(
-    "Small business ke liye AI: kirana, boutique aur local services ka practical playbook",
-    "Kirana, boutique aur local services mein AI ke practical workflows samjhein: WhatsApp drafts, posters, invoices, profile posts aur inventory notes, costs aur safety ke saath.",
+    "AI for Small Businesses: A Practical Playbook for Kirana Stores, Boutiques and Local Services",
+    "Practical AI uses for small Indian businesses: customer replies, offers, posters, invoices and daily records, with cost and privacy checks.",
     "Artificial Intelligence",
     "2026-11-09",
     6,
@@ -332,8 +339,8 @@ Ek notebook mein task, draft banane ka time, correction ka time aur final issue 
 Small business mein AI ka best use clear drafts aur organised information hai, unchecked promises nahi. Verified sheet se kaam shuru kariye, customer data kam share kariye aur har outward message approve kariye. Ek useful workflow reliable ho jaaye, tabhi agla add karein. Business ka trust kisi bhi generated shortcut se zyada valuable hai.`,
   ),
   G(
-    "Sarkari yojanayein explained: PM Kisan, Ayushman Bharat, PMAY, Mudra aur Sukanya Samriddhi ek jagah",
-    "PM Kisan, Ayushman Bharat, PMAY, Mudra aur Sukanya Samriddhi ke purpose, documents, official application routes aur common mistakes samjhein, current rules verify karke.",
+    "Government Schemes Explained: PM Kisan, Ayushman Bharat, PMAY, Mudra and Sukanya Samriddhi",
+    "A plain-language overview of major Indian government schemes, who they help, and where to check eligibility on official portals.",
     "Government Services",
     "2026-11-08",
     6,

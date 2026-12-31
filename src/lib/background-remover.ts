@@ -1,4 +1,4 @@
-export const BG_PAGE_URL = "https://bharataisathi.com/background-remover";
+export const BG_PAGE_URL = "https://www.bharataisathi.com/background-remover";
 export function bgShareText(): string {
   return `Remove image background free online, no login, photo stays on your device: ${BG_PAGE_URL}`;
 }

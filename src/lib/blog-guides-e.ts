@@ -4,6 +4,13 @@
 
 import type { BlogPost } from "./blog-posts";
 
+const SLUG_OVERRIDES: Record<string, string> = {
+  "UPI Payment Failed but Money Was Debited? Refunds, Complaints and Wrong Transfers": "upi-payment-fail-ho-gaya-par-paise-kat-gaye-refund-complaint-aur-galat-upi-transfer-ka-poora-tareeka",
+  "Government Job Application Checklist: Photo, Signature, Fees and Final Checks": "sarkari-naukri-ka-online-form-bharne-ki-poori-checklist-photo-signature-fees-aur-final-submit-se-pehle-jaanch",
+  "12 Google Sheets and Excel Formulas for Shop, Office and Home Accounts": "google-sheets-aur-excel-ke-12-formulas-jo-dukaan-office-aur-ghar-ka-hisaab-aasaan-karein",
+  "How to Choose a Career After Class 10 and 12: Streams, Courses and Entrance Exams": "10th-aur-12th-ke-baad-career-kaise-chunein-stream-course-aur-entrance-exams-ki-seedhi-guide",
+  "How to Protect Gmail, WhatsApp and Bank Accounts: Passwords and Two-Step Verification": "gmail-whatsapp-aur-bank-account-ko-hack-hone-se-kaise-bachayein-strong-password-aur-two-step-verification-guide",
+};
 const G = (
   title: string,
   description: string,
@@ -13,7 +20,7 @@ const G = (
   body: string,
   author = "Bharat AI Sathi Editorial",
 ): BlogPost => ({
-  slug: title
+  slug: SLUG_OVERRIDES[title] ?? title
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, ""),
@@ -28,8 +35,8 @@ const G = (
 
 export const GUIDE_POSTS_E: BlogPost[] = [
   G(
-    "UPI payment fail ho gaya par paise kat gaye? Refund, complaint aur galat UPI transfer ka poora tareeka",
-    "Account se paise kat gaye par saamne wale ko nahi mile, ya galti se galat UPI ID par bhej diye? Kitna intezaar karein, app aur bank mein complaint kaise karein aur RBI tak kab jaayein.",
+    "UPI Payment Failed but Money Was Debited? Refunds, Complaints and Wrong Transfers",
+    "What to do when a UPI payment fails but money is debited, how refunds and complaints work, and how to handle a wrong UPI transfer.",
     "Finance",
     "2026-11-22",
     7,
@@ -122,8 +129,8 @@ Bank ko likhit complaint ya follow-up email likhne mein dikkat ho toh Bharat AI 
 Zyaadatar failed UPI payments mein paise apne-aap wapas aa jaate hain; bas thoda intezaar aur sahi records chahiye. Agar samay seema ke baad bhi paise na aayein toh app, bank, NPCI aur phir RBI Ombudsman ka kram follow karein, aur har step par reference number sambhaalein. Galat transfer aur fraud alag maamle hain, isliye unmein turant action lein. Sabse badi suraksha yeh yaad rakhna hai: paise wapas lene ke liye PIN kabhi nahi lagta.`,
   ),
   G(
-    "Sarkari naukri ka online form bharne ki poori checklist: photo-signature, fees aur final submit se pehle jaanch",
-    "SSC, railway, bank, police ya state recruitment form bharte waqt hone wali galtiyon se bachein — notification padhne, documents taiyar karne, photo size, fees payment aur printout tak step-by-step.",
+    "Government Job Application Checklist: Photo, Signature, Fees and Final Checks",
+    "A complete checklist for online government job forms: photo and signature size, fee payment, document uploads and checks before final submission.",
     "Jobs",
     "2026-11-21",
     7,
@@ -243,8 +250,8 @@ Koi bhi vyakti jo paise lekar "pakki naukri" ya "setting" ka vaada kare, woh dho
 Sarkari naukri ka form bharna mushkil nahi, bas dhyaan aur taiyari chahiye. Notification poora padhein, documents pehle se ready rakhein, photo-signature notification ke hisaab se banayein, aur final submit se pehle har field jaanch lein. Aakhri din ka intezaar na karein. Ek baar sahi bhara form aapki mehnat ko exam hall tak pahunchata hai.`,
   ),
   G(
-    "Google Sheets aur Excel ke 12 formulas jo dukaan, office aur ghar ka hisaab aasaan karein",
-    "SUM, SUMIF, COUNTIF, IF, VLOOKUP, XLOOKUP, UNIQUE aur FILTER jaise zaroori formulas — asli Indian examples ke saath: dukaan ki bikri, staff attendance, ghar ka budget aur student marks.",
+    "12 Google Sheets and Excel Formulas for Shop, Office and Home Accounts",
+    "Twelve useful spreadsheet formulas for daily accounts, stock, totals and reports, explained with simple Indian examples.",
     "Productivity",
     "2026-11-20",
     8,
@@ -351,8 +358,8 @@ Agar aap formula ka naam nahi jaante, toh Bharat AI Sathi ke AI Chat (/chat) mei
 SUM, IF, COUNTIF, SUMIF aur VLOOKUP jaise paanch formulas hi roz ka 80% hisaab sambhal lete hain. Baaki formulas tab seekhein jab zaroorat ho. Data saaf rakhein, chhote example par test karein aur har mahine ek nayi trick jodein. Kuch hi hafton mein aapki spreadsheet aapka sabse bharosemand munshi ban jayegi.`,
   ),
   G(
-    "10th aur 12th ke baad career kaise chunein: stream, course aur entrance exams ki seedhi guide",
-    "Science, Commerce, Arts, ITI, polytechnic ya skill course — rishtedaron ki salah se aage badhkar apni ruchi, kshamata aur kharche ke hisaab se sahi faisla kaise lein. Entrance exams aur scholarships ke saath.",
+    "How to Choose a Career After Class 10 and 12: Streams, Courses and Entrance Exams",
+    "A clear guide to choosing a stream and course after Class 10 and 12, with entrance exams and questions to ask before deciding.",
     "Education",
     "2026-11-19",
     8,
@@ -447,8 +454,8 @@ Bharat AI Sathi ka Career Hub (/career) aur AI Chat (/chat) aapko courses ki tul
 Career chunna ek baar ka faisla nahi, balki ek safar hai. 10th ya 12th ke baad liya gaya raasta baad mein badla bhi ja sakta hai — bahut log aisa karte hain. Apni ruchi samjhein, kharche ka sach-sach hisaab lagayein, official sources se jaankari lein aur ek backup plan rakhein. Rishtedaron ki salah sunein, par faisla apni samajh se lein.`,
   ),
   G(
-    "Gmail, WhatsApp aur bank account ko hack hone se kaise bachayein: strong password aur two-step verification guide",
-    "Mazboot password kaise banayein, har account mein two-step verification kaise on karein, phone kho jaane par kya karein aur account hack ho jaaye toh pehle ghante mein kya steps lein — aasaan Hinglish mein.",
+    "How to Protect Gmail, WhatsApp and Bank Accounts: Passwords and Two-Step Verification",
+    "How to secure Gmail, WhatsApp and bank accounts with strong passwords, two-step verification and simple habits that stop most hacks.",
     "Cyber Security",
     "2026-11-18",
     7,

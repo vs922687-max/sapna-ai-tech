@@ -1,4 +1,4 @@
-// Pure logic for the Sarkari Document PDF Maker.
+// Pure logic for the Government Document PDF Maker.
 // No browser APIs here: the route component handles canvas/image work and
 // passes compressed JPEG bytes in. Everything runs on the user's device.
 
@@ -67,7 +67,7 @@ export function pdfFilename(date: Date = new Date()): string {
   const y = date.getFullYear();
   const m = String(date.getMonth() + 1).padStart(2, "0");
   const d = String(date.getDate()).padStart(2, "0");
-  return `sarkari-documents-${y}-${m}-${d}.pdf`;
+  return `government-documents-${y}-${m}-${d}.pdf`;
 }
 
 export interface PdfPageImage {
@@ -99,10 +99,10 @@ const num = (n: number) => Number(n.toFixed(2)).toString();
 /**
  * Minimal multi-page PDF writer embedding JPEGs directly (DCTDecode), so
  * the PDF size is essentially the sum of the compressed images plus a small
- * fixed overhead — exactly what size-limited sarkari uploads need.
+ * fixed overhead — exactly what size-limited government uploads need.
  */
 export function buildPdf(pages: PdfPageImage[]): Uint8Array {
-  if (pages.length === 0) throw new Error("PDF ke liye kam se kam ek page chahiye");
+  if (pages.length === 0) throw new Error("At least one page is needed for the PDF");
 
   // Object ids: 1 = catalog, 2 = pages, then per page: page, content, image.
   const pageObjectId = (i: number) => 3 + i * 3;
@@ -177,8 +177,8 @@ export function buildPdf(pages: PdfPageImage[]): Uint8Array {
 
 export function toolShareText(): string {
   return [
-    "Sarkari form ke liye documents ki PDF sahi KB size mein banana hai?",
-    "Bharat AI Sathi ka free Document PDF Maker try karo — photo phone se bahar nahi jaati, bina login:",
+    "Need to make a PDF of your documents in the right KB size for a government form?",
+    "Try Bharat AI Sathi's free Document PDF Maker — your photos never leave your phone, and no login is needed:",
     DOCUMENT_PDF_PAGE_URL,
   ].join("\n");
 }

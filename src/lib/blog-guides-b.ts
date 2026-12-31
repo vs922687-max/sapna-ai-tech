@@ -2,6 +2,16 @@
 
 import type { BlogPost } from "./blog-posts";
 
+const SLUG_OVERRIDES: Record<string, string> = {
+  "How to Create GST Invoices and Business Documents with AI": "ai-se-gst-invoice-aur-business-documents-kaise-banayein",
+  "How to Avoid Online Fraud: UPI, KYC and Digital Arrest Scams Explained": "online-fraud-se-kaise-bachein-upi-kyc-aur-digital-arrest-scams-ki-poori-guide",
+  "How to Study with AI: 10 Practical Techniques for Students": "ai-se-padhai-kaise-karein-students-ke-liye-10-practical-techniques",
+  "12 Common Mistakes While Filling Government Forms and How to Avoid Them": "sarkari-form-bharte-waqt-hone-wali-12-galtiyaan-aur-unse-kaise-bachein",
+  "The Right Way to Write Content with AI: Blogs, Social Media and Emails": "ai-se-content-likhne-ka-sahi-tareeka-blog-social-media-aur-emails",
+  "Voice Assistants and Speech-to-Text: A Practical Dictation Guide": "voice-assistant-aur-speech-to-text-hindi-mein-dictation-ka-practical-guide",
+  "Government Work from Home: 15 Services Now Available Online": "ghar-baithe-sarkari-kaam-15-services-jo-ab-online-ho-jaati-hain",
+  "How to Get Better Answers from an AI Chatbot: A Complete Prompting Guide": "ai-chatbot-se-behtar-jawab-kaise-nikalein-prompting-ka-poora-guide",
+};
 const G = (
   title: string,
   description: string,
@@ -11,7 +21,7 @@ const G = (
   body: string,
   author = "Bharat AI Sathi Editorial",
 ): BlogPost => ({
-  slug: title
+  slug: SLUG_OVERRIDES[title] ?? title
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, ""),
@@ -26,8 +36,8 @@ const G = (
 
 export const GUIDE_POSTS_B: BlogPost[] = [
   G(
-    "AI se GST invoice aur business documents kaise banayein",
-    "Chhote business ke liye GST-compliant invoice, quotation, purchase order aur agreement banane ka practical workflow — kaunse fields legally zaroori hain aur AI kahan madad karta hai.",
+    "How to Create GST Invoices and Business Documents with AI",
+    "How small businesses can draft GST invoices and everyday documents with AI help, and the checks needed before issuing them.",
     "Finance",
     "2026-07-20",
     11,
@@ -136,8 +146,8 @@ Yeh article general information hai, tax ya legal advice nahi. GST rates aur rul
   ),
 
   G(
-    "Online fraud se kaise bachein: UPI, KYC aur digital arrest scams ki poori guide",
-    "India mein sabse aam online frauds ke patterns, warning signs, aur fraud ho jaane par pehle 24 ghante mein kya karna hai — cybercrime portal aur 1930 helpline ka sahi upyog.",
+    "How to Avoid Online Fraud: UPI, KYC and Digital Arrest Scams Explained",
+    "A complete safety guide to common UPI, KYC and digital arrest scams in India, warning signs to watch for and what to do if money is lost.",
     "Cyber Security",
     "2026-07-19",
     12,
@@ -240,8 +250,8 @@ Fraud ka shikaar hona sharm ki baat nahi hai — yeh scams professional teams ch
   ),
 
   G(
-    "AI se padhai kaise karein: students ke liye 10 practical techniques",
-    "Competitive exams aur college ke liye AI ka sahi upyog — notes se questions banana, concepts samajhna, revision schedule, aur woh galtiyaan jo seekhna rok deti hain.",
+    "How to Study with AI: 10 Practical Techniques for Students",
+    "Ten practical ways students can use AI for notes, revision, practice questions and explanations without copying answers blindly.",
     "Education",
     "2026-07-18",
     11,
@@ -368,8 +378,8 @@ Yeh routine AI ko woh jagah deta hai jahan woh sabse achha hai — feedback aur 
   ),
 
   G(
-    "Sarkari form bharte waqt hone wali 12 galtiyaan aur unse kaise bachein",
-    "Aadhaar, PAN, passport, scholarship aur scheme applications mein rejection ke sabse aam kaaran — naam mismatch, document format, address proof aur bank seeding ke practical solutions.",
+    "12 Common Mistakes While Filling Government Forms and How to Avoid Them",
+    "The most common errors in online government application forms — photo size, name spelling, dates and documents — and a checklist to avoid rejection.",
     "Online Forms",
     "2026-07-17",
     10,
@@ -475,8 +485,8 @@ Bharat AI Sathi ka Form Center aapke saved profile se forms auto-fill karta hai,
   ),
 
   G(
-    "AI se content likhne ka sahi tareeka: blog, social media aur emails",
-    "AI writing ka professional workflow — prompt structure, brand voice, editing checklist, aur woh signs jinse pata chalta hai ki content AI-generated lagta hai.",
+    "The Right Way to Write Content with AI: Blogs, Social Media and Emails",
+    "How to draft blogs, social posts and emails with AI, edit them in your own voice and avoid generic, low-quality output.",
     "Productivity",
     "2026-07-16",
     11,
@@ -591,8 +601,8 @@ Agar aapka content professional ya editorial hai, to AI ka use disclose karna aa
   ),
 
   G(
-    "Voice assistant aur speech-to-text: Hindi mein dictation ka practical guide",
-    "Bolkar likhne ka tareeka — kaunse kaam ke liye voice best hai, Hindi dictation ki accuracy kaise badhayein, aur meeting notes ya interview transcribe karne ka workflow.",
+    "Voice Assistants and Speech-to-Text: A Practical Dictation Guide",
+    "How to dictate notes and messages by voice in Hindi and English, with tips for accuracy on an ordinary Android phone.",
     "Technology",
     "2026-07-14",
     9,
@@ -689,8 +699,8 @@ Aaj hi ek chhota experiment kariye: apne agle email ko type karne ke bajaye bolk
   ),
 
   G(
-    "Ghar baithe sarkari kaam: 15 services jo ab online ho jaati hain",
-    "Birth certificate se lekar ration card, pension, driving licence renewal aur property records tak — kaunse sarkari kaam ab bina office jaaye ho sakte hain aur unke official portals kaunse hain.",
+    "Government Work from Home: 15 Services Now Available Online",
+    "Fifteen Indian government services you can complete online from home, from certificates and corrections to payments and status checks.",
     "Digital India",
     "2026-07-13",
     10,
@@ -794,8 +804,8 @@ Bharat AI Sathi ke Government section mein 270+ services ke liye eligibility, do
   ),
 
   G(
-    "AI chatbot se behtar jawab kaise nikalein: prompting ka poora guide",
-    "Prompt engineering ki practical techniques Indian users ke liye — context dena, role assign karna, format control, iteration, aur woh galtiyaan jo kharab jawab ki wajah banti hain.",
+    "How to Get Better Answers from an AI Chatbot: A Complete Prompting Guide",
+    "How to write clear prompts with context, examples and constraints so an AI chatbot gives useful, checkable answers.",
     "Artificial Intelligence",
     "2026-07-11",
     11,

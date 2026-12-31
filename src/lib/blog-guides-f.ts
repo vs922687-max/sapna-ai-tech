@@ -4,6 +4,15 @@
 
 import type { BlogPost } from "./blog-posts";
 
+const SLUG_OVERRIDES: Record<string, string> = {
+  "How to Make an Ayushman Card: PM-JAY Eligibility Check, e-KYC and Card Download": "ayushman-card-kaise-banayein-pm-jay-eligibility-check-e-kyc-aur-card-download-ka-poora-tareeka",
+  "How to Get a Driving Licence: From Learning Licence to Permanent Licence": "driving-licence-kaise-banayein-learning-licence-se-permanent-licence-tak-poora-tareeka",
+  "How to Make a Voter ID Card: Form 6, Form 8 Corrections and e-EPIC Download": "voter-id-card-kaise-banayein-form-6-se-naya-naam-form-8-se-correction-aur-e-epic-download",
+  "How to Make a Birth Certificate: The 21-Day Rule, Late Registration and Corrections": "janam-praman-patra-birth-certificate-kaise-banayein-21-din-ka-niyam-late-registration-aur-correction",
+  "Ration Card: How to Add or Remove a Name and Correct Details": "ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka",
+  "Document Checklist for Government Schemes: Aadhaar, Bank, Income Proof and Common Mistakes": "sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan",
+  "How to Prepare Photo, Signature and Document PDFs in the Right Size on Your Phone": "mobile-se-sarkari-form-ke-liye-photo-signature-aur-document-pdf-sahi-size-mein-kaise-banayein",
+};
 const G = (
   title: string,
   description: string,
@@ -13,7 +22,7 @@ const G = (
   body: string,
   author = "Bharat AI Sathi Editorial",
 ): BlogPost => ({
-  slug: title
+  slug: SLUG_OVERRIDES[title] ?? title
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, ""),
@@ -28,8 +37,8 @@ const G = (
 
 export const GUIDE_POSTS_F: BlogPost[] = [
   G(
-    "Ayushman card kaise banayein: PM-JAY eligibility check, e-KYC aur card download ka poora tareeka",
-    "Ayushman Bharat PM-JAY mein 5 lakh tak cashless ilaaj ke liye card kaise banayein — pehle eligibility list mein naam check karein, phir Aadhaar e-KYC karke card download karein. 70 saal se upar walon ke liye Vay Vandana card, documents, aam galtiyaan aur FAQ simple Hinglish mein.",
+    "How to Make an Ayushman Card: PM-JAY Eligibility Check, e-KYC and Card Download",
+    "How to check PM-JAY eligibility, complete Aadhaar e-KYC and download the Ayushman card for cashless treatment, including the Vay Vandana card for citizens above 70, documents, common mistakes and FAQs.",
     "Government Services",
     "2026-12-31",
     10,
@@ -149,8 +158,8 @@ PM-JAY mein ilaaj suchibaddh aspataalon mein desh bhar mein mil sakta hai, lekin
 Ayushman card banana mushkil nahi hai; mushkil tab hoti hai jab bimaari ke samay pata chale ki naam list mein hai hi nahi ya e-KYC atki hui hai. Aaj hi official portal beneficiary.nha.gov.in ya Ayushman App par apne parivaar ka naam check karein, har sadasya ki e-KYC karke card download karein, 70 saal se upar ke buzurgon ka Vay Vandana card zaroor banwayein, aur card ki copy phone aur ghar dono jagah rakhein. Naam na mile toh CSC, aspataal desk ya helpline 14555 se sahi jaankari lein, kisi agent ko paise na dein. Aur yaad rakhein: paatrata, cover aur niyam samay ke saath badal sakte hain, isliye final jaankari hamesha official portal se hi confirm karein. Card pehle se taiyar ho, toh mushkil samay mein parivaar ko sirf ilaaj ki chinta rehti hai, kharche ki nahi.`,
   ),
   G(
-    "Driving licence kaise banayein: learning licence se permanent licence tak poora tareeka",
-    "Pehle learning licence, phir 30 din baad permanent driving licence — umar ki shart, kaunse documents lagenge, Sarathi portal par online apply, learner test aur driving test ki taiyari, aam galtiyaan aur FAQ simple Hinglish mein.",
+    "How to Get a Driving Licence: From Learning Licence to Permanent Licence",
+    "Age rules, documents, online application on the Sarathi portal, learner test and driving test preparation, common mistakes and FAQs.",
     "Government Services",
     "2026-12-30",
     10,
@@ -272,8 +281,8 @@ Official portal sarathi.parivahan.gov.in aur parivahan.gov.in, apne ilaake ka RT
 Driving licence do kadmon ka kaam hai: pehle learning licence, phir 30 din ke baad driving test dekar permanent licence. Documents pehle taiyar rakhein, sahi gaadi shreni chunein, traffic nishaanon ki practice karein, aur validity ki tareekh bilkul na bhoolein. Photo-size aur document PDF jaise chhote kaamon ke liye Bharat AI Sathi ke muft tools (/photo-signature-size aur /document-pdf-maker) aapka samay bacha sakte hain — lekin apply aur fees hamesha official Sarathi portal par hi karein. Licence milne ke baad bhi helmet, seat belt aur gati seema ka paalan hi aapki asal suraksha hai.`,
   ),
   G(
-    "Voter ID card kaise banayein: Form 6 se naya naam, Form 8 se correction aur e-EPIC download",
-    "18 saal ke baad voter list mein naam kaise jodein, Form 6 aur Form 8 mein kya farak hai, kaunse documents lagenge, application status kaise dekhein aur e-EPIC card phone par kaise download karein — poori jaankari simple Hinglish mein.",
+    "How to Make a Voter ID Card: Form 6, Form 8 Corrections and e-EPIC Download",
+    "How to add your name to the voter list after turning 18, the difference between Form 6 and Form 8, documents needed, status checks and e-EPIC download on your phone.",
     "Government Services",
     "2026-12-29",
     9,
@@ -372,8 +381,8 @@ Official portal voters.eci.gov.in, ECINet app, apne kshetra ke BLO/ERO daftar, a
 Voter list mein naam judwana ek baar ka kaam hai, lekin chunaav ke aas-paas bheed aur samay ki kami ho jaati hai. 18 saal poore hote hi, ya ghar shift hote hi, Form 6 ya Form 8 bhar dein, reference number sambhaal lein, aur manzoori ke baad e-EPIC phone mein rakh lein. Documents ki taiyari aur photo-size jaise chhote kaamon ke liye Bharat AI Sathi ke muft tools (/photo-signature-size aur /document-pdf-maker) aapka samay bacha sakte hain — lekin apply hamesha official portal par hi karein.`,
   ),
   G(
-    "Janam praman patra (birth certificate) kaise banayein: 21 din ka niyam, late registration aur correction",
-    "Bachche ka janam praman patra samay par kaise banwayein, 21 din ke andar muft registration, der ho jaane par late registration ke niyam, naam baad mein jodna aur galti sudharna — poori jaankari simple Hinglish mein.",
+    "How to Make a Birth Certificate: The 21-Day Rule, Late Registration and Corrections",
+    "How to register a birth within 21 days, what late registration involves, documents required and how to correct mistakes on the certificate.",
     "Government Services",
     "2026-12-28",
     9,
@@ -470,8 +479,8 @@ Nahi. Bina naam ke registration ho sakta hai aur naam baad mein nirdharit samay 
 Janam praman patra bachche ka sabse pehla aur sabse kaam ka sarkari kagaz hai. 21 din ke andar registration muft aur aasaan hai; der hone par fees, anumati aur magistrate tak ke chakkar badh jaate hain. Aspataal janam mein discharge ke samay registration confirm karein, ghar par janam ho toh CRS portal ya sthaniya Registrar se samay par soochna dein, certificate milte hi har jaankari jaanchein, aur PDF surakshit rakhein. Sarkari yojanaon ke liye apni paatrata aur documents ki taiyari jaanchni ho toh Bharat AI Sathi ka free Mera Haq Checker (/mera-haq-checker) bhi dekh sakte hain. Final niyam, fees aur documents hamesha apne rajya ke official portal ya Registrar daftar se confirm karein.`,
   ),
   G(
-    "Ration card mein naam jodna, naam katwana aur correction kaise karein: documents aur poora tareeka",
-    "Bachche ya nayi bahu ka naam ration card mein jodna ho, kisi sadasya ka naam katwana ho ya naam ki spelling theek karni ho — kaunse documents lagenge, online aur offline apply kaise karein aur application reject kyun hoti hai, poori jaankari simple Hinglish mein.",
+    "Ration Card: How to Add or Remove a Name and Correct Details",
+    "Documents and the complete process to add a family member to a ration card, remove a name and correct errors through official channels.",
     "Government Services",
     "2026-12-27",
     10,
@@ -621,8 +630,8 @@ Pehle yeh jaanchein ki aap sahi rajya ke official portal par hain, mobile number
 Ration card mein naam jodna, katwana ya correction mushkil kaam nahi hai, bas sahi kram zaroori hai: pehle tay karein ki kaam kaunsa hai, phir uske documents taiyar karein, Aadhaar ki jaankari sahi rakhein, aur apne rajya ke official portal ya nazdeeki supply daftar se hi apply karein. Patni ke mamle mein deletion certificate aur bachche ke mamle mein janam praman patra sabse zaroori kagaz hain. Acknowledgement sambhaal kar rakhein aur status portal par dekhte rahein. Sahi taiyari se aapka kaam bina bhaag-daud ke ho sakta hai, aur parivaar ke har sadasya ko uska haq milta rahega.`,
   ),
   G(
-    "Sarkari yojana ke liye documents taiyar karne ki poori checklist: Aadhaar, bank, aay praman aur aam galtiyaan",
-    "Kisi bhi sarkari yojana ka form bharne se pehle Aadhaar, bank account, aay praman, niwas aur category certificate kaise jaanchein, naam ki spelling mismatch kaise pakdein aur rejection ki aam wajahen kaise taalain.",
+    "Document Checklist for Government Schemes: Aadhaar, Bank, Income Proof and Common Mistakes",
+    "A complete checklist of documents usually needed for government schemes, how to keep them updated and mistakes that cause rejection.",
     "Government Services",
     "2026-12-26",
     11,
@@ -758,8 +767,8 @@ Form online bhara ho ya offline, acknowledgement slip, application ya registrati
 Sarkari yojana ka form bharna mushkil nahi hai; mushkil tab hoti hai jab documents aakhri samay par jama kiye jaayein. Official list se apni checklist banayein, Aadhaar aur bank mein naam ka milaan karein, praman patron ki validity jaanchein, saaf copies aur scan taiyar rakhein, aur acknowledgement sambhaal kar rakhein. Aur sabse zaroori baat: documents, eligibility, last date aur niyam har yojana ke alag hote hain aur badal sakte hain, isliye apply karne se pehle official portal ya sambandhit sarkari daftar se vartamaan jaankari zaroor confirm karein. Sahi taiyari hi aapke haq tak pahunchne ka pehla kadam hai.`,
   ),
   G(
-    "Mobile se sarkari form ke liye photo, signature aur document PDF sahi size mein kaise banayein",
-    "Phone se hi form wali photo aur signature ka size kam-zyada karna, documents ko saaf scan karke ek PDF banana, file size aur format jaanchna aur upload rejection ki aam wajahen taalna — bina computer ke, step-by-step.",
+    "How to Prepare Photo, Signature and Document PDFs in the Right Size on Your Phone",
+    "How to resize a photo and signature and create a document PDF within the size limits of online government forms, using only your phone.",
     "Online Forms",
     "2026-12-26",
     10,
