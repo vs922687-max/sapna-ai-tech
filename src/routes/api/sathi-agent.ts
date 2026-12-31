@@ -42,7 +42,7 @@ export const Route = createFileRoute("/api/sathi-agent")({
         }
         if (rateLimited(request)) {
           return Response.json(
-            { code: "agent_limit", error: "Bahut zyada sawal ho gaye ne. Thodi der baad phir try karo." },
+            { code: "agent_limit", error: "Too many questions. Please try again later." },
             { status: 429, headers: { "Cache-Control": "no-store" } },
           );
         }
@@ -54,7 +54,7 @@ export const Route = createFileRoute("/api/sathi-agent")({
             {
               code: "sensitive_data",
               error:
-                "Ruko ji — Aadhaar, bank account, OTP ya password kise naal share na karo, agent naal vi nahi. Bina eh jaankari de apna sawal phir likho.",
+                "Please stop — never share your Aadhaar, bank account details, OTP or password with anyone, including this agent. Rewrite your question without that information.",
             },
             { status: 400, headers: { "Cache-Control": "no-store" } },
           );
