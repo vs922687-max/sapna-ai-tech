@@ -316,7 +316,7 @@ export function FootballPoster() {
   const loadImage = useCallback((file: File | null | undefined, kind: "player" | "crest") => {
     if (!file) return;
     if (!file.type.startsWith("image/") || file.size > 10 * 1024 * 1024) {
-      toast.error("10MB tak ki JPG, PNG ya WebP image chunein.");
+      toast.error("Please choose a JPG, PNG or WebP image up to 10MB.");
       return;
     }
     const url = URL.createObjectURL(file);
@@ -330,7 +330,7 @@ export function FootballPoster() {
         setCrestImage(img);
       }
     };
-    img.onerror = () => { URL.revokeObjectURL(url); toast.error("Photo load nahi hui."); };
+    img.onerror = () => { URL.revokeObjectURL(url); toast.error("The photo could not be loaded."); };
     img.src = url;
   }, []);
 
@@ -340,7 +340,7 @@ export function FootballPoster() {
 
   const requireName = () => {
     if (state.playerName.trim()) return true;
-    toast.error("Player ka naam likhein.");
+    toast.error("Please enter the player name.");
     return false;
   };
 
@@ -348,7 +348,7 @@ export function FootballPoster() {
     if (!requireName()) return;
     setGenerating(true);
     savePosterLead(state.playerName, state.club, "Football Poster");
-    window.setTimeout(() => { setGenerating(false); toast.success("Poster taiyar hai!"); }, 650);
+    window.setTimeout(() => { setGenerating(false); toast.success("Your poster is ready!"); }, 650);
   };
 
   const download = (watermark: boolean) => {
@@ -356,7 +356,7 @@ export function FootballPoster() {
     const canvas = document.createElement("canvas");
     renderPoster(canvas, watermark);
     canvas.toBlob((blob) => {
-      if (!blob) { toast.error("Download taiyar nahi hua. Dobara try karein."); return; }
+      if (!blob) { toast.error("The download could not be prepared. Please try again."); return; }
       const url = URL.createObjectURL(blob);
       const link = document.createElement("a");
       link.href = url;
@@ -364,7 +364,7 @@ export function FootballPoster() {
       link.click();
       URL.revokeObjectURL(url);
       savePosterLead(state.playerName, state.club, "Football Poster");
-      toast.success(watermark ? "Free poster download ho gaya" : "HD poster download ho gaya");
+      toast.success(watermark ? "Free poster downloaded" : "HD poster downloaded");
     }, "image/png");
   };
 
@@ -379,8 +379,8 @@ export function FootballPoster() {
           <div className="space-y-4">
             <PosterStyleControls look={look} onLook={setLook} fields={styleFields} onFields={setStyleFields} overrides />
             <label className="block">
-              <span className="mb-1.5 block text-sm font-medium">Player Ka Naam <span className="text-poster">*</span></span>
-              <Input value={state.playerName} onChange={(e) => update({ playerName: e.target.value })} maxLength={24} placeholder="Jaise: Bruno Fernandes" className="h-11" />
+              <span className="mb-1.5 block text-sm font-medium">Player Name <span className="text-poster">*</span></span>
+              <Input value={state.playerName} onChange={(e) => update({ playerName: e.target.value })} maxLength={24} placeholder="e.g. Bruno Fernandes" className="h-11" />
             </label>
             <div className="grid grid-cols-2 gap-3">
               <label className="block">
@@ -442,7 +442,7 @@ export function FootballPoster() {
                     <Button type="button" size="icon" variant="destructive" aria-label="Remove player photo" className="absolute -right-2 -top-2 h-7 w-7" onClick={(e) => { e.stopPropagation(); setPlayerImage(null); setPlayerPreview(""); }}><X className="h-3 w-3" /></Button>
                   </div>
                 ) : (
-                  <div><ImagePlus className="mx-auto h-7 w-7 text-poster" /><p className="mt-2 text-sm font-medium">Player photo upload karein</p><p className="mt-1 text-xs text-muted-foreground">Transparent PNG best • max 10MB</p></div>
+                  <div><ImagePlus className="mx-auto h-7 w-7 text-poster" /><p className="mt-2 text-sm font-medium">Upload a player photo</p><p className="mt-1 text-xs text-muted-foreground">Transparent PNG best • max 10MB</p></div>
                 )}
               </div>
               <input ref={playerFileRef} type="file" accept="image/jpeg,image/png,image/webp" className="hidden" onChange={(e) => loadImage(e.target.files?.[0], "player")} />
@@ -474,9 +474,9 @@ export function FootballPoster() {
             </div>
 
             <Button type="button" size="lg" onClick={generate} disabled={generating} className="h-12 w-full bg-poster text-poster-foreground shadow-glow hover:bg-poster/90">
-              {generating ? <><Loader2 className="animate-spin" /> Poster ban raha hai…</> : <>✨ Football Poster Banao</>}
+              {generating ? <><Loader2 className="animate-spin" /> Creating your poster…</> : <>✨ Create Football Poster</>}
             </Button>
-            <p className="text-center text-xs text-muted-foreground">100% browser mein banta hai • AI credits nahi lagenge</p>
+            <p className="text-center text-xs text-muted-foreground">Made 100% in your browser • No AI credits needed</p>
           </div>
         </section>
 
@@ -488,7 +488,7 @@ export function FootballPoster() {
             <Button type="button" variant="outline" size="lg" className="h-auto min-h-11 whitespace-normal" onClick={() => download(true)}><Download /> Free Download (With Watermark)</Button>
             <Button type="button" size="lg" className="h-auto min-h-11 whitespace-normal bg-poster text-poster-foreground hover:bg-poster/90" onClick={() => { if (requireName()) setPaymentOpen(true); }}><Sparkles /> Order HD Poster (No Watermark) - ₹29</Button>
           </div>
-          <p className="mt-3 text-center text-xs text-muted-foreground">Fan poster template — kisi bhi football club se officially affiliated nahi hai.</p>
+          <p className="mt-3 text-center text-xs text-muted-foreground">Fan poster template — not officially affiliated with any football club.</p>
 
           <div className="mt-7">
             <div className="mb-3 grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3">

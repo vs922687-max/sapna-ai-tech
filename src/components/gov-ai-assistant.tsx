@@ -12,11 +12,11 @@ type Msg = { role: "user" | "assistant"; content: string };
 const LANG_LABEL: Record<Lang, string> = { hi: "हिंदी", en: "English", hinglish: "Hinglish" };
 
 const QUICK: { hi: string; en: string; hinglish: string }[] = [
-  { hi: "मैं eligible हूँ या नहीं?", en: "Am I eligible?", hinglish: "Kya main eligible hoon?" },
-  { hi: "कौन से documents चाहिए?", en: "Which documents are required?", hinglish: "Konse documents chahiye?" },
-  { hi: "कितनी fee लगती है?", en: "How much fee is required?", hinglish: "Kitni fee lagegi?" },
+  { hi: "क्या मैं पात्र हूँ?", en: "Am I eligible?", hinglish: "Kya main eligible hoon?" },
+  { hi: "कौन से दस्तावेज़ चाहिए?", en: "Which documents are required?", hinglish: "Konse documents chahiye?" },
+  { hi: "कितना शुल्क लगता है?", en: "How much fee is required?", hinglish: "Kitni fee lagegi?" },
   { hi: "कितने दिन लगेंगे?", en: "How many days will it take?", hinglish: "Kitne din lagenge?" },
-  { hi: "क्या online apply कर सकते हैं?", en: "Can I apply online?", hinglish: "Online apply kar sakte hain?" },
+  { hi: "क्या ऑनलाइन आवेदन कर सकते हैं?", en: "Can I apply online?", hinglish: "Online apply kar sakte hain?" },
   { hi: "कौन सी गलतियां न करें?", en: "What mistakes should I avoid?", hinglish: "Kaunsi mistakes avoid karein?" },
 ];
 

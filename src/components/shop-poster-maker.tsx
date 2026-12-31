@@ -45,19 +45,19 @@ export function ShopPosterMaker() {
   function download() {
     if (!valid() || !canvasRef.current) return;
     canvasRef.current.toBlob((blob) => {
-      if (!blob) { toast.error("Poster download nahi hua. Dobara try karein."); return; }
+      if (!blob) { toast.error("The poster could not be downloaded. Please try again."); return; }
       const url = URL.createObjectURL(blob), a = document.createElement("a");
       a.href = url; a.download = `${type}-${size}-poster.png`; document.body.appendChild(a); a.click(); a.remove();
       window.setTimeout(() => URL.revokeObjectURL(url), 30_000);
-      toast.success("Free poster download ho gaya!");
+      toast.success("Free poster downloaded!");
     }, "image/png");
   }
   function upload(file: File | undefined) {
     if (!file) return;
-    if (!["image/jpeg", "image/png", "image/webp"].includes(file.type) || file.size > 10 * 1024 * 1024) { toast.error("10MB tak ki JPG, PNG ya WebP photo chunein."); return; }
+    if (!["image/jpeg", "image/png", "image/webp"].includes(file.type) || file.size > 10 * 1024 * 1024) { toast.error("Please choose a JPG, PNG or WebP photo up to 10MB."); return; }
     const version = ++uploadVersion.current, url = URL.createObjectURL(file), next = new Image();
     next.onload = () => { if (version !== uploadVersion.current) { URL.revokeObjectURL(url); return; } setImage(next); setImageUrl(url); };
-    next.onerror = () => { URL.revokeObjectURL(url); if (version === uploadVersion.current) toast.error("Photo load nahi hui."); };
+    next.onerror = () => { URL.revokeObjectURL(url); if (version === uploadVersion.current) toast.error("The photo could not be loaded."); };
     next.src = url;
   }
   return <>
@@ -73,15 +73,15 @@ export function ShopPosterMaker() {
           <Button variant={size === "square" ? "default" : "outline"} aria-pressed={size === "square"} onClick={() => setSize("square")} className="h-auto min-h-12 whitespace-normal">Square · Instagram Post</Button>
           <Button variant={size === "story" ? "default" : "outline"} aria-pressed={size === "story"} onClick={() => setSize("story")} className="h-auto min-h-12 whitespace-normal">Story · WhatsApp Status</Button>
         </div></fieldset>
-        {field("shopName", type === "wishes" ? "Sender / Dukaan Ka Naam *" : "Dukaan Ka Naam *")}
+        {field("shopName", type === "wishes" ? "Sender / Shop Name *" : "Shop Name *")}
         {field("whatsapp", "WhatsApp Number", "tel", 16)}
         {type === "sale" && <>{field("offer", "Discount / Offer *", "text", 35)}{field("startDate", "Offer Start Date", "date")}{field("endDate", "Offer End Date", "date")}</>}
-        {type === "opening" && <>{field("eventDate", "Opening Date", "date")}{field("eventTime", "Opening Time", "time")}{field("address", "Dukaan Ka Pata", "text", 90)}{field("invitation", "Invitation Message", "text", 90)}</>}
+        {type === "opening" && <>{field("eventDate", "Opening Date", "date")}{field("eventTime", "Opening Time", "time")}{field("address", "Shop Address", "text", 90)}{field("invitation", "Invitation Message", "text", 90)}</>}
         {type === "menu" && <>
           {field("menuTitle", "Menu Heading")}
           <fieldset className="space-y-3"><legend className="mb-2 text-sm font-medium">Menu Items (max 8)</legend>
             {details.items.map((item, index) => <div key={index} className="grid grid-cols-[minmax(0,1fr)_80px_32px] items-center gap-2">
-              <Input aria-label={`Item ${index + 1} name`} placeholder="Item ka naam" value={item.name} maxLength={45} onChange={(e) => setDetails((old) => ({ ...old, items: old.items.map((row, i) => i === index ? { ...row, name: e.target.value } : row) }))} />
+              <Input aria-label={`Item ${index + 1} name`} placeholder="Item name" value={item.name} maxLength={45} onChange={(e) => setDetails((old) => ({ ...old, items: old.items.map((row, i) => i === index ? { ...row, name: e.target.value } : row) }))} />
               <Input aria-label={`Item ${index + 1} price`} placeholder="₹ Price" value={item.price} maxLength={8} inputMode="decimal" onChange={(e) => setDetails((old) => ({ ...old, items: old.items.map((row, i) => i === index ? { ...row, price: e.target.value } : row) }))} />
               <Button size="icon" variant="ghost" aria-label={`Remove item ${index + 1}`} disabled={details.items.length === 1} onClick={() => setDetails((old) => ({ ...old, items: old.items.filter((_, i) => i !== index) }))}><X className="h-4 w-4" /></Button>
             </div>)}
@@ -96,11 +96,11 @@ export function ShopPosterMaker() {
         {type !== "menu" && <div className="rounded-lg border border-dashed border-poster/40 p-4">
           <label className="block text-sm font-medium"><ImagePlus className="mb-2 h-6 w-6 text-poster" />{type === "arrival" ? "Product Photo" : type === "wishes" ? "Person / Couple Photo" : "Shop Logo / Photo"}
             <Input type="file" accept="image/jpeg,image/png,image/webp" className="mt-2 h-auto min-h-11 text-xs" onChange={(e) => upload(e.target.files?.[0])} /></label>
-          <p className="mt-2 text-xs text-muted-foreground">JPG, PNG, WebP · max 10MB · Photo device par hi rahegi</p>
+          <p className="mt-2 text-xs text-muted-foreground">JPG, PNG, WebP · max 10MB · Your photo stays on your device</p>
           {imageUrl && <div className="mt-3 flex items-center gap-3"><img src={imageUrl} alt="Selected poster photo" width={72} height={72} className="size-18 rounded-md object-cover" /><Button variant="outline" size="sm" onClick={() => { uploadVersion.current += 1; setImage(null); setImageUrl(""); }}>Remove Photo</Button></div>}
         </div>}
-        <Button className="h-12 w-full bg-poster text-poster-foreground hover:bg-poster/90" onClick={() => { if (valid()) toast.success("Poster taiyar hai!"); }}>✨ AI Poster Banao</Button>
-        <p className="text-center text-xs text-muted-foreground">Free Canvas generation · AI credits nahi lagenge</p>
+        <Button className="h-12 w-full bg-poster text-poster-foreground hover:bg-poster/90" onClick={() => { if (valid()) toast.success("Your poster is ready!"); }}>✨ Create AI Poster</Button>
+        <p className="text-center text-xs text-muted-foreground">Free canvas generation · No AI credits needed</p>
       </section>
       <section className="min-w-0">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2"><h2 className="font-display font-bold">{label} Preview</h2><span className="text-xs text-muted-foreground">1080 × {size === "square" ? "1080" : "1920"} px</span></div>
@@ -109,7 +109,7 @@ export function ShopPosterMaker() {
           <Button variant="outline" size="lg" className="h-auto min-h-12 whitespace-normal" onClick={download}><Download /> Free Download (With Watermark)</Button>
           <Button size="lg" className="h-auto min-h-12 whitespace-normal bg-poster text-poster-foreground hover:bg-poster/90" onClick={() => { if (valid()) setPaymentOpen(true); }}><Sparkles /> Order HD Poster (No Watermark) - ₹29</Button>
         </div>
-        <p className="mt-3 text-sm text-muted-foreground">Details badalte hi preview update hota hai. Free download mein watermark hai. HD order ke liye purani QR payment aur manual receipt review lagu hai.</p>
+        <p className="mt-3 text-sm text-muted-foreground">The preview updates as you change the details. The free download includes a watermark. HD orders use QR payment with manual receipt review.</p>
       </section>
     </div>
     <PosterPaymentDialog open={paymentOpen} onOpenChange={setPaymentOpen} posterLabel={label} receiptUrl={posterPaymentReceiptUrl(details.shopName, `${label} (${size})`)} onReceiptClick={() => {}} />

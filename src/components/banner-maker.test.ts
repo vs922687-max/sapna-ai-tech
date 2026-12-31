@@ -76,7 +76,7 @@ describe("banner drawDesign", () => {
     const exported = mockCtx();
     drawDesign(exported.ctx, 2560, 1440, design, null);
     expect(exported.calls).not.toContain("strokeRect");
-    expect(exported.texts.join(" ")).not.toContain("Phone te eh beech wala hissa");
+    expect(exported.texts.join(" ")).not.toContain("This centre area stays visible on phones");
   });
 });
 
@@ -87,6 +87,6 @@ describe("drawSafeAreaGuide", () => {
     expect(calls.filter((c) => c === "fillRect").length).toBe(4);
     expect(calls).toContain("strokeRect");
     expect(calls).toContain("dash");
-    expect(texts.join(" ")).toContain("Phone te eh beech wala hissa dikhega");
+    expect(texts.join(" ")).toContain("This centre area stays visible on phones");
   });
 });

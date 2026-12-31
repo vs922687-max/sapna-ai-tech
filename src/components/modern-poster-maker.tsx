@@ -71,12 +71,12 @@ export function ModernPosterMaker() {
   const loadFile = useCallback((file?: File | null) => {
     if (!file) return;
     if (!["image/jpeg", "image/png", "image/webp"].includes(file.type) || file.size > 10 * 1024 * 1024) {
-      toast.error("10MB tak ki JPG, PNG ya WebP photo chunein."); return;
+      toast.error("Please choose a JPG, PNG or WebP photo up to 10MB."); return;
     }
     const url = URL.createObjectURL(file);
     const next = new Image();
     next.onload = () => { setPreviewUrl((old) => { if (old) URL.revokeObjectURL(old); return url; }); setImage(next); setPhotoZoom(1); setPhotoX(0); setPhotoY(0); };
-    next.onerror = () => { URL.revokeObjectURL(url); toast.error("Photo load nahi hui."); };
+    next.onerror = () => { URL.revokeObjectURL(url); toast.error("The photo could not be loaded."); };
     next.src = url;
   }, []);
 
@@ -89,18 +89,18 @@ export function ModernPosterMaker() {
 
   const download = async (ext: "png" | "jpg") => {
     const blob = await renderBlob(ext === "png" ? "image/png" : "image/jpeg");
-    if (!blob) { toast.error("Download taiyar nahi hua. Dobara try karein."); return; }
+    if (!blob) { toast.error("The download could not be prepared. Please try again."); return; }
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url; a.download = posterFileName(shopName, templateId, size, ext);
     document.body.appendChild(a); a.click(); a.remove();
     window.setTimeout(() => URL.revokeObjectURL(url), 30_000);
-    toast.success(`Free poster ${ext.toUpperCase()} download ho gaya!`);
+    toast.success(`Free poster ${ext.toUpperCase()} downloaded!`);
   };
 
   const shareWhatsApp = async () => {
     const blob = await renderBlob("image/png");
-    const text = `${headline} — ${shopName || "Bharat AI Sathi"} se banaya gaya poster. Khud banayein: https://www.bharataisathi.com/poster-maker`;
+    const text = `${headline} — ${shopName || "Bharat AI Sathi"} poster made with Bharat AI Sathi. Make your own: https://www.bharataisathi.com/poster-maker`;
     if (blob) {
       const file = new File([blob], posterFileName(shopName, templateId, size, "png"), { type: "image/png" });
       const nav = navigator as Navigator & { canShare?: (d: { files: File[] }) => boolean };
@@ -109,7 +109,7 @@ export function ModernPosterMaker() {
       }
     }
     window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
-    toast.info("Poster download karke WhatsApp par attach kar dein.");
+    toast.info("Download the poster and attach it in WhatsApp.");
   };
 
   const field = (label: string, value: string, set: (v: string) => void, placeholder: string, maxLength = 70) => (
@@ -130,7 +130,7 @@ export function ModernPosterMaker() {
           </div>
 
           <div>
-            <span className="mb-2 block text-sm font-medium">1. Template Chuno</span>
+            <span className="mb-2 block text-sm font-medium">1. Choose a Template</span>
             <div className="grid grid-cols-2 gap-2">
               {MODERN_TEMPLATES.map((tpl) => (
                 <Button key={tpl.id} type="button" variant="outline" aria-pressed={templateId === tpl.id}
@@ -143,7 +143,7 @@ export function ModernPosterMaker() {
           </div>
 
           <div>
-            <span className="mb-2 block text-sm font-medium">2. Size Chuno</span>
+            <span className="mb-2 block text-sm font-medium">2. Choose a Size</span>
             <div className="grid grid-cols-2 gap-2">
               {MODERN_SIZES.map((s) => (
                 <Button key={s.id} type="button" variant={size === s.id ? "default" : "outline"} aria-pressed={size === s.id}
@@ -155,14 +155,14 @@ export function ModernPosterMaker() {
           </div>
 
           <div className="space-y-4">
-            <span className="block text-sm font-medium">3. Apna Text Likho</span>
-            {field("Headline (bada text)", headline, setHeadline, "Jaise: Flat 50% OFF", 60)}
-            {field("Subtext (chhota text)", subtext, setSubtext, "Jaise: Sabhi items par chhoot", 90)}
-            {field("Upar wala badge", badge, setBadge, "Jaise: SPECIAL OFFER", 30)}
-            {field("Dukaan / Apna Naam", shopName, setShopName, "Jaise: Punjab Sweet House", 55)}
+            <span className="block text-sm font-medium">3. Write Your Text</span>
+            {field("Headline (large text)", headline, setHeadline, "e.g. Flat 50% OFF", 60)}
+            {field("Subtext (small text)", subtext, setSubtext, "e.g. Discount on all items", 90)}
+            {field("Top badge", badge, setBadge, "e.g. SPECIAL OFFER", 30)}
+            {field("Shop / Your Name", shopName, setShopName, "e.g. Punjab Sweet House", 55)}
             <label className="block">
               <span className="mb-1.5 block text-sm font-medium">Phone / WhatsApp Number</span>
-              <Input value={phone} inputMode="tel" placeholder="Jaise: 98765 43210" className="h-11"
+              <Input value={phone} inputMode="tel" placeholder="e.g. 98765 43210" className="h-11"
                 onChange={(e) => setPhone(e.target.value.replace(/[^0-9+ ]/g, "").slice(0, 16))} />
             </label>
           </div>
@@ -191,12 +191,12 @@ export function ModernPosterMaker() {
                 </select>
               </label>
               <label className="block">
-                <span className="mb-1.5 block text-xs text-muted-foreground">Bold kitna?</span>
+                <span className="mb-1.5 block text-xs text-muted-foreground">Boldness</span>
                 <select value={fontWeight} onChange={(e) => setFontWeight(Number(e.target.value))}
                   className="h-11 w-full rounded-md border border-input bg-background px-3 text-sm">
                   <option value={600}>Normal Bold</option>
-                  <option value={800}>Zyada Bold</option>
-                  <option value={900}>Sabse Bold</option>
+                  <option value={800}>Extra Bold</option>
+                  <option value={900}>Maximum Bold</option>
                 </select>
               </label>
             </div>
@@ -205,8 +205,8 @@ export function ModernPosterMaker() {
           </div>
 
           <div className="space-y-4">
-            <span className="block text-sm font-medium">6. Photo Lagao (optional)</span>
-            <div role="button" tabIndex={0} aria-label="Photo upload karein"
+            <span className="block text-sm font-medium">6. Add a Photo (optional)</span>
+            <div role="button" tabIndex={0} aria-label="Upload a photo"
               onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") fileRef.current?.click(); }}
               onClick={() => fileRef.current?.click()}
               onDragOver={(e) => e.preventDefault()}
@@ -215,7 +215,7 @@ export function ModernPosterMaker() {
               {previewUrl ? (
                 <div className="relative">
                   <img src={previewUrl} alt="Poster photo preview" className="h-24 w-24 rounded-xl border-4 border-poster object-cover" />
-                  <Button type="button" size="icon" variant="destructive" aria-label="Photo hatayein"
+                  <Button type="button" size="icon" variant="destructive" aria-label="Remove photo"
                     className="absolute -right-2 -top-2 h-7 w-7"
                     onClick={(e) => { e.stopPropagation(); setImage(null); setPreviewUrl(""); }}>
                     <X className="h-3 w-3" />
@@ -224,8 +224,8 @@ export function ModernPosterMaker() {
               ) : (
                 <div>
                   <ImagePlus className="mx-auto h-8 w-8 text-poster" />
-                  <p className="mt-2 text-sm font-medium">Photo drop karein ya upload karein</p>
-                  <p className="mt-1 text-xs text-muted-foreground">JPG, PNG, WebP • max 10MB • photo device par hi rahegi</p>
+                  <p className="mt-2 text-sm font-medium">Drop a photo here or upload one</p>
+                  <p className="mt-1 text-xs text-muted-foreground">JPG, PNG, WebP • max 10MB • your photo stays on your device</p>
                 </div>
               )}
             </div>
@@ -236,11 +236,11 @@ export function ModernPosterMaker() {
                 <Slider label="Photo zoom" value={photoZoom} min={1} max={2.5} step={0.05}
                   onChange={setPhotoZoom} format={(v) => `${v.toFixed(2)}x`} />
                 <Slider label="Photo left-right" value={photoX} min={-40} max={40} step={1} onChange={setPhotoX} />
-                <Slider label="Photo upar-neeche" value={photoY} min={-40} max={40} step={1} onChange={setPhotoY} />
+                <Slider label="Photo up / down" value={photoY} min={-40} max={40} step={1} onChange={setPhotoY} />
               </>
             )}
           </div>
-          <p className="text-center text-xs text-muted-foreground">100% browser mein banta hai • AI credits nahi lagenge • photo upload nahi hoti</p>
+          <p className="text-center text-xs text-muted-foreground">Made 100% in your browser • No AI credits needed • Your photo is never uploaded</p>
         </section>
 
         <section className="min-w-0">
@@ -269,8 +269,7 @@ export function ModernPosterMaker() {
             <Sparkles /> Order HD Poster (No Watermark) - ₹29
           </Button>
           <p className="mt-3 text-sm text-muted-foreground">
-            Text, theme ya photo badalte hi preview turant update hota hai. Free download mein chhota watermark hai.
-            Bina watermark HD poster ke liye purani QR payment aur manual receipt review lagu hai.
+            The preview updates instantly as you change the text, theme or photo. The free download includes a small watermark. HD posters without a watermark use QR payment with manual receipt review.
           </p>
         </section>
       </div>

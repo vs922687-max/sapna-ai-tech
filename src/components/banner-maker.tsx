@@ -15,9 +15,9 @@ import {
 import { clamp, type StickerKind, type ThumbTemplate } from "@/lib/thumbnail-maker";
 
 const FONT_OPTIONS = [
-  { id: "Anton", label: "Anton (sabse bold)" },
-  { id: "Bebas Neue", label: "Bebas (lamba)" },
-  { id: "Oswald", label: "Oswald (saaf)" },
+  { id: "Anton", label: "Anton (extra bold)" },
+  { id: "Bebas Neue", label: "Bebas (tall)" },
+  { id: "Oswald", label: "Oswald (clean)" },
   { id: "Hind", label: "Hind (Hindi/Punjabi)" },
 ];
 
@@ -57,7 +57,7 @@ export function drawSafeAreaGuide(ctx: CanvasRenderingContext2D, w: number, h: n
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
   ctx.fillStyle = "#22d3ee";
-  ctx.fillText("Phone te eh beech wala hissa dikhega — naam isse vich rakho", w / 2, y - h * 0.032);
+  ctx.fillText("This centre area stays visible on phones — keep your name inside it", w / 2, y - h * 0.032);
   ctx.restore();
 }
 
@@ -114,7 +114,7 @@ export function BannerMaker() {
     setActiveTemplate(tpl.id);
     setSelection(null);
     editorRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
-    toast.success(`"${tpl.name}" template lag gaya — hun channel da naam badlo`);
+    toast.success(`"${tpl.name}" template applied — now change the channel name`);
   };
 
   const patch = useCallback((updates: Partial<Design>) => {
@@ -135,7 +135,7 @@ export function BannerMaker() {
   const onPhoto = (file?: File | null) => {
     if (!file) return;
     if (!file.type.startsWith("image/")) {
-      toast.error("Photo wali file chuno (JPG/PNG).");
+      toast.error("Please choose an image file (JPG/PNG).");
       return;
     }
     const url = URL.createObjectURL(file);
@@ -144,11 +144,11 @@ export function BannerMaker() {
       URL.revokeObjectURL(url);
       setDesign((prev) => ({ ...prev, photo: { img, x: 0.74, y: 0.5, wFrac: 0.34 } }));
       setSelection({ type: "photo", id: "photo" });
-      toast.success("Photo lag gayi — ungli naal khiska sakde ho");
+      toast.success("Photo added — drag it with your finger or mouse to move it");
     };
     img.onerror = () => {
       URL.revokeObjectURL(url);
-      toast.error("Photo load nahi hui, doosri try karo.");
+      toast.error("The photo could not be loaded. Please try another one.");
     };
     img.src = url;
   };
@@ -165,12 +165,12 @@ export function BannerMaker() {
 
   const addText = () => {
     if (design.texts.length >= 4) {
-      toast.error("Vadh ton vadh 4 text lines — banner te kam text hi saaf dikhda hai.");
+      toast.error("Maximum 4 text lines — less text stays clearer on a banner.");
       return;
     }
     const layer: TextLayer = {
       id: uid(),
-      text: "NAVA TEXT",
+      text: "NEW TEXT",
       x: 0.5,
       y: 0.5,
       size: 0.05,
@@ -270,7 +270,7 @@ export function BannerMaker() {
     canvas.toBlob(
       (blob) => {
         if (!blob) {
-          toast.error("Download fail ho gaya, phir try karo.");
+          toast.error("Download failed. Please try again.");
           return;
         }
         const url = URL.createObjectURL(blob);
@@ -279,7 +279,7 @@ export function BannerMaker() {
         a.download = bannerDownloadName(size, format);
         a.click();
         setTimeout(() => URL.revokeObjectURL(url), 4000);
-        toast.success(`Banner download ho gaya (${size.w}×${size.h})`);
+        toast.success(`Banner downloaded (${size.w}×${size.h})`);
       },
       format === "png" ? "image/png" : "image/jpeg",
       0.92,
@@ -297,10 +297,10 @@ export function BannerMaker() {
       {/* Template gallery — pehla eh dikhe, taan jo nava visitor chheti shuru kare */}
       <section aria-label="Ready banner templates">
         <h2 className="font-display text-xl font-bold sm:text-2xl">
-          1. Template chuno ({BANNER_TEMPLATES.length} ready templates)
+          1. Choose a template ({BANNER_TEMPLATES.length} ready templates)
         </h2>
         <p className="mt-1 text-sm text-muted-foreground">
-          Template te tap karo, phir sirf apne channel da naam te photo badlo — bas, banner ready.
+          Tap a template, then just change your channel name and photo — your banner is ready.
         </p>
         <div className="mt-4 flex flex-wrap gap-2">
           {BANNER_CATEGORIES.map((cat) => (
@@ -315,7 +315,7 @@ export function BannerMaker() {
                   : "border-border/60 bg-card/50 text-muted-foreground hover:text-foreground",
               )}
             >
-              {cat}
+              {cat === "Sab" ? "All" : cat}
             </button>
           ))}
         </div>
@@ -345,11 +345,10 @@ export function BannerMaker() {
       {/* Editor */}
       <section ref={editorRef} aria-label="Banner editor" className="mt-10 scroll-mt-24">
         <h2 className="font-display text-xl font-bold sm:text-2xl">
-          2. Channel da naam te photo badlo
+          2. Change the channel name and photo
         </h2>
         <p className="mt-1 text-sm text-muted-foreground">
-          Canvas te text, photo ja sticker nu ungli/mouse naal khiska ke jagah badlo. Jo chunoge,
-          usi di setting thalle khulegi.
+          Drag text, photos or stickers on the canvas with your finger or mouse to move them. The settings for the selected item open below.
         </p>
 
         <div className="mt-4 flex flex-wrap gap-2">
@@ -393,9 +392,7 @@ export function BannerMaker() {
                   className="mt-0.5 h-4 w-4 accent-[oklch(0.76_0.17_55)]"
                 />
                 <span>
-                  <strong>Safe area guide:</strong> beech wala dashed hissa hi phone, computer te TV
-                  — har jagah dikhda hai. Channel da naam te zaroori text isse vich rakho. Guide
-                  download vich nahi aundi.
+                  <strong>Safe area guide:</strong> only the dashed centre area stays visible on phones, computers and TVs. Keep your channel name and important text inside it. The guide does not appear in the download.
                 </span>
               </label>
             )}
@@ -411,7 +408,7 @@ export function BannerMaker() {
                 <Download className="mr-1.5 h-5 w-5" /> JPG
               </Button>
               <label className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-border/60 px-4 py-2 text-sm font-semibold hover:bg-muted/50">
-                <ImagePlus className="h-4 w-4" /> Apni photo pao
+                <ImagePlus className="h-4 w-4" /> Add your photo
                 <input
                   type="file"
                   accept="image/*"
@@ -432,8 +429,7 @@ export function BannerMaker() {
               </Button>
             </div>
             <p className="mt-2 text-xs text-muted-foreground">
-              Photo tuhade phone/computer vich hi rehndi hai — server te upload nahi hundi. Bina
-              login, bilkul free.
+              Your photo stays on your phone or computer — it is never uploaded to a server. No login needed, completely free.
             </p>
           </div>
 
@@ -445,7 +441,7 @@ export function BannerMaker() {
                   Photo
                 </p>
                 <label className="mt-2 block">
-                  <span className="mb-1 block text-xs text-muted-foreground">Photo da size</span>
+                  <span className="mb-1 block text-xs text-muted-foreground">Photo size</span>
                   <input
                     type="range"
                     min={0.1}
@@ -460,7 +456,7 @@ export function BannerMaker() {
                 </label>
                 <div className="mt-2 flex flex-wrap gap-2">
                   <Button size="sm" variant="outline" onClick={photoFullScreen}>
-                    <Maximize className="mr-1 h-3.5 w-3.5" /> Poori screen photo
+                    <Maximize className="mr-1 h-3.5 w-3.5" /> Full-screen photo
                   </Button>
                   <Button
                     size="sm"
@@ -471,7 +467,7 @@ export function BannerMaker() {
                       setSelection(null);
                     }}
                   >
-                    <Trash2 className="mr-1 h-3.5 w-3.5" /> Photo hatao
+                    <Trash2 className="mr-1 h-3.5 w-3.5" /> Remove photo
                   </Button>
                 </div>
               </div>
@@ -480,11 +476,11 @@ export function BannerMaker() {
             {/* Background */}
             <div className="rounded-xl border border-border/60 bg-card/40 p-3.5">
               <p className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
-                Background rang
+                Background colour
               </p>
               <div className="mt-2 grid grid-cols-2 gap-3">
                 <label className="block">
-                  <span className="mb-1 block text-xs text-muted-foreground">Rang 1</span>
+                  <span className="mb-1 block text-xs text-muted-foreground">Colour 1</span>
                   <input
                     type="color"
                     value={design.bg1}
@@ -493,7 +489,7 @@ export function BannerMaker() {
                   />
                 </label>
                 <label className="block">
-                  <span className="mb-1 block text-xs text-muted-foreground">Rang 2</span>
+                  <span className="mb-1 block text-xs text-muted-foreground">Colour 2</span>
                   <input
                     type="color"
                     value={design.bg2}
@@ -509,11 +505,11 @@ export function BannerMaker() {
                   onChange={(e) => patch({ gradient: e.target.checked })}
                   className="h-4 w-4 accent-[oklch(0.76_0.17_55)]"
                 />
-                Gradient (do rang mix)
+                Gradient (blend of two colours)
               </label>
               <label className="mt-3 block">
                 <span className="mb-1 block text-xs text-muted-foreground">
-                  Photo te kaala parda (text saaf dikhan layi) — {Math.round(design.darkness * 100)}
+                  Dark overlay on photo (keeps text readable) — {Math.round(design.darkness * 100)}
                   %
                 </span>
                 <input
@@ -535,7 +531,7 @@ export function BannerMaker() {
                   <Type className="h-3.5 w-3.5" /> Text lines
                 </p>
                 <Button size="sm" variant="ghost" onClick={addText}>
-                  <Plus className="mr-0.5 h-4 w-4" /> Line jodo
+                  <Plus className="mr-0.5 h-4 w-4" /> Add line
                 </Button>
               </div>
               <div className="mt-2 space-y-1">
@@ -551,7 +547,7 @@ export function BannerMaker() {
                         : "text-muted-foreground hover:bg-muted/50",
                     )}
                   >
-                    {layer.text.split("\n")[0] || "(khaali)"}
+                    {layer.text.split("\n")[0] || "(empty)"}
                   </button>
                 ))}
               </div>
@@ -562,7 +558,7 @@ export function BannerMaker() {
                     value={selText.text}
                     rows={2}
                     onChange={(e) => patchText(selText.id, { text: e.target.value })}
-                    placeholder="Channel da naam / tagline likho — Hindi, Punjabi ja English"
+                    placeholder="Type your channel name or tagline — Hindi, Punjabi or English"
                     className="w-full rounded-lg border border-border/60 bg-background/60 px-3 py-2 text-base font-semibold"
                   />
                   <label className="block">
@@ -593,7 +589,7 @@ export function BannerMaker() {
                   </label>
                   <div className="grid grid-cols-2 gap-3">
                     <label className="block">
-                      <span className="mb-1 block text-xs text-muted-foreground">Text rang</span>
+                      <span className="mb-1 block text-xs text-muted-foreground">Text colour</span>
                       <input
                         type="color"
                         value={selText.color}
@@ -602,7 +598,7 @@ export function BannerMaker() {
                       />
                     </label>
                     <label className="block">
-                      <span className="mb-1 block text-xs text-muted-foreground">Outline rang</span>
+                      <span className="mb-1 block text-xs text-muted-foreground">Outline colour</span>
                       <input
                         type="color"
                         value={selText.outline}
@@ -646,7 +642,7 @@ export function BannerMaker() {
                     className="text-destructive"
                     onClick={deleteSelected}
                   >
-                    <Trash2 className="mr-1 h-3.5 w-3.5" /> Eh line hatao
+                    <Trash2 className="mr-1 h-3.5 w-3.5" /> Delete this line
                   </Button>
                 </div>
               )}
@@ -655,7 +651,7 @@ export function BannerMaker() {
             {/* Stickers */}
             <div className="rounded-xl border border-border/60 bg-card/40 p-3.5">
               <p className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-muted-foreground">
-                <Shapes className="h-3.5 w-3.5" /> Sticker jodo
+                <Shapes className="h-3.5 w-3.5" /> Add a sticker
               </p>
               <div className="mt-2.5 flex flex-wrap gap-1.5">
                 <Button size="sm" variant="outline" onClick={() => addSticker("arrow")}>
@@ -673,7 +669,7 @@ export function BannerMaker() {
                     type="button"
                     onClick={() => addSticker("emoji", emoji)}
                     className="rounded-lg border border-border/60 px-2 py-1 text-lg leading-none hover:bg-muted/50"
-                    aria-label={`Emoji ${emoji} jodo`}
+                    aria-label={`Add emoji ${emoji}`}
                   >
                     {emoji}
                   </button>
@@ -697,7 +693,7 @@ export function BannerMaker() {
                   </label>
                   {selSticker.kind !== "emoji" && (
                     <label className="block">
-                      <span className="mb-1 block text-xs text-muted-foreground">Sticker rang</span>
+                      <span className="mb-1 block text-xs text-muted-foreground">Sticker colour</span>
                       <input
                         type="color"
                         value={selSticker.color}
@@ -712,7 +708,7 @@ export function BannerMaker() {
                     className="text-destructive"
                     onClick={deleteSelected}
                   >
-                    <Trash2 className="mr-1 h-3.5 w-3.5" /> Sticker hatao
+                    <Trash2 className="mr-1 h-3.5 w-3.5" /> Remove sticker
                   </Button>
                 </div>
               )}

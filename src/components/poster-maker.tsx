@@ -195,7 +195,7 @@ export function PosterMaker() {
   const loadFile = useCallback((file?: File | null) => {
     if (!file) return;
     if (!file.type.startsWith("image/") || file.size > 10 * 1024 * 1024) {
-      toast.error("10MB tak ki JPG, PNG ya WebP image chunein."); return;
+      toast.error("Please choose a JPG, PNG or WebP image up to 10MB."); return;
     }
     const url = URL.createObjectURL(file);
     const next = new Image();
@@ -203,19 +203,19 @@ export function PosterMaker() {
       setPreviewUrl((old) => { if (old) URL.revokeObjectURL(old); return url; });
       setImage(next);
     };
-    next.onerror = () => { URL.revokeObjectURL(url); toast.error("Photo load nahi hui."); };
+    next.onerror = () => { URL.revokeObjectURL(url); toast.error("The photo could not be loaded."); };
     next.src = url;
   }, []);
 
   const requireName = () => {
     if (shopName.trim()) return true;
-    toast.error("Dukaan ka naam likhein."); return false;
+    toast.error("Please enter your shop name."); return false;
   };
 
   const generate = () => {
     if (!requireName()) return;
     setGenerating(true); savePosterLead(shopName, whatsapp, festival);
-    window.setTimeout(() => { setGenerating(false); toast.success("Poster taiyar hai!"); }, 650);
+    window.setTimeout(() => { setGenerating(false); toast.success("Your poster is ready!"); }, 650);
   };
 
   const download = (watermark: boolean) => {
@@ -223,13 +223,13 @@ export function PosterMaker() {
     const canvas = document.createElement("canvas");
     renderPoster(canvas, watermark);
     canvas.toBlob((blob) => {
-      if (!blob) { toast.error("Download taiyar nahi hua. Dobara try karein."); return; }
+      if (!blob) { toast.error("The download could not be prepared. Please try again."); return; }
       const url = URL.createObjectURL(blob);
       const link = document.createElement("a");
       link.href = url; link.download = `${shopName.trim().replace(/[^a-z0-9]+/gi, "-").toLowerCase()}-${festival.toLowerCase().replace(/\s+/g, "-")}.png`;
       link.click(); URL.revokeObjectURL(url);
       savePosterLead(shopName, whatsapp, festival);
-      toast.success(watermark ? "Free poster download ho gaya" : "HD poster download ho gaya");
+      toast.success(watermark ? "Free poster downloaded" : "HD poster downloaded");
     }, "image/png");
   };
 
@@ -244,12 +244,12 @@ export function PosterMaker() {
           <div className="space-y-5">
             <PosterStyleControls look={look} onLook={setLook} fields={styleFields} onFields={setStyleFields} overrides />
             <label className="block">
-              <span className="mb-1.5 block text-sm font-medium">Dukaan Ka Naam <span className="text-poster">*</span></span>
-              <Input value={shopName} onChange={(e) => setShopName(e.target.value)} maxLength={55} placeholder="Jaise: Punjab Sweet House" className="h-11" />
+              <span className="mb-1.5 block text-sm font-medium">Shop Name <span className="text-poster">*</span></span>
+              <Input value={shopName} onChange={(e) => setShopName(e.target.value)} maxLength={55} placeholder="e.g. Punjab Sweet House" className="h-11" />
             </label>
             <label className="block">
               <span className="mb-1.5 block text-sm font-medium">WhatsApp Number</span>
-              <Input value={whatsapp} onChange={(e) => setWhatsapp(e.target.value.replace(/[^0-9+ ]/g, "").slice(0, 16))} inputMode="tel" placeholder="Jaise: 98765 43210" className="h-11" />
+              <Input value={whatsapp} onChange={(e) => setWhatsapp(e.target.value.replace(/[^0-9+ ]/g, "").slice(0, 16))} inputMode="tel" placeholder="e.g. 98765 43210" className="h-11" />
             </label>
 
             <div>
@@ -269,23 +269,23 @@ export function PosterMaker() {
                     <Button type="button" size="icon" variant="destructive" aria-label="Remove photo" className="absolute -right-2 -top-2 h-7 w-7" onClick={(e) => { e.stopPropagation(); setImage(null); setPreviewUrl(""); }}><X className="h-3 w-3" /></Button>
                   </div>
                 ) : (
-                  <div><ImagePlus className="mx-auto h-8 w-8 text-poster" /><p className="mt-2 text-sm font-medium">Photo drop karein ya upload karein</p><p className="mt-1 text-xs text-muted-foreground">JPG, PNG, WebP • max 10MB</p></div>
+                  <div><ImagePlus className="mx-auto h-8 w-8 text-poster" /><p className="mt-2 text-sm font-medium">Drop a photo here or upload one</p><p className="mt-1 text-xs text-muted-foreground">JPG, PNG, WebP • max 10MB</p></div>
                 )}
               </div>
               <input ref={fileRef} type="file" accept="image/jpeg,image/png,image/webp" className="hidden" onChange={(e) => loadFile(e.target.files?.[0])} />
             </div>
 
             <label className="block">
-              <span className="mb-1.5 block text-sm font-medium">Festival Chuno</span>
+              <span className="mb-1.5 block text-sm font-medium">Choose a Festival</span>
               <Select value={festival} onValueChange={(value) => setFestival(value as Festival)}>
                 <SelectTrigger className="h-11"><SelectValue /></SelectTrigger>
                 <SelectContent>{FESTIVALS.map((item) => <SelectItem key={item} value={item}>{item}</SelectItem>)}</SelectContent>
               </Select>
             </label>
             <Button type="button" size="lg" onClick={generate} disabled={generating} className="h-12 w-full bg-poster text-poster-foreground shadow-glow hover:bg-poster/90">
-              {generating ? <><Loader2 className="animate-spin" /> Poster ban raha hai…</> : <>✨ AI Poster Banao</>}
+              {generating ? <><Loader2 className="animate-spin" /> Creating your poster…</> : <>✨ Create AI Poster</>}
             </Button>
-            <p className="text-center text-xs text-muted-foreground">100% browser mein banta hai • AI credits nahi lagenge</p>
+            <p className="text-center text-xs text-muted-foreground">Made 100% in your browser • No AI credits needed</p>
           </div>
         </section>
 
