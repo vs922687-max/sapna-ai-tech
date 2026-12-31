@@ -23,9 +23,6 @@ export const Route = createFileRoute("/disclaimer")({
   }),
   component: () => (
     <LegalShell title="Disclaimer" subtitle="Please read carefully before using our information." updated={UPDATED}>
-      <p lang="hi">
-        Bharat AI Sathi एक स्वतंत्र प्लेटफॉर्म है। हम किसी सरकारी संस्था का प्रतिनिधित्व नहीं करते हैं। हमारी वेबसाइट पर उपलब्ध जानकारी और गाइड सिर्फ सहायता और जागरूकता के लिए हैं। आधिकारिक कार्यों के लिए कृपया संबंधित सरकारी पोर्टलों का उपयोग करें।
-      </p>
       <div className="rounded-lg border border-[oklch(0.76_0.17_55)]/40 bg-[oklch(0.76_0.17_55)]/10 p-4 text-sm text-foreground">
         <strong>Important:</strong> Bharat AI Sathi is an independent, informational and AI-assistance platform. We are <strong>NOT a government website</strong> and are not affiliated with, endorsed by or connected to the Government of India, any State Government, ministry or department.
       </div>

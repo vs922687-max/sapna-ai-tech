@@ -103,24 +103,24 @@ function HomePage() {
 function Hero({ query, onQuery }: { query: string; onQuery: (value: string) => void }) {
   return (
     <section className="future-hero relative overflow-hidden">
-      <img src={spaceBharat.url} width={1792} height={1008} fetchPriority="high" decoding="async" alt="" className="future-space-art" />
+      <img src={spaceBharat.url} width={1792} height={1008} fetchPriority="high" decoding="async" alt="Bharat AI Sathi digital artwork with a glowing map of India" className="future-space-art" />
       <div className="future-stars" aria-hidden="true" />
       {/* The artwork stays behind real, interactive controls. */}
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
         <div className="future-hero-grid">
           <div className="relative z-10 min-w-0">
             <div className="future-badge"><Sparkles className="h-4 w-4" /> Powered by AI · Made for Bharat</div>
-            <h1 className="future-heading font-display font-bold">Sarkari kaam ki jaankari<br /><span>aur free AI tools</span></h1>
-            <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">Hindi, Punjabi aur Hinglish mein — yojana ki jaankari, documents checklist aur free AI tools, sab ek jagah. Shuruaat bilkul free hai.</p>
+            <h1 className="future-heading font-display font-bold">Government service guides<br /><span>and free AI tools</span></h1>
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">Scheme information, document checklists and free AI tools in one place. Getting started is completely free, and tools support Hindi, Punjabi and English.</p>
             <form className="future-search mt-7" onSubmit={(event) => { event.preventDefault(); document.getElementById("tools")?.scrollIntoView({ behavior: "smooth" }); }}>
               <button type="submit" aria-label="Search homepage tools"><Search className="h-5 w-5" /></button>
-              <input aria-label="Aap kya karna chahte hain?" placeholder="Aap kya karna chahte hain?" value={query} onChange={(event) => onQuery(event.target.value)} />
+              <input aria-label="What would you like to do?" placeholder="What would you like to do?" value={query} onChange={(event) => onQuery(event.target.value)} />
               <Link to="/voice" aria-label="Open Voice Assistant" className="future-mic"><Mic className="h-6 w-6" /></Link>
             </form>
             <div className="mt-5 flex flex-wrap gap-4">
-              <Button asChild size="lg" className="future-start"><Link to="/sathi-agent"><Sparkles className="h-4 w-4" /> Sathi Agent — 10 sawal FREE <ArrowRight className="h-4 w-4" /></Link></Button>
-              <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/mera-haq-checker">Mera Haq Checker</Link></Button>
-              <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/gov"><Landmark className="h-4 w-4" /> Sarkari Guide</Link></Button>
+              <Button asChild size="lg" className="future-start"><Link to="/sathi-agent"><Sparkles className="h-4 w-4" /> Sathi Agent — 10 free questions <ArrowRight className="h-4 w-4" /></Link></Button>
+              <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/mera-haq-checker">Scheme Eligibility Checker</Link></Button>
+              <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/gov"><Landmark className="h-4 w-4" /> Government Guides</Link></Button>
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/tools"><Grid2X2 className="h-4 w-4" /> Free Tools</Link></Button>
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/deadline-reminder"><BellRing className="h-4 w-4" /> Deadline Reminder</Link></Button>
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/document-pdf-maker"><FileText className="h-4 w-4" /> Document PDF Maker</Link></Button>
@@ -130,22 +130,22 @@ function Hero({ query, onQuery }: { query: string; onQuery: (value: string) => v
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/english-speaking-practice">English Speaking Practice</Link></Button>
               <Button asChild size="lg" variant="outline" className="future-explore"><Link to="/voice-to-text-notes">Voice to Text Notes</Link></Button>
             </div>
-            <p className="mt-3 text-sm text-muted-foreground">Kise kamm vich agent di help chahidi hai taan Sathi Agent use karo — sirf 10 sawalan de jawab free vich. Bina login, Aadhaar/bank/OTP nahi maangte.</p>
+            <p className="mt-3 text-sm text-muted-foreground">Need help with a task? Try Sathi Agent — your first 10 questions are free. No login is needed to start, and we never ask for your Aadhaar, bank details or OTP.</p>
 
           </div>
-          <div className="future-showcase" aria-label="Preview of Hindi AI chat">
+          <div className="future-showcase" aria-label="Preview of the AI chat">
             <div className="future-orbit" aria-hidden="true" />
             <div className="future-phone">
               <div className="future-phone-camera" />
               <div className="flex items-center justify-between gap-2 text-sm font-bold"><span className="future-brand">✦ Bharat AI Sathi</span><Grid2X2 className="h-4 w-4" /></div>
-              <div className="future-chat user">नमस्ते! मुझे क्या मदद मिल सकती है?</div>
-              <div className="future-chat"><Sparkles className="mb-2 h-5 w-5 text-primary" />नमस्ते! 👋<br />मैं आपका AI Sathi हूँ।<br />मैं आपकी कैसे मदद कर सकता हूँ?</div>
-              <div className="space-y-2 mt-5">{["सरकारी योजना की जानकारी", "Resume बनाना है", "Image बनानी है", "हिंदी विषय पर समझाएं", "Poster बनाना है"].map((text) => <div className="future-phone-option" key={text}>{text}</div>)}</div>
-              <div className="future-phone-input">अपना सवाल लिखिए... <Mic className="h-4 w-4" /></div>
+              <div className="future-chat user">Hello! What can you help me with?</div>
+              <div className="future-chat"><Sparkles className="mb-2 h-5 w-5 text-primary" />Hello! 👋<br />I am your AI Sathi.<br />How can I help you today?</div>
+              <div className="space-y-2 mt-5">{["Government scheme information", "Build my resume", "Create an image", "Explain a topic simply", "Make a poster"].map((text) => <div className="future-phone-option" key={text}>{text}</div>)}</div>
+              <div className="future-phone-input">Type your question... <Mic className="h-4 w-4" /></div>
             </div>
             <div className="future-floating future-doc"><FileText /><span>Documents<br />& Summarize</span></div>
             <div className="future-floating future-image"><Image /><span>Image<br />Tools</span></div>
-            <div className="future-floating future-translate"><Languages /><span>Translate<br />हिंदी ↔ EN</span></div>
+            <div className="future-floating future-translate"><Languages /><span>Translate<br />Hindi ↔ English</span></div>
             <div className="future-floating future-resume"><Briefcase /><span>Resume Builder</span></div>
             <div className="future-floating future-poster"><Palette /><span>Poster Maker</span></div>
             <p className="future-motto">AI FOR<br /><strong>A BRIGHTER<br />BHARAT</strong></p>
@@ -164,16 +164,16 @@ function WebsiteVideo() {
     <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6">
       <div className="mx-auto max-w-2xl text-center">
         <p className="text-xs font-semibold uppercase tracking-widest text-primary">Video</p>
-        <h2 className="mt-2 font-display text-3xl font-bold sm:text-4xl">Sadi website bare video vekho</h2>
+        <h2 className="mt-2 font-display text-3xl font-bold sm:text-4xl">Watch a video about our website</h2>
         <p className="mt-3 text-sm text-muted-foreground sm:text-base">
-          Sarkari kaam te FREE AI tools — sab kuch ek hi website te, video vich vekho.
+          Government guides and free AI tools — see everything on one website in this short video.
         </p>
       </div>
       <div className="mx-auto mt-8 w-full max-w-[340px] overflow-hidden rounded-2xl border border-border/60 bg-card/40 shadow-glow">
         <div className="relative aspect-[9/16] w-full">
           <iframe
             src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2067438110601127%2F&show_text=false&width=340"
-            title="Bharat AI Sathi website bare Facebook video"
+            title="Video about the Bharat AI Sathi website"
             loading="lazy"
             allowFullScreen
             allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
@@ -235,8 +235,7 @@ function ToolCard({ tool }: { tool: AiTool; i: number }) {
           )}
         </div>
         <h3 className="mt-5 font-display text-lg font-semibold">{tool.title}</h3>
-        <p className="text-xs text-muted-foreground">{tool.hindi}</p>
-        <p className="mt-3 text-sm text-muted-foreground">{tool.description}</p>
+                <p className="mt-3 text-sm text-muted-foreground">{tool.description}</p>
         <div className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-primary opacity-0 transition-opacity group-hover:opacity-100">
           Open <ArrowRight className="h-3 w-3" />
         </div>
@@ -281,7 +280,7 @@ function ToolsGrid({ query }: { query: string }) {
       <div className="mt-16 border-t border-border/60 pt-12" id="office-tools">
         <div className="mb-10 max-w-2xl">
           <p className="text-xs font-semibold uppercase tracking-widest text-[oklch(0.72_0.16_155)]">
-            Office Tools · ऑफिस टूल्स
+            Office Tools
           </p>
           <h2 className="mt-2 font-display text-3xl font-bold sm:text-4xl">
             Everything you need to run your <span className="text-gradient-tricolor">office</span>, in one place.
@@ -546,7 +545,7 @@ function CTA() {
       <div className="relative overflow-hidden rounded-3xl border border-border/60 bg-gradient-to-br from-[oklch(0.76_0.17_55)]/15 via-background to-[oklch(0.66_0.16_155)]/15 p-10 text-center shadow-elegant sm:p-16">
         <h2 className="font-display text-3xl font-bold sm:text-5xl">
           Start your AI journey <br />
-          <span className="text-gradient-tricolor">आज ही, मुफ़्त में</span>
+          <span className="text-gradient-tricolor">today, for free</span>
         </h2>
         <p className="mx-auto mt-4 max-w-lg text-muted-foreground">
           Sign up in seconds. No credit card. 20 messages per day on the free plan.

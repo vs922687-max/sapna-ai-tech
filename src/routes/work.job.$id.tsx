@@ -99,7 +99,7 @@ function JobDetail() {
       return;
     }
     if (cover.trim().length < 20) {
-      toast.error("Cover note kam se kam 20 characters ka likho.");
+      toast.error("Please write a cover note of at least 20 characters.");
       return;
     }
     setSubmitting(true);
@@ -111,13 +111,13 @@ function JobDetail() {
     });
     setSubmitting(false);
     if (error) {
-      toast.error("Application save nahi hui. Dobara try karo.");
+      toast.error("Your application could not be saved. Please try again.");
       return;
     }
     setMyStatus("applied");
     setCover("");
     setQuote("");
-    toast.success("Application bhej di gayi!");
+    toast.success("Application sent!");
   };
 
   if (loading) {
@@ -133,9 +133,9 @@ function JobDetail() {
       <div className="min-h-dvh bg-background text-foreground">
         <SiteHeader />
         <section className="mx-auto max-w-2xl px-4 py-24 text-center sm:px-6">
-          <h1 className="font-display text-2xl font-bold">Job nahi mila</h1>
+          <h1 className="font-display text-2xl font-bold">Job not found</h1>
           <p className="mt-2 text-sm text-muted-foreground">
-            Ye job hata diya gaya hai ya link galat hai.
+            This job has been removed or the link is incorrect.
           </p>
           <Button asChild className="mt-6" variant="outline">
             <Link to="/work/marketplace" search={{ category: undefined }}>
@@ -218,7 +218,7 @@ function JobDetail() {
 
           <p className="mt-6 text-xs text-muted-foreground">
             Earnings are based on available work, completed tasks, quality and approval. Income is not
-            guaranteed. Payment sirf client approval ke baad process hota hai.
+            guaranteed. Payment is processed only after client approval.
           </p>
         </div>
 
@@ -226,15 +226,15 @@ function JobDetail() {
           <h2 className="font-display text-xl font-semibold">Apply for this job</h2>
           {isOwner ? (
             <p className="mt-3 text-sm text-muted-foreground">
-              Ye aapka posted job hai. Applications{" "}
+              This is a job you posted. View applications on the{" "}
               <Link to="/work/my" className="text-primary underline">
                 My Work
               </Link>{" "}
-              page par dekho.
+              page.
             </p>
           ) : myStatus ? (
             <p className="mt-3 text-sm text-muted-foreground">
-              Aap already apply kar chuke ho — status:{" "}
+              You have already applied — status:{" "}
               <span className="font-medium text-foreground">
                 {APPLICATION_STATUS_LABEL[myStatus] ?? myStatus}
               </span>
@@ -245,11 +245,11 @@ function JobDetail() {
             </p>
           ) : job.status !== "open" ? (
             <p className="mt-3 text-sm text-muted-foreground">
-              Ye job ab applications accept nahi kar raha.
+              This job is no longer accepting applications.
             </p>
           ) : !user ? (
             <div className="mt-3">
-              <p className="text-sm text-muted-foreground">Apply karne ke liye sign in karo.</p>
+              <p className="text-sm text-muted-foreground">Sign in to apply for this job.</p>
               <Button asChild className="mt-4">
                 <Link to="/auth">Sign in</Link>
               </Button>
@@ -263,7 +263,7 @@ function JobDetail() {
                   value={cover}
                   onChange={(e) => setCover(e.target.value)}
                   rows={5}
-                  placeholder="Aap ye kaam kaise karoge, relevant experience aur delivery time likho."
+                  placeholder="Describe how you will do this work, your relevant experience and your delivery time."
                   className="mt-1.5"
                 />
               </div>

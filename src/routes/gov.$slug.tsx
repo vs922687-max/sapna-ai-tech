@@ -27,7 +27,7 @@ export const Route = createFileRoute("/gov/$slug")({
     const s = getGovService(loaderData.slug)!;
     const url = `https://www.bharataisathi.com/gov/${params.slug}`;
     const directory = s.contentKind === "directory";
-    const title = directory ? `${s.name} — Official Service Directory | Bharat AI Sathi` : `${s.name} (${s.hindi}) — Eligibility, Documents & How to Apply | Bharat AI Sathi`;
+    const title = directory ? `${s.name} — Official Service Directory | Bharat AI Sathi` : `${s.name} — Eligibility, Documents & How to Apply | Bharat AI Sathi`;
     const desc = directory ? `${s.tagline} Find the official portal for ${s.name}. This is a directory entry, not a verified application guide.` : `${s.tagline} Read eligibility, document preparation, application steps and official links; confirm current requirements with the department.`;
     return {
       meta: [
@@ -108,7 +108,7 @@ function GovDetail() {
   const s = getGovService(slug) as GovService;
   const Icon = s.icon;
   const guidance = SERVICE_GUIDANCE[s.slug];
-  const [aiLang, setAiLang] = useState<"hi" | "en">("hi");
+  const [aiLang, setAiLang] = useState<"hi" | "en">("en");
   const [aiText, setAiText] = useState("");
   const [aiLoading, setAiLoading] = useState(false);
 
@@ -158,12 +158,19 @@ function GovDetail() {
               <Icon className="h-7 w-7" />
             </div>
             <div className="min-w-0">
-              <p className="text-[10px] font-semibold uppercase tracking-widest text-primary">{s.hindi} · {s.category}</p>
+              <p className="text-[10px] font-semibold uppercase tracking-widest text-primary">{s.category}</p>
               <h1 className="font-display text-2xl font-bold sm:text-3xl">{s.name}</h1>
               <p className="mt-1 text-sm text-muted-foreground">{s.tagline}</p>
               <p className="mt-1 text-xs text-muted-foreground">Managed by: {s.ministry}</p>
             </div>
           </motion.div>
+
+          <div role="note" className="mt-6 max-w-3xl rounded-xl border border-[oklch(0.76_0.17_55)]/40 bg-[oklch(0.76_0.17_55)]/10 px-4 py-3 text-xs leading-relaxed text-muted-foreground sm:text-sm">
+            <strong className="text-foreground">Disclaimer:</strong> Bharat AI Sathi is an
+            independent informational platform and is not affiliated with any government body.
+            Please verify all details and apply only on the official .gov.in portal for the
+            service.
+          </div>
 
           <div className="mt-6 flex flex-wrap gap-2">
             <Button asChild className="bg-gradient-to-r from-primary to-[oklch(0.68_0.2_30)] text-primary-foreground shadow-glow">
@@ -193,7 +200,7 @@ function GovDetail() {
           <div id="gov-ai-assistant">
             <GovAiAssistant service={s} />
           </div>
-          {s.contentKind === "directory" && <div role="note" className="rounded-2xl border border-border/60 bg-card/40 p-5 text-sm text-muted-foreground"><h2 className="mb-2 font-display text-base font-bold text-foreground">Official service directory</h2><p>This entry identifies {s.name} ({s.hindi}), managed by {s.ministry}. It is not a verified application guide. We do not confirm eligibility, a universal document list, fees or processing times here. Use the official portal to select the correct service and state, and follow its current instructions. Never send an OTP or make a payment to a third-party person claiming to guarantee approval.</p></div>}
+          {s.contentKind === "directory" && <div role="note" className="rounded-2xl border border-border/60 bg-card/40 p-5 text-sm text-muted-foreground"><h2 className="mb-2 font-display text-base font-bold text-foreground">Official service directory</h2><p>This entry identifies {s.name}, managed by {s.ministry}. It is not a verified application guide. We do not confirm eligibility, a universal document list, fees or processing times here. Use the official portal to select the correct service and state, and follow its current instructions. Never send an OTP or make a payment to a third-party person claiming to guarantee approval.</p></div>}
           {guidance && <Card title="Preparation and worked example"><p className="text-xs text-muted-foreground">Editorial guidance revised 20 December 2026. Confirm current requirements with the responsible authority.</p><h3 className="mt-4 text-sm font-semibold">Before you begin</h3><p className="mt-2 text-sm leading-relaxed text-muted-foreground">{guidance.preparation}</p><h3 className="mt-4 text-sm font-semibold">Illustrative example — not a real application</h3><p className="mt-2 text-sm leading-relaxed text-muted-foreground">{guidance.example}</p>{guidance.source && <p className="mt-4 text-sm"><a href={guidance.source.url} target="_blank" rel="noopener noreferrer" className="break-words text-primary underline">{guidance.source.title}</a></p>}<p className="mt-4 text-xs text-muted-foreground">Bharat AI Sathi is an independent information service. We do not determine eligibility, issue documents or guarantee a benefit. Other document examples below are preparation suggestions, not a universal official checklist.</p></Card>}
           {s.contentKind !== "directory" && <>
           <Card icon={<CheckCircle2 className="h-4 w-4" />} title="Eligibility">
@@ -253,7 +260,7 @@ function GovDetail() {
         <aside className="min-w-0 space-y-6">
           <Card icon={<Sparkles className="h-4 w-4" />} title="AI Explanation">
             <div className="mb-3 flex gap-2">
-              <button onClick={() => setAiLang("hi")} className={cn("rounded-full border px-3 py-1 text-xs", aiLang === "hi" ? "border-primary/60 bg-primary/15 text-primary" : "border-border/60 text-muted-foreground")}>हिंदी</button>
+              <button onClick={() => setAiLang("hi")} className={cn("rounded-full border px-3 py-1 text-xs", aiLang === "hi" ? "border-primary/60 bg-primary/15 text-primary" : "border-border/60 text-muted-foreground")}>Hindi</button>
               <button onClick={() => setAiLang("en")} className={cn("rounded-full border px-3 py-1 text-xs", aiLang === "en" ? "border-primary/60 bg-primary/15 text-primary" : "border-border/60 text-muted-foreground")}>English</button>
             </div>
             <Button onClick={explain} disabled={aiLoading} size="sm" className="h-auto min-h-8 w-full whitespace-normal py-2">

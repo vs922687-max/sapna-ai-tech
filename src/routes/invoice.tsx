@@ -377,6 +377,69 @@ function InvoicePage() {
             </p>
           </div>
         </div>
+        <section className="mx-auto mt-14 max-w-3xl" aria-label="Invoice Generator guide">
+          <h2 className="font-display text-2xl font-bold sm:text-3xl">What this tool does</h2>
+          <div className="mt-5 space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
+            <p>
+              The Invoice Generator helps freelancers, shopkeepers, tutors and small service
+              providers in India create a clean, professional invoice in rupees without buying
+              billing software or learning complicated accounting tools. You enter your
+              business details, your client’s details, the invoice number and date, and each
+              item or service with its quantity and rate. The live preview updates as you
+              type, calculates the subtotal, adds GST at the rate you select, and shows the
+              grand total automatically. You can add your logo, write payment notes, switch
+              the invoice labels between English and Hindi, and download the finished invoice
+              as a PDF to share on WhatsApp or email. Creating and downloading an invoice does
+              not require sign-up, and this guide is free for everyone to read.
+            </p>
+          </div>
+
+          <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">How to use it</h2>
+          <ol className="mt-5 list-decimal space-y-3 pl-6 text-sm leading-relaxed text-muted-foreground sm:text-base">
+            <li>Fill in the <strong className="text-foreground">From</strong> section with your business name and address. Add your GSTIN and logo only if they apply to you; both are optional.</li>
+            <li>Fill in <strong className="text-foreground">Bill To</strong> with your client’s name, address and GSTIN if they have given you one. Copy spellings exactly from their documents.</li>
+            <li>Check the invoice number and date. A number is suggested for you, but you can change it to match your own record book or accounting sequence.</li>
+            <li>Select the GST percentage that applies to your goods or service — 0, 5, 12, 18 or 28 percent. If you are not registered or GST does not apply, choose 0 percent.</li>
+            <li>Add each line item with a clear description, quantity and rate, using <strong className="text-foreground">Add Item</strong> for more rows. Watch the preview and totals update on the right.</li>
+            <li>Write payment notes such as your UPI ID, bank details or due date, review every amount once, then tap <strong className="text-foreground">Download PDF</strong> and send the file to your client.</li>
+          </ol>
+
+          <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">Practical examples</h2>
+          <div className="mt-5 space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
+            <p>
+              A freelance video editor in Jaipur can bill a client for three reels at an agreed
+              rate, add 18 percent GST if registered, note “Payment due within seven days”,
+              and send the PDF the same evening. A tutor in Patna can invoice monthly tuition
+              fees with 0 percent GST where it does not apply, keeping a copy for personal
+              records. A small printing shop in Ludhiana can list banners, visiting cards and
+              lamination as separate line items so the customer sees exactly what each item
+              cost. An electrician in Indore can add labour and materials separately instead
+              of one unclear total, which reduces payment disputes. Whatever your work, keep
+              invoice numbers in a consistent sequence and save a copy of every PDF you send.
+            </p>
+          </div>
+
+          <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">Frequently asked questions</h2>
+          <div className="mt-5 space-y-3">
+            <details className="glass rounded-2xl border border-border/60 p-5">
+              <summary className="cursor-pointer list-none text-sm font-semibold sm:text-base">Do I need to sign in to create or download an invoice?</summary>
+              <p className="mt-2 text-sm text-muted-foreground">No. You can fill the form, preview the invoice and download the PDF without an account, and this guide is publicly readable. After downloading, you may be invited to sign in if you want invoice history saved.</p>
+            </details>
+            <details className="glass rounded-2xl border border-border/60 p-5">
+              <summary className="cursor-pointer list-none text-sm font-semibold sm:text-base">Which GST rate should I choose?</summary>
+              <p className="mt-2 text-sm text-muted-foreground">Choose the rate that legally applies to your goods or service and your registration status. This tool applies one GST percentage to the subtotal and does not split CGST, SGST or IGST, so confirm the correct treatment with your accountant.</p>
+            </details>
+            <details className="glass rounded-2xl border border-border/60 p-5">
+              <summary className="cursor-pointer list-none text-sm font-semibold sm:text-base">Can I make the invoice in Hindi?</summary>
+              <p className="mt-2 text-sm text-muted-foreground">Yes. Use the English and Hindi switch at the top of the tool to change the invoice labels. Your business name, client details and item descriptions stay exactly as you type them in either language.</p>
+            </details>
+            <details className="glass rounded-2xl border border-border/60 p-5">
+              <summary className="cursor-pointer list-none text-sm font-semibold sm:text-base">Is this invoice legally sufficient for my business?</summary>
+              <p className="mt-2 text-sm text-muted-foreground">It produces a clear GST-ready format with the details you enter, but legal sufficiency depends on your registration, place of supply, and current tax rules. Verify GSTINs and numbering yourself, and take professional advice for regular billing.</p>
+            </details>
+          </div>
+        </section>
+
       </section>
       <SiteFooter />
     </div>

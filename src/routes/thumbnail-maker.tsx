@@ -4,35 +4,27 @@ import { ThumbnailMaker } from "@/components/thumbnail-maker";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 
-const TITLE = "Free Thumbnail Maker — YouTube, Reels te Facebook Layi";
+const TITLE = "Free Thumbnail Maker for YouTube, Reels and Facebook";
 const DESCRIPTION =
-  "26 ready templates (Horror, Vlog, Gaming, News, Comedy hor vi) naal Canva-style thumbnail banao: apni photo, bold Hindi/Punjabi/English text, stickers, te ik click vich PNG/JPG download. Bina login, bilkul free, photo server te upload nahi hundi.";
+  "Make a thumbnail with 26 ready templates (Horror, Vlog, Gaming, News, Comedy and more) in an easy Canva-style editor: your own photo, bold Hindi, Punjabi or English text, stickers, and one-click PNG or JPG download. No login, completely free, and your photo is never uploaded to a server.";
 const URL = "https://www.bharataisathi.com/thumbnail-maker";
 
 const FAQS = [
   {
-    q: "Thumbnail maker bilkul free hai? Login chahida hai?",
-    a: "Haan, bilkul free hai te login bilkul nahi chahida. Template chuno, text/photo badlo, download karo — bas.",
+    q: "Is the thumbnail maker completely free? Do I need to log in?",
+    a: "Yes, it is completely free and no login is needed. Pick a template, change the text and photo, and download. That is all.",
   },
   {
-    q: "Meri photo server te upload hundi hai?",
-    a: "Nahi. Poora tool tuhade phone/computer de browser vich chalda hai. Photo kite upload nahi hundi, is layi tuhadi photo poori safe hai.",
+    q: "Is my photo uploaded to a server?",
+    a: "No. The whole tool runs in the browser on your phone or computer. Your photo is never uploaded anywhere, so it stays fully safe.",
   },
   {
-    q: "YouTube thumbnail da sahi size kehda hai?",
-    a: "YouTube layi 1280×720 pixels sahi size hai. Reel/Shorts cover layi 1080×1920 te Facebook post layi 1200×630 — teeno size is tool vich ready milde ne.",
+    q: "What is the correct size for a YouTube thumbnail?",
+    a: "For YouTube the correct size is 1280×720 pixels. A Reel or Shorts cover needs 1080×1920 and a Facebook post needs 1200×630. All three sizes are ready in this tool, and downloads are available as PNG and JPG at the exact size. PNG gives the best quality; JPG makes a smaller file.",
   },
   {
-    q: "Thumbnail te kinna text likhna chahida hai?",
-    a: "Sirf 3-5 shabd sab ton changa chalda hai. Mobile te thumbnail bahut chhota dikhda hai, is layi vadda bold text te tez rang rakho. Poora title thumbnail te dobara na likho.",
-  },
-  {
-    q: "Hindi ja Punjabi text chalega?",
-    a: "Haan, Hindi (Devanagari), Punjabi (Gurmukhi) te English — teeno chalange. Font style vich Hind chuno taan Hindi/Punjabi akhar hor saaf dikhange.",
-  },
-  {
-    q: "Download kehde format vich hunda hai?",
-    a: "PNG te JPG dono milde ne, bilkul sahi size vich. PNG quality sab ton changi hundi hai; JPG file chhoti hundi hai.",
+    q: "How much text should I put on a thumbnail, and can I write in Hindi or Punjabi?",
+    a: "Only 3 to 5 words work best, because a thumbnail looks very small on a mobile phone. Use large, bold text in strong colours and do not repeat the full video title. Hindi (Devanagari), Punjabi (Gurmukhi) and English text all work; choose the Hind font style to make Hindi and Punjabi letters look extra clear.",
   },
 ];
 
@@ -93,27 +85,28 @@ function ThumbnailMakerPage() {
       <main className="mx-auto max-w-7xl px-4 pb-14 pt-10 sm:px-6 sm:pt-14">
         <header className="mx-auto mb-10 max-w-4xl text-center">
           <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
-            Nava tool · Bina login · Bilkul free
+            New tool · No login · Completely free
           </div>
           <h1 className="font-display text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl">
             Free Thumbnail Maker
             <span className="mt-2 block text-primary">
-              Template chuno, text badlo, download karo
+              Pick a template, change the text, download
             </span>
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-sm text-muted-foreground sm:text-base">
-            Canva varga asaan editor — 26 ready templates, apni photo, bold Hindi/Punjabi/English
-            text te stickers. YouTube, Reels/Shorts te Facebook, teeno size ready.
+            An easy Canva-style editor with 26 ready templates, your own photo, bold Hindi, Punjabi
+            or English text and stickers. All three sizes are ready: YouTube, Reels/Shorts and
+            Facebook.
           </p>
           <div className="mt-5 flex flex-wrap justify-center gap-x-6 gap-y-2 text-xs font-medium text-muted-foreground">
             <span className="inline-flex items-center gap-1.5">
-              <MousePointerClick className="h-4 w-4 text-primary" /> 1 minute vich ready
+              <MousePointerClick className="h-4 w-4 text-primary" /> Ready in about a minute
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <Smartphone className="h-4 w-4 text-primary" /> Phone te vi asaan
+              <Smartphone className="h-4 w-4 text-primary" /> Easy on a phone too
             </span>
             <span className="inline-flex items-center gap-1.5">
-              <ShieldCheck className="h-4 w-4 text-primary" /> Photo server te nahi jandi
+              <ShieldCheck className="h-4 w-4 text-primary" /> Your photo never goes to a server
             </span>
           </div>
         </header>
@@ -121,57 +114,78 @@ function ThumbnailMakerPage() {
         <ThumbnailMaker />
 
         <section className="mx-auto mt-16 max-w-4xl">
-          <h2 className="font-display text-2xl font-bold sm:text-3xl">
-            Changa thumbnail kivein banaiye — 5 pakke niyam
-          </h2>
+          <h2 className="font-display text-2xl font-bold sm:text-3xl">What this tool does</h2>
           <div className="mt-5 space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
             <p>
-              <strong className="text-foreground">1. Text kam, akhar vadde.</strong> Lok mobile te
-              thumbnail ungli jinna chhota vekhde ne. 3-5 shabd, sab ton vadda bold font — isse layi
-              is tool de templates vich text pehla hi vadda rakheya hai. Poora video title thumbnail
-              te likhna sab ton vaddi galti hai.
-            </p>
-            <p>
-              <strong className="text-foreground">2. Chehra vadda te saaf.</strong> Apni photo pao,
-              usnu khiska ke ik side rakho te size vadda karo. Hairani, khushi ja darr wala
-              expression aam chehre ton zyada click liyanda hai. Photo da background saaf karna hove
-              taan pehla sadda{" "}
-              <Link to="/background-remover" className="text-primary hover:underline">
-                Background Remover
-              </Link>{" "}
-              use karo.
-            </p>
-            <p>
-              <strong className="text-foreground">3. Rang tez, contrast zyada.</strong> Peela, laal
-              te safed rang kaale outline naal mobile te sab ton saaf dikhde ne. Halke rang te halka
-              text bilkul na rakho — scroll vich thumbnail gum ho janda hai.
-            </p>
-            <p>
-              <strong className="text-foreground">4. Ik hi gall kaho.</strong> Thumbnail da kam sirf
-              ik sawal khada karna hai — "andar kya tha?", "₹5000 milega?" — jawab video vich.
-              Jhootha vaada (clickbait) na karo, lok video chhad ke chale jande ne te channel nu
-              nuksan hunda hai.
-            </p>
-            <p>
-              <strong className="text-foreground">5. Download ton pehla chhota karke vekho.</strong>{" "}
-              Phone nu door rakho ja akhan sikodo — je text phir vi padheya janda hai, thumbnail
-              sahi hai. Je nahi, text hor vadda te shabd hor kam karo.
-            </p>
-            <p>
-              Je tusi professional thumbnail banvana chaunde ho taan sadi{" "}
-              <Link to="/services" className="text-primary hover:underline">
-                Services
-              </Link>{" "}
-              page te sirf ₹99 vich thumbnail order kar sakde ho. Reel layi hook te caption chahida
-              hove taan{" "}
-              <Link to="/creator/shorts-generator" className="text-primary hover:underline">
-                Shorts Viral Quick Pack
-              </Link>{" "}
-              vi free hai.
+              This free thumbnail maker helps Indian YouTubers, reel creators and Facebook page
+              owners design a bold, click-worthy thumbnail in about a minute, without paying for
+              design software. You get 26 ready templates for horror stories, vlogs, gaming, news,
+              comedy and more, an easy editor for adding your own photo, big text in Hindi,
+              Punjabi or English, and stickers. Correct sizes for YouTube, Reels/Shorts covers
+              and Facebook posts are built in, and everything runs in your browser, so your photo
+              is never uploaded to a server and no login is needed.
             </p>
           </div>
 
-          <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">Aam sawal</h2>
+          <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">How to use it</h2>
+          <ol className="mt-5 list-decimal space-y-3 pl-6 text-sm leading-relaxed text-muted-foreground sm:text-base">
+            <li>Choose the size first: YouTube thumbnail (1280×720), Reel or Shorts cover (1080×1920), or Facebook post (1200×630).</li>
+            <li>Pick one of the 26 templates that fits your video, such as Horror for a scary story or Gaming for a gameplay video.</li>
+            <li>Add your own photo, move it to one side and make it large. For a cleaner look, remove the photo background first with our Background Remover.</li>
+            <li>Replace the sample text with just 3 to 5 bold words that raise one question the video will answer.</li>
+            <li>Download the thumbnail as a PNG for the best quality, or as a JPG for a smaller file, and upload it with your video.</li>
+          </ol>
+
+          <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">Five rules for a good thumbnail</h2>
+          <div className="mt-5 space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
+            <p>
+              <strong className="text-foreground">1. Less text, bigger letters.</strong> Most
+              viewers in India watch on a mobile phone, where a thumbnail is barely the size of a
+              thumb. Keep 3 to 5 words in the largest bold font; that is why the templates in
+              this tool start with big text. Writing the full video title on the thumbnail is the
+              biggest mistake creators make.
+            </p>
+            <p>
+              <strong className="text-foreground">2. A large, clear face.</strong> Add your photo,
+              move it to one side and enlarge it. A surprised, happy or frightened expression
+              earns more taps than a plain face. For example, a horror storyteller from Punjab
+              can use a shocked expression with the words “What was inside?” To clean up the
+              photo first, use our{" "}
+              <Link to="/background-remover" className="text-primary hover:underline">
+                Background Remover
+              </Link>
+              .
+            </p>
+            <p>
+              <strong className="text-foreground">3. Strong colours, high contrast.</strong>{" "}
+              Yellow, red and white with a black outline read most clearly on a phone. Never put
+              light text on a light background, or the thumbnail will disappear while people
+              scroll.
+            </p>
+            <p>
+              <strong className="text-foreground">4. Say only one thing.</strong> The job of a
+              thumbnail is to raise one question, such as “What was inside?” or “Will I get
+              ₹5,000?”, and let the video give the answer. Do not make a false promise
+              (clickbait): viewers leave quickly and the channel suffers.
+            </p>
+            <p>
+              <strong className="text-foreground">5. Shrink it and check before downloading.</strong>{" "}
+              Hold the phone at arm’s length or squint at the screen. If the text is still
+              readable, the thumbnail is right. If not, make the letters bigger and the words
+              fewer. If you would rather have a professional thumbnail made for you, you can
+              order one for just ₹99 through our{" "}
+              <Link to="/services" className="text-primary hover:underline">
+                Services
+              </Link>{" "}
+              page. For a reel hook and caption, our{" "}
+              <Link to="/creator/shorts-generator" className="text-primary hover:underline">
+                Shorts Viral Quick Pack
+              </Link>{" "}
+              is also free.
+            </p>
+          </div>
+
+          <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">Frequently asked questions</h2>
           <div className="mt-5 space-y-3">
             {FAQS.map((f) => (
               <details key={f.q} className="glass rounded-2xl border border-border/60 p-5">

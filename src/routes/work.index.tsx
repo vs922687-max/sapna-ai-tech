@@ -31,9 +31,9 @@ import {
   type LucideIcon,
 } from "lucide-react";
 
-const TITLE = "Work & Earn — AI de naal kam karo, skills naal kamao | Bharat AI Sathi";
+const TITLE = "Work & Earn — Work with AI, earn with your skills | Bharat AI Sathi";
 const DESCRIPTION =
-  "Bharat AI Sathi te genuine online work labho. Apni skills use karo, work complete karo, te approved work ton earning karo. Income guaranteed nahi hai.";
+  "Find genuine online work on Bharat AI Sathi. Use your skills, complete work and earn from approved work. Income is not guaranteed.";
 const URL = "https://www.bharataisathi.com/work";
 
 export const Route = createFileRoute("/work/")({
@@ -57,7 +57,7 @@ export const Route = createFileRoute("/work/")({
           name: "Bharat AI Sathi — Work & Earn",
           url: URL,
           description: DESCRIPTION,
-          inLanguage: ["pa-IN", "hi-IN", "en-IN"],
+          inLanguage: ["en-IN"],
         }),
       },
     ],
@@ -112,13 +112,13 @@ const WORKER_TOOLS: AiToolLink[] = [
 
 type Trust = { icon: LucideIcon; title: string; desc: string };
 const TRUST: Trust[] = [
-  { icon: FileCheck, title: "Clear job requirements", desc: "Har job da scope, deliverables aur expectations clearly likhiya hunda hai." },
-  { icon: Wallet, title: "Transparent job budget", desc: "Job da budget client valon openly set hunda hai — koi hidden number nahi." },
-  { icon: Percent, title: "Transparent platform fee", desc: "Platform fee clear hai — koi surprise charge nahi." },
-  { icon: ClipboardCheck, title: "Work submission tracking", desc: "Apni submission di status har stage te track karo." },
-  { icon: BadgeCheck, title: "Payment status", desc: "Approval ton baad payment status transparent rahi." },
-  { icon: LifeBuoy, title: "Dispute support", desc: "Kisi vi issue te dispute support available hai." },
-  { icon: Flag, title: "User reporting", desc: "Suspicious job ya user report karn di suvidha hai." },
+  { icon: FileCheck, title: "Clear job requirements", desc: "Every job clearly states its scope, deliverables and expectations." },
+  { icon: Wallet, title: "Transparent job budget", desc: "The job budget is set openly by the client — no hidden figures." },
+  { icon: Percent, title: "Transparent platform fee", desc: "The platform fee is clear — no surprise charges." },
+  { icon: ClipboardCheck, title: "Work submission tracking", desc: "Track the status of your submission at every stage." },
+  { icon: BadgeCheck, title: "Payment status", desc: "Payment status stays transparent after approval." },
+  { icon: LifeBuoy, title: "Dispute support", desc: "Dispute support is available for any issue." },
+  { icon: Flag, title: "User reporting", desc: "You can report a suspicious job or user." },
 ];
 
 function WorkLanding() {
@@ -143,12 +143,12 @@ function WorkLanding() {
               <Sparkles className="h-3.5 w-3.5 text-primary" /> Work & Earn — Bharat AI Sathi
             </div>
             <h1 className="mt-5 font-display text-3xl font-bold leading-tight sm:text-5xl">
-              <span className="text-gradient-tricolor">AI de naal kam karo,</span>
-              <br className="hidden sm:block" /> skills naal kamao.
+              <span className="text-gradient-tricolor">Work with AI,</span>
+              <br className="hidden sm:block" /> earn with your skills.
             </h1>
             <p className="mt-5 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-lg">
-              Bharat AI Sathi te genuine online work labho, apni skills use karo, work complete karo te
-              approved work ton earning karo.
+              Find genuine online work on Bharat AI Sathi, use your skills, complete the work and
+              earn from approved work.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Button asChild size="lg" className="bg-gradient-to-r from-primary to-[oklch(0.68_0.2_30)] text-primary-foreground shadow-glow hover:opacity-90">
@@ -171,7 +171,7 @@ function WorkLanding() {
         {/* How it works */}
         <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6" id="how-it-works">
           <h2 className="font-display text-2xl font-bold sm:text-3xl">How it Works</h2>
-          <p className="mt-2 text-sm text-muted-foreground">Chaar simple steps — find, apply, complete, get paid.</p>
+          <p className="mt-2 text-sm text-muted-foreground">Four simple steps — find, apply, complete, get paid.</p>
           <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {STEPS.map((s, i) => {
               const Icon = s.icon;
@@ -195,7 +195,7 @@ function WorkLanding() {
         <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6" id="categories">
           <h2 className="font-display text-2xl font-bold sm:text-3xl">Work Categories</h2>
           <p className="mt-2 text-sm text-muted-foreground">
-            Apni skills hisaab choose karo. Har category marketplace te filter lagondi hai.
+            Choose according to your skills. Each category filters the marketplace.
           </p>
           <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
             {CATEGORIES.map((c) => {
@@ -211,7 +211,6 @@ function WorkLanding() {
                     <Icon className="h-5 w-5" />
                   </div>
                   <h3 className="mt-3 text-sm font-semibold leading-tight">{c.name}</h3>
-                  <p className="text-[11px] text-muted-foreground">{c.hindi}</p>
                   <span className="mt-3 inline-flex items-center gap-1 text-[11px] font-medium text-primary opacity-0 transition group-hover:opacity-100">
                     View tasks <ArrowRight className="h-3 w-3" />
                   </span>
@@ -224,10 +223,10 @@ function WorkLanding() {
         {/* AI tools for workers */}
         <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
           <h2 className="font-display text-2xl font-bold sm:text-3xl">
-            Bharat AI Sathi de AI tools naal apna work hor easy banao.
+            Make your work easier with Bharat AI Sathi AI tools.
           </h2>
           <p className="mt-2 text-sm text-muted-foreground">
-            Existing AI tools — koi duplicate nahi. Apne task te sidha use karo.
+            Use the existing AI tools directly for your task — no duplicates.
           </p>
           <div className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {WORKER_TOOLS.map((t) => (
@@ -237,7 +236,6 @@ function WorkLanding() {
                 className="group flex flex-col rounded-2xl border border-border/60 bg-card/40 p-5 transition hover:border-primary/40 hover:bg-card/60"
               >
                 <h3 className="font-display text-base font-semibold">{t.name}</h3>
-                <p className="text-[11px] text-muted-foreground">{t.hindi}</p>
                 <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">{t.desc}</p>
                 <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">
                   Open tool <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
@@ -251,7 +249,7 @@ function WorkLanding() {
         <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6" id="trust">
           <h2 className="font-display text-2xl font-bold sm:text-3xl">Safe & Transparent Work</h2>
           <p className="mt-2 text-sm text-muted-foreground">
-            Clear requirements, transparent budgets and fees, submission tracking aur dispute support.
+            Clear requirements, transparent budgets and fees, submission tracking and dispute support.
           </p>
           <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {TRUST.map((t) => {
@@ -272,9 +270,9 @@ function WorkLanding() {
           <div className="mt-6 rounded-2xl border border-border/60 bg-card/40 p-5 text-sm text-muted-foreground">
             <p className="flex items-start gap-2">
               <Info className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-              Bharat AI Sathi kisi vi "guaranteed income", "easy money", MLM, Ponzi ya investment-to-earn
-              scheme da support nahi karda. Income available work, completed tasks, quality aur approval
-              te depend karda hai.
+              Bharat AI Sathi does not support any "guaranteed income", "easy money", MLM, Ponzi or
+              investment-to-earn scheme. Income depends on available work, completed tasks, quality
+              and approval, and is not guaranteed.
             </p>
           </div>
         </section>

@@ -27,9 +27,6 @@ export const Route = createFileRoute("/privacy")({
 function PrivacyPage() {
   return (
     <LegalShell title="Privacy Policy" subtitle="Your privacy matters to us." updated={UPDATED}>
-      <p lang="hi">
-        भारत एआई साथी पर आपकी गोपनीयता हमारी प्राथमिकता है। हम उपयोगकर्ताओं का निजी डेटा न तो बेचते हैं और न ही उसका दुरुपयोग करते हैं। जिन टूल्स में जानकारी आपके डिवाइस पर ही प्रोसेस होती है, उनमें आपकी फ़ोटो और फ़ाइलें हमारे पास अपलोड नहीं होतीं। खाता बनाने, जानकारी सेव करने या एआई सुविधाओं का उपयोग करने पर आवश्यक डेटा संबंधित सेवा प्रदाताओं तक पहुँच सकता है, जैसा नीचे बताया गया है। हम सेवा चलाने और उसे बेहतर बनाने के लिए ज़रूरी तकनीकी डेटा का उपयोग करते हैं; एनालिटिक्स और विज्ञापन संबंधी विकल्प नीचे दिए गए हैं। कृपया पासवर्ड, ओटीपी, बैंक विवरण या अन्य अत्यंत संवेदनशील जानकारी एआई टूल्स में साझा न करें।
-      </p>
       <p>
         Bharat AI Sathi ("we", "our", "us") operates <strong>bharataisathi.com</strong> ("the Platform"). This Privacy Policy explains what we collect, how we use it, who receives it, and the choices you have. This page is also available at <a href="/privacy-policy">/privacy-policy</a>.
       </p>

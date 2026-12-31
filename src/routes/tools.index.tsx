@@ -53,7 +53,7 @@ function ToolsPage() {
         {/* Office tools */}
         <div className="mt-16 border-t border-border/60 pt-12" id="office-tools">
           <p className="text-xs font-semibold uppercase tracking-widest text-[oklch(0.72_0.16_155)]">
-            Office Tools · ऑफिस टूल्स
+            Office Tools
           </p>
           <h2 className="mt-2 font-display text-2xl font-bold">
             Everything you need to run your office, in one place.
@@ -113,7 +113,6 @@ function ToolCard({ tool }: { tool: AiTool }) {
         <span className={`rounded-full px-2 py-0.5 text-[10px] font-medium uppercase tracking-wider ${tool.status === "live" ? "border border-[oklch(0.66_0.16_155)]/40 bg-[oklch(0.66_0.16_155)]/10 text-[oklch(0.72_0.16_155)]" : "border border-border/60 bg-muted/40 text-muted-foreground"}`}>{tool.status === "live" ? "Live" : "Soon"}</span>
       </div>
       <h3 className="mt-5 font-display text-lg font-semibold">{tool.title}</h3>
-      <p className="text-xs text-muted-foreground">{tool.hindi}</p>
       <p className="mt-3 text-sm text-muted-foreground">{tool.description}</p>
       <div className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-primary opacity-0 transition-opacity group-hover:opacity-100">Open <ArrowRight className="h-3 w-3" /></div>
     </Link>

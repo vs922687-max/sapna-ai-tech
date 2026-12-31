@@ -70,7 +70,7 @@ function Marketplace() {
     if (category) query = query.eq("category", category);
     query.then(({ data, error }) => {
       if (!active) return;
-      if (error) setError("Jobs load nahi ho sake. Thodi der baad try karo.");
+      if (error) setError("Jobs could not be loaded. Please try again in a little while.");
       else setJobs((data ?? []) as Job[]);
       setLoading(false);
     });
@@ -100,8 +100,8 @@ function Marketplace() {
               Work <span className="text-gradient-tricolor">Marketplace</span>
             </h1>
             <p className="mt-2 max-w-xl text-sm text-muted-foreground">
-              Genuine online work browse karo, apply karo aur approved work se earning karo. Income
-              guaranteed nahi hai.
+              Browse genuine online work, apply and earn from approved work. Income is not
+              guaranteed.
             </p>
           </div>
           <div className="flex gap-2">
@@ -164,14 +164,14 @@ function Marketplace() {
               <div className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-primary/10 text-primary ring-1 ring-primary/30">
                 <Briefcase className="h-6 w-6" />
               </div>
-              <h2 className="mt-5 font-display text-xl font-semibold">Abhi koi open job nahi hai</h2>
+              <h2 className="mt-5 font-display text-xl font-semibold">No open jobs right now</h2>
               <p className="mx-auto mt-2 max-w-md text-sm text-muted-foreground">
                 {category
-                  ? `${categoryName(category)} category mein filhaal koi job open nahi hai. Doosri category dekho ya baad mein wapas aao.`
-                  : "Naye jobs post hote rehte hain — thodi der baad wapas check karo."}
+                  ? `There are no open jobs in the ${categoryName(category)} category right now. Try another category or check back later.`
+                  : "New jobs are posted regularly — please check back in a little while."}
               </p>
               <Button asChild className="mt-6" variant="outline">
-                <Link to="/work/post-job">Client ho? Job post karo</Link>
+                <Link to="/work/post-job">Are you a client? Post a job</Link>
               </Button>
             </div>
           ) : (

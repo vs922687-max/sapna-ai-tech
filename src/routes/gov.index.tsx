@@ -13,9 +13,9 @@ export const Route = createFileRoute("/gov/")({
     meta: [
       { title: "Government Services Guide — Aadhaar, PAN, PM Kisan & more | Bharat AI Sathi" },
       { name: "description", content: "Step-by-step guides, eligibility, documents and official links for 19+ major Indian government services — Aadhaar, PAN, Passport, PM Kisan, Ayushman Bharat, Mudra Loan and more." },
-      { name: "keywords", content: "government schemes india, aadhaar, pan card, pm kisan, ayushman bharat, mudra loan, apply online, sarkari yojana" },
+      { name: "keywords", content: "government schemes india, aadhaar, pan card, pm kisan, ayushman bharat, mudra loan, apply online" },
       { property: "og:title", content: "Indian Government Services Guide — Bharat AI Sathi" },
-      { property: "og:description", content: "Simple guides for Aadhaar, PAN, Passport, PM Kisan, Ayushman Bharat and every major Sarkari Yojana." },
+      { property: "og:description", content: "Simple guides for Aadhaar, PAN, Passport, PM Kisan, Ayushman Bharat and every major government scheme." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.bharataisathi.com/gov" },
     ],
@@ -78,13 +78,19 @@ function GovIndex() {
               <Landmark className="h-6 w-6 text-primary" />
             </div>
             <div>
-              <p className="text-[10px] font-semibold uppercase tracking-widest text-primary">सरकारी सेवाएं</p>
+              <p className="text-[10px] font-semibold uppercase tracking-widest text-primary">Government services</p>
               <h1 className="font-display text-3xl font-bold sm:text-4xl">Government Services Guide</h1>
             </div>
           </div>
           <p className="mt-4 max-w-2xl text-sm text-muted-foreground sm:text-base">
-            Simple, verified guides for India's most important documents and welfare schemes — eligibility, documents, application steps and official links, all in one place.
+            Simple guides and an official-service directory for India's most important documents and welfare schemes — eligibility, documents, application steps and official links, all in one place. Directory entries are not verified application guides; always confirm on the official portal.
           </p>
+          <div role="note" className="mt-5 max-w-2xl rounded-xl border border-[oklch(0.76_0.17_55)]/40 bg-[oklch(0.76_0.17_55)]/10 px-4 py-3 text-xs leading-relaxed text-muted-foreground sm:text-sm">
+            <strong className="text-foreground">Disclaimer:</strong> Bharat AI Sathi is an
+            independent informational platform and is not affiliated with any government body.
+            Please verify all details and apply only on the official .gov.in portal for the
+            service.
+          </div>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <div className="relative flex-1">
@@ -191,7 +197,6 @@ function GovIndex() {
                         </span>
                       </div>
                       <h2 className="mt-4 font-display text-lg font-bold">{s.name}</h2>
-                      <p className="text-[11px] text-primary">{s.hindi}</p>
                       <p className="mt-2 flex-1 text-sm text-muted-foreground">{s.tagline}</p>
                       <div className="mt-4 inline-flex items-center gap-1 text-xs font-semibold text-primary opacity-80 transition group-hover:opacity-100">
                         View guide <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />

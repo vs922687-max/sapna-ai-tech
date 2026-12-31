@@ -30,9 +30,9 @@ import {
   type DeadlineStatus,
 } from "@/lib/deadline-reminder";
 
-const TITLE = "Sarkari Deadline Reminder — Form Ki Last Date Yaad Rakho | Bharat AI Sathi";
+const TITLE = "Deadline Reminder — Never Miss a Form Last Date | Bharat AI Sathi";
 const DESCRIPTION =
-  "Sarkari form ya yojana ki last date yahan save karo, kitne din bache hain dekho, documents checklist banao aur WhatsApp par share karo. Free, bina login — data sirf aapke phone mein rehta hai.";
+  "Save the last date of a government form or scheme here, see how many days are left, make a documents checklist and share it on WhatsApp. Free, with no login — your data stays only on your phone.";
 const PAGE_URL = DEADLINE_PAGE_URL;
 
 export const Route = createFileRoute("/deadline-reminder")({
@@ -60,7 +60,8 @@ const STATUS_STYLES: Record<DeadlineStatus, string> = {
   overdue: "border-red-500/50 bg-red-500/10 text-red-600 dark:text-red-400",
   today: "border-red-500/50 bg-red-500/10 text-red-600 dark:text-red-400",
   soon: "border-amber-500/50 bg-amber-500/10 text-amber-700 dark:text-amber-400",
-  upcoming: "border-[oklch(0.66_0.16_155)]/40 bg-[oklch(0.66_0.16_155)]/10 text-[oklch(0.55_0.16_155)] dark:text-[oklch(0.72_0.16_155)]",
+  upcoming:
+    "border-[oklch(0.66_0.16_155)]/40 bg-[oklch(0.66_0.16_155)]/10 text-[oklch(0.55_0.16_155)] dark:text-[oklch(0.72_0.16_155)]",
   done: "border-border/60 bg-muted/40 text-muted-foreground",
 };
 
@@ -117,11 +118,11 @@ function DeadlineReminderPage() {
   const save = (event: React.FormEvent) => {
     event.preventDefault();
     if (!name.trim()) {
-      setError("Pehle form ya yojana ka naam likho.");
+      setError("Please enter the name of the form or scheme first.");
       return;
     }
     if (!isValidDateString(date)) {
-      setError("Last date chuno — calendar se sahi tareekh select karo.");
+      setError("Please choose the last date — select the correct date from the calendar.");
       return;
     }
     const documents = parseDocuments(documentsText);
@@ -169,18 +170,18 @@ function DeadlineReminderPage() {
       ...prev,
       {
         id: newId(),
-        name: "Example: Scholarship form (sirf example hai)",
+        name: "Example: Scholarship form (example only)",
         date: inDays(7),
-        note: "Yeh sirf example hai — apni asli last date khud check karke daalo.",
+        note: "This is only an example — please check and enter your real last date yourself.",
         documents: ["Marksheet", "Bank passbook", "Photo"],
         done: false,
         createdAt: Date.now(),
       },
       {
         id: newId(),
-        name: "Example: Sarkari naukri form (sirf example hai)",
+        name: "Example: Government job form (example only)",
         date: inDays(21),
-        note: "Yeh sirf example hai — apni asli last date khud check karke daalo.",
+        note: "This is only an example — please check and enter your real last date yourself.",
         documents: ["Photo", "Signature", "Certificate"],
         done: false,
         createdAt: Date.now() + 1,
@@ -203,24 +204,25 @@ function DeadlineReminderPage() {
       <SiteHeader />
       <main className="mx-auto max-w-4xl px-4 pb-16 pt-12 sm:px-6">
         <p className="text-xs font-semibold uppercase tracking-widest text-primary">
-          Deadline Reminder · ਆਖਰੀ ਤਾਰੀਖ਼ ਯਾਦ ਰੱਖੋ
+          Deadline Reminder
         </p>
         <h1 className="mt-2 font-display text-3xl font-bold sm:text-5xl">
-          Form ki last date <span className="text-gradient-tricolor">bhoolna band!</span>
+          Stop forgetting <span className="text-gradient-tricolor">form last dates!</span>
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
-          Sarkari form ya yojana ka naam aur last date yahan save karo. Kitne din bache hain,
-          documents ki checklist aur WhatsApp share — sab asaan Hindi/Hinglish mein. Free hai,
-          login ki zaroorat nahi.
+          Save the name and last date of a government form or scheme here. See how many days are
+          left, keep a documents checklist and share on WhatsApp — all in simple English. It is
+          free, and no login is needed. You can write the form name, documents and notes in Hindi or
+          Punjabi if you prefer.
         </p>
         <div className="mt-5 flex items-start gap-3 rounded-2xl border border-[oklch(0.66_0.16_155)]/40 bg-[oklch(0.66_0.16_155)]/10 p-4">
           <ShieldCheck className="mt-0.5 h-6 w-6 shrink-0 text-[oklch(0.72_0.16_155)]" />
           <p className="text-base font-semibold">
-            Hum Aadhaar number, bank detail ya OTP nahi maangte.{" "}
+            We never ask for your Aadhaar number, bank details or OTP.{" "}
             <span className="font-normal text-muted-foreground">
-              Aapke reminder sirf aapke phone/browser mein save hote hain, kahin bheje nahi jaate.
-              Last date hamesha official website par confirm karein — Bharat AI Sathi government
-              website nahi hai.
+              Your reminders are saved only in your own phone or browser and are not sent anywhere.
+              Always confirm the last date on the official website — Bharat AI Sathi is not a
+              government website.
             </span>
           </p>
         </div>
@@ -231,17 +233,17 @@ function DeadlineReminderPage() {
           onSubmit={save}
         >
           <label className="block">
-            <span className="mb-2 block text-sm font-semibold">1. Form / yojana ka naam</span>
+            <span className="mb-2 block text-sm font-semibold">1. Name of the form / scheme</span>
             <input
               className={inputClass}
               value={name}
               onChange={(e) => setName(e.target.value)}
-              placeholder="Jaise: Scholarship form, PM Kisan, naukri form…"
+              placeholder="For example: Scholarship form, PM Kisan, job form…"
               maxLength={120}
             />
           </label>
           <label className="block">
-            <span className="mb-2 block text-sm font-semibold">2. Last date (aakhri tareekh)</span>
+            <span className="mb-2 block text-sm font-semibold">2. Last date</span>
             <input
               type="date"
               className={inputClass}
@@ -251,7 +253,7 @@ function DeadlineReminderPage() {
           </label>
           <label className="block sm:col-span-2">
             <span className="mb-2 block text-sm font-semibold">
-              3. Documents checklist (har document nayi line mein — optional)
+              3. Documents checklist (one document per line — optional)
             </span>
             <textarea
               className={inputClass}
@@ -267,7 +269,7 @@ function DeadlineReminderPage() {
               className={inputClass}
               value={note}
               onChange={(e) => setNote(e.target.value)}
-              placeholder="Jaise: CSC centre jaana hai, fees ₹100 hai…"
+              placeholder="For example: Visit the CSC centre, fee is ₹100…"
               maxLength={200}
             />
           </label>
@@ -279,7 +281,7 @@ function DeadlineReminderPage() {
           <div className="flex flex-wrap gap-3 sm:col-span-2">
             <Button type="submit" size="lg" className="text-base">
               <BellRing className="h-4 w-4" />{" "}
-              {editingId ? "Reminder update karo" : "Reminder save karo — Free"}
+              {editingId ? "Update reminder" : "Save reminder — Free"}
             </Button>
             {editingId && (
               <Button type="button" size="lg" variant="outline" onClick={resetForm}>
@@ -291,20 +293,26 @@ function DeadlineReminderPage() {
 
         <section className="mt-10">
           <h2 className="font-display text-2xl font-bold sm:text-3xl">
-            Mere reminder{loaded && reminders.length > 0 ? ` (${pendingCount} baaki)` : ""}
+            My reminders{loaded && reminders.length > 0 ? ` (${pendingCount} pending)` : ""}
           </h2>
           {loaded && reminders.length === 0 && (
             <div className="mt-4 rounded-2xl border border-border/60 bg-card/60 p-6 text-center">
               <p className="text-base text-muted-foreground">
-                Abhi koi reminder nahi hai. Upar apne form ki last date save karo, ya pehle example
-                dekh lo.
+                There are no reminders yet. Save your form&rsquo;s last date above, or first look at
+                an example.
               </p>
-              <Button type="button" size="lg" variant="outline" className="mt-4" onClick={addExamples}>
-                Example reminder dekho
+              <Button
+                type="button"
+                size="lg"
+                variant="outline"
+                className="mt-4"
+                onClick={addExamples}
+              >
+                See example reminders
               </Button>
               <p className="mt-3 text-xs text-muted-foreground">
-                Example sirf samjhane ke liye hain — woh kisi asli sarkari deadline ki tareekh nahi
-                hain.
+                The examples are only to explain how it works — they are not the dates of any real
+                government deadline.
               </p>
             </div>
           )}
@@ -325,7 +333,10 @@ function DeadlineReminderPage() {
                         {reminder.name}
                       </h3>
                       <p className="mt-1 text-sm text-muted-foreground">
-                        Last date: <strong className="text-foreground">{formatDateLabel(reminder.date)}</strong>
+                        Last date:{" "}
+                        <strong className="text-foreground">
+                          {formatDateLabel(reminder.date)}
+                        </strong>
                       </p>
                     </div>
                     <span
@@ -338,7 +349,11 @@ function DeadlineReminderPage() {
                     <ul className="mt-4 space-y-1.5 text-sm">
                       {reminder.documents.map((doc) => (
                         <li key={doc} className="flex items-start gap-2">
-                          <input type="checkbox" className="mt-1 h-4 w-4 shrink-0" aria-label={doc} />
+                          <input
+                            type="checkbox"
+                            className="mt-1 h-4 w-4 shrink-0"
+                            aria-label={doc}
+                          />
                           <span>{doc}</span>
                         </li>
                       ))}
@@ -358,9 +373,14 @@ function DeadlineReminderPage() {
                         )
                       }
                     >
-                      <CheckCircle2 className="h-4 w-4" /> {reminder.done ? "Baaki hai" : "Ho gaya"}
+                      <CheckCircle2 className="h-4 w-4" />{" "}
+                      {reminder.done ? "Mark as pending" : "Mark as done"}
                     </Button>
-                    <Button asChild size="sm" className="bg-[oklch(0.62_0.17_155)] text-white hover:opacity-90">
+                    <Button
+                      asChild
+                      size="sm"
+                      className="bg-[oklch(0.62_0.17_155)] text-white hover:opacity-90"
+                    >
                       <a
                         href={`https://wa.me/?text=${encodeURIComponent(shareText)}`}
                         target="_blank"
@@ -378,19 +398,29 @@ function DeadlineReminderPage() {
                         setCopiedId(reminder.id);
                       }}
                     >
-                      <Copy className="h-4 w-4" /> {copiedId === reminder.id ? "Copy ho gaya!" : "Copy"}
-                    </Button>
-                    <Button type="button" size="sm" variant="outline" onClick={() => downloadIcs(reminder)}>
-                      <CalendarPlus className="h-4 w-4" /> Calendar (.ics)
-                    </Button>
-                    <Button type="button" size="sm" variant="outline" onClick={() => startEdit(reminder)}>
-                      <Pencil className="h-4 w-4" /> Badlo
+                      <Copy className="h-4 w-4" /> {copiedId === reminder.id ? "Copied!" : "Copy"}
                     </Button>
                     <Button
                       type="button"
                       size="sm"
                       variant="outline"
-                      aria-label={`${reminder.name} delete karo`}
+                      onClick={() => downloadIcs(reminder)}
+                    >
+                      <CalendarPlus className="h-4 w-4" /> Calendar (.ics)
+                    </Button>
+                    <Button
+                      type="button"
+                      size="sm"
+                      variant="outline"
+                      onClick={() => startEdit(reminder)}
+                    >
+                      <Pencil className="h-4 w-4" /> Edit
+                    </Button>
+                    <Button
+                      type="button"
+                      size="sm"
+                      variant="outline"
+                      aria-label={`Delete ${reminder.name}`}
                       onClick={() => {
                         setReminders((prev) => prev.filter((r) => r.id !== reminder.id));
                         if (editingId === reminder.id) resetForm();
@@ -407,26 +437,104 @@ function DeadlineReminderPage() {
 
         <section className="mt-14 space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
           <h2 className="font-display text-xl font-bold text-foreground sm:text-2xl">
-            Yeh reminder kaise kaam karta hai?
+            How this deadline reminder works
           </h2>
           <p>
-            Form ka naam, last date aur documents likho — reminder aapke phone mein save ho jayega
-            aur har baar page kholne par dikhega ki kitne din bache hain. Calendar (.ics) file
-            download karke phone ke calendar mein bhi laga sakte ho, taaki ek din pehle alarm aa
-            jaye. WhatsApp button se reminder parivaar ko bhi bhej sakte ho.
+            Every year, students and job seekers across India miss important opportunities for one
+            simple reason: the last date passes before the form is filled. A scholarship form in
+            Uttar Pradesh, a police recruitment form in Haryana, a PM Kisan update, or a college
+            admission form in Maharashtra — each one has a fixed closing date, and once it is gone,
+            there is usually no second chance until the next year. This free reminder helps you keep
+            every last date in one place. Write the form name, the last date and the documents you
+            need, and the reminder is saved on your own phone. Every time you open this page, you
+            can see how many days are left for each form, tick off documents as you collect them,
+            and mark a form as done once you have submitted it. You can also download a calendar
+            (.ics) file and add it to your phone calendar so that an alarm rings before the
+            deadline, or share the reminder with your family on WhatsApp.
+          </p>
+          <h3 className="font-display text-lg font-bold text-foreground">
+            How to use it, step by step
+          </h3>
+          <ol className="list-decimal space-y-2 pl-6">
+            <li>
+              Write the name of the form or scheme, for example &ldquo;Scholarship form&rdquo; or
+              &ldquo;PM Kisan&rdquo;. You may write in English, Hindi or Punjabi, whichever is
+              easier for you.
+            </li>
+            <li>
+              Select the last date from the calendar. Always confirm this date on the official
+              website or notification first.
+            </li>
+            <li>
+              Add your documents checklist, one document per line — for example Aadhaar card, bank
+              passbook and photo.
+            </li>
+            <li>
+              Add a short note if needed, such as the fee amount or a reminder to visit the CSC
+              centre.
+            </li>
+            <li>
+              Tap &ldquo;Save reminder — Free&rdquo;. Your reminder now appears in the list below
+              with the number of days left.
+            </li>
+            <li>
+              Use the WhatsApp or Copy button to share it, the Calendar (.ics) button to add it to
+              your phone calendar, Edit to change it, and &ldquo;Mark as done&rdquo; once the form
+              is submitted.
+            </li>
+          </ol>
+          <p>
+            For example, a student in Patna can save her scholarship last date along with a
+            checklist of marksheet, bank passbook and photo, and watch the days-left count come down
+            as the date approaches. A young man in Ludhiana preparing for a government job form can
+            save the closing date and add the calendar file to his phone so an alarm reminds him a
+            day in advance. Parents can share a reminder on the family WhatsApp group so that
+            everyone knows the date. Please remember that the example reminders on this page are
+            only to explain how the tool works; they are not real government deadlines, so always
+            enter your own confirmed date.
           </p>
           <p>
-            Kaun si yojana aapko mil sakti hai, pehle{" "}
+            First check which schemes you may get with the{" "}
             <Link to="/mera-haq-checker" className="text-primary hover:underline">
-              Mera Haq Checker
-            </Link>{" "}
-            se check karo, phir uski last date yahan save kar lo. Form ke liye photo/signature ka
-            sahi size{" "}
+              Scheme Eligibility Checker
+            </Link>
+            , then save that scheme&rsquo;s last date here. You can also prepare the correct photo
+            and signature size for your form{" "}
             <Link to="/photo-signature-size" className="text-primary hover:underline">
-              yahan ready karo
+              here
             </Link>
             .
           </p>
+          <h3 className="font-display text-lg font-bold text-foreground">
+            Frequently asked questions
+          </h3>
+          <div className="space-y-3">
+            {[
+              {
+                q: "Is this reminder free? Do I need to log in?",
+                a: "Yes, it is completely free and no login is needed. Your reminders are saved only in your own phone or browser and are not sent anywhere.",
+              },
+              {
+                q: "Will I get an automatic alarm before the last date?",
+                a: "This page shows how many days are left whenever you open it. For an alarm, download the Calendar (.ics) file for your reminder and add it to your phone calendar, so your phone can remind you before the date.",
+              },
+              {
+                q: "Can I write the form name and documents in Hindi or Punjabi?",
+                a: "Yes. The form name, documents checklist and note are your own text, so you can write them in English, Hindi or Punjabi, whichever you find easiest.",
+              },
+              {
+                q: "What if the last date changes or is extended?",
+                a: "Tap Edit on your reminder and update the date. Always confirm the new date on the official website, because Bharat AI Sathi is not a government website.",
+              },
+            ].map((f) => (
+              <details key={f.q} className="glass rounded-2xl border border-border/60 p-5">
+                <summary className="cursor-pointer list-none text-sm font-semibold text-foreground sm:text-base">
+                  {f.q}
+                </summary>
+                <p className="mt-2 text-sm">{f.a}</p>
+              </details>
+            ))}
+          </div>
         </section>
       </main>
       <SiteFooter />

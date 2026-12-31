@@ -186,21 +186,21 @@ function ShortsAgentPage() {
 
   const freeScript = () => {
     const clean = topic.trim();
-    if (!clean) { toast.error("Pehle topic likhein."); return; }
-    if (language !== "Hindi") { toast.error("Free animated flow abhi Hindi mein available hai. Hindi chunein."); return; }
+    if (!clean) { toast.error("Please enter a topic first."); return; }
+    if (language !== "Hindi") { toast.error("The free animated flow is currently available in Hindi. Please choose Hindi."); return; }
     const script = `शायद ${clean} के बारे में आपने जो सुना, वो पूरी कहानी नहीं है। [विज़ुअल: तुरंत विषय से जुड़ी तस्वीर, तेज कट] असली बात जानने के लिए पहले भरोसेमंद स्रोत देखें। [विज़ुअल: स्रोत की झलक, तेज कट] फिर एक छोटा कदम तय करें और नतीजा खुद परखें। [विज़ुअल: पहले और बाद का दृश्य] अपना अनुभव कमेंट में बताएँ। [विज़ुअल: शुरुआती तस्वीर पर वापस कट] क्योंकि ${clean} के बारे में…`;
     const title = `${clean} | आसान हिंदी में #Shorts`.slice(0, 100);
     const next = { script, title, description: `${clean} पर संक्षिप्त जानकारी। कृपया महत्वपूर्ण जानकारी स्वतंत्र रूप से जाँचें। #Shorts #BharatAISathi`, tags: [clean, "Hindi shorts", "Bharat AI Sathi"], hashtags: ["#Shorts", "#Hindi", "#BharatAISathi"] };
     resetVideo(); setResult(next); setSaved(false);
     setPublishTitle(next.title); setPublishDescription(next.description); setPublishTags(next.tags.join(", "));
-    toast.info("Yeh free starter template hai. Recording se pehle script apne topic ke hisaab se edit karein.");
+    toast.info("This is a free starter template. Edit the script for your topic before recording.");
   };
 
   const stopRecording = () => { if (mediaRecorder.current?.state === "recording") mediaRecorder.current.stop(); };
 
   const startRecording = async () => {
-    if (!result.script) { toast.error("Pehle script banayein."); return; }
-    if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) { toast.error("Is browser mein microphone recording available nahi hai."); return; }
+    if (!result.script) { toast.error("Please create a script first."); return; }
+    if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) { toast.error("Microphone recording is not available in this browser."); return; }
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
       recordingStream.current = stream;
@@ -208,7 +208,7 @@ function ShortsAgentPage() {
       mediaRecorder.current = recorder;
       const chunks: Blob[] = [];
       recorder.ondataavailable = (event) => { if (event.data.size) chunks.push(event.data); };
-      recorder.onerror = () => { stopRecording(); toast.error("Recording fail ho gayi. Dobara try karein."); };
+      recorder.onerror = () => { stopRecording(); toast.error("Recording failed. Please try again."); };
       recorder.onstop = () => {
         if (timer.current) clearInterval(timer.current);
         stream.getTracks().forEach((track) => track.stop());
@@ -224,7 +224,7 @@ function ShortsAgentPage() {
         setRecordingSeconds(elapsed);
         if (elapsed >= 59) stopRecording();
       }, 250);
-    } catch { toast.error("Microphone permission dein, phir dobara try karein."); }
+    } catch { toast.error("Please allow microphone permission, then try again."); }
   };
 
   const makeMp4 = async () => {
@@ -237,8 +237,8 @@ function ShortsAgentPage() {
       finally { await context.close(); }
       const blob = await exportShortsVideo(decoded, result.script, result.title, style, setVideoProgress);
       setVideo(blob); setVideoUrl(URL.createObjectURL(blob)); setUploadedUrl("");
-      toast.success("9:16 MP4 tayyar hai. Preview dekhein, phir download ya upload karein.");
-    } catch (error) { toast.error(error instanceof Error ? error.message : "MP4 nahi ban saka."); }
+      toast.success("Your 9:16 MP4 is ready. Preview it, then download or upload it.");
+    } catch (error) { toast.error(error instanceof Error ? error.message : "The MP4 could not be created."); }
     finally { setVideoBusy(false); }
   };
 
@@ -362,7 +362,7 @@ function ShortsAgentPage() {
       setSaved(true);
       toast.success("Shorts script generated and saved.");
     } catch (error) {
-      const message = error instanceof Error ? error.message : "Shorts script generate nahi ho saka.";
+      const message = error instanceof Error ? error.message : "The Shorts script could not be generated.";
       toast.error(message.includes("Unauthorized") ? "Please sign in to generate and save your Shorts script." : message);
     } finally {
       setLoading(false);
@@ -370,14 +370,14 @@ function ShortsAgentPage() {
   };
 
   const uploadToYoutube = async () => {
-    if (!video || !channel || !uploadToken.current) { toast.error("Pehle MP4 banayein aur YouTube channel connect karein."); return; }
-    if (!publishTitle.trim()) { toast.error("Video title likhein."); return; }
+    if (!video || !channel || !uploadToken.current) { toast.error("Please create the MP4 and connect your YouTube channel first."); return; }
+    if (!publishTitle.trim()) { toast.error("Please enter a video title."); return; }
     setUploadBusy(true); setUploadedUrl("");
     try {
       const url = await uploadYoutubeVideo(video, uploadToken.current, { title: publishTitle, description: publishDescription, tags: publishTags, privacy, madeForKids });
       setUploadedUrl(url);
-      toast.success("Video YouTube par upload ho gaya.");
-    } catch (error) { toast.error(error instanceof Error ? error.message : "Upload fail hua."); }
+      toast.success("Your video has been uploaded to YouTube.");
+    } catch (error) { toast.error(error instanceof Error ? error.message : "The upload failed."); }
     finally { setUploadBusy(false); }
   };
 
@@ -401,7 +401,7 @@ function ShortsAgentPage() {
             Bharat AI Sathi - <span className="text-royal">Shorts Agent</span>
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-            Topic चुनें और ready-to-record script, title, description, tags और hashtags एक साथ पाएँ।
+            Choose a topic and get a ready-to-record script, title, description, tags and hashtags together.
           </p>
         </header>
 
@@ -417,7 +417,7 @@ function ShortsAgentPage() {
                   if (event.key === "Enter" && !loading) void generate();
                 }}
                 maxLength={200}
-                placeholder="Enter topic e.g. AI se paise kaise kamaye"
+                placeholder="Enter a topic, for example: How to earn money with AI"
                 className="mt-2 h-11 bg-background/40"
               />
             </div>
@@ -468,7 +468,7 @@ function ShortsAgentPage() {
                   <SelectContent><SelectItem value="sathi">Sathi</SelectItem><SelectItem value="creator">Creator</SelectItem><SelectItem value="teacher">Teacher</SelectItem></SelectContent>
                 </Select>
               </div>
-              <p className="text-sm text-muted-foreground">Script ko edit karke apni awaaz mein padhein. Free Hindi script ek starter template hai, AI research nahi. Microphone recording aur character video sirf is browser mein rehte hain.</p>
+              <p className="text-sm text-muted-foreground">Edit the script, then read it in your own voice. The free Hindi script is a starter template, not AI research. Your microphone recording and character video stay in this browser.</p>
               <div className="flex flex-wrap items-center gap-3">
                 {recording ? <Button variant="destructive" onClick={stopRecording}><Square className="h-4 w-4" /> Stop recording · {recordingSeconds}s</Button> : <Button variant="outline" onClick={startRecording} disabled={!result.script || videoBusy}><Mic className="h-4 w-4" /> Record Hindi voice</Button>}
                 {recordingUrl && <audio src={recordingUrl} controls aria-label="Voice recording preview" className="h-10 max-w-full" />}
@@ -486,7 +486,7 @@ function ShortsAgentPage() {
         <section className="mt-7 flex flex-col items-start justify-between gap-5 rounded-lg border border-border/70 bg-card/60 p-5 sm:flex-row sm:items-center sm:p-6">
           <div>
             <h2 className="font-display text-lg font-semibold">YouTube publishing</h2>
-            <p className="mt-1 text-sm text-muted-foreground">{channel ? `Connected: ${channel.title}` : youtubeConfigError ? "Google connection अभी उपलब्ध नहीं है।" : "Upload करने के लिए अपना YouTube channel जोड़ें।"}</p>
+            <p className="mt-1 text-sm text-muted-foreground">{channel ? `Connected: ${channel.title}` : youtubeConfigError ? "The Google connection is not available yet." : "Connect your YouTube channel to upload."}</p>
           </div>
           <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
             {signedIn ? (
@@ -507,6 +507,69 @@ function ShortsAgentPage() {
           <label className="flex items-center gap-2 text-sm"><input type="checkbox" checked={madeForKids} onChange={(event) => setMadeForKids(event.target.checked)} className="accent-primary" /> This video is made for kids</label>
           <div className="flex items-end"><Button onClick={uploadToYoutube} disabled={!video || !channel || uploadBusy || !publishTitle.trim()} className="h-11 w-full bg-royal text-royal-foreground hover:bg-royal/90"><Upload className="h-4 w-4" /> {uploadBusy ? "Uploading…" : "Upload to YouTube"}</Button></div>
           {uploadedUrl && <a className="text-sm text-primary underline sm:col-span-2" href={uploadedUrl} target="_blank" rel="noopener noreferrer">View uploaded video on YouTube</a>}
+        </section>
+
+        <section className="mx-auto mt-14 max-w-3xl" aria-label="Shorts Agent guide">
+          <h2 className="font-display text-2xl font-bold sm:text-3xl">What this tool does</h2>
+          <div className="mt-5 space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
+            <p>
+              The Shorts Agent helps small creators turn one topic into a complete YouTube
+              Shorts package: a short spoken script, a title, a description, tags and hashtags
+              in Hindi, Punjabi or English. Instead of staring at a blank page, you start from
+              a structured draft built around a strong opening hook, then edit it in your own
+              words. You can also create a free Hindi starter script, record your own voice,
+              choose an animated character, and export a vertical 9:16 MP4 video from your
+              browser. If you wish, you can connect your YouTube channel and upload the video
+              with your chosen title, description, tags and visibility. You stay in control of
+              every word before anything is published.
+            </p>
+          </div>
+
+          <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">How to use it</h2>
+          <ol className="mt-5 list-decimal space-y-3 pl-6 text-sm leading-relaxed text-muted-foreground sm:text-base">
+            <li>Enter one clear topic, up to 200 characters, and choose Hindi, Punjabi or English. A specific topic such as “three UPI safety tips for shopkeepers” works better than a vague one.</li>
+            <li>Tap <strong className="text-foreground">Generate Shorts Script</strong> and sign in if asked, because generated scripts are saved to your account. Or use <strong className="text-foreground">Create free Hindi Short</strong> for an editable starter template.</li>
+            <li>Read the script carefully, correct every fact, and rewrite lines so they sound like you. Copy the title, description, tags and hashtags, or adjust them in the publishing fields below.</li>
+            <li>Choose a character style, tap <strong className="text-foreground">Record Hindi voice</strong>, allow the microphone, and read the script naturally. Recording stops automatically before one minute.</li>
+            <li>Tap <strong className="text-foreground">Create 9:16 MP4</strong>, preview the finished vertical video, and download it to your phone or computer.</li>
+            <li>To publish directly, sign in, connect your YouTube channel with Google permission, set visibility to private, unlisted or public, declare whether it is made for kids, and tap Upload to YouTube.</li>
+          </ol>
+
+          <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">Practical examples</h2>
+          <div className="mt-5 space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
+            <p>
+              A mobile repair shop owner in Ludhiana can make a Hindi Short on “three settings
+              that save phone battery”, record it in his own voice, and upload it privately
+              first to check the captions and sound. A teacher in Patna can turn one exam tip
+              into a daily Short, reusing the title and hashtag structure while changing the
+              example each time. A farmer creator near Amritsar can explain one seasonal crop
+              precaution in Punjabi, but must verify weather and agriculture advice from
+              official sources before recording. A student in Indore can practise English
+              Shorts about study habits. Whatever the topic, never copy another creator’s
+              script, music or clips, and never present the free starter template as researched
+              fact without checking it yourself.
+            </p>
+          </div>
+
+          <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">Frequently asked questions</h2>
+          <div className="mt-5 space-y-3">
+            <details className="glass rounded-2xl border border-border/60 p-5">
+              <summary className="cursor-pointer list-none text-sm font-semibold sm:text-base">Do I need to sign in to use the Shorts Agent?</summary>
+              <p className="mt-2 text-sm text-muted-foreground">You can read this guide and try the free Hindi starter flow without signing in. Generating and saving an AI script, and connecting YouTube for upload, require sign-in so your work and channel stay linked to your account.</p>
+            </details>
+            <details className="glass rounded-2xl border border-border/60 p-5">
+              <summary className="cursor-pointer list-none text-sm font-semibold sm:text-base">Where do my voice recording and video go?</summary>
+              <p className="mt-2 text-sm text-muted-foreground">Recording and MP4 creation happen in your browser, and the files stay on your device until you download them or choose to upload. Nothing is published to YouTube until you connect your channel and tap upload.</p>
+            </details>
+            <details className="glass rounded-2xl border border-border/60 p-5">
+              <summary className="cursor-pointer list-none text-sm font-semibold sm:text-base">Can I edit the script before recording?</summary>
+              <p className="mt-2 text-sm text-muted-foreground">Yes, and you should. The script box is editable, so fix facts, shorten long lines, and add your own example. Editing the script clears the old video, so create a fresh MP4 after your final recording.</p>
+            </details>
+            <details className="glass rounded-2xl border border-border/60 p-5">
+              <summary className="cursor-pointer list-none text-sm font-semibold sm:text-base">Will this tool guarantee views on my Short?</summary>
+              <p className="mt-2 text-sm text-muted-foreground">No tool can guarantee views. A clear hook, honest title, good sound and regular posting improve your chances, but results depend on your topic, audience and consistency. Upload privately first and review quality before going public.</p>
+            </details>
+          </div>
         </section>
 
         <p className="mt-6 text-center text-sm text-muted-foreground">
