@@ -39,7 +39,6 @@ export function CreatorShell({
               <Icon className="h-5 w-5" />
             </div>
             <div className="min-w-0">
-              <p className="text-[10px] font-semibold uppercase tracking-widest text-primary">{tool.hindi}</p>
               <h1 className="mt-1 font-display text-2xl font-bold sm:text-3xl">{tool.title}</h1>
               <p className="mt-2 text-sm text-muted-foreground sm:text-base">{tool.description}</p>
             </div>
