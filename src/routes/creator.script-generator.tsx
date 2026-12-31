@@ -13,10 +13,10 @@ import { VIRAL_HOOK_ENGINE, briefLine, creatorTool, isShortForm } from "@/lib/cr
 const tool = creatorTool("script-generator");
 
 const FAQS = [
-  { q: "Script kitni lambi hoti hai?", a: "Aapke chune gaye duration ke hisaab se — 30 sec ke liye chhoti aur tight, 10 min ke liye chapter-wise lambi script banti hai." },
-  { q: "Kya timestamps milte hain?", a: "Haan, har section par [0-5s] jaisa timestamp hota hai jisse shoot aur edit karna aasan ho jaata hai." },
-  { q: "Hinglish script kaisi hoti hai?", a: "Roman script mein Hindi-English mix — jaisa creators asli video mein bolte hain, padhna aasan." },
-  { q: "Script se scenes kaise banaun?", a: "Script save karke Storyboard Generator kholein — wahi script scene-by-scene shooting plan mein badal jaayegi." },
+  { q: "How long is the script?", a: "It follows the duration you choose — short and tight for 30 seconds, and a longer chapter-wise script for 10 minutes." },
+  { q: "Do I get timestamps?", a: "Yes, every section has a timestamp such as [0-5s], which makes shooting and editing easier." },
+  { q: "What does a Hinglish script look like?", a: "A Hindi-English mix in Roman script — the way creators actually speak in videos, and easy to read." },
+  { q: "How do I turn the script into scenes?", a: "Save the script and open the Storyboard Generator — the same script becomes a scene-by-scene shooting plan." },
 ];
 
 export const Route = createFileRoute("/creator/script-generator")({
@@ -42,7 +42,7 @@ function ScriptGeneratorPage() {
 
   const generate = async () => {
     if (!project.topic.trim()) {
-      toast.error("Pehle topic likhein.");
+      toast.error("Please enter a topic first.");
       return;
     }
     setLoading(true);
@@ -53,7 +53,7 @@ function ScriptGeneratorPage() {
       );
       setOutput("script", text);
     } catch (e) {
-      toast.error(e instanceof Error ? e.message : "Generation fail ho gaya.");
+      toast.error(e instanceof Error ? e.message : "Generation failed.");
     } finally {
       setLoading(false);
     }
@@ -65,15 +65,17 @@ function ScriptGeneratorPage() {
       faqs={FAQS}
       intro={
         <>
+          <p>The Script Generator turns your topic into a script you can speak on camera. The AI controls the word count according to the duration you choose, so 10 minutes of content is not squeezed into a 30-second reel. Every block carries a timestamp, with short visual notes in between, so there is no confusion while shooting.</p>
+          <ol className="list-decimal space-y-1.5 pl-5">
+            <li>Enter the topic and choose the platform, language, duration, content type and tone.</li>
+            <li>Press “Generate script” and read the hook, timestamped script, call to action and retention tips.</li>
+            <li>Edit any line in the output box so it sounds like your own way of speaking.</li>
+            <li>Press “Save to project” so the same script is available in the other Creator Studio tools.</li>
+          </ol>
           <p>
-            Script Generator aapke topic ko bolne-layak script mein badalta hai. Duration ke hisaab se AI shabdon ki
-            ginti control karta hai, isliye 30 second ki reel mein 10 minute ka content nahi ghusta. Har block par
-            timestamp hota hai aur beech-beech mein visual notes, taaki shoot karte waqt confusion na ho.
+            <strong className="text-foreground">Example:</strong> for a 30-second reel on “three phone settings to check first”, you get a [0-3s] hook line, short timestamped blocks with visual notes, and a closing call to action that fits the duration.
           </p>
-          <p>
-            Script pasand aane par “Save to project” dabaayein — uske baad Voice-over Studio mein usse sunn sakte hain,
-            Storyboard Generator se scenes bana sakte hain aur Subtitle tool se captions nikal sakte hain.
-          </p>
+          <p>Once you like the script, save it to your project — you can then hear it in the Voice-over Studio, turn it into scenes with the Storyboard Generator, and take captions from the subtitle tool. Check facts and numbers yourself before recording.</p>
         </>
       }
     >
@@ -89,7 +91,7 @@ function ScriptGeneratorPage() {
           value={project.outputs.script ?? ""}
           onChange={(v) => setOutput("script", v)}
           onRegenerate={generate}
-          onSave={() => { save(); toast.success("Script save ho gayi"); }}
+          onSave={() => { save(); toast.success("Script saved"); }}
           loading={loading}
           filename={`script-${project.topic || "bharat-ai-sathi"}`}
           minHeight={380}

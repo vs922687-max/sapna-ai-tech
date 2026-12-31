@@ -12,10 +12,10 @@ import { downloadBlob } from "@/components/tools/ui-primitives";
 const tool = creatorTool("thumbnail-maker");
 
 const FAQS = [
-  { q: "Thumbnail kis size mein banta hai?", a: "YouTube ke liye 1280x720, Shorts/Reels ke liye 1080x1920 aur square post ke liye 1080x1080 presets diye gaye hain." },
-  { q: "Kya image upload server par jaati hai?", a: "Nahi. Poora editor aapke browser mein chalta hai — image kahin upload nahi hoti." },
-  { q: "Text kitna hona chahiye?", a: "3-4 shabd sabse achhe chalte hain. Mobile par thumbnail chhota dikhta hai, isliye bade font aur strong contrast rakhein." },
-  { q: "Download kis format mein hota hai?", a: "High-quality PNG — seedha YouTube ya Instagram par upload kar sakte hain." },
+  { q: "What sizes can the thumbnail be?", a: "Presets are provided for YouTube at 1280×720, Shorts and Reels at 1080×1920, and square posts at 1080×1080." },
+  { q: "Is my uploaded image sent to a server?", a: "No. The whole editor runs in your browser — the image is not uploaded anywhere." },
+  { q: "How much text should there be?", a: "3-4 words work best. A thumbnail looks small on mobile, so use a large font and strong contrast." },
+  { q: "In which format is it downloaded?", a: "A high-quality PNG — you can upload it directly to YouTube or Instagram." },
 ];
 
 export const Route = createFileRoute("/creator/thumbnail-maker")({
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/creator/thumbnail-maker")({
       { title: "Free Thumbnail Maker for YouTube & Reels (No Upload) | Bharat AI Sathi" },
       { name: "description", content: "Design YouTube and Reels thumbnails in your browser: presets, background image, gradient overlay, bold text layers and one-click PNG download. Nothing is uploaded." },
       { property: "og:title", content: "Free Thumbnail Maker — Bharat AI Sathi Creator Studio" },
-      { property: "og:description", content: "Browser mein hi bold, high-contrast thumbnail banayein aur PNG download karein." },
+      { property: "og:description", content: "Make a bold, high-contrast thumbnail in your browser and download it as a PNG." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.bharataisathi.com/creator/thumbnail-maker" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -123,11 +123,11 @@ function ThumbnailMakerPage() {
 
   const onFile = (file?: File | null) => {
     if (!file) return;
-    if (!file.type.startsWith("image/")) { toast.error("Image file chunein."); return; }
+    if (!file.type.startsWith("image/")) { toast.error("Please choose an image file."); return; }
     const url = URL.createObjectURL(file);
     const image = new Image();
     image.onload = () => { setImg(image); URL.revokeObjectURL(url); };
-    image.onerror = () => { toast.error("Image load nahi hui."); URL.revokeObjectURL(url); };
+    image.onerror = () => { toast.error("The image could not be loaded."); URL.revokeObjectURL(url); };
     image.src = url;
   };
 
@@ -135,14 +135,14 @@ function ThumbnailMakerPage() {
     const c = canvasRef.current;
     if (!c) return;
     c.toBlob((blob) => {
-      if (!blob) { toast.error("Export fail ho gaya."); return; }
+      if (!blob) { toast.error("Export failed."); return; }
       downloadBlob(`thumbnail-${w}x${h}.png`, blob);
-      toast.success("Thumbnail download ho gaya");
+      toast.success("Thumbnail downloaded");
     }, "image/png");
   };
 
   const suggest = async () => {
-    if (!project.topic.trim()) { toast.error("Content Generator mein topic set karein ya wahan se project continue karein."); return; }
+    if (!project.topic.trim()) { toast.error("Set a topic in the Content Generator or continue a project from there."); return; }
     setLoading(true);
     try {
       const out = await askAi(
@@ -151,7 +151,7 @@ function ThumbnailMakerPage() {
       );
       setIdeas(out);
     } catch (e) {
-      toast.error(e instanceof Error ? e.message : "Generation fail ho gaya.");
+      toast.error(e instanceof Error ? e.message : "Generation failed.");
     } finally {
       setLoading(false);
     }
@@ -168,16 +168,17 @@ function ThumbnailMakerPage() {
       faqs={FAQS}
       intro={
         <>
+          <p>The thumbnail decides whether someone opens your video or scrolls past it. Here you can set a background gradient or your own photo, add a dark overlay on top, and place bold outlined text layers — the style top Indian creators use. Everything is visible in the live preview as you work.</p>
+          <ol className="list-decimal space-y-1.5 pl-5">
+            <li>Choose a size preset: YouTube 1280×720, Shorts/Reels 1080×1920 or square 1080×1080.</li>
+            <li>Pick the two background colours or add a background image, then set the image darkness so text stays readable.</li>
+            <li>Edit the text layers — wording, font size, position, colour and outline — keeping the main text to 3-4 words.</li>
+            <li>Press “Download PNG” and upload the file to YouTube or Instagram.</li>
+          </ol>
           <p>
-            Thumbnail hi decide karta hai ki koi aapka video kholega ya scroll kar dega. Yahan aap background gradient
-            ya apni photo laga sakte hain, uske upar dark overlay daal sakte hain, aur bold outline wale text layers
-            add kar sakte hain — jaisa top Indian creators use karte hain. Sab kuch live preview mein dikhta hai.
+            <strong className="text-foreground">Example:</strong> for a video on saving mobile data, a 1280×720 thumbnail with your photo, a dark overlay and three large words such as “DATA GONE?” style wording in your chosen language shows clearly even at small mobile size.
           </p>
-          <p>
-            Text kam rakhein aur contrast zyada — mobile par thumbnail bahut chhota dikhta hai. AI se text suggestions
-            lene ke liye “AI thumbnail text ideas” dabaayein, phir best option layer mein paste karke PNG download kar
-            lein.
-          </p>
+          <p>Keep the text short and the contrast high, because thumbnails look very small on mobile. Press “AI thumbnail text ideas” for text suggestions, paste the best option into a layer, and download the PNG. The editor runs entirely in your browser, so your image is not uploaded.</p>
         </>
       }
     >

@@ -13,10 +13,10 @@ import { VIRAL_HOOK_ENGINE, briefLine, creatorTool } from "@/lib/creator-studio"
 const tool = creatorTool("hook-generator");
 
 const FAQS = [
-  { q: "Hook kitne milte hain?", a: "Har generation par 20 hooks — curiosity, question, problem, story, emotional, number aur contrarian angles mein baante hue." },
-  { q: "Hook kitna chhota hona chahiye?", a: "3 second mein bol paayein, matlab 8-14 shabd. Tool isi limit ke andar hooks banata hai." },
-  { q: "Kya yeh YouTube long video ke liye bhi kaam karta hai?", a: "Haan — platform YouTube chunein to hook thoda informative aur title-friendly style mein banta hai." },
-  { q: "Best hook kaise chunein?", a: "Wo hook chunein jisme viewer ka apna faayda ya sawaal saaf dikhe. Do hooks par same video test karna sabse accha tareeka hai." },
+  { q: "How many hooks do I get?", a: "20 hooks in every generation, spread across curiosity, question, problem, story, emotional, number and contrarian angles." },
+  { q: "How short should a hook be?", a: "Short enough to say in 3 seconds, which means about 8-14 words. The tool keeps hooks within this limit." },
+  { q: "Does it also work for long YouTube videos?", a: "Yes — choose YouTube as the platform and the hooks are written in a slightly more informative, title-friendly style." },
+  { q: "How do I choose the best hook?", a: "Pick the hook where the viewer's own benefit or question is clearly visible. Testing the same video with two hooks is the best way to decide." },
 ];
 
 export const Route = createFileRoute("/creator/hook-generator")({
@@ -25,7 +25,7 @@ export const Route = createFileRoute("/creator/hook-generator")({
       { title: "AI Hook Generator — Scroll-Stopping First 3 Seconds | Bharat AI Sathi" },
       { name: "description", content: "Generate 20 scroll-stopping video hooks in Hindi, English, Hinglish or Punjabi across curiosity, question, problem, story and emotional angles." },
       { property: "og:title", content: "AI Hook Generator — Bharat AI Sathi" },
-      { property: "og:description", content: "Pehle 3 second ke liye 20 ready-to-speak hooks." },
+      { property: "og:description", content: "20 ready-to-speak hooks for the first 3 seconds of your video." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.bharataisathi.com/creator/hook-generator" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -42,7 +42,7 @@ function HookGeneratorPage() {
 
   const generate = async () => {
     if (!project.topic.trim()) {
-      toast.error("Pehle topic likhein.");
+      toast.error("Please enter a topic first.");
       return;
     }
     setLoading(true);
@@ -53,7 +53,7 @@ function HookGeneratorPage() {
       );
       setOutput("hooks", text);
     } catch (e) {
-      toast.error(e instanceof Error ? e.message : "Generation fail ho gaya.");
+      toast.error(e instanceof Error ? e.message : "Generation failed.");
     } finally {
       setLoading(false);
     }
@@ -65,15 +65,17 @@ function HookGeneratorPage() {
       faqs={FAQS}
       intro={
         <>
+          <p>A good video gets few views when the hook is weak. This tool writes 20 hooks for your topic across seven different angles — contrarian, curiosity, question, problem, story, emotional and number/list — so you can choose according to your audience's mood. Every hook can be spoken in about 3 seconds: neither too long nor false clickbait.</p>
+          <ol className="list-decimal space-y-1.5 pl-5">
+            <li>Enter the topic and choose the platform, language, content type and tone.</li>
+            <li>Press “Generate 20 hooks” and read the hooks grouped by angle.</li>
+            <li>Shortlist the hooks where the viewer's own benefit or question is clearly visible, starting with the “best 3 picks”.</li>
+            <li>Copy your chosen hook into the Script Generator or Shorts Generator.</li>
+          </ol>
           <p>
-            Achha video kam views laata hai jab hook kamzor ho. Yeh tool aapke topic par 20 hooks banata hai, saat
-            different angles mein, taaki aap apni audience ke mood ke hisaab se chun sakein. Har hook 3 second mein bol
-            paane layak hota hai — na lamba, na jhoothha clickbait.
+            <strong className="text-foreground">Example:</strong> for a video on saving mobile data, a question-angle hook might ask viewers whether one phone setting is quietly using their data — one short line that can be spoken in the first 3 seconds.
           </p>
-          <p>
-            Pasandeeda hook copy karke Script Generator ya Shorts Generator mein use karein, phir usi hook ko thumbnail
-            text banakar Thumbnail Maker mein daal dein — consistency se click-through better hota hai.
-          </p>
+          <p>Use the same hook as your thumbnail text in the Thumbnail Maker; this consistency improves click-through. If you are unsure, test the same video with two different hooks and keep the one viewers stay with.</p>
         </>
       }
     >
@@ -89,7 +91,7 @@ function HookGeneratorPage() {
           value={project.outputs.hooks ?? ""}
           onChange={(v) => setOutput("hooks", v)}
           onRegenerate={generate}
-          onSave={() => { save(); toast.success("Hooks save ho gaye"); }}
+          onSave={() => { save(); toast.success("Hooks saved"); }}
           loading={loading}
           filename={`hooks-${project.topic || "bharat-ai-sathi"}`}
         />

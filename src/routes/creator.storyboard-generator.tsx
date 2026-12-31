@@ -14,10 +14,10 @@ import { textareaCls } from "@/components/tools/ui-primitives";
 const tool = creatorTool("storyboard-generator");
 
 const FAQS = [
-  { q: "Storyboard kaise madad karta hai?", a: "Shoot se pehle pata chal jaata hai kitne shots chahiye, har shot kitna lamba hai aur kya bolna hai — isse retake aur editing time bahut kam ho jaata hai." },
-  { q: "Kya main apni script paste kar sakta hoon?", a: "Haan. Script box mein apni script paste karein, ya khaali chhod dein to AI topic se hi scenes bana dega." },
-  { q: "Kya mobile shoot ke liye instructions milti hain?", a: "Haan — camera angle, background aur lighting phone-friendly rakhi jaati hain, koi mehnga setup zaroori nahi." },
-  { q: "Scenes ko editor mein kaise use karun?", a: "Storyboard download karke Video Editor mein clip trim karte waqt scene durations follow karein." },
+  { q: "How does a storyboard help?", a: "Before shooting, you know how many shots you need, how long each shot is and what to say — this greatly reduces retakes and editing time." },
+  { q: "Can I paste my own script?", a: "Yes. Paste your script in the script box, or leave it empty and the AI will build scenes from the topic itself." },
+  { q: "Are the instructions suitable for shooting on a mobile?", a: "Yes — camera angles, background and lighting are kept phone-friendly, so no expensive setup is needed." },
+  { q: "How do I use the scenes in an editor?", a: "Download the storyboard and follow the scene durations while trimming your clip in the Video Editor." },
 ];
 
 export const Route = createFileRoute("/creator/storyboard-generator")({
@@ -44,7 +44,7 @@ function StoryboardPage() {
 
   const generate = async () => {
     if (!project.topic.trim() && !script.trim()) {
-      toast.error("Topic likhein ya script paste karein.");
+      toast.error("Enter a topic or paste a script.");
       return;
     }
     setLoading(true);
@@ -55,7 +55,7 @@ function StoryboardPage() {
       );
       setOutput("storyboard", text);
     } catch (e) {
-      toast.error(e instanceof Error ? e.message : "Generation fail ho gaya.");
+      toast.error(e instanceof Error ? e.message : "Generation failed.");
     } finally {
       setLoading(false);
     }
@@ -67,27 +67,29 @@ function StoryboardPage() {
       faqs={FAQS}
       intro={
         <>
+          <p>The Storyboard Generator breaks your script into numbered scenes. Every scene comes with its duration, shot type, visual, the exact voice-over line, on-screen text and the transition to the next scene — plus a full shot list, so you can shoot all your clips in one sitting.</p>
+          <ol className="list-decimal space-y-1.5 pl-5">
+            <li>Enter the topic and choose the platform, language and duration.</li>
+            <li>Paste your own script in the script box, or leave it empty and let the AI build scenes from the topic.</li>
+            <li>Press “Generate storyboard” and check each scene's shot type, visual and voice-over line.</li>
+            <li>Shoot the clips in scene order, then follow the scene durations while editing.</li>
+          </ol>
           <p>
-            Storyboard Generator aapki script ko numbered scenes mein todta hai. Har scene ke saath duration, shot
-            type, visual, exact voice-over line, on-screen text aur transition milta hai — plus poori shot list, jisse
-            aap ek hi baithak mein saare clips shoot kar sakein.
+            <strong className="text-foreground">Example:</strong> a 30-second script becomes a short list of numbered scenes, each saying how long it runs, what the phone camera shows, the exact line to speak and the text to put on screen, followed by a shot list and simple props and location suggestions.
           </p>
-          <p>
-            Agar aapne Script Generator se script save ki hai, wo automatically neeche script box mein aa jaati hai.
-            Chahein to apni script paste karke bhi storyboard bana sakte hain.
-          </p>
+          <p>If you saved a script in the Script Generator, it appears automatically in the script box below. Camera angles, background and lighting are kept phone-friendly, so no expensive setup is needed.</p>
         </>
       }
     >
       <CreatorBrief project={project} patch={patch} />
       <label className="mt-4 block">
         <span className="mb-1 block text-xs font-medium text-muted-foreground">
-          Script (optional — Script Generator se save ki gayi script yahan aa jaati hai)
+          Script (optional — a script saved in the Script Generator appears here)
         </span>
         <textarea
           value={script}
           onChange={(e) => setOutput("script", e.target.value)}
-          placeholder="Apni script yahan paste karein…"
+          placeholder="Paste your script here…"
           className={textareaCls()}
         />
       </label>
@@ -102,7 +104,7 @@ function StoryboardPage() {
           value={project.outputs.storyboard ?? ""}
           onChange={(v) => setOutput("storyboard", v)}
           onRegenerate={generate}
-          onSave={() => { save(); toast.success("Storyboard save ho gaya"); }}
+          onSave={() => { save(); toast.success("Storyboard saved"); }}
           loading={loading}
           filename={`storyboard-${project.topic || "bharat-ai-sathi"}`}
           minHeight={380}

@@ -123,6 +123,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "Bharat AI Sathi" },
       { property: "og:locale", content: "en_IN" },
+      { property: "og:image", content: "https://www.bharataisathi.com/og-default.jpg" },
+      { name: "twitter:image", content: "https://www.bharataisathi.com/og-default.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: TITLE },
       { name: "twitter:description", content: DESCRIPTION },

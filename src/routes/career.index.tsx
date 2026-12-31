@@ -52,7 +52,7 @@ function CareerHub() {
         <Link to="/" className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-primary"><ArrowLeft className="h-3.5 w-3.5" /> Home</Link>
         <div className="mt-3">
           <h1 className="font-display text-2xl font-bold sm:text-3xl">Career & Student Hub</h1>
-          <p className="text-sm text-muted-foreground">AI-powered tools for students, job seekers and exam warriors in India.</p>
+          <p className="text-sm text-muted-foreground">AI-powered tools for students, job seekers and exam aspirants in India.</p>
         </div>
 
         <div className="mt-6 flex gap-1 overflow-x-auto pb-2">
@@ -176,7 +176,7 @@ function StudyPlanner() {
     if (!exam.trim() || !subjects.trim()) return toast.error("Enter exam and subjects");
     setLoading(true);
     try {
-      const prompt = `Create a ${weeks}-week study plan for ${exam} covering ${subjects}. I can study ${hours} hours/day. Include daily focus, revision days and mock-test days. Output as a simple week-by-week list in English with Hindi headings.`;
+      const prompt = `Create a ${weeks}-week study plan for ${exam} covering ${subjects}. I can study ${hours} hours/day. Include daily focus, revision days and mock-test days. Output as a simple week-by-week list in English.`;
       const text = await askAi(prompt, "career-index-3");
       setPlan(text);
     } catch (e) { toast.error((e as Error).message); }
@@ -308,7 +308,7 @@ function SkillsRoadmap() {
     if (!goal.trim()) return toast.error("Enter your career goal");
     setLoading(true);
     try {
-      const prompt = `Create a 12-week beginner-to-job-ready skills roadmap for someone who wants to become a ${goal} in India. Current level: ${current || "beginner"}. Output week-by-week list with resources (free/Indian preferred). Include Hindi section titles.`;
+      const prompt = `Create a 12-week beginner-to-job-ready skills roadmap for someone who wants to become a ${goal} in India. Current level: ${current || "beginner"}. Output week-by-week list with resources (free/Indian preferred). Use clear English section titles.`;
       const text = await askAi(prompt, "career-index-5");
       setRoadmap(text);
     } catch (e) { toast.error((e as Error).message); }

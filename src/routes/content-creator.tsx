@@ -21,16 +21,38 @@ export const Route = createFileRoute("/content-creator")({
       { property: "og:title", content: "Content Creator Hub — Grow Views & Reach with AI" },
       {
         property: "og:description",
-        content: "AI video ideas, titles, hashtags, scripts plus Hindi + English growth tips for YouTube Shorts, Instagram Reels and Facebook Reels.",
+        content: "AI video ideas, titles, hashtags and scripts, plus growth tips in English and Hindi for YouTube Shorts, Instagram Reels and Facebook Reels.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "https://www.bharataisathi.com/content-creator" },
     ],
     links: [{ rel: "canonical", href: "https://www.bharataisathi.com/content-creator" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: FAQS.map((f) => ({
+            "@type": "Question",
+            name: f.q,
+            acceptedAnswer: { "@type": "Answer", text: f.a },
+          })),
+        }),
+      },
+    ],
   }),
   component: ContentCreatorPage,
 });
+
+const FAQS = [
+  { q: "What does the Content Creator Hub do?", a: "It gives you trending video ideas with hooks, platform-wise titles, descriptions and hashtags, ready-to-record voice-over scripts, growth tips in English and Hindi, and the best posting times in IST — for YouTube Shorts, Instagram Reels and Facebook Reels." },
+  { q: "Which platforms are supported?", a: "YouTube Shorts, Instagram Reels and Facebook Reels. Title length, hashtag count and posting-time guidance change with the platform you choose." },
+  { q: "In which languages can I get a script?", a: "The Video Script tab offers Hinglish, Hindi and English, with 10, 30 and 60 second durations." },
+  { q: "Can I download the results?", a: "Yes. Results can be copied or downloaded as TXT or CSV using the buttons under each output." },
+  { q: "Is sign-in required, and is the output always correct?", a: "AI generation requires sign-in and usage limits may apply. The output is a draft — verify facts, numbers and scheme details before publishing." },
+];
 
 const PLATFORMS = ["YouTube Shorts", "Instagram Reels", "Facebook Reels"] as const;
 type Platform = (typeof PLATFORMS)[number];
@@ -72,6 +94,50 @@ function ContentCreatorPage() {
         {tab === "growth" && <GrowthTips />}
         {tab === "timing" && <PostingTime />}
       </div>
+
+      <section className="mt-12 space-y-3 text-sm leading-relaxed text-muted-foreground">
+        <h2 className="font-display text-xl font-bold text-foreground sm:text-2xl">
+          How to use the Content Creator Hub
+        </h2>
+        <p>
+          The Content Creator Hub helps Indian creators plan short videos for YouTube Shorts, Instagram Reels and
+          Facebook Reels. It has five tabs: trending content ideas with hooks, platform-wise titles, descriptions and
+          hashtags, a ready-to-record voice-over script, practical growth tips in English and Hindi, and the best
+          posting times in IST for an Indian audience.
+        </p>
+        <ol className="list-decimal space-y-1.5 pl-5">
+          <li>Open “Content Ideas”, enter your niche and platform, and generate 8 video ideas with first-3-seconds hooks.</li>
+          <li>Pick one idea and open “Title &amp; Hashtags” to get title options, a description and a copy-ready hashtag line for that platform.</li>
+          <li>Open “Video Script”, choose the duration (10, 30 or 60 seconds) and language, and generate the timestamped voice-over script.</li>
+          <li>Read the “Growth Tips” tab, then check “Best Posting Time” and schedule the post in the slot for your platform.</li>
+          <li>Copy the result, or download it as TXT or CSV, and edit it in your own words before posting.</li>
+        </ol>
+        <p>
+          <strong className="text-foreground">Example:</strong> a creator in the “government schemes” niche generates
+          8 Shorts ideas, chooses one, takes five title options and hashtags for YouTube Shorts, generates a
+          30-second script, and posts it in the 8:00–11:00 PM IST night slot suggested for Shorts.
+        </p>
+        <p>
+          AI output is a draft, not a guarantee of views. Verify facts, numbers, dates and scheme details before
+          publishing, and do not copy another creator's video, music or thumbnail. AI generation requires sign-in,
+          and usage limits may apply.
+        </p>
+      </section>
+
+      <section className="mt-10">
+        <h2 className="font-display text-xl font-bold sm:text-2xl">Frequently asked questions</h2>
+        <div className="mt-4 space-y-3">
+          {FAQS.map((f) => (
+            <details key={f.q} className="glass group rounded-xl border border-border/60 p-4 open:shadow-glow">
+              <summary className="cursor-pointer list-none text-sm font-medium">
+                <span className="mr-2 text-primary">▸</span>
+                {f.q}
+              </summary>
+              <p className="mt-2 pl-5 text-sm text-muted-foreground">{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
     </AiToolShell>
   );
 }
@@ -195,7 +261,7 @@ function IdeasTab() {
   return (
     <div className="grid gap-3">
       <p className="text-sm text-muted-foreground">
-        Apna niche likhein (जैसे "government schemes", "cooking", "fitness") — AI 8 trending video ideas + hook denge.
+        Enter your niche (for example "government schemes", "cooking" or "fitness") — the AI will give you 8 trending video ideas with hooks.
       </p>
       <Input placeholder="Your niche / topic, e.g. government schemes" value={niche} onChange={(e) => setNiche(e.target.value)} />
       <PlatformPicker value={platform} onChange={setPlatform} />
@@ -223,9 +289,9 @@ function MetaTab() {
   return (
     <div className="grid gap-3">
       <p className="text-sm text-muted-foreground">
-        Video ka topic likhein — platform ke hisaab se optimized title, description aur hashtags milenge.
+        Enter your video topic — you will get a title, description and hashtags optimised for your platform.
       </p>
-      <Input placeholder="Video topic, e.g. PM Kisan 2000 rupees kab aayenge" value={topic} onChange={(e) => setTopic(e.target.value)} />
+      <Input placeholder="Video topic, e.g. when will the next PM Kisan instalment arrive" value={topic} onChange={(e) => setTopic(e.target.value)} />
       <PlatformPicker value={platform} onChange={setPlatform} />
       <GenerateButton
         loading={loading}
@@ -253,7 +319,7 @@ function ScriptTab() {
 
   return (
     <div className="grid gap-3">
-      <p className="text-sm text-muted-foreground">Topic + duration select karein — ready-to-record voiceover script milegi.</p>
+      <p className="text-sm text-muted-foreground">Choose a topic, duration and language — you will get a ready-to-record voice-over script.</p>
       <Input placeholder="Video topic" value={topic} onChange={(e) => setTopic(e.target.value)} />
       <div className="flex flex-wrap gap-2">
         {DURATIONS.map((d) => (
@@ -363,7 +429,7 @@ function GrowthTips() {
   return (
     <div className="grid gap-4">
       <p className="text-sm text-muted-foreground">
-        Practical growth playbook — Hindi + English. हर tip actionable है, generic advice नहीं.
+        A practical growth playbook in English and Hindi. Every tip is actionable, not generic advice.
       </p>
       <ExportBar text={text} name="growth-tips" csvRows={csvRows} />
       {TIPS.map((t) => (
@@ -425,7 +491,7 @@ function PostingTime() {
   return (
     <div className="grid gap-4">
       <p className="text-sm text-muted-foreground">
-        Indian audience (IST) ke liye best posting windows — platform ke hisaab se.
+        The best posting windows for an Indian audience (IST), by platform.
       </p>
       <ExportBar text={text} name="best-posting-time" csvRows={csvRows} />
       <div className="grid gap-4 sm:grid-cols-2">
@@ -447,11 +513,10 @@ function PostingTime() {
         ))}
       </div>
       <div className="glass rounded-2xl border border-border/60 p-5">
-        <h2 className="font-display text-base font-semibold">Apna time kaise pata karein?</h2>
+        <h2 className="font-display text-base font-semibold">How to find your own best time</h2>
         <p className="mt-2 text-sm text-muted-foreground">
-          2 hafte tak alag-alag slots test karein aur Insights &gt; "Most active times" dekhein. Apni audience ke peak se
-          1 ghanta pehle post karna sabse accha kaam karta hai. / अपनी audience के peak से 1 घंटा पहले पोस्ट करना सबसे
-          अच्छा काम करता है।
+          Test different slots for two weeks and check Insights &gt; "Most active times". Posting about one hour
+          before your audience's peak usually works best.
         </p>
       </div>
     </div>

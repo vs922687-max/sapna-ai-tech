@@ -4,9 +4,9 @@ import { SiteFooter } from "@/components/site-footer";
 import { Receipt, Building2, Wallet, UtensilsCrossed, ArrowRight, Briefcase } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
-const TITLE = "Business Services Guide - Dukandaron Ke Liye Zaroori Jaankari | Bharat AI Sathi";
+const TITLE = "Business Services Guide - Essential Information for Shopkeepers | Bharat AI Sathi";
 const DESCRIPTION =
-  "Chhote business aur dukaan chalane walon ke liye important government services aur registration ki simple guide - GST, Udyam, PM SVANidhi, FSSAI.";
+  "A simple guide to important government services and registrations for small businesses and shopkeepers - GST, Udyam, PM SVANidhi and FSSAI.";
 const URL = "https://www.bharataisathi.com/business";
 
 export const Route = createFileRoute("/business/")({
@@ -39,28 +39,28 @@ const CARDS: Card[] = [
     icon: Receipt,
     name: "GST Portal",
     hindi: "जीएसटी पोर्टल",
-    desc: "GST registration, return filing aur invoice banane ke liye.",
+    desc: "For GST registration, return filing and invoicing.",
   },
   {
     to: "/business/udyam",
     icon: Building2,
     name: "Udyam Registration",
     hindi: "उद्यम रजिस्ट्रेशन",
-    desc: "MSME aur chhote business register karne ke liye - bilkul free.",
+    desc: "Register your MSME or small business - completely free.",
   },
   {
     to: "/business/svanidhi",
     icon: Wallet,
     name: "PM SVANidhi",
     hindi: "पीएम स्वनिधि",
-    desc: "Street vendors ke liye ₹10,000 se ₹50,000 tak bina guarantee loan.",
+    desc: "Collateral-free loans of ₹10,000 to ₹50,000 for street vendors.",
   },
   {
     to: "/business/fssai",
     icon: UtensilsCrossed,
     name: "FSSAI License",
     hindi: "एफएसएसएआई लाइसेंस",
-    desc: "Khane-peene ka business karne walon ke liye zaroori food license.",
+    desc: "The essential food licence for anyone running a food or beverage business.",
   },
 ];
 
@@ -80,12 +80,12 @@ function BusinessHub() {
             <Briefcase className="h-3.5 w-3.5" /> Business Services Guide
           </div>
           <h1 className="mt-4 font-display text-3xl font-bold leading-tight sm:text-4xl">
-            Business Services Guide - Dukandaron Ke Liye Zaroori Jaankari
+            Business Services Guide - Essential Information for Shopkeepers
           </h1>
           <p className="mt-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
-            Chhote business aur dukaan chalane walon ke liye important government services aur
-            registration ki simple guide. Har service ka short intro, zaroori baatein aur official
-            portal ka seedha link.
+            A simple guide to important government services and registrations for small
+            businesses and shopkeepers. Each service includes a short introduction, the key
+            points and a direct link to the official portal.
           </p>
         </header>
 
@@ -104,12 +104,11 @@ function BusinessHub() {
                   </div>
                   <div className="min-w-0">
                     <h2 className="truncate font-display text-lg font-semibold">{c.name}</h2>
-                    <p className="text-[11px] text-muted-foreground">{c.hindi}</p>
                   </div>
                 </div>
                 <p className="mt-4 flex-1 text-sm leading-relaxed text-muted-foreground">{c.desc}</p>
                 <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
-                  Guide Dekho <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
+                  Read the guide <ArrowRight className="h-4 w-4 transition group-hover:translate-x-0.5" />
                 </span>
               </Link>
             );

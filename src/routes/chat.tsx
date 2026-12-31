@@ -125,14 +125,15 @@ function ChatPage() {
   };
 
   const suggestions = [
-    "मुझे स्टार्टअप आइडिया दो",
+    "Give me a startup idea",
     "Write a LinkedIn post about AI in India",
     "Explain UPI to a 10-year-old",
     "Diwali marketing plan for a D2C brand",
   ];
 
   return (
-    <div className="flex h-screen flex-col">
+    <div>
+      <div className="flex h-[100dvh] flex-col">
       {/* Top bar */}
       <header className="glass-strong flex h-14 items-center justify-between border-b border-border/50 px-4 sm:px-6">
         <div className="flex items-center gap-3">
@@ -168,7 +169,7 @@ function ChatPage() {
           {messages.length === 0 ? (
             <div className="mt-10 text-center">
               <h1 className="font-display text-3xl font-bold sm:text-4xl">
-                नमस्ते! I'm your <span className="text-gradient-tricolor">AI Sathi</span>
+                Hello! I’m your <span className="text-gradient-tricolor">AI Sathi</span>
               </h1>
               <p className="mt-3 text-muted-foreground">
                 Ask me anything in Hindi, English, or any Indian language.
@@ -259,6 +260,70 @@ function ChatPage() {
           </div>
         </div>
       </div>
+      </div>
+
+      <section className="mx-auto max-w-3xl px-4 py-14 sm:px-6" aria-label="AI Chat guide">
+        <h2 className="font-display text-2xl font-bold sm:text-3xl">What this tool does</h2>
+        <div className="mt-5 space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
+          <p>
+            AI Chat is your multilingual assistant on Bharat AI Sathi. You can ask questions in
+            Hindi, English or another Indian language and receive a clear, conversational
+            answer, then ask follow-up questions in the same chat so the assistant remembers
+            the context of your conversation. Use it to understand a difficult topic in simple
+            words, draft a letter, message or social media post, plan a small business idea,
+            prepare study notes, or think through everyday decisions. This guide is free for
+            everyone to read without logging in. To send messages in the chat itself, sign in
+            first, because each conversation is linked to your account. Treat the assistant
+            like a helpful companion, not an authority: it can make mistakes, so verify
+            important information before you act on it.
+          </p>
+        </div>
+
+        <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">How to use it</h2>
+        <ol className="mt-5 list-decimal space-y-3 pl-6 text-sm leading-relaxed text-muted-foreground sm:text-base">
+          <li>Tap <strong className="text-foreground">Sign in to chat</strong> at the top and complete sign-in. Reading this guide never needs an account, but sending a message does.</li>
+          <li>Type your question in the box at the bottom, or tap one of the suggestion cards to start. Press Enter to send, and Shift+Enter when you want a new line.</li>
+          <li>Be specific. Mention your city, budget, class, business type or deadline, and say which language you want the answer in, for example simple Hindi or easy English.</li>
+          <li>Ask follow-up questions instead of starting again. You can say “explain that more simply”, “give an example”, or “make it shorter” and the chat keeps the earlier context.</li>
+          <li>Read the full answer critically. Check dates, prices, eligibility rules and official procedures from the original government, bank, school or company source before relying on them.</li>
+          <li>Never paste a password, OTP, full bank details, Aadhaar number or other private document information into any chat, including this one.</li>
+        </ol>
+
+        <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">Practical examples</h2>
+        <div className="mt-5 space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
+          <p>
+            A student in Patna can ask for a Class 10 science chapter explained in simple Hindi
+            with one everyday example, then request five practice questions. A kirana shop
+            owner in Ludhiana can ask for a Diwali offer message for WhatsApp, a simple plan to
+            reduce dead stock, or help writing a polite payment reminder to customers. A job
+            seeker in Indore can draft a leave application, practise interview answers in easy
+            English, and ask how to explain a gap in work history honestly. A parent in Jaipur
+            can ask what UPI is in words a ten-year-old would understand. In each case, the
+            better your question, the more useful the answer, and personal, medical, legal or
+            financial decisions should still be confirmed with a qualified professional.
+          </p>
+        </div>
+
+        <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">Frequently asked questions</h2>
+        <div className="mt-5 space-y-3">
+          <details className="glass rounded-2xl border border-border/60 p-5">
+            <summary className="cursor-pointer list-none text-sm font-semibold sm:text-base">Can I read about this tool without logging in?</summary>
+            <p className="mt-2 text-sm text-muted-foreground">Yes. This complete guide below the chat is publicly readable without any account. You only need to sign in when you want to send messages and receive answers in the chat above.</p>
+          </details>
+          <details className="glass rounded-2xl border border-border/60 p-5">
+            <summary className="cursor-pointer list-none text-sm font-semibold sm:text-base">Which languages can I use in the chat?</summary>
+            <p className="mt-2 text-sm text-muted-foreground">You can write in Hindi, English or another Indian language, and you can also ask for the reply in a particular language or in very simple words. If an answer is too difficult, ask the assistant to simplify it.</p>
+          </details>
+          <details className="glass rounded-2xl border border-border/60 p-5">
+            <summary className="cursor-pointer list-none text-sm font-semibold sm:text-base">Can the AI make mistakes?</summary>
+            <p className="mt-2 text-sm text-muted-foreground">Yes. Like every AI assistant, it can be wrong or out of date, especially about prices, deadlines, scheme rules and current events. Always verify important information from the official source before you spend money or submit a form.</p>
+          </details>
+          <details className="glass rounded-2xl border border-border/60 p-5">
+            <summary className="cursor-pointer list-none text-sm font-semibold sm:text-base">What should I never share in the chat?</summary>
+            <p className="mt-2 text-sm text-muted-foreground">Never share passwords, OTPs, PINs, full bank or card details, Aadhaar numbers, or private documents. Describe your problem in general words instead, and contact your bank or the concerned office directly for account matters.</p>
+          </details>
+        </div>
+      </section>
     </div>
   );
 }

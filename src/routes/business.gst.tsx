@@ -3,7 +3,7 @@ import { BusinessGuidePage } from "@/components/business-guide-page";
 
 const TITLE = "GST Portal Guide - Registration, Returns & Invoice | Bharat AI Sathi";
 const DESCRIPTION =
-  "GST portal (gst.gov.in) ki simple guide - registration kab zaroori hai, return filing aur invoice rules. Sirf jaankari, official work official site par karein.";
+  "A simple guide to the GST portal (gst.gov.in) - when registration is required, return filing and invoice rules. Information only; do official work on the official site.";
 const URL = "https://www.bharataisathi.com/business/gst";
 
 export const Route = createFileRoute("/business/gst")({
@@ -25,20 +25,20 @@ export const Route = createFileRoute("/business/gst")({
       breadcrumb="GST Portal"
       intro={
         <>
-          GST Portal (gst.gov.in) Government of India ka official platform hai jahan business owners
-          apna GST registration karte hain, monthly ya quarterly returns file karte hain aur
-          GST-compliant invoices generate kar sakte hain. Chhote dukandaron aur traders ke liye ye
-          samajhna zaroori hai ki GST kab lagta hai aur kya-kya karna hota hai.
+          The GST Portal (gst.gov.in) is the Government of India's official platform where
+          business owners complete their GST registration, file monthly or quarterly returns and
+          generate GST-compliant invoices. Small shopkeepers and traders need to understand when
+          GST applies and what they have to do.
         </>
       }
       keyPoints={[
-        <>Agar aapke business ka annual turnover <strong>₹40 lakh se zyada</strong> hai (services ke liye ₹20 lakh), to GST registration zaroori hai.</>,
-        <>Registration ke baad har mahine ya quarter mein <strong>GST returns file karni hoti hain</strong> - late hone par penalty lagti hai.</>,
-        <>Har invoice par apna <strong>GSTIN number aur GST rate</strong> clearly dikhana zaroori hai.</>,
-        <>Input Tax Credit (ITC) ka fayda lene ke liye purchases ki proper record aur supplier ka GST return dono zaroori hain.</>,
+        <>If your business has an annual turnover of <strong>more than ₹40 lakh</strong> (₹20 lakh for services), GST registration is mandatory.</>,
+        <>After registration, you must <strong>file GST returns every month or quarter</strong> - late filing attracts a penalty.</>,
+        <>Every invoice must clearly show your <strong>GSTIN and the GST rate</strong>.</>,
+        <>To claim Input Tax Credit (ITC), you need proper purchase records and your supplier must also file their GST return.</>,
       ]}
       officialUrl="https://www.gst.gov.in/"
-      officialLabel="Official GST Portal par Jayein"
+      officialLabel="Go to the official GST portal"
     />
   ),
 });

@@ -21,22 +21,10 @@ const DESC =
   "Free AI Creator Studio for Indian creators: content generator, script and shorts packages, hook and storyboard tools, auto subtitles, voice-over studio, thumbnail maker and a browser video editor.";
 
 const FAQS = [
-  {
-    q: "Creator Studio free hai?",
-    a: "Haan — saare Creator Studio tools free plan par use kar sakte hain. AI generation par roz ki fair-use limit lagti hai; heavy use ke liye premium plan aage aayega.",
-  },
-  {
-    q: "Kya mera video server par upload hota hai?",
-    a: "Video editor aur thumbnail maker poori tarah aapke browser mein chalte hain — file kahin upload nahi hoti. Subtitle generator ke liye audio sirf transcription ke liye securely bheja jaata hai.",
-  },
-  {
-    q: "Kaun si languages support hain?",
-    a: "Hindi, English, Hinglish aur Punjabi — script, hook, caption aur voice-over sab in bhaashaon mein ban sakte hain.",
-  },
-  {
-    q: "Project save kaise hota hai?",
-    a: "Aapka topic, platform aur generate kiya gaya content aapke browser mein save hota hai, isliye ek tool se dusre tool mein jaakar dobara details bharne ki zaroorat nahi.",
-  },
+  { q: "Is Creator Studio free?", a: "Yes — all Creator Studio tools can be used on the free plan. A daily fair-use limit applies to AI generation; a premium plan for heavy use will come later." },
+  { q: "Is my video uploaded to a server?", a: "The video editor and thumbnail maker run entirely in your browser — the file is not uploaded anywhere. In the subtitle generator, audio is sent securely only for transcription." },
+  { q: "Which languages are supported?", a: "Hindi, English, Hinglish and Punjabi — scripts, hooks, captions and voice-overs can all be made in these languages." },
+  { q: "How is a project saved?", a: "Your topic, platform and generated content are saved in your browser, so you do not need to enter the same details again when you move from one tool to another." },
 ];
 
 export const Route = createFileRoute("/creator/")({
@@ -92,11 +80,11 @@ function CreatorHub() {
     const p = emptyProject(`Project ${projects.length + 1}`);
     setProjects(upsertProject(p));
     setActiveProjectId(p.id);
-    toast.success("Naya project ban gaya — ab Content Generator kholein.");
+    toast.success("New project created — now open the Content Generator.");
   };
 
   const rename = (p: CreatorProject) => {
-    const name = window.prompt("Project ka naam", p.name);
+    const name = window.prompt("Project name", p.name);
     if (!name?.trim()) return;
     setProjects(upsertProject({ ...p, name: name.trim() }));
   };
@@ -106,11 +94,11 @@ function CreatorHub() {
       <SiteHeader />
       <section className="mx-auto max-w-6xl px-4 pb-20 pt-10 sm:px-6">
         <div className="glass-strong rounded-2xl border border-border/60 p-6 shadow-elegant sm:p-8">
-          <p className="text-[10px] font-semibold uppercase tracking-widest text-primary">क्रिएटर स्टूडियो</p>
+          <p className="text-[10px] font-semibold uppercase tracking-widest text-primary">Creator Studio</p>
           <h1 className="mt-1 font-display text-3xl font-bold sm:text-4xl">AI Creator Studio</h1>
           <p className="mt-3 max-w-3xl text-sm text-muted-foreground sm:text-base">
-            Idea se final video tak — script, hook, scenes, voice-over, captions, title, description, hashtags,
-            thumbnail aur editing, sab ek jagah. Hindi, English, Hinglish aur Punjabi mein.
+            From idea to final video — script, hook, scenes, voice-over, captions, title, description, hashtags,
+            thumbnail and editing, all in one place, in Hindi, English, Hinglish and Punjabi.
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
             <Button asChild className="bg-gradient-to-r from-primary to-[oklch(0.68_0.2_30)] text-primary-foreground shadow-glow hover:opacity-90">
@@ -129,7 +117,7 @@ function CreatorHub() {
         <section className="mt-10">
           <h2 className="font-display text-xl font-bold sm:text-2xl">One-click workflow</h2>
           <p className="mt-1 text-sm text-muted-foreground">
-            Ek hi brief se poora package — har step aage badhta hai, details dobara nahi bharni padti.
+            One brief gives you the complete package — each step builds on the last, so you never enter the same details twice.
           </p>
           <ol className="mt-4 flex flex-wrap gap-2">
             {STEPS.map((s, i) => (
@@ -176,11 +164,11 @@ function CreatorHub() {
         <section className="mt-10">
           <h2 className="font-display text-xl font-bold sm:text-2xl">Your projects</h2>
           <p className="mt-1 text-sm text-muted-foreground">
-            Projects aapke browser mein save hote hain — koi login zaroori nahi.
+            Projects are saved in your browser — no login is needed.
           </p>
           {projects.length === 0 ? (
             <div className="mt-4 rounded-xl border border-dashed border-border/60 bg-card/30 p-6 text-center text-sm text-muted-foreground">
-              Abhi koi project nahi. “New project” dabaayein ya seedha Content Generator kholein.
+              No projects yet. Press “New project” or open the Content Generator directly.
             </div>
           ) : (
             <ul className="mt-4 space-y-2">
@@ -198,7 +186,7 @@ function CreatorHub() {
                       variant="outline"
                       onClick={() => {
                         setActiveProjectId(p.id);
-                        toast.success("Project active hai — koi bhi tool kholein.");
+                        toast.success("Project is active — open any tool.");
                       }}
                     >
                       Continue <ArrowRight className="ml-1 h-3 w-3" />
@@ -214,7 +202,7 @@ function CreatorHub() {
                       variant="ghost"
                       aria-label="Delete project"
                       onClick={() => {
-                        if (window.confirm(`"${p.name}" delete karein?`)) setProjects(deleteProject(p.id));
+                        if (window.confirm(`"${p.name}" delete this project?`)) setProjects(deleteProject(p.id));
                       }}
                     >
                       <Trash2 className="h-4 w-4 text-destructive" />
@@ -229,25 +217,36 @@ function CreatorHub() {
         {/* Content */}
         <section className="mt-12 space-y-3 text-sm leading-relaxed text-muted-foreground">
           <h2 className="font-display text-xl font-bold text-foreground sm:text-2xl">
-            Indian creators ke liye ek complete studio
+            A complete studio for Indian creators
           </h2>
           <p>
-            Bharat AI Sathi ka Creator Studio un logon ke liye bana hai jo phone se hi content banate hain. Ek topic
-            likhiye — AI aapko pehle 3 second ka hook, poori script timestamps ke saath, scene-by-scene shooting
-            instructions, voice-over text, on-screen text, caption, title, description, hashtags aur thumbnail text de
-            deta hai. Uske baad usi jagah subtitle bana sakte hain, voice-over sun sakte hain, thumbnail design kar
-            sakte hain aur video ko trim, crop aur export kar sakte hain.
+            Bharat AI Sathi's Creator Studio is made for people who create content on their phone. Write one topic
+            and the AI gives you a first-3-seconds hook, the full script with timestamps, scene-by-scene shooting
+            instructions, voice-over text, on-screen text, caption, title, description, hashtags and thumbnail text.
+            After that, in the same place, you can make subtitles, listen to a voice-over, design a thumbnail, and
+            trim, crop and export your video.
           </p>
           <p>
-            Video editing aur thumbnail design poori tarah browser mein hoti hai, isliye aapki file kisi server par
-            nahi jaati aur mobile data bhi bachta hai. AI se bana content ek draft hota hai — publish karne se pehle
-            facts, numbers aur government-related jaankari zaroor verify karein. Government schemes par content bana
-            rahe hain to{" "}
-            <Link to="/gov" className="text-primary hover:underline">Government Services</Link> section se sahi
-            details lein, blogging ke liye{" "}
-            <Link to="/blog-writer" className="text-primary hover:underline">AI Blog Writer</Link> aur growth tips ke
-            liye <Link to="/content-creator" className="text-primary hover:underline">Content Creator Hub</Link>{" "}
-            dekhein.
+            Video editing and thumbnail design happen entirely in your browser, so your file does not go to any
+            server and your mobile data is saved. AI-made content is a draft — always verify facts, numbers and
+            government-related information before publishing. If you are making content on government schemes, take
+            the correct details from the{" "}
+            <Link to="/gov" className="text-primary hover:underline">Government Services</Link> section; for blogging,
+            see the{" "}
+            <Link to="/blog-writer" className="text-primary hover:underline">AI Blog Writer</Link>, and for growth tips,
+            the <Link to="/content-creator" className="text-primary hover:underline">Content Creator Hub</Link>.
+          </p>
+          <h3 className="font-display text-lg font-semibold text-foreground">How to use Creator Studio</h3>
+          <ol className="list-decimal space-y-1.5 pl-5">
+            <li>Start with “One-click content package” and enter your topic, platform, language and duration.</li>
+            <li>Review the hook, script, scenes, caption, title, hashtags and thumbnail text, and edit them in your own words.</li>
+            <li>Continue in the same project: hear the voice-over, build the storyboard, add subtitles and design the thumbnail.</li>
+            <li>Trim and export the final clip in the Video Editor, or turn the script into an MP4 with Script to MP4.</li>
+          </ol>
+          <p>
+            <strong className="text-foreground">Example:</strong> a creator making a 30-second Hindi Short on saving
+            mobile data enters that topic once, gets the hook, script, scenes, caption and hashtags in one package,
+            then uses the same project for the voice-over preview and thumbnail — without typing the topic again.
           </p>
         </section>
 

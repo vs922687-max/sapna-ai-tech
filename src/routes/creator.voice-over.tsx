@@ -13,10 +13,10 @@ import { textareaCls } from "@/components/tools/ui-primitives";
 const tool = creatorTool("voice-over");
 
 const FAQS = [
-  { q: "Kya voice download ho sakti hai?", a: "Browser की speech engine seedha audio file nahi deti. Preview sunkar script finalise karein, phir phone ke screen/voice recorder se record kar lein — ya voice-over script download karke apne editor mein narrate karein." },
-  { q: "Hindi voice nahi dikh rahi?", a: "Voice list aapke device par installed voices se aati hai. Android/iOS settings mein Hindi text-to-speech voice install karne par wo yahan dikhne lagegi." },
-  { q: "Speed aur pitch kaam karta hai?", a: "Haan — dono sliders live preview par lagte hain, taaki aap natural narration speed set kar sakein." },
-  { q: "Script AI se ban sakti hai?", a: "Haan, “AI se voice-over script banayein” dabaayein — aapke project topic se narration-ready text ban jaata hai." },
+  { q: "Can I download the voice?", a: "The browser speech engine does not give an audio file directly. Listen to the preview, finalise the script, then record it with your phone's screen or voice recorder — or download the voice-over script and narrate it in your editor." },
+  { q: "Why can I not see a Hindi voice?", a: "The voice list comes from the voices installed on your device. Install a Hindi text-to-speech voice in your Android or iOS settings and it will start appearing here." },
+  { q: "Do speed and pitch work?", a: "Yes — both sliders apply to the live preview, so you can set a natural narration speed." },
+  { q: "Can the script be written by AI?", a: "Yes, press “Generate voice-over script with AI” — narration-ready text is created from your project topic." },
 ];
 
 export const Route = createFileRoute("/creator/voice-over")({
@@ -25,7 +25,7 @@ export const Route = createFileRoute("/creator/voice-over")({
       { title: "AI Voice-over Studio — Hindi, English & Punjabi Narration | Bharat AI Sathi" },
       { name: "description", content: "Write or generate a voice-over script and hear it read aloud in Hindi, English or Punjabi with speed and pitch control, right in your browser." },
       { property: "og:title", content: "AI Voice-over Studio — Bharat AI Sathi" },
-      { property: "og:description", content: "Script likhein aur turant apni bhasha mein narration sunein." },
+      { property: "og:description", content: "Write a script and hear the narration in your language straight away." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.bharataisathi.com/creator/voice-over" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -67,8 +67,8 @@ function VoiceOverPage() {
   }, [voices, project.language]);
 
   const speak = () => {
-    if (!supported) { toast.error("Aapka browser voice preview support nahi karta."); return; }
-    if (!text.trim()) { toast.error("Pehle script likhein."); return; }
+    if (!supported) { toast.error("Your browser does not support voice preview."); return; }
+    if (!text.trim()) { toast.error("Please write a script first."); return; }
     window.speechSynthesis.cancel();
     const u = new SpeechSynthesisUtterance(text.slice(0, 6000));
     const chosen = voices.find((v) => v.voiceURI === voiceUri) ?? preferred[0] ?? voices[0];
@@ -76,7 +76,7 @@ function VoiceOverPage() {
     u.rate = rate;
     u.pitch = pitch;
     u.onend = () => setSpeaking(false);
-    u.onerror = () => { setSpeaking(false); toast.error("Voice playback fail ho gaya."); };
+    u.onerror = () => { setSpeaking(false); toast.error("Voice playback failed."); };
     utterRef.current = u;
     setSpeaking(true);
     window.speechSynthesis.speak(u);
@@ -88,7 +88,7 @@ function VoiceOverPage() {
   };
 
   const generateScript = async () => {
-    if (!project.topic.trim()) { toast.error("Pehle Content Generator mein topic set karein ya script likhein."); return; }
+    if (!project.topic.trim()) { toast.error("Set a topic in the Content Generator first, or write a script."); return; }
     setLoading(true);
     try {
       const out = await askAi(
@@ -97,7 +97,7 @@ function VoiceOverPage() {
       );
       setOutput("voiceover", out);
     } catch (e) {
-      toast.error(e instanceof Error ? e.message : "Generation fail ho gaya.");
+      toast.error(e instanceof Error ? e.message : "Generation failed.");
     } finally {
       setLoading(false);
     }
@@ -109,15 +109,17 @@ function VoiceOverPage() {
       faqs={FAQS}
       intro={
         <>
+          <p>In the Voice-over Studio you can write your narration script or generate it with AI, then hear it read aloud by the voices on your device. Adjust the speed and pitch to set the rhythm you want in the video — when you record, you already know where to pause.</p>
+          <ol className="list-decimal space-y-1.5 pl-5">
+            <li>Write or paste the narration text, or press “Generate voice-over script with AI” to create it from your project topic.</li>
+            <li>Choose a voice for your language, or leave it on Auto to use the device default.</li>
+            <li>Set the speed and pitch sliders and press “Preview voice” to listen.</li>
+            <li>Edit the script, then copy, download or save it to your project for recording.</li>
+          </ol>
           <p>
-            Voice-over Studio mein aap apni narration script likh ya AI se bana sakte hain, phir usse apne device ki
-            voices se sun sakte hain. Speed aur pitch adjust karke wahi rhythm set karein jo aap video mein chahte hain
-            — isse record karte waqt pata hota hai kahan pause lena hai.
+            <strong className="text-foreground">Example:</strong> paste a 30-second script, preview it at 1.00x speed, slow it slightly if the lines feel rushed, and note the pauses before you record the final narration in your editor.
           </p>
-          <p>
-            Yeh feature aapke browser ki speech engine use karta hai, isliye koi upload nahi hota aur data kharch bhi
-            nahi hota. Script Generator se save ki gayi script yahan automatically aa jaati hai.
-          </p>
+          <p>This feature uses your browser's speech engine, so nothing is uploaded and no data is spent on playback. A script saved in the Script Generator appears here automatically. The browser does not give a direct audio file, so record the preview or narrate the downloaded script yourself.</p>
         </>
       }
     >
@@ -126,7 +128,7 @@ function VoiceOverPage() {
         <textarea
           value={text}
           onChange={(e) => setOutput("voiceover", e.target.value)}
-          placeholder="Narration text yahan likhein…"
+          placeholder="Write the narration text here…"
           className={textareaCls()}
         />
       </label>
@@ -165,12 +167,12 @@ function VoiceOverPage() {
         )}
         <Button onClick={generateScript} variant="outline" disabled={loading}>
           {loading ? <Loader2 className="mr-1 h-4 w-4 animate-spin" /> : <Sparkles className="mr-1 h-4 w-4" />}
-          AI se voice-over script banayein
+          Generate voice-over script with AI
         </Button>
       </div>
       {!supported && (
         <p className="mt-3 text-xs text-destructive">
-          Is browser mein voice preview available nahi hai — script download karke apne editor mein use karein.
+          Voice preview is not available in this browser — download the script and use it in your editor.
         </p>
       )}
 
@@ -178,10 +180,10 @@ function VoiceOverPage() {
         <OutputPanel
           value={text}
           onChange={(v) => setOutput("voiceover", v)}
-          onSave={() => { save(); toast.success("Voice-over script save ho gayi"); }}
+          onSave={() => { save(); toast.success("Voice-over script saved"); }}
           filename={`voiceover-${project.topic || "bharat-ai-sathi"}`}
           minHeight={200}
-          emptyHint="Script likhne ke baad yahan Copy aur Download options aa jaayenge."
+          emptyHint="Copy and Download options will appear here after you write the script."
         />
       </div>
     </CreatorShell>

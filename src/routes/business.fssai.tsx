@@ -3,7 +3,7 @@ import { BusinessGuidePage } from "@/components/business-guide-page";
 
 const TITLE = "FSSAI License Guide - Food Business Registration | Bharat AI Sathi";
 const DESCRIPTION =
-  "FSSAI License (fssai.gov.in) simple guide - khane-peene ka business karne walon ke liye zaroori food safety license, Basic/State/Central types.";
+  "A simple guide to the FSSAI licence (fssai.gov.in) - the essential food safety licence for food and beverage businesses, with Basic, State and Central types.";
 const URL = "https://www.bharataisathi.com/business/fssai";
 
 export const Route = createFileRoute("/business/fssai")({
@@ -25,20 +25,20 @@ export const Route = createFileRoute("/business/fssai")({
       breadcrumb="FSSAI License"
       intro={
         <>
-          FSSAI (Food Safety and Standards Authority of India) ka license har us business ke liye
-          zaroori hai jo khana ya peene ki cheezein bech raha hai - chahe wo chhoti dukaan ho,
-          restaurant ho, ya food manufacturer ho. Bina FSSAI license ke food business chalana
-          <strong> illegal</strong> hai aur bhaari penalty lag sakti hai.
+          An FSSAI (Food Safety and Standards Authority of India) licence is essential for every
+          business that sells food or beverages - whether it is a small shop, a restaurant or a
+          food manufacturer. Running a food business without an FSSAI licence is
+          <strong> illegal</strong> and can attract a heavy penalty.
         </>
       }
       keyPoints={[
-        <>Bina FSSAI license ke food business chalana <strong>illegal</strong> hai - penalty ₹5 lakh tak ho sakti hai.</>,
-        <>Business size ke hisaab se 3 types ke license hote hain: <strong>Basic</strong> (₹12 lakh se kam turnover), <strong>State</strong> (₹12 lakh - ₹20 crore), aur <strong>Central</strong> (₹20 crore se zyada).</>,
-        <>Application <strong>online fssai.gov.in par</strong> ho jata hai - koi middleman ki zaroorat nahi.</>,
-        <>License number apni <strong>packaging, menu aur invoice</strong> par clearly dikhana zaroori hai.</>,
+        <>Running a food business without an FSSAI licence is <strong>illegal</strong> - the penalty can be up to ₹5 lakh.</>,
+        <>There are 3 types of licence based on business size: <strong>Basic</strong> (turnover below ₹12 lakh), <strong>State</strong> (₹12 lakh - ₹20 crore) and <strong>Central</strong> (above ₹20 crore).</>,
+        <>You can apply <strong>online at fssai.gov.in</strong> - there is no need for any middleman.</>,
+        <>You must clearly display your licence number on your <strong>packaging, menu and invoices</strong>.</>,
       ]}
       officialUrl="https://www.fssai.gov.in/"
-      officialLabel="Official FSSAI Portal par Jayein"
+      officialLabel="Go to the official FSSAI portal"
     />
   ),
 });

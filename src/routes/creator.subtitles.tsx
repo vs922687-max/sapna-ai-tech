@@ -11,10 +11,10 @@ import { downloadText, textareaCls } from "@/components/tools/ui-primitives";
 const tool = creatorTool("subtitles");
 
 const FAQS = [
-  { q: "Kaunse file types chalte hain?", a: "MP4, MOV, WEBM video aur MP3, M4A, WAV audio — 25 MB tak. Lambi video ke liye pehle audio nikal kar upload karein." },
-  { q: "Subtitles kis format mein export hote hain?", a: "SRT aur VTT dono — SRT YouTube/Instagram ke liye, VTT web players ke liye." },
-  { q: "Timing galat ho to?", a: "Har line ka time editable hai. Text box mein seedha timestamp badal kar dobara export kar lein." },
-  { q: "Hindi subtitles bante hain?", a: "Haan — transcription Hindi, Hinglish, Punjabi aur English audio par kaam karti hai, bhasha automatically detect hoti hai." },
+  { q: "Which file types work?", a: "MP4, MOV and WEBM video and MP3, M4A and WAV audio — up to 25 MB. For a long video, extract the audio first and upload that." },
+  { q: "In which formats are subtitles exported?", a: "Both SRT and VTT — SRT for YouTube and Instagram, and VTT for web players." },
+  { q: "What if the timing is wrong?", a: "The time of every line is editable. Change the timestamp directly in the text box and export again." },
+  { q: "Can it make Hindi subtitles?", a: "Yes — transcription works on Hindi, Hinglish, Punjabi and English audio, and the language is detected automatically." },
 ];
 
 export const Route = createFileRoute("/creator/subtitles")({
@@ -23,7 +23,7 @@ export const Route = createFileRoute("/creator/subtitles")({
       { title: "AI Subtitle Generator — Auto Captions in SRT & VTT | Bharat AI Sathi" },
       { name: "description", content: "Upload a video or audio file and get AI auto subtitles in Hindi, Hinglish, Punjabi or English. Edit the timeline and export SRT or VTT free." },
       { property: "og:title", content: "AI Subtitle Generator — Bharat AI Sathi" },
-      { property: "og:description", content: "Video se auto captions banayein aur SRT/VTT download karein." },
+      { property: "og:description", content: "Create auto captions from your video and download SRT or VTT subtitles." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.bharataisathi.com/creator/subtitles" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -85,7 +85,7 @@ function SubtitlePage() {
 
   const pick = (f?: File | null) => {
     if (!f) return;
-    if (f.size > 25 * 1024 * 1024) { toast.error("File 25 MB se badi hai — chhota clip ya audio upload karein."); return; }
+    if (f.size > 25 * 1024 * 1024) { toast.error("The file is larger than 25 MB — upload a shorter clip or audio file."); return; }
     setFile(f);
     setUrl(URL.createObjectURL(f));
     setCues([]);
@@ -93,7 +93,7 @@ function SubtitlePage() {
   };
 
   const transcribe = async () => {
-    if (!file) { toast.error("Pehle video ya audio file chunein."); return; }
+    if (!file) { toast.error("Please choose a video or audio file first."); return; }
     setLoading(true);
     try {
       const headers = await aiAuthHeaders();
@@ -103,12 +103,12 @@ function SubtitlePage() {
       const data = (await res.json().catch(() => ({}))) as { text?: string; error?: string };
       if (!res.ok) throw new Error(data.error || `Transcription failed (${res.status})`);
       const text = data.text ?? "";
-      if (!text.trim()) throw new Error("Audio mein koi awaaz detect nahi hui.");
+      if (!text.trim()) throw new Error("No speech was detected in the audio.");
       setTranscript(text);
       setCues(buildCues(text, mediaRef.current?.duration ?? 0));
-      toast.success("Subtitles ban gaye — timing check karke export karein.");
+      toast.success("Subtitles are ready — check the timing and export.");
     } catch (e) {
-      toast.error(e instanceof Error ? e.message : "Transcription fail ho gayi.");
+      toast.error(e instanceof Error ? e.message : "Transcription failed.");
     } finally {
       setLoading(false);
     }
@@ -141,15 +141,17 @@ function SubtitlePage() {
       faqs={FAQS}
       intro={
         <>
+          <p>Videos with captions can be watched up to 40% more, especially when people are scrolling without sound. Upload your clip or audio, run AI transcription, then edit the lines and timings in the timeline and download an SRT or VTT file — both YouTube and Instagram accept these formats.</p>
+          <ol className="list-decimal space-y-1.5 pl-5">
+            <li>Choose a video or audio file up to 25 MB (MP4, MOV, WEBM, MP3, M4A or WAV) and sign in.</li>
+            <li>Press “Generate subtitles” and wait for the transcript and timed lines.</li>
+            <li>Play the preview and check the live caption under the player; edit any line or timestamp in the timeline box.</li>
+            <li>Download the SRT file for YouTube or Instagram, or the VTT file for a web player.</li>
+          </ol>
           <p>
-            Captions ke saath video 40% tak zyada dekha jaata hai, khaaskar jab log bina sound scroll kar rahe hote
-            hain. Apni clip ya audio upload karein, AI transcription chalayein, phir timeline mein lines aur timings
-            edit karke SRT ya VTT download kar lein — YouTube aur Instagram dono accept karte hain.
+            <strong className="text-foreground">Example:</strong> upload a 30-second Hindi reel and you get timed caption lines you can correct word by word, watch against the video in the preview, and export as subtitles.srt.
           </p>
-          <p>
-            Player ke neeche live caption preview dikhta hai, isliye export se pehle hi pata chal jaata hai ki text
-            time par aa raha hai ya nahi. Audio sirf transcription ke liye securely bheja jaata hai, store nahi hota.
-          </p>
+          <p>The live caption preview under the player shows whether the text appears on time before you export. Audio is sent securely only for transcription and is not stored; the language — Hindi, Hinglish, Punjabi or English — is detected automatically.</p>
         </>
       }
     >
@@ -192,7 +194,7 @@ function SubtitlePage() {
       {cues.length > 0 && (
         <label className="mt-4 block">
           <span className="mb-1 flex items-center gap-1 text-xs font-medium text-muted-foreground">
-            <Captions className="h-3.5 w-3.5" /> Subtitle timeline (editable — timestamp aur text badal sakte hain)
+            <Captions className="h-3.5 w-3.5" /> Subtitle timeline (editable — you can change timestamps and text)
           </span>
           <textarea defaultValue={editable} onBlur={(e) => parseEditable(e.target.value)} className={textareaCls()} spellCheck={false} />
         </label>
@@ -207,7 +209,7 @@ function SubtitlePage() {
 
       {!url && (
         <p className="mt-4 rounded-xl border border-dashed border-border/60 bg-card/30 p-4 text-center text-sm text-muted-foreground">
-          File choose karein — 25 MB tak video ya audio. Subtitles banane ke liye sign in zaroori hai.
+          Choose a file — video or audio up to 25 MB. Sign-in is required to generate subtitles.
         </p>
       )}
     </CreatorShell>

@@ -3,7 +3,7 @@ import { BusinessGuidePage } from "@/components/business-guide-page";
 
 const TITLE = "Udyam Registration Guide - Free MSME Registration | Bharat AI Sathi";
 const DESCRIPTION =
-  "Udyam Registration (udyamregistration.gov.in) ki simple guide - MSME ke liye free registration, Aadhaar se turant certificate. Sirf jaankari.";
+  "A simple guide to Udyam Registration (udyamregistration.gov.in) - free registration for MSMEs, with an instant certificate using Aadhaar. Information only.";
 const URL = "https://www.bharataisathi.com/business/udyam";
 
 export const Route = createFileRoute("/business/udyam")({
@@ -25,20 +25,20 @@ export const Route = createFileRoute("/business/udyam")({
       breadcrumb="Udyam Registration"
       intro={
         <>
-          Udyam Registration (udyamregistration.gov.in) Government of India ka official portal hai
-          jahan Micro, Small aur Medium Enterprises (MSME) apna business register kar sakte hain.
-          Ye <strong>bilkul free</strong> hai aur sirf Aadhaar number se ho jata hai. Registration
-          ke baad aapko government schemes, loans aur subsidies ka fayda milta hai.
+          Udyam Registration (udyamregistration.gov.in) is the Government of India's official
+          portal where Micro, Small and Medium Enterprises (MSMEs) can register their business.
+          It is <strong>completely free</strong> and needs only an Aadhaar number. After
+          registration, you can benefit from government schemes, loans and subsidies.
         </>
       }
       keyPoints={[
-        <>Bank loans, government subsidies aur tenders mein participate karne ke liye <strong>Udyam certificate zaroori</strong> hai.</>,
-        <>Registration <strong>sirf Aadhaar number</strong> aur basic business details se ho jata hai - koi document upload nahi.</>,
-        <>Certificate <strong>turant online generate</strong> hota hai aur lifetime valid hota hai.</>,
-        <>Registration <strong>bilkul free</strong> hai - agar koi paisa maang raha hai to wo scam hai.</>,
+        <>An <strong>Udyam certificate is essential</strong> for bank loans, government subsidies and participating in tenders.</>,
+        <>Registration needs <strong>only your Aadhaar number</strong> and basic business details - no document upload.</>,
+        <>The certificate is <strong>generated instantly online</strong> and is valid for life.</>,
+        <>Registration is <strong>completely free</strong> - if anyone asks for money, it is a scam.</>,
       ]}
       officialUrl="https://udyamregistration.gov.in/"
-      officialLabel="Official Udyam Portal par Jayein"
+      officialLabel="Go to the official Udyam portal"
     />
   ),
 });

@@ -14,9 +14,11 @@ import type { VideoScene } from "@/lib/creator-video-export";
 const tool = creatorTool("auto-video");
 const MAX_SCRIPT_LENGTH = 10_000;
 const FAQS = [
-  { q: "MP4 mein voice hoti hai?", a: "Haan. Sign in karke AI narration banayein; export usi audio ko scene visuals ke saath MP4 mein jodta hai." },
-  { q: "Apni photos laga sakte hain?", a: "Haan, har scene ki apni photo chunein ya AI se scene ki image banayein. Bina image ke text visuals bante hain." },
-  { q: "Kitni lambi video banegi?", a: "Narration script box mein 10,000 characters (lagbhag 2,000 words) tak ka text, scene notes aur Shorts package paste kar sakte hain. MP4 export mein voiceover abhi 65 seconds tak hi support hota hai; lambi narration ko export se pehle chhota karein." },
+  { q: "Does the MP4 include voice?", a: "Yes. Sign in and generate the AI narration; the export joins that audio with the scene visuals in one MP4." },
+  { q: "Can I use my own photos?", a: "Yes, choose your own photo for each scene or generate the scene image with AI. Without an image, text visuals are created." },
+  { q: "How long can the video be?", a: "You can paste up to 10,000 characters (about 2,000 words) of text, scene notes or a Shorts package in the narration script box. MP4 export currently supports voice-over up to 65 seconds, so shorten a longer narration before exporting." },
+  { q: "What size and format is the exported video?", a: "A vertical 9:16 MP4 at 540 × 960, with the voice included — the right shape for Shorts and Reels." },
+  { q: "Is sign-in required, and what happens to my photos?", a: "AI narration and AI scene images need sign-in, and the scene text is sent to the AI service for that generation. Photos you upload and the video export stay in your browser." },
 ];
 
 export const Route = createFileRoute("/creator/auto-video")({
@@ -25,7 +27,7 @@ export const Route = createFileRoute("/creator/auto-video")({
       { title: "Script to MP4 Video Maker | Bharat AI Sathi" },
       { name: "description", content: "Turn a short script into a vertical MP4 with AI voiceover, scene-by-scene visuals and optional photos." },
       { property: "og:title", content: "Script to MP4 Video Maker — Bharat AI Sathi" },
-      { property: "og:description", content: "Script se voiceover aur visuals ke saath vertical MP4 banayein." },
+      { property: "og:description", content: "Turn a script into a vertical MP4 with AI voice-over and scene visuals." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -83,7 +85,7 @@ function AutoVideoPage() {
   };
 
   const makeVoice = async () => {
-    if (!canPrepare) { toast.error("10,000 characters tak ka script likhein."); return; }
+    if (!canPrepare) { toast.error("Please enter a script of up to 10,000 characters."); return; }
     setBusy("voice"); setVideoUrl(""); setVideoBlob(null);
     audioBlob.current = null; setAudioUrl("");
     try {
@@ -103,7 +105,7 @@ function AutoVideoPage() {
       setScenes(preparedScenes);
       setImagePreviews({}); setImageError("");
       save();
-      toast.success("Voice tayyar hai. Ab scene images bana rahe hain.");
+      toast.success("Voice is ready. Now creating the scene images.");
       await generateImagesFor(preparedScenes, preparedScenes.map((_, i) => i));
     } catch (error) {
       toast.error(error instanceof Error ? error.message : "Voice generation failed.");
@@ -153,7 +155,7 @@ function AutoVideoPage() {
   };
 
   const makeVideo = async () => {
-    if (!audioBlob.current || !scenes.length) { toast.error("Pehle voice banayein."); return; }
+    if (!audioBlob.current || !scenes.length) { toast.error("Please generate the voice first."); return; }
     setBusy("export"); setProgress(0); setVideoUrl(""); setVideoBlob(null);
     try {
       const ctx = new AudioContext();
@@ -166,27 +168,41 @@ function AutoVideoPage() {
       setVideoBlob(blob);
       setVideoUrl(url);
       downloadBlob(`bharat-ai-sathi-${(project.topic || "short-video").toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 36)}.mp4`, blob);
-      toast.success("MP4 video download ho gaya.");
+      toast.success("MP4 video downloaded.");
     } catch (error) {
       toast.error(error instanceof Error ? error.message : "MP4 export failed.");
     } finally { setBusy(""); }
   };
 
   return (
-    <CreatorShell tool={tool} faqs={FAQS} intro={<p>Script likhein ya Creator Studio mein banaya hua script use karein. AI voice ke saath har scene ki image bhi banegi; chahein to apni photo lagakar MP4 download karein. Narration aur AI images ke liye scene text AI service ko bheja jaata hai; uploaded photos aur video export aapke browser mein rehte hain.</p>}>
+    <CreatorShell tool={tool} faqs={FAQS} intro={
+        <>
+          <p>The Automatic Video Maker turns a short script into a vertical MP4 with AI voice-over and scene-by-scene visuals. Write a script or use one made in Creator Studio; an image is generated for every scene, and you can replace any scene image with your own photo before downloading the MP4.</p>
+          <ol className="list-decimal space-y-1.5 pl-5">
+            <li>Paste your narration script (up to 10,000 characters) in Hindi, Punjabi, English or Hinglish, and sign in.</li>
+            <li>Press “Generate voice & scenes” — the AI narration is created and the script is split into scenes with images.</li>
+            <li>Check each scene: regenerate its image, or upload your own photo (under 10 MB) instead.</li>
+            <li>When every scene has an image, press “Download MP4” for the vertical 9:16, 540 × 960 video with voice.</li>
+          </ol>
+          <p>
+            <strong className="text-foreground">Example:</strong> paste a 40-second script about a phone tip and you get the spoken narration, a set of scene visuals matched to the lines, and one downloadable MP4 ready for Shorts or Reels.
+          </p>
+          <p>MP4 export currently supports voice-over up to 65 seconds, so shorten a longer narration before exporting. For narration and AI images, the scene text is sent to the AI service; uploaded photos and the video export stay in your browser.</p>
+        </>
+      }>
       <div className="mb-5 flex flex-wrap items-center justify-between gap-2 border-b border-border/60 pb-4">
         <span className="text-sm font-semibold text-foreground">Script → Voice → Visuals → MP4</span>
         <Button asChild size="sm" variant="outline"><Link to="/creator/script-generator"><Sparkles className="mr-2 h-4 w-4" /> Script Generator</Link></Button>
       </div>
       <label className="block">
         <span className="mb-1 block text-sm font-medium">Narration script · up to 10,000 characters</span>
-        <textarea aria-label="Narration script" value={script} disabled={!hydrated || !!busy} onChange={(e) => changeScript(e.target.value)} placeholder="Apni poori script yahan paste karein…" maxLength={MAX_SCRIPT_LENGTH} className={`${textareaCls()} h-[360px] resize-y sm:h-[440px]`} />
-        <span className="mt-1 block text-xs text-muted-foreground">{script.length.toLocaleString()}/{MAX_SCRIPT_LENGTH.toLocaleString()} characters · Hindi, Punjabi, English aur Hinglish text</span>
+        <textarea aria-label="Narration script" value={script} disabled={!hydrated || !!busy} onChange={(e) => changeScript(e.target.value)} placeholder="Paste your full script here…" maxLength={MAX_SCRIPT_LENGTH} className={`${textareaCls()} h-[360px] resize-y sm:h-[440px]`} />
+        <span className="mt-1 block text-xs text-muted-foreground">{script.length.toLocaleString()}/{MAX_SCRIPT_LENGTH.toLocaleString()} characters · Hindi, Punjabi, English and Hinglish text</span>
       </label>
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <Button onClick={makeVoice} disabled={!canPrepare || !!busy}>
           {busy === "voice" ? <Loader2 className="mr-2 h-4 w-4 animate-spin" /> : <Play className="mr-2 h-4 w-4" />}
-          {busy === "voice" ? "Voice bana rahe hain…" : audioUrl ? "Regenerate voice" : "Generate voice & scenes"}
+          {busy === "voice" ? "Creating voice…" : audioUrl ? "Regenerate voice" : "Generate voice & scenes"}
         </Button>
         {audioUrl && <audio controls src={audioUrl} className="h-10 max-w-full" aria-label="Generated voiceover" />}
       </div>
@@ -211,7 +227,7 @@ function AutoVideoPage() {
                   <input aria-label={`Upload photo for scene ${index + 1}`} className="sr-only" type="file" accept="image/png,image/jpeg,image/webp" disabled={!!busy} onChange={(e) => {
                     const file = e.target.files?.[0];
                     if (!file) return;
-                    if (file.size > 10 * 1024 * 1024) { toast.error("Photo 10 MB se chhoti honi chahiye."); return; }
+                    if (file.size > 10 * 1024 * 1024) { toast.error("The photo must be smaller than 10 MB."); return; }
                     setScenes((current) => current.map((item, i) => i === index ? { ...item, image: file } : item)); setImagePreviews((current) => { const next = { ...current }; delete next[index]; return next; }); setVideoUrl(""); setVideoBlob(null);
                   }} />
                 </label>
@@ -224,7 +240,7 @@ function AutoVideoPage() {
             <Button onClick={makeVideo} disabled={!!busy || scenes.some((scene) => !scene.image)}><Download className="mr-2 h-4 w-4" /> {busy === "export" ? `Exporting ${progress}%` : "Download MP4"}</Button>
             <span className="text-xs text-muted-foreground">Vertical 9:16 · 540 × 960 · voice included</span>
           </div>
-          {scenes.some((scene) => !scene.image) && <p className="mt-2 text-xs text-muted-foreground">MP4 download ke liye har scene ki image generate ya upload karein.</p>}
+          {scenes.some((scene) => !scene.image) && <p className="mt-2 text-xs text-muted-foreground">Generate or upload an image for every scene to download the MP4.</p>}
           {videoUrl && <video controls playsInline src={videoUrl} className="mt-5 aspect-[9/16] max-h-[520px] w-full rounded-md bg-background object-contain" aria-label="Exported MP4 preview" />}
         </section>
       )}

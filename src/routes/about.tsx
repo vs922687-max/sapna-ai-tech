@@ -55,10 +55,10 @@ function AboutPage() {
           className="rounded-2xl border border-primary/30 bg-card/40 p-6 sm:p-8"
         >
           <h2 id="founder-introduction" className="font-display text-2xl font-bold text-primary">
-            संस्थापक का परिचय
+            Meet the founder
           </h2>
           <p className="mt-4 text-base leading-8 text-muted-foreground sm:text-lg">
-            नमस्ते, मेरा नाम वरिंदर सिंह है, और मैं रोपड़, पंजाब का रहने वाला हूँ। एक प्राइवेट जॉब करने के बावजूद, मैंने तकनीक के प्रति अपने जुनून और लोगों की मदद करने के उद्देश्य से &quot;Bharat AI Sathi&quot; को अकेले तैयार किया है। मेरा सपना हर भारतीय तक आधुनिक एआई टूल्स और सरकारी योजनाओं की जानकारी आसान भाषा में पहुँचाना है।
+            Hello, my name is Varinder Singh and I am from Ropar, Punjab. Alongside a private job, I built Bharat AI Sathi on my own out of a passion for technology and a wish to help people. My aim is to bring modern AI tools and clear information about government schemes to every Indian in simple language.
           </p>
         </section>
 

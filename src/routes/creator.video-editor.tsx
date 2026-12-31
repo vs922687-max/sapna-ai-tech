@@ -10,11 +10,11 @@ import { downloadBlob } from "@/components/tools/ui-primitives";
 const tool = creatorTool("video-editor");
 
 const FAQS = [
-  { q: "Video upload hoti hai kya?", a: "Nahi — editing aur export dono aapke browser mein hote hain, file kabhi server par nahi jaati." },
-  { q: "Export kis format mein hota hai?", a: "WEBM video (audio ke saath, agar source mein audio ho). YouTube, Instagram aur WhatsApp sab WEBM accept karte hain; chahein to apne phone gallery app se MP4 mein convert kar lein." },
-  { q: "Export kitna time leta hai?", a: "Export real-time recording hai, matlab 30 second ka trim taqreeban 30 second leta hai. Tab band na karein." },
-  { q: "Kya 9:16 Reels ratio milta hai?", a: "Haan — 9:16, 16:9 aur 1:1 presets hain, video automatically center-crop ho jaata hai." },
-  { q: "Watermark hataya ja sakta hai?", a: "Watermark text aap khud likhte hain — khaali chhodne par koi watermark nahi lagta." },
+  { q: "Is my video uploaded?", a: "No — editing and export both happen in your browser, and the file never goes to a server." },
+  { q: "In which format is the video exported?", a: "WEBM video, with audio if the source has audio. YouTube, Instagram and WhatsApp all accept WEBM; if you prefer, convert it to MP4 in your phone gallery app." },
+  { q: "How long does export take?", a: "Export is a real-time recording, so a 30-second trim takes about 30 seconds. Do not close the tab." },
+  { q: "Do I get a 9:16 Reels ratio?", a: "Yes — 9:16, 16:9 and 1:1 presets are available, and the video is centre-cropped automatically." },
+  { q: "Can the watermark be removed?", a: "You write the watermark text yourself — leave it empty and no watermark is added." },
 ];
 
 export const Route = createFileRoute("/creator/video-editor")({
@@ -23,7 +23,7 @@ export const Route = createFileRoute("/creator/video-editor")({
       { title: "Free Online Video Editor — Trim, Crop 9:16, Add Text (No Upload) | Bharat AI Sathi" },
       { name: "description", content: "Trim, crop to 9:16 or 1:1, rotate, change speed, add text and a watermark, then export video right in your browser. Nothing is uploaded to any server." },
       { property: "og:title", content: "Free Online Video Editor — Bharat AI Sathi Creator Studio" },
-      { property: "og:description", content: "Browser mein trim, crop, text aur watermark — bina upload, bina watermark." },
+      { property: "og:description", content: "Trim, crop, add text and a watermark in your browser — with no upload." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.bharataisathi.com/creator/video-editor" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -117,7 +117,7 @@ function VideoEditorPage() {
 
   const pick = (f?: File | null) => {
     if (!f) return;
-    if (!f.type.startsWith("video/")) { toast.error("Video file chunein."); return; }
+    if (!f.type.startsWith("video/")) { toast.error("Please choose a video file."); return; }
     setUrl(URL.createObjectURL(f));
     setProgress(0);
   };
@@ -127,11 +127,11 @@ function VideoEditorPage() {
     const c = canvasRef.current;
     if (!v || !c) return;
     if (typeof MediaRecorder === "undefined" || !("captureStream" in c)) {
-      toast.error("Is browser mein export support nahi hai — Chrome ya Edge use karein.");
+      toast.error("Export is not supported in this browser — please use Chrome or Edge.");
       return;
     }
     const clipEnd = end > start ? end : duration;
-    if (clipEnd - start < 0.2) { toast.error("Trim range bahut chhota hai."); return; }
+    if (clipEnd - start < 0.2) { toast.error("The trim range is too short."); return; }
 
     setExporting(true);
     setProgress(0);
@@ -176,11 +176,11 @@ function VideoEditorPage() {
 
       v.muted = muted;
       const blob = new Blob(chunks, { type: "video/webm" });
-      if (blob.size < 1000) throw new Error("Export khaali nikla — dobara koshish karein.");
+      if (blob.size < 1000) throw new Error("The export came out empty — please try again.");
       downloadBlob(`bharat-ai-sathi-${target.w}x${target.h}.webm`, blob);
-      toast.success("Video export ho gaya");
+      toast.success("Video exported");
     } catch (e) {
-      toast.error(e instanceof Error ? e.message : "Export fail ho gaya.");
+      toast.error(e instanceof Error ? e.message : "Export failed.");
     } finally {
       setExporting(false);
       setProgress(0);
@@ -193,16 +193,17 @@ function VideoEditorPage() {
       faqs={FAQS}
       intro={
         <>
+          <p>This lightweight video editor is for creators who want a clip ready quickly on a phone or laptop. Choose a video, trim it with the start and end sliders, pick a 9:16, 16:9 or 1:1 ratio, rotate or zoom, change the speed, and add large text at the top and your own watermark at the bottom — everything shows in the live preview. On export, the file is saved directly on your device.</p>
+          <ol className="list-decimal space-y-1.5 pl-5">
+            <li>Choose a video file from your device; the preview canvas shows the final output.</li>
+            <li>Set the aspect ratio, trim start and end, and adjust zoom, speed, rotation and audio.</li>
+            <li>Add optional top text and an optional watermark — leave the watermark empty for none.</li>
+            <li>Press “Export video” and keep the tab open until the WEBM file downloads.</li>
+          </ol>
           <p>
-            Yeh halka-phulka video editor un creators ke liye hai jo phone ya laptop par jaldi ek clip ready karna
-            chahte hain. Video choose karein, start-end se trim karein, 9:16 ya 1:1 ratio chunein, rotate ya zoom
-            karein, speed badlein, upar bada text aur neeche apna watermark lagayein — sab live preview mein dikhta
-            hai. Export dabaane par file seedha aapke device par save hoti hai.
+            <strong className="text-foreground">Example:</strong> take a horizontal clip, choose 9:16 for a Reel, trim it to the best 30 seconds, add a short top line, and export a vertical WEBM ready for Instagram or YouTube Shorts.
           </p>
-          <p>
-            Kuch bhi upload nahi hota, isliye private clips par bhi surakshit hai aur internet data bachta hai. Bade
-            projects ke liye pehle Shorts Generator se timeline banayein, phir usi ke hisaab se yahan trim karein.
-          </p>
+          <p>Nothing is uploaded, so the editor is safe for private clips and saves internet data. Export is a real-time recording, so a 30-second trim takes about 30 seconds. For bigger projects, first build the timeline in the Shorts Generator, then trim here to match it.</p>
         </>
       }
     >
@@ -235,7 +236,7 @@ function VideoEditorPage() {
               className="mt-3 max-h-[160px] w-full rounded-lg border border-border/60 bg-black"
             />
             <p className="mt-2 text-xs text-muted-foreground">
-              Neeche wala player source video hai — upar wala canvas final output dikhata hai.
+              The player below is the source video — the canvas above shows the final output.
             </p>
           </div>
 
@@ -276,7 +277,7 @@ function VideoEditorPage() {
             </div>
             <label className="block">
               <span className="mb-1 block text-xs font-medium text-muted-foreground">Top text (optional)</span>
-              <input value={text} onChange={(e) => setText(e.target.value)} placeholder="e.g. PMAY ka naya rule" className="w-full rounded-lg border border-border/60 bg-background/60 px-3 py-2 text-sm" />
+              <input value={text} onChange={(e) => setText(e.target.value)} placeholder="e.g. New PMAY rule" className="w-full rounded-lg border border-border/60 bg-background/60 px-3 py-2 text-sm" />
             </label>
             <label className="block">
               <span className="mb-1 block text-xs font-medium text-muted-foreground">Watermark (optional)</span>
@@ -286,7 +287,7 @@ function VideoEditorPage() {
         </div>
       ) : (
         <p className="mt-4 rounded-xl border border-dashed border-border/60 bg-card/30 p-4 text-center text-sm text-muted-foreground">
-          Video choose karein — editing aur export poori tarah aapke browser mein hoti hai.
+          Choose a video — editing and export happen entirely in your browser.
         </p>
       )}
     </CreatorShell>

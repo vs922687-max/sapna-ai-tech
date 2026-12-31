@@ -13,22 +13,10 @@ import { VIRAL_HOOK_ENGINE, briefLine, creatorTool, isShortForm } from "@/lib/cr
 const tool = creatorTool("content-generator");
 
 const FAQS = [
-  {
-    q: "Ek baar mein kya kya milta hai?",
-    a: "Hook, poori script, scene-by-scene breakdown, voice-over script, on-screen text, caption, title, description, hashtags aur thumbnail text — sab ek hi generation mein.",
-  },
-  {
-    q: "Kya main output edit kar sakta hoon?",
-    a: "Haan, output box editable hai. Edit karke Copy, Download ya Save to project kar sakte hain.",
-  },
-  {
-    q: "Sign in zaroori hai?",
-    a: "AI generation ke liye sign in zaroori hai kyunki har request par AI cost lagti hai. Thumbnail maker aur video editor bina login chalte hain.",
-  },
-  {
-    q: "Kya AI content bilkul sahi hota hai?",
-    a: "Nahi — AI draft deta hai. Numbers, dates, scheme details aur claims publish karne se pehle verify karein.",
-  },
+  { q: "What do I get in one generation?", a: "The hook, the full script, a scene-by-scene breakdown, the voice-over script, on-screen text, caption, title, description, hashtags and thumbnail text — all in a single generation." },
+  { q: "Can I edit the output?", a: "Yes, the output box is editable. After editing, you can copy it, download it or save it to your project." },
+  { q: "Is sign-in required?", a: "Sign-in is required for AI generation because every request has an AI cost. The thumbnail maker and video editor work without login." },
+  { q: "Is AI content always correct?", a: "No — the AI gives you a draft. Verify numbers, dates, scheme details and claims before publishing." },
 ];
 
 export const Route = createFileRoute("/creator/content-generator")({
@@ -43,7 +31,7 @@ export const Route = createFileRoute("/creator/content-generator")({
       { property: "og:title", content: "AI Content Generator — Bharat AI Sathi Creator Studio" },
       {
         property: "og:description",
-        content: "Ek topic likhein — hook se hashtags tak poora video package AI se banayein.",
+        content: "Write one topic and generate a complete video package with AI, from hook to hashtags.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://www.bharataisathi.com/creator/content-generator" },
@@ -67,7 +55,7 @@ function ContentGeneratorPage() {
   const generate = async () => {
     if (loading) return;
     if (!project.topic.trim()) {
-      toast.error("Pehle topic likhein.");
+      toast.error("Please enter a topic first.");
       return;
     }
     const controller = new AbortController();
@@ -83,10 +71,10 @@ function ContentGeneratorPage() {
       );
       setOutput("package", text);
       setStreamedOutput("");
-      toast.success("Complete content package tayyar hai.");
+      toast.success("Your complete content package is ready.");
     } catch (e) {
       setStreamedOutput("");
-      if (!(e instanceof DOMException && e.name === "AbortError")) toast.error(e instanceof Error ? e.message : "Generation fail ho gaya — dobara koshish karein.");
+      if (!(e instanceof DOMException && e.name === "AbortError")) toast.error(e instanceof Error ? e.message : "Generation failed — please try again.");
     } finally {
       if (activeRequest.current === controller) { activeRequest.current = null; setLoading(false); }
     }
@@ -98,16 +86,17 @@ function ContentGeneratorPage() {
       faqs={FAQS}
       intro={
         <>
+          <p>The AI Content Generator turns one topic into a complete, ready-to-record video package: the opening hook, the full timestamped script, a scene-by-scene breakdown, the voice-over script, on-screen text, caption, title options, description, hashtags and thumbnail text. The same brief is reused by the other Creator Studio tools (Shorts Generator, Storyboard and Voice-over), so you do not have to enter the details again.</p>
+          <ol className="list-decimal space-y-1.5 pl-5">
+            <li>Enter your topic and choose the platform, language, duration, content type and tone.</li>
+            <li>Press “Generate package” once and wait for the full package to appear.</li>
+            <li>Read every section and edit the output box — remove lines or rewrite them in your own words.</li>
+            <li>Copy, download or save the result to your project, then use the script in the Voice-over Studio or Storyboard Generator.</li>
+          </ol>
           <p>
-            Topic, platform, bhasha, duration, content type aur tone chunein aur ek baar Generate dabaayein. AI aapko
-            poora package deta hai — hook se lekar thumbnail text tak. Yahi brief Creator Studio ke baaki tools
-            (Shorts Generator, Storyboard, Voice-over) mein bhi use hota hai, isliye details dobara bharni nahi
-            padtin.
+            <strong className="text-foreground">Example:</strong> for the topic “how to save mobile data”, a 30-second package gives you a first-3-seconds hook, a timestamped script, one visual and on-screen line per scene, plus three title options and a hashtag line ready to paste.
           </p>
-          <p>
-            Output box editable hai: line hata sakte hain, apni bhasha mein badal sakte hain, phir Copy, Download ya
-            Save to project kar sakte hain. Save karne ke baad “Your projects” list se kabhi bhi wapas aa sakte hain.
-          </p>
+          <p>The output box is editable, and after saving you can return to it any time from the “Your projects” list. AI output is a draft: verify numbers, dates, scheme details and claims before publishing, and sign-in is required for AI generation.</p>
         </>
       }
     >
@@ -129,7 +118,7 @@ function ContentGeneratorPage() {
           onRegenerate={generate}
           onSave={() => {
             save();
-            toast.success("Project save ho gaya");
+            toast.success("Project saved");
           }}
           loading={loading}
           filename={`content-package-${project.topic || "bharat-ai-sathi"}`}

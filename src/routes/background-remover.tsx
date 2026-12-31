@@ -71,8 +71,8 @@ async function removeWithAi(file: File, onProgress: (msg: string) => void): Prom
       proxyToWorker: false,
       output: { format: "image/png", quality: 1, type: "foreground" },
       progress: (key: string, current: number, total: number) => {
-        if (total > 0 && current < total) onProgress(`AI model load ho reha hai… ${Math.round((current / total) * 100)}% (sirf pehli vaar, model vadda hai)`);
-        else onProgress("Background hataya ja reha hai… thoda sabar karo");
+        if (total > 0 && current < total) onProgress(`Loading the AI model… ${Math.round((current / total) * 100)}% (first time only; the model is large)`);
+        else onProgress("Removing the background… please wait a moment");
       },
     };
     for (const url of cdns) {
@@ -87,7 +87,7 @@ async function removeWithAi(file: File, onProgress: (msg: string) => void): Prom
         lastError = e;
       }
     }
-    onProgress("Ik hor tareeka try kar reha haan…");
+    onProgress("Trying another method…");
   }
   throw lastError instanceof Error ? lastError : new Error("AI model unavailable");
 }
@@ -169,7 +169,7 @@ function BgPage() {
       <SiteHeader />
       <main className="mx-auto max-w-3xl px-4 py-10">
         <h1 className="text-3xl font-bold">Free Image Background Remover</h1>
-        <p className="mt-2 text-muted-foreground">Photo da background ik click ch hatao te transparent PNG download karo. Free, no login, no watermark.</p>
+        <p className="mt-2 text-muted-foreground">Remove the background from a photo in one click and download a transparent PNG. It is free, with no login and no watermark.</p>
         <p className="mt-3 flex items-start gap-2 rounded-lg bg-muted p-3 text-sm"><ShieldCheck className="mt-0.5 h-4 w-4 shrink-0" /> Your photo never leaves your device — removal happens in your browser. First AI use downloads a large model, so it can take a minute on slow internet.</p>
 
         <input ref={inputRef} type="file" accept="image/jpeg,image/png,image/webp" className="hidden" onChange={(e) => pick(e.target.files?.[0])} />
@@ -213,72 +213,94 @@ function BgPage() {
 
 
         <section className="mt-14">
-          <h2 className="font-display text-2xl font-bold sm:text-3xl">
-            Background saaf hatane ke 5 asaan niyam
-          </h2>
+          <h2 className="font-display text-2xl font-bold sm:text-3xl">What this tool does</h2>
           <div className="mt-5 space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
             <p>
-              <strong className="text-foreground">1. Photo saaf aur roshan rakho.</strong> Jitni
-              saaf photo, utna saaf result. Chehra aur baal background se alag dikhne chahiye —
-              deewar ke bilkul saamne khade hokar li gayi photo sabse achhi chalti hai.
-            </p>
-            <p>
-              <strong className="text-foreground">2. Pehli baar thoda samay lagega.</strong> AI
-              model pehli baar aapke browser mein download hota hai, isliye slow internet par ek
-              minute tak lag sakta hai. Uske baad wahi model browser mein rehta hai aur agli photo
-              jaldi banti hai. Photo kisi server par upload nahi hoti.
-            </p>
-            <p>
-              <strong className="text-foreground">3. Transparent PNG hi download karo.</strong>{" "}
-              Agar photo ko poster, thumbnail ya form mein lagana hai to transparent PNG lo — phir
-              woh kisi bhi rang ke upar saaf baithegi. Safed ya neela background chahiye to upar
-              diye rang chun kar JPG bhi le sakte ho.
-            </p>
-            <p>
-              <strong className="text-foreground">4. Sarkari form ke liye safed background.</strong>{" "}
-              SSC, bank aur dusre sarkari formon mein aam taur par safed ya halka background maanga
-              jata hai. Background hatakar safed rang chun lo, phir sahi size ke liye hamara{" "}
-              <Link to="/photo-signature-size" className="text-primary hover:underline">
-                Photo / Signature Size
-              </Link>{" "}
-              tool use karo.
-            </p>
-            <p>
-              <strong className="text-foreground">5. Thumbnail aur poster mein lagao.</strong>{" "}
-              Background hati hui photo ko{" "}
-              <Link to="/thumbnail-maker" className="text-primary hover:underline">
-                Thumbnail Maker
-              </Link>{" "}
-              ya{" "}
-              <Link to="/poster-maker" className="text-primary hover:underline">
-                Poster Maker
-              </Link>{" "}
-              mein daalo — chehra bada aur saaf dikhega, jo click ke liye sabse zaroori hai.
+              This free background remover cuts the person or product out of your photo and gives
+              you a clean image with a transparent background, ready to place on a poster,
+              thumbnail, form or catalogue. You can also put a plain white, blue or green
+              background behind the cut-out and download it as a PNG or JPG. There is no login and
+              no watermark, and your photo never leaves your phone or computer because the work
+              happens inside your own browser.
             </p>
           </div>
 
-          <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">Aam sawal</h2>
+          <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">How to use it</h2>
+          <ol className="mt-5 list-decimal space-y-3 pl-6 text-sm leading-relaxed text-muted-foreground sm:text-base">
+            <li>Tap <strong className="text-foreground">Choose photo</strong> and select a clear JPG, PNG or WebP photo from your phone or computer.</li>
+            <li>Tap <strong className="text-foreground">Remove background</strong> and wait. The first time, the AI model downloads into your browser, so on slow internet it can take up to a minute. Later photos are quicker.</li>
+            <li>Check the result. The chequered area shows the transparent part. If the edges look rough, try a brighter photo where the face and hair stand out clearly from what is behind them.</li>
+            <li>Choose transparent, white, blue or green, depending on where the photo will be used.</li>
+            <li>Download the PNG for posters and thumbnails, or the JPG with a coloured background for forms and sharing on WhatsApp.</li>
+          </ol>
+
+          <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">Five rules for a clean result</h2>
+          <div className="mt-5 space-y-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
+            <p>
+              <strong className="text-foreground">1. Use a clear, well-lit photo.</strong> The
+              clearer the photo, the cleaner the cut-out. A photo taken standing in front of a
+              plain wall in daylight works best. For example, a student in Ludhiana preparing an
+              SSC or bank form photo should stand against a plain wall, remove the background,
+              choose white, and then set the exact size with our{" "}
+              <Link to="/photo-signature-size" className="text-primary hover:underline">
+                Photo / Signature Size
+              </Link>{" "}
+              tool, because government forms usually ask for a white or light background.
+            </p>
+            <p>
+              <strong className="text-foreground">2. Give the first run some time.</strong> The AI
+              model downloads into your browser only on the first use. After that it stays in the
+              browser, so the next photo is faster. Your photo is not uploaded to any server at
+              any stage.
+            </p>
+            <p>
+              <strong className="text-foreground">3. Download the transparent PNG for design work.</strong>{" "}
+              A transparent PNG sits cleanly on any colour. A kirana shop owner in Amritsar, for
+              instance, can photograph a packet of atta or a bottle of mustard oil, remove the
+              background, and place the product neatly on a WhatsApp catalogue image or a Diwali
+              offer poster without the cluttered shelf behind it.
+            </p>
+            <p>
+              <strong className="text-foreground">4. Use it before making a thumbnail or poster.</strong>{" "}
+              Put the cut-out photo into our{" "}
+              <Link to="/thumbnail-maker" className="text-primary hover:underline">
+                Thumbnail Maker
+              </Link>{" "}
+              or{" "}
+              <Link to="/poster-maker" className="text-primary hover:underline">
+                Poster Maker
+              </Link>
+              . A large, clear face with no background clutter is what makes people stop and tap
+              on a YouTube video or a Facebook post.
+            </p>
+            <p>
+              <strong className="text-foreground">5. Know the fallback.</strong> If AI mode fails
+              on your device or connection, the tool automatically tries plain-background mode,
+              which works well when the background is one plain colour. For a busy background,
+              such as a crowded bazaar, try again on a faster connection so AI mode can run.
+              iPhone HEIC photos are not accepted; take a screenshot or set the camera format to
+              Most Compatible first.
+            </p>
+          </div>
+
+          <h2 className="mt-12 font-display text-2xl font-bold sm:text-3xl">Frequently asked questions</h2>
           <div className="mt-5 space-y-3">
             {[
               {
-                q: "Kya ye tool bilkul free hai? Login chahiye?",
-                a: "Haan, bilkul free hai aur login ki koi zaroorat nahi. Photo chuno, Remove background dabao aur PNG download kar lo. Koi watermark bhi nahi lagta.",
+                q: "Is this tool really free? Do I need to log in?",
+                a: "Yes, it is completely free and no login is needed. Choose a photo, tap Remove background and download the PNG. No watermark is added.",
               },
               {
-                q: "Meri photo kahan jati hai? Kya woh server par upload hoti hai?",
-                a: "Nahi. Background aapke apne phone ya computer ke browser mein hataya jata hai. Photo hamare server par nahi bheji jati, isliye aapki private photo private hi rehti hai.",
+                q: "Where does my photo go? Is it uploaded to a server?",
+                a: "No. The background is removed inside the browser on your own phone or computer. Your photo is not sent to our server, so a private photo stays private.",
               },
               {
-                q: "Pehli baar itna samay kyun lag raha hai?",
-                a: "Pehli baar AI model browser mein download hota hai, jo bada hota hai. Slow internet par ek minute tak lag sakta hai. Agli baar wahi model browser mein milega, isliye kaam jaldi hoga.",
+                q: "Why does it take so long the first time?",
+                a: "The AI model downloads into your browser on the first use, and it is a large file, so slow internet can mean a wait of up to a minute. After that the model is already in the browser and later photos finish much faster.",
               },
               {
-                q: "Kaun si photo sabse achhi chalti hai?",
-                a: "JPG, PNG ya WebP photo chalegi. Saaf, roshan photo jismein chehra aur baal background se alag dikhein, sabse achha result deti hai. iPhone ki HEIC photo ke liye screenshot le lo ya camera format Most Compatible kar lo.",
-              },
-              {
-                q: "AI mode fail ho jaye to kya hoga?",
-                a: "Tool apne aap plain-background mode try karta hai, jo ek rang ke saade background par achha kaam karta hai. Bheed-bhaad wale background ke liye tez internet par dobara try karo taaki AI mode chal sake.",
+                q: "Which photos work best, and what if AI mode fails?",
+                a: "JPG, PNG and WebP photos work. A clear, bright photo where the face and hair stand out from the background gives the best result. If AI mode fails, the tool automatically tries plain-background mode, which suits a single plain colour behind the subject; for busy backgrounds, retry on a faster connection.",
               },
             ].map((f) => (
               <details key={f.q} className="glass rounded-2xl border border-border/60 p-5">

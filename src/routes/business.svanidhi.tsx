@@ -1,9 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { BusinessGuidePage } from "@/components/business-guide-page";
 
-const TITLE = "PM SVANidhi Guide - Street Vendor Loan Yojana | Bharat AI Sathi";
+const TITLE = "PM SVANidhi Guide - Street Vendor Loan Scheme | Bharat AI Sathi";
 const DESCRIPTION =
-  "PM SVANidhi (pmsvanidhi.mohua.gov.in) simple guide - rehri-patri walon ke liye ₹10,000 se ₹50,000 tak bina guarantee loan aur digital payment cashback.";
+  "A simple guide to PM SVANidhi (pmsvanidhi.mohua.gov.in) - collateral-free loans of ₹10,000 to ₹50,000 and digital payment cashback for street vendors.";
 const URL = "https://www.bharataisathi.com/business/svanidhi";
 
 export const Route = createFileRoute("/business/svanidhi")({
@@ -25,20 +25,19 @@ export const Route = createFileRoute("/business/svanidhi")({
       breadcrumb="PM SVANidhi"
       intro={
         <>
-          PM SVANidhi (PM Street Vendor's AtmaNirbhar Nidhi) Government of India ki ek special
-          scheme hai street vendors aur rehri-patri walon ke liye. Isme aapko <strong>bina kisi
-          guarantee ke ₹10,000 se ₹50,000 tak ka working capital loan</strong> milta hai, taaki
-          aap apna chhota business aage badha sakein.
+          PM SVANidhi (PM Street Vendor's AtmaNirbhar Nidhi) is a special Government of India
+          scheme for street vendors. It gives you a <strong>working capital loan of ₹10,000 to
+          ₹50,000 without any collateral</strong>, so you can grow your small business.
         </>
       }
       keyPoints={[
-        <>Pehli baar apply karne par <strong>₹10,000 tak ka loan</strong> milta hai, bina kisi guarantee ke.</>,
-        <>Loan time par chukane par agli baar <strong>₹20,000 aur phir ₹50,000</strong> tak milta hai.</>,
-        <>Digital payments (UPI, QR code) accept karne par <strong>har mahine cashback</strong> bhi milta hai.</>,
-        <>Interest par government <strong>subsidy</strong> deti hai, jisse EMI ka bojh kam ho jata hai.</>,
+        <>When you apply for the first time, you can get a <strong>loan of up to ₹10,000</strong>, with no collateral required.</>,
+        <>If you repay on time, you can get up to <strong>₹20,000 next time and then ₹50,000</strong>.</>,
+        <>You also earn <strong>monthly cashback</strong> for accepting digital payments (UPI, QR code).</>,
+        <>The government provides an interest <strong>subsidy</strong>, which reduces the burden of your EMI.</>,
       ]}
       officialUrl="https://pmsvanidhi.mohua.gov.in/"
-      officialLabel="Official PM SVANidhi Portal par Jayein"
+      officialLabel="Go to the official PM SVANidhi portal"
     />
   ),
 });
