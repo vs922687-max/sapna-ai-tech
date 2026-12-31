@@ -3,11 +3,11 @@
 import type { BlogPost } from "./blog-posts";
 
 const SLUG_OVERRIDES: Record<string, string> = {
-  "How to Use AI in Hindi: A Step-by-Step Guide for Beginners": "ai-ko-hindi-mein-kaise-use-karein-beginners-ke-liye-step-by-step-guide",
-  "Best AI Tools for Students in India: Study, Notes and Exam Preparation (2026)": "students-ke-liye-best-ai-tools-india-mein-padhai-notes-aur-exam-prep-2026",
-  "How to Write a Resume with AI: Examples for Freshers and Job Switchers": "ai-se-resume-kaise-likhein-freshers-aur-job-switchers-ke-liye-examples-ke-saath",
-  "AI for Small Businesses: A Practical Playbook for Kirana Stores, Boutiques and Local Services": "small-business-ke-liye-ai-kirana-boutique-aur-local-services-ka-practical-playbook",
-  "Government Schemes Explained: PM Kisan, Ayushman Bharat, PMAY, Mudra and Sukanya Samriddhi": "sarkari-yojanayein-explained-pm-kisan-ayushman-bharat-pmay-mudra-aur-sukanya-samriddhi-ek-jagah",
+  "हिंदी में AI का उपयोग कैसे करें: शुरुआती लोगों के लिए चरण-दर-चरण मार्गदर्शिका": "ai-ko-hindi-mein-kaise-use-karein-beginners-ke-liye-step-by-step-guide",
+  "भारत में छात्रों के लिए सर्वश्रेष्ठ AI टूल: पढ़ाई, नोट्स और परीक्षा की तैयारी (2026)": "students-ke-liye-best-ai-tools-india-mein-padhai-notes-aur-exam-prep-2026",
+  "AI से रिज़्यूमे कैसे लिखें: फ्रेशर्स और नौकरी बदलने वालों के लिए उदाहरण": "ai-se-resume-kaise-likhein-freshers-aur-job-switchers-ke-liye-examples-ke-saath",
+  "छोटे व्यवसायों के लिए AI: किराना दुकानों, बुटीक और स्थानीय सेवाओं के लिए व्यावहारिक मार्गदर्शिका": "small-business-ke-liye-ai-kirana-boutique-aur-local-services-ka-practical-playbook",
+  "सरकारी योजनाएँ समझें: PM Kisan, Ayushman Bharat, PMAY, Mudra और Sukanya Samriddhi": "sarkari-yojanayein-explained-pm-kisan-ayushman-bharat-pmay-mudra-aur-sukanya-samriddhi-ek-jagah",
 };
 const G = (
   title: string,
@@ -33,382 +33,382 @@ const G = (
 
 export const GUIDE_POSTS_C: BlogPost[] = [
   G(
-    "How to Use AI in Hindi: A Step-by-Step Guide for Beginners",
-    "A beginner-friendly guide to asking questions, writing messages and learning with AI in Hindi, with examples you can copy.",
+    "हिंदी में AI का उपयोग कैसे करें: शुरुआती लोगों के लिए चरण-दर-चरण मार्गदर्शिका",
+    "हिंदी में AI से सवाल पूछने, संदेश लिखने और सीखने की शुरुआती मार्गदर्शिका, कॉपी किए जा सकने वाले उदाहरणों के साथ।",
     "Artificial Intelligence",
     "2026-11-12",
     6,
-    `AI ko Hindi mein use karne ke liye perfect English, coding ya mehenga course zaroori nahi hai. Aap apna sawaal Roman Hindi, Devanagari ya dono bhashaon ke mix mein likh sakte hain. Sabse kaam ki shuruaat kisi asli, chhote task se hoti hai: office message sudharna, mushkil paragraph samajhna, ya dukaan ke liye polite reply banana. AI ko assistant samajhiye, final authority nahi.
+    `हिंदी में AI का उपयोग करने के लिए परफ़ेक्ट English, coding या महँगा course ज़रूरी नहीं है। आप अपना सवाल Roman Hindi, देवनागरी या दोनों भाषाओं के मेल में लिख सकते हैं। सबसे काम की शुरुआत किसी असली, छोटे काम से होती है: office का संदेश सुधारना, मुश्किल paragraph समझना, या दुकान के लिए विनम्र जवाब बनाना। AI को सहायक समझिए, अंतिम अधिकार नहीं।
 
-Is guide mein hum pehli conversation se lekar answer check karne tak ka practical tareeka dekhenge. Bharat AI Sathi ka AI Chat (/chat) ek starting point ho sakta hai; kisi bhi tool mein available options aur usage conditions pehle dekhiye. **Hindi mein sawaal poochhna bilkul theek hai**, lekin sahi context dena aur private information bachana language chunne jitna hi important hai.
+इस मार्गदर्शिका में हम पहली बातचीत से लेकर जवाब की जाँच करने तक का व्यावहारिक तरीका देखेंगे। Bharat AI Sathi का AI Chat (/chat) एक शुरुआती बिंदु हो सकता है; किसी भी tool में उपलब्ध विकल्प और उपयोग की शर्तें पहले देखिए। **हिंदी में सवाल पूछना बिल्कुल ठीक है**, लेकिन सही संदर्भ देना और निजी जानकारी बचाना भाषा चुनने जितना ही महत्वपूर्ण है।
 
-## Hindi mein AI se kya karwa sakte hain
+## हिंदी में AI से क्या करवा सकते हैं
 
-AI text ka draft, summary, explanation aur ideas banane mein useful hai. Maan lijiye aapko school mein chhutti ki application deni hai. Aap wajah, dates aur recipient batakar simple application ka draft maang sakte hain. Lekin AI aapki taraf se school ko application bhej chuka hai, aisa assume mat kariye. Draft banana aur actual action lena alag cheezein hain.
+AI text का draft, सारांश, व्याख्या और विचार बनाने में उपयोगी है। मान लीजिए आपको school में छुट्टी की application देनी है। आप वजह, dates और प्राप्तकर्ता बताकर सरल application का draft माँग सकते हैं। लेकिन AI आपकी तरफ़ से school को application भेज चुका है, ऐसा न मानिए। Draft बनाना और असल में कार्रवाई करना अलग चीज़ें हैं।
 
-### Roman Hindi ya Devanagari kaise chunein
+### Roman Hindi या देवनागरी कैसे चुनें
 
-Jis script mein aap comfortable hain usi mein likhiye. Roman Hindi mein ek shabd kai tarah likha ja sakta hai, isliye ambiguous baat ko dobara samjhaiye. Agar model ne kal ko yesterday samjha, jab aap tomorrow kehna chahte the, toh exact date likh dijiye. Language se zyada clarity matter karti hai.
+जिस script में आप सहज हैं उसी में लिखिए। Roman Hindi में एक शब्द कई तरह लिखा जा सकता है, इसलिए अस्पष्ट बात को दोबारा समझाइए। अगर model ने "कल" को yesterday समझा, जब आप tomorrow कहना चाहते थे, तो exact date लिख दीजिए। भाषा से ज़्यादा स्पष्टता मायने रखती है।
 
-### English terms ko zabardasti translate na karein
+### English शब्दों का ज़बरदस्ती अनुवाद न करें
 
-Bank statement, spreadsheet aur interview jaise common terms English mein rakhna natural hai. Aap keh sakte hain: Hindi mein samjhao, lekin technical terms English mein rakho aur unka simple meaning batao. Translator (/translator) ko language help ke liye explore kar sakte hain; important legal ya medical wording ka qualified person se review karaiye.
+Bank statement, spreadsheet और interview जैसे आम शब्द English में रखना स्वाभाविक है। आप कह सकते हैं: हिंदी में समझाओ, लेकिन technical terms English में रखो और उनका सरल अर्थ बताओ। Translator (/translator) को भाषा सहायता के लिए देख सकते हैं; महत्वपूर्ण कानूनी या चिकित्सा शब्दावली की जाँच योग्य व्यक्ति से कराइए।
 
-## Pehla sawaal: chaar cheezein zaroor batayein
+## पहला सवाल: चार चीज़ें ज़रूर बताएँ
 
-Achhe prompt mein kaam, context, audience aur output ka format hota hai. Sirf achha message likho kehne se generic jawab mil sakta hai. Iske badle batayein ki message kisliye hai, kisko bhejna hai, kya information pakki hai aur kitna chhota rakhna hai. Shuruaat mein lamba prompt likhne ki zaroorat nahi; do saaf sentences bhi kaafi ho sakte hain.
+अच्छे prompt में काम, संदर्भ, पाठक और output का format होता है। सिर्फ़ "अच्छा संदेश लिखो" कहने से सामान्य जवाब मिल सकता है। इसके बदले बताइए कि संदेश किसलिए है, किसे भेजना है, क्या जानकारी पक्की है और कितना छोटा रखना है। शुरुआत में लंबा prompt लिखने की ज़रूरत नहीं; दो साफ़ वाक्य भी काफ़ी हो सकते हैं।
 
-- Kaam: customer ke delivery sawaal ka reply draft karo.
-- Context: parcel dispatch hua hai, delivery date abhi confirm nahi hai.
-- Audience: Hindi bolne wala customer, tone respectful rakho.
-- Format: teen chhote sentences, koi pakka delivery promise nahi.
+- काम: customer के delivery सवाल का जवाब draft करो।
+- संदर्भ: parcel dispatch हुआ है, delivery date अभी confirm नहीं है।
+- पाठक: हिंदी बोलने वाला customer, लहजा सम्मानजनक रखो।
+- Format: तीन छोटे वाक्य, कोई पक्का delivery वादा नहीं।
 
-### Copy karne layak beginner prompt
+### कॉपी करने योग्य शुरुआती prompt
 
-Mujhe apne manager ko chhutti ke liye message likhna hai. Wajah personal kaam hai, dates main baad mein bharunga. Roman Hindi mein do polite versions do, har version chhota ho. Koi medical reason ya emergency khud se mat jodo. Jahan information missing ho wahan square brackets mein placeholder rakho.
+मुझे अपने manager को छुट्टी के लिए संदेश लिखना है। वजह निजी काम है, dates मैं बाद में भरूँगा। Roman Hindi में दो विनम्र versions दो, हर version छोटा हो। कोई चिकित्सा कारण या emergency ख़ुद से मत जोड़ो। जहाँ जानकारी missing हो वहाँ square brackets में placeholder रखो।
 
-Is prompt ka fayda yeh hai ki AI ko banawati wajah gadhne ki permission nahi milti. Output aane ke baad apni dates bhariye aur tone check kariye. Agar aap normally sir nahi bolte, toh zabardasti formal language rakhne ki zaroorat nahi. Message aapka lagna chahiye, machine ka nahi.
+इस prompt का फ़ायदा यह है कि AI को बनावटी वजह गढ़ने की अनुमति नहीं मिलती। Output आने के बाद अपनी dates भरिए और लहजा जाँचिए। अगर आप सामान्यतः "sir" नहीं बोलते, तो ज़बरदस्ती औपचारिक भाषा रखने की ज़रूरत नहीं। संदेश आपका लगना चाहिए, machine का नहीं।
 
-## Jawab ko conversation mein behtar banaiye
+## जवाब को बातचीत में बेहतर बनाइए
 
-Pehla answer final version nahi hota. Aap follow-up mein bol sakte hain: isse aadha chhota karo, mushkil shabd hatao, ek example jodo, ya pehle assumptions batao. Ek hi baar mein das alag kaam dene ke bajay pehle explanation, phir example, phir final draft mangna beginners ke liye aasaan rehta hai.
+पहला जवाब अंतिम version नहीं होता। आप follow-up में बोल सकते हैं: इसे आधा छोटा करो, मुश्किल शब्द हटाओ, एक उदाहरण जोड़ो, या पहले मान्यताएँ बताओ। एक ही बार में दस अलग काम देने के बजाय पहले व्याख्या, फिर उदाहरण, फिर अंतिम draft माँगना शुरुआती लोगों के लिए आसान रहता है।
 
-Agar reply galat direction mein chala gaya, bas dobara wahi sawaal repeat mat kariye. Batayein ki kya galat tha: mujhe personal loan nahi, school scholarship samajhni hai. Nayi conversation tab useful hai jab purana context baar baar interfere kar raha ho. Har important request mein zaroori facts dobara dena bhi madad karta hai.
+अगर जवाब ग़लत दिशा में चला गया, तो बस दोबारा वही सवाल न दोहराइए। बताइए कि क्या ग़लत था: मुझे personal loan नहीं, school scholarship समझनी है। नई बातचीत तब उपयोगी है जब पुराना संदर्भ बार-बार बाधा बन रहा हो। हर महत्वपूर्ण अनुरोध में ज़रूरी तथ्य दोबारा देना भी मदद करता है।
 
-- Is explanation ko class eight ke student ke level par likho.
-- Pehle mujhse teen clarification questions poochho.
-- Sirf meri di hui information se draft banao.
-- Jis baat par sure nahi ho, use clearly uncertain batao.
+- इस व्याख्या को class eight के student के स्तर पर लिखो।
+- पहले मुझसे तीन clarification questions पूछो।
+- सिर्फ़ मेरी दी हुई जानकारी से draft बनाओ।
+- जिस बात पर sure नहीं हो, उसे स्पष्ट रूप से अनिश्चित बताओ।
 
-## AI ki baat verify karne ka seedha tareeka
+## AI की बात जाँचने का सीधा तरीका
 
-AI confident tone mein galat jawab bhi de sakta hai. Hindi mein fluent response milna correctness ki guarantee nahi hai. Sarkari eligibility, exam dates, medicine, tax aur bank charges par official information dekhiye. Agar tool koi source naam batata hai, toh us source ko khud kholkar relevant page aur date check kariye; sirf naam dekhkar bharosa mat kariye.
+AI आत्मविश्वास भरे लहजे में ग़लत जवाब भी दे सकता है। हिंदी में धाराप्रवाह जवाब मिलना सही होने की गारंटी नहीं है। सरकारी पात्रता, exam dates, दवाई, tax और bank charges पर आधिकारिक जानकारी देखिए। अगर tool कोई source का नाम बताता है, तो उस source को ख़ुद खोलकर संबंधित page और date जाँचिए; सिर्फ़ नाम देखकर भरोसा मत कीजिए।
 
-Calculation ho toh calculator ya spreadsheet se total milaiye. Translation ho toh naam, numbers, dates aur negative words jaise nahi ko original se compare kariye. Ek chhota word miss hone se meaning ulta ho sakta hai. Medical symptoms ya legal dispute mein AI se basic explanation lena aur professional advice lena alag baatein hain.
+गणना हो तो calculator या spreadsheet से कुल मिलाइए। अनुवाद हो तो नाम, numbers, dates और नकारात्मक शब्दों जैसे "नहीं" को मूल से मिलाइए। एक छोटा शब्द छूटने से अर्थ उल्टा हो सकता है। चिकित्सा लक्षणों या कानूनी विवाद में AI से बुनियादी व्याख्या लेना और पेशेवर सलाह लेना अलग बातें हैं।
 
-Ek useful verification habit hai: answer mein se teen factual claims alag likhiye. Har claim ke saamne note kariye ki aapne usse kahan confirm kiya. Jo confirm na ho usse publish, forward ya application mein use mat kariye. Family WhatsApp group mein bhejne se pehle bhi yahi discipline rakhiye.
+एक उपयोगी जाँच की आदत है: जवाब में से तीन तथ्यात्मक दावे अलग लिखिए। हर दावे के सामने नोट कीजिए कि आपने उसे कहाँ confirm किया। जो confirm न हो उसे publish, forward या application में उपयोग मत कीजिए। परिवार के WhatsApp group में भेजने से पहले भी यही अनुशासन रखिए।
 
-## Privacy aur safety: kya share nahi karna
+## Privacy और सुरक्षा: क्या share नहीं करना
 
-Aadhaar number, OTP, password, bank login, full medical report aur kisi aur ke personal documents public AI chat mein mat daliye. Sample banane ke liye fictional naam aur masked details use karein. Office document upload karne se pehle employer ki policy dekhiye. Chat delete kar dene ka matlab har service mein turant permanent deletion nahi hota.
+Aadhaar number, OTP, password, bank login, पूरी medical report और किसी और के निजी documents सार्वजनिक AI chat में मत डालिए। Sample बनाने के लिए काल्पनिक नाम और masked details उपयोग करें। Office document upload करने से पहले employer की policy देखिए। Chat delete कर देने का मतलब हर service में तुरंत स्थायी deletion नहीं होता।
 
-AI se generated message mein payment link ya phone number aaye toh blindly use na karein. Aapne jo verified contact diya tha usi se match kariye. Koi chatbot agar job, subsidy ya prize ke badle OTP maange, conversation rok dijiye. Tool ki privacy settings, retention policy aur permissions samajhna bhi basic digital literacy ka hissa hai.
+AI से बने संदेश में payment link या phone number आए तो आँख बंद करके उपयोग न करें। आपने जो verified contact दिया था उसी से मिलाइए। कोई chatbot अगर job, subsidy या prize के बदले OTP माँगे, तो बातचीत रोक दीजिए। Tool की privacy settings, retention policy और permissions समझना भी बुनियादी digital literacy का हिस्सा है।
 
-## Saat din ka simple practice plan
+## सात दिन की सरल अभ्यास योजना
 
-Practice ka goal har roz naya app kholna nahi, ek repeatable habit banana hai. Chhoti notebook mein task, prompt, galti aur final correction likhiye. Isse aapko pata chalega ki kaunsi instruction baar baar kaam aati hai. Sensitive content ke badle public ya khud likha sample use kariye, taaki learning ke chakkar mein privacy compromise na ho.
+अभ्यास का लक्ष्य हर रोज़ नया app खोलना नहीं, एक दोहराई जा सकने वाली आदत बनाना है। छोटी notebook में काम, prompt, ग़लती और अंतिम सुधार लिखिए। इससे आपको पता चलेगा कि कौन-सा निर्देश बार-बार काम आता है। संवेदनशील सामग्री के बदले सार्वजनिक या ख़ुद लिखा sample उपयोग कीजिए, ताकि सीखने के चक्कर में privacy से समझौता न हो।
 
-- Din ek: apne likhe paragraph ko simple Hindi mein badalwaiye.
-- Din do: polite reminder ke do versions banwaiye.
-- Din teen: difficult term ka example ke saath meaning poochhiye.
-- Din chaar: ek calculation ka independent check kariye.
-- Din paanch: unclear prompt ko context dekar improve kariye.
-- Din chhe: answer mein unsupported claims dhoondhiye.
-- Din saat: apna reusable prompt template save kariye.
+- दिन एक: अपने लिखे paragraph को सरल हिंदी में बदलवाइए।
+- दिन दो: विनम्र reminder के दो versions बनवाइए।
+- दिन तीन: मुश्किल शब्द का उदाहरण के साथ अर्थ पूछिए।
+- दिन चार: एक गणना की स्वतंत्र जाँच कीजिए।
+- दिन पाँच: अस्पष्ट prompt को संदर्भ देकर बेहतर कीजिए।
+- दिन छह: जवाब में बिना आधार के दावे ढूँढिए।
+- दिन सात: अपना दोबारा उपयोग होने वाला prompt template save कीजिए।
 
-Har exercise ke baad poochhiye: kya is output ko bina samjhe bhejna safe hota? Agar jawab nahi hai, toh aapne sahi learning point pakda hai. AI ki speed tabhi kaam aati hai jab editing aur checking ki zimmedari aap rakhte hain. Dheere shuru karna, unnecessary experimentation se behtar ho sakta hai.
+हर अभ्यास के बाद पूछिए: क्या इस output को बिना समझे भेजना सुरक्षित होता? अगर जवाब नहीं है, तो आपने सही सीखने का बिंदु पकड़ा है। AI की गति तभी काम आती है जब editing और जाँच की ज़िम्मेदारी आप रखते हैं। धीरे शुरू करना, अनावश्यक प्रयोग से बेहतर हो सकता है।
 
-## Nishkarsh
+## निष्कर्ष
 
-Hindi mein AI use karna kisi special vocabulary ka test nahi hai. Saaf sawaal, enough context, chhote follow-ups aur independent verification se shuruaat kariye. Apni privacy bachaiye aur final answer ko apni samajh se approve kariye. Achha AI workflow wahi hai jo aapko zyada capable banaye, bina soche dependent nahi.`,
+हिंदी में AI का उपयोग करना किसी विशेष शब्दावली की परीक्षा नहीं है। साफ़ सवाल, पर्याप्त संदर्भ, छोटे follow-ups और स्वतंत्र जाँच से शुरुआत कीजिए। अपनी privacy बचाइए और अंतिम जवाब को अपनी समझ से approve कीजिए। अच्छा AI workflow वही है जो आपको ज़्यादा सक्षम बनाए, बिना सोचे निर्भर नहीं।`,
   ),
   G(
-    "Best AI Tools for Students in India: Study, Notes and Exam Preparation (2026)",
-    "Useful AI tools for Indian students for study notes, summaries, practice and exam preparation, with honest limits for each.",
+    "भारत में छात्रों के लिए सर्वश्रेष्ठ AI टूल: पढ़ाई, नोट्स और परीक्षा की तैयारी (2026)",
+    "भारतीय छात्रों के लिए पढ़ाई के नोट्स, सारांश, अभ्यास और परीक्षा की तैयारी हेतु उपयोगी AI टूल, हर एक की ईमानदार सीमाओं के साथ।",
     "Education",
     "2026-11-11",
     6,
-    `Students ke liye best AI tool wahi hai jo unki learning problem solve kare, na ki bas sabse impressive answer likhe. Kisi ko chapter samajhna hai, kisi ko scattered notes organise karne hain, aur kisi ko exam ke liye practice chahiye. Isliye yeh 2026 guide ranking ya guaranteed marks ka promise nahi karti; yeh batati hai ki alag kaam ke liye tool kaise choose aur use karein.
+    `छात्रों के लिए सर्वश्रेष्ठ AI tool वही है जो उनकी सीखने की समस्या हल करे, न कि बस सबसे प्रभावशाली जवाब लिखे। किसी को chapter समझना है, किसी को बिखरे notes व्यवस्थित करने हैं, और किसी को exam के लिए अभ्यास चाहिए। इसलिए यह 2026 मार्गदर्शिका ranking या guaranteed marks का वादा नहीं करती; यह बताती है कि अलग काम के लिए tool कैसे चुनें और उपयोग करें।
 
-Free access, file limits, language support aur paid plans badal sakte hain, isliye current details provider ke official page par confirm karein. Bharat AI Sathi ka AI Chat (/chat), Translator (/translator) aur PDF tool (/pdf) relevant starting points ho sakte hain; available functions khud check karein. **AI ko tutor aur practice partner banaiye, apni mehnat ka replacement nahi.**
+Free access, file limits, भाषा समर्थन और paid plans बदल सकते हैं, इसलिए वर्तमान विवरण provider के आधिकारिक page पर confirm करें। Bharat AI Sathi का AI Chat (/chat), Translator (/translator) और PDF tool (/pdf) संबंधित शुरुआती बिंदु हो सकते हैं; उपलब्ध functions ख़ुद जाँचें। **AI को tutor और अभ्यास साथी बनाइए, अपनी मेहनत का विकल्प नहीं।**
 
-## Pehle apni padhai ki problem define kariye
+## पहले अपनी पढ़ाई की समस्या तय कीजिए
 
-Best tool search karne se pehle ek sentence likhiye: mujhe kis cheez mein dikkat hai? Agar concept clear nahi hai, toh notes ka beautiful summary solution nahi hoga. Agar concept aata hai lekin exam mein time kam padta hai, toh timed practice chahiye. Tool ko learning goal se match karna app ki popularity se zyada useful hai.
+सर्वश्रेष्ठ tool खोजने से पहले एक वाक्य लिखिए: मुझे किस चीज़ में दिक्कत है? अगर concept स्पष्ट नहीं है, तो notes का सुंदर सारांश समाधान नहीं होगा। अगर concept आता है लेकिन exam में समय कम पड़ता है, तो timed practice चाहिए। Tool को सीखने के लक्ष्य से मिलाना app की लोकप्रियता से ज़्यादा उपयोगी है।
 
-### Concept explanation ke liye conversational AI
+### Concept समझने के लिए conversational AI
 
-ChatGPT, Gemini ya kisi similar assistant se concept ko different levels par samjhane ko keh sakte hain. Inke current free features aur availability official product pages par dekhiye. Prompt mein class, board ya course aur prerequisite knowledge batayein. Sirf easy explain karo ke badle boliye ki pehle everyday example, phir definition aur aakhir mein ek checking question chahiye.
+ChatGPT, Gemini या किसी समान सहायक से concept को अलग-अलग स्तरों पर समझाने को कह सकते हैं। इनके वर्तमान free features और उपलब्धता आधिकारिक product pages पर देखिए। Prompt में class, board या course और पहले से ज्ञात जानकारी बताइए। सिर्फ़ "आसान समझाओ" के बदले बोलिए कि पहले रोज़मर्रा का उदाहरण, फिर परिभाषा और अंत में एक जाँच प्रश्न चाहिए।
 
-### Source-based notes ke liye document tools
+### Source-आधारित notes के लिए document tools
 
-NotebookLM jaise source-oriented tools relevant ho sakte hain, lekin supported files, account requirements aur limits pehle check karein. Source se answer banana bhi zero-error guarantee nahi hai. PDF tool (/pdf) par available document options dekhiye; kisi specific upload, OCR ya summary feature ko bina check kiye assume mat kariye. Scanned pages mein missing text khas dikkat ban sakta hai.
+NotebookLM जैसे source-oriented tools प्रासंगिक हो सकते हैं, लेकिन supported files, account आवश्यकताएँ और limits पहले जाँचें। Source से जवाब बनाना भी शून्य-ग़लती की गारंटी नहीं है। PDF tool (/pdf) पर उपलब्ध document विकल्प देखिए; किसी विशेष upload, OCR या सारांश feature को बिना जाँचे न मानिए। Scanned pages में ग़ायब text ख़ास दिक्कत बन सकता है।
 
-### Language barrier ke liye translation help
+### भाषा की बाधा के लिए अनुवाद सहायता
 
-English textbook padhte waqt Translator (/translator) ya doosri translation service se difficult passage ka meaning samajh sakte hain. Technical terms ka original spelling saath rakhiye, kyunki exam paper mein wahi aa sakta hai. Definition ko itna simplify na karein ki scientific meaning badal jaaye. Final notes ko textbook ke relevant paragraph se dobara compare kariye.
+English textbook पढ़ते समय Translator (/translator) या दूसरी अनुवाद service से मुश्किल अंश का अर्थ समझ सकते हैं। Technical terms की मूल spelling साथ रखिए, क्योंकि exam paper में वही आ सकती है। परिभाषा को इतना सरल न करें कि वैज्ञानिक अर्थ बदल जाए। अंतिम notes को textbook के संबंधित paragraph से दोबारा मिलाइए।
 
-## Chapter ko usable notes mein badalne ka workflow
+## Chapter को उपयोगी notes में बदलने का workflow
 
-Pehle syllabus aur prescribed textbook se topic boundary nikaaliye. Phir chhota relevant passage dijiye, poori copyrighted book unnecessarily upload mat kariye. AI se headings, key terms aur possible confusion points nikalwaiye. Uske baad book band karke khud short explanation likhiye. Agar aap sirf generated notes padh rahe hain, toh understanding aur familiarity ke beech farq miss ho sakta hai.
+पहले syllabus और निर्धारित textbook से topic की सीमा निकालिए। फिर छोटा प्रासंगिक अंश दीजिए, पूरी copyrighted book अनावश्यक रूप से upload मत कीजिए। AI से headings, key terms और संभावित भ्रम के बिंदु निकलवाइए। उसके बाद book बंद करके ख़ुद छोटी व्याख्या लिखिए। अगर आप सिर्फ़ बने-बनाए notes पढ़ रहे हैं, तो समझ और पहचान के बीच का फ़र्क़ छूट सकता है।
 
-Copy prompt: Is passage se revision notes banao. Sirf diye gaye source ki information use karo. Har main concept ke neeche short explanation aur ek self-test question do. Jo source mein nahi hai use add mat karo. Jahan text unclear ya incomplete ho, wahan guess karne ke bajay batao ki mujhe original page check karna chahiye.
+कॉपी करने योग्य prompt: इस अंश से revision notes बनाओ। सिर्फ़ दिए गए source की जानकारी उपयोग करो। हर मुख्य concept के नीचे छोटी व्याख्या और एक self-test प्रश्न दो। जो source में नहीं है उसे मत जोड़ो। जहाँ text अस्पष्ट या अधूरा हो, वहाँ अनुमान लगाने के बजाय बताओ कि मुझे मूल page जाँचना चाहिए।
 
-- Notes ke har section ko source chapter se match karein.
-- Definitions aur formulas ki wording independently check karein.
-- Diagram labels apni textbook se verify karein.
-- Extra claims ko alag rakhein, syllabus ka part assume na karein.
+- Notes के हर section को source chapter से मिलाएँ।
+- परिभाषाओं और formulas की शब्दावली स्वतंत्र रूप से जाँचें।
+- Diagram labels अपनी textbook से verify करें।
+- अतिरिक्त दावों को अलग रखें, syllabus का हिस्सा न मानें।
 
-## Exam prep mein active recall ko priority dijiye
+## Exam की तैयारी में active recall को प्राथमिकता दीजिए
 
-AI se answer mil jaana aur exam mein answer yaad aana alag skills hain. Tool se ek waqt par ek question poochhne ko kahiye, aur apna attempt dene se pehle solution na dekhiye. Jab galti ho, seedha full answer lene ke bajay hint maangiye. Is process mein thodi difficulty normal hai; wahi aapko batati hai ki concept sach mein kitna clear hai.
+AI से जवाब मिल जाना और exam में जवाब याद आना अलग कौशल हैं। Tool से एक समय पर एक प्रश्न पूछने को कहिए, और अपना प्रयास देने से पहले समाधान न देखिए। जब ग़लती हो, तो सीधा पूरा जवाब लेने के बजाय hint माँगिए। इस प्रक्रिया में थोड़ी कठिनाई सामान्य है; वही आपको बताती है कि concept सच में कितना स्पष्ट है।
 
-Copy prompt: Main is topic ka revision kar raha hoon. Ek waqt par ek question poochho. Mere answer ke baad batao ki kaunsa point missing hai, lekin pehle mujhe correction ka chance do. Questions ko easy se medium tak le jao. Inhe actual exam prediction mat bolo; yeh sirf practice questions hain.
+कॉपी करने योग्य prompt: मैं इस topic का revision कर रहा हूँ। एक समय पर एक प्रश्न पूछो। मेरे जवाब के बाद बताओ कि कौन-सा बिंदु ग़ायब है, लेकिन पहले मुझे सुधार का मौका दो। प्रश्नों को easy से medium तक ले जाओ। इन्हें असली exam prediction मत बोलो; ये सिर्फ़ अभ्यास प्रश्न हैं।
 
-AI-generated question bank mein galat options, ambiguous answers ya syllabus se bahar ke topics ho sakte hain. Previous papers aur official sample papers ko primary practice source rakhiye. Latest syllabus, exam pattern, application deadlines aur admit card notices board, university ya exam authority ke official portal par hi confirm kariye. Coaching-style confidence ko official announcement samajhna risky hai.
+AI से बने question bank में ग़लत विकल्प, अस्पष्ट जवाब या syllabus से बाहर के topics हो सकते हैं। पिछले papers और आधिकारिक sample papers को मुख्य अभ्यास source रखिए। नवीनतम syllabus, exam pattern, application deadlines और admit card notices board, university या exam authority के आधिकारिक portal पर ही confirm कीजिए। Coaching-शैली के आत्मविश्वास को आधिकारिक घोषणा समझना जोखिम भरा है।
 
-## Maths aur coding ke answers ko kaise check karein
+## Maths और coding के जवाब कैसे जाँचें
 
-Maths mein final answer sahi dikhne par bhi intermediate step galat ho sakta hai. AI se har transformation ka reason poochhiye, phir khud calculation kijiye. Units, signs aur assumptions par khas dhyan dijiye. Numerical example se rule test karna useful hai, lekin ek example se general proof establish nahi hota. Textbook solution ya teacher se doubt resolve kariye.
+Maths में अंतिम जवाब सही दिखने पर भी बीच का step ग़लत हो सकता है। AI से हर परिवर्तन का कारण पूछिए, फिर ख़ुद गणना कीजिए। Units, signs और मान्यताओं पर ख़ास ध्यान दीजिए। संख्यात्मक उदाहरण से नियम जाँचना उपयोगी है, लेकिन एक उदाहरण से सामान्य प्रमाण स्थापित नहीं होता। Textbook समाधान या teacher से संदेह दूर कीजिए।
 
-Coding mein generated snippet ko bina samjhe assignment mein paste karna weak learning hai. Pehle problem ko apne words mein samjhaiye, phir pseudocode likhiye. Assistant se code review ya bug explanation maangiye. Sample inputs ke alawa empty input, duplicate values aur invalid data jaise edge cases test kariye. Passwords, API keys aur college system credentials kabhi paste mat kariye.
+Coding में बने-बनाए snippet को बिना समझे assignment में paste करना कमज़ोर सीखना है। पहले समस्या को अपने शब्दों में समझाइए, फिर pseudocode लिखिए। सहायक से code review या bug की व्याख्या माँगिए। Sample inputs के अलावा empty input, duplicate values और invalid data जैसे edge cases जाँचिए। Passwords, API keys और college system credentials कभी paste मत कीजिए।
 
-## Assignment ethics aur personal data ka dhyan
+## Assignment नैतिकता और निजी data का ध्यान
 
-Har institution ki AI policy alag ho sakti hai. Kuch courses brainstorming allow karte hain, kuch assessed writing mein restrictions rakhte hain. Teacher se permitted use poochhiye aur jahan required ho assistance disclose kariye. AI detector ka score originality ka reliable certificate samajhna theek nahi; apne drafts, references aur working notes sambhalna zyada useful habit hai.
+हर संस्थान की AI policy अलग हो सकती है। कुछ courses brainstorming की अनुमति देते हैं, कुछ मूल्यांकित लेखन में प्रतिबंध रखते हैं। Teacher से अनुमत उपयोग पूछिए और जहाँ आवश्यक हो वहाँ सहायता का खुलासा कीजिए। AI detector के score को मौलिकता का विश्वसनीय प्रमाणपत्र समझना ठीक नहीं; अपने drafts, references और working notes सँभालना ज़्यादा उपयोगी आदत है।
 
-Fake citations sabse common risks mein se ek hain. Kisi generated book title, author ya paper ko bibliography mein tabhi dijiye jab aapne source khud verify kiya ho. Classmates ke marks, identity cards, phone numbers ya private feedback upload mat kariye. Minor students account age requirements aur parental guidance ke relevant rules follow karein. Shared device par logout bhi yaad rakhein.
+Fake citations सबसे आम जोखिमों में से एक हैं। किसी बने-बनाए book title, author या paper को bibliography में तभी दीजिए जब आपने source ख़ुद verify किया हो। सहपाठियों के marks, identity cards, phone numbers या निजी feedback upload मत कीजिए। नाबालिग छात्र account आयु आवश्यकताओं और अभिभावक मार्गदर्शन के संबंधित नियमों का पालन करें। साझा device पर logout भी याद रखें।
 
-## Budget aur weekly routine ka practical decision
+## Budget और साप्ताहिक routine का व्यावहारिक निर्णय
 
-Paid subscription lene se pehle free access mein ek real chapter ka trial kariye. Dekhiye explanation useful hai ya aapko har answer dobara likhna padta hai. Usage caps, renewal terms, cancellation aur data policies padhiye. Free label ka matlab unlimited access nahi, aur paid label ka matlab perfect accuracy nahi. Sirf exam anxiety ki wajah se subscription lena zaroori nahi.
+Paid subscription लेने से पहले free access में एक असली chapter का trial कीजिए। देखिए व्याख्या उपयोगी है या आपको हर जवाब दोबारा लिखना पड़ता है। Usage caps, renewal शर्तें, cancellation और data policies पढ़िए। Free label का मतलब unlimited access नहीं, और paid label का मतलब परफ़ेक्ट सटीकता नहीं। सिर्फ़ exam की चिंता की वजह से subscription लेना ज़रूरी नहीं।
 
-- Monday ko syllabus ke hisaab se weekly topics select karein.
-- Har study session mein pehle khud reading aur attempt karein.
-- AI se sirf stuck point ya targeted practice mein help lein.
-- Weekend par bina AI ke short self-test dein.
-- Galtiyon ki list se agle hafte ka revision plan banayein.
+- Monday को syllabus के हिसाब से साप्ताहिक topics चुनें।
+- हर study session में पहले ख़ुद पढ़ना और प्रयास करें।
+- AI से सिर्फ़ अटके हुए बिंदु या लक्षित अभ्यास में मदद लें।
+- Weekend पर बिना AI के छोटा self-test दें।
+- ग़लतियों की सूची से अगले हफ़्ते की revision योजना बनाएँ।
 
-Apne progress ka measure generated pages nahi, independently solve hue questions rakhiye. Agar tool ke bina topic samjha nahi pa rahe, toh notes aur chhote kariye aur textbook par laut aaiye. Teachers, libraries aur peer study groups ko AI ke chakkar mein replace karna zaroori nahi; aksar inka combination zyada practical hota hai.
+अपनी प्रगति का माप बने हुए pages नहीं, स्वतंत्र रूप से हल हुए प्रश्न रखिए। अगर tool के बिना topic समझा नहीं पा रहे, तो notes और छोटे कीजिए और textbook पर लौट आइए। Teachers, libraries और peer study groups को AI के चक्कर में बदलना ज़रूरी नहीं; अक्सर इनका मेल ज़्यादा व्यावहारिक होता है।
 
-## Nishkarsh
+## निष्कर्ष
 
-Students ke liye best AI setup simple ho sakta hai: verified study material, ek explanation tool aur regular self-testing. Sources check kariye, academic rules follow kariye aur important work khud samajhkar complete kariye. AI tab useful hai jab aapki independent understanding badhe, sirf assignment jaldi submit na ho.`,
+छात्रों के लिए सर्वश्रेष्ठ AI setup सरल हो सकता है: verified अध्ययन सामग्री, एक व्याख्या tool और नियमित self-testing। Sources जाँचिए, शैक्षणिक नियमों का पालन कीजिए और महत्वपूर्ण काम ख़ुद समझकर पूरा कीजिए। AI तब उपयोगी है जब आपकी स्वतंत्र समझ बढ़े, सिर्फ़ assignment जल्दी submit न हो।`,
   ),
   G(
-    "How to Write a Resume with AI: Examples for Freshers and Job Switchers",
-    "Resume examples and a step-by-step method for freshers and job switchers, including how to describe projects and experience truthfully.",
+    "AI से रिज़्यूमे कैसे लिखें: फ्रेशर्स और नौकरी बदलने वालों के लिए उदाहरण",
+    "फ्रेशर्स और नौकरी बदलने वालों के लिए रिज़्यूमे के उदाहरण और चरण-दर-चरण तरीका, projects और अनुभव को सचाई से बताने समेत।",
     "Jobs",
     "2026-11-10",
     6,
-    `Resume mein sabse mushkil kaam aksar layout nahi, apne kaam ko saaf aur sachche bullets mein likhna hota hai. Freshers ke paas projects hote hain par unhe describe karna nahi aata; job switchers roz ke responsibilities likh dete hain, lekin apna contribution clear nahi karte. AI is editing problem mein help kar sakta hai, agar aap usse verified raw material dein.
+    `रिज़्यूमे में सबसे मुश्किल काम अक्सर layout नहीं, अपने काम को साफ़ और सच्चे bullets में लिखना होता है। फ्रेशर्स के पास projects होते हैं पर उन्हें बताना नहीं आता; नौकरी बदलने वाले रोज़ की ज़िम्मेदारियाँ लिख देते हैं, लेकिन अपना योगदान स्पष्ट नहीं करते। AI इस editing समस्या में मदद कर सकता है, अगर आप उसे verified कच्चा माल दें।
 
-Yeh guide resume ke general sections ya design ka walkthrough nahi hai. Hum before/after rewrites, copy karne layak prompts, job post ke hisaab se tailoring aur final checking par focus karenge. Neeche ke examples **sirf illustrative samples** hain, kisi real candidate ke achievements nahi. Bharat AI Sathi ka Resume Builder (/resume) aur Career Hub (/career) relevant resources ke roop mein explore kar sakte hain.
+यह मार्गदर्शिका रिज़्यूमे के सामान्य sections या design का परिचय नहीं है। हम पहले/बाद के rewrites, कॉपी करने योग्य prompts, job post के हिसाब से tailoring और अंतिम जाँच पर ध्यान देंगे। नीचे के उदाहरण **सिर्फ़ illustrative samples** हैं, किसी असली उम्मीदवार की उपलब्धियाँ नहीं। Bharat AI Sathi का Resume Builder (/resume) और Career Hub (/career) संबंधित संसाधनों के रूप में देख सकते हैं।
 
-## Rewrite se pehle apna evidence bank banaiye
+## Rewrite से पहले अपना evidence bank बनाइए
 
-Ek rough document mein likhiye ki aapne actually kya kiya, kis tool se kiya, kis context mein kiya aur uska kaunsa result verify kar sakte hain. Fresher ke liye class project, internship, volunteering aur family business ka genuine work relevant ho sakta hai. Job switcher ke liye work samples aur approved performance notes useful ho sakte hain, lekin company secrets copy mat kariye.
+एक rough document में लिखिए कि आपने असल में क्या किया, किस tool से किया, किस संदर्भ में किया और उसका कौन-सा परिणाम verify कर सकते हैं। फ्रेशर के लिए class project, internship, volunteering और परिवार के व्यवसाय का असली काम प्रासंगिक हो सकता है। नौकरी बदलने वाले के लिए work samples और approved performance notes उपयोगी हो सकते हैं, लेकिन company के रहस्य copy मत कीजिए।
 
-### Facts ko teen groups mein rakhiye
+### तथ्यों को तीन समूहों में रखिए
 
-Confirmed facts alag, approximate memories alag aur unknown results alag rakhein. Agar aapko yaad nahi ki kitne tickets handle kiye, toh AI se number generate na karwaiye. Result ko qualitative language mein describe kar sakte hain: pending requests ko track karne ke liye shared log banaya. Har bullet ko percentage ya rupee figure dena compulsory nahi hai.
+Confirm किए तथ्य अलग, अनुमानित यादें अलग और अज्ञात परिणाम अलग रखें। अगर आपको याद नहीं कि कितने tickets संभाले, तो AI से number न बनवाइए। परिणाम को गुणात्मक भाषा में बता सकते हैं: pending requests को track करने के लिए shared log बनाया। हर bullet को percentage या रुपये का आँकड़ा देना अनिवार्य नहीं है।
 
-Copy prompt: Main neeche apne actual tasks de raha hoon. Inhe resume bullets mein rewrite karne se pehle missing context ke paanch questions poochho. Koi achievement, number, tool ya responsibility invent mat karo. Agar outcome available nahi hai toh action aur scope par focus karo. Mere contribution aur team ke contribution ko clearly alag rakho.
+कॉपी करने योग्य prompt: मैं नीचे अपने असली काम दे रहा हूँ। इन्हें रिज़्यूमे bullets में rewrite करने से पहले ग़ायब संदर्भ के पाँच प्रश्न पूछो। कोई उपलब्धि, number, tool या ज़िम्मेदारी invent मत करो। अगर परिणाम उपलब्ध नहीं है तो action और scope पर ध्यान दो। मेरे योगदान और team के योगदान को स्पष्ट रूप से अलग रखो।
 
-## Freshers: weak project lines ko specific banaiye
+## फ्रेशर्स: कमज़ोर project lines को विशिष्ट बनाइए
 
-### Example: college web project
+### उदाहरण: college web project
 
-Before: College project mein website banayi aur team ke saath kaam kiya. Is line mein project ka purpose, candidate ka role aur actual implementation clear nahi hai. Recruiter ko samajh nahi aata ki aapne coding ki, design banaya ya sirf presentation diya. Rewrite se pehle apna contribution identify karna zaroori hai.
+पहले: College project में website बनाई और team के साथ काम किया। इस line में project का उद्देश्य, उम्मीदवार की भूमिका और असली implementation स्पष्ट नहीं है। Recruiter को समझ नहीं आता कि आपने coding की, design बनाया या सिर्फ़ presentation दिया। Rewrite से पहले अपना योगदान पहचानना ज़रूरी है।
 
-After: College library project ke liye book search interface banaya, JavaScript se title filtering implement ki aur team ke test cases ke basis par empty search handling sudhari. Yeh example tabhi use karein jab aapne sach mein yeh kaam kiya ho. Agar database teammate ne banaya tha, toh poori application develop karne ka claim apne naam na likhiye.
+बाद में: College library project के लिए book search interface बनाया, JavaScript से title filtering implement की और team के test cases के आधार पर empty search handling सुधारी। यह उदाहरण तभी उपयोग करें जब आपने सच में यह काम किया हो। अगर database teammate ने बनाया था, तो पूरी application develop करने का दावा अपने नाम न लिखिए।
 
-### Example: volunteer coordination
+### उदाहरण: volunteer coordination
 
-Before: College event organise kiya aur communication skills improve ki. After: College event ke volunteer shifts ko shared spreadsheet mein organise kiya aur schedule changes ke liye common update message draft kiya. Nayi line abstract quality ke bajay actual behaviour dikhati hai. Agar attendance ya participants ka verified count hai toh add kar sakte hain; warna bina number ke bhi line specific hai.
+पहले: College event आयोजित किया और communication skills सुधारीं। बाद में: College event के volunteer shifts को shared spreadsheet में व्यवस्थित किया और schedule बदलावों के लिए साझा update संदेश draft किया। नई line अमूर्त गुण के बजाय असली व्यवहार दिखाती है। अगर attendance या participants की verified संख्या है तो जोड़ सकते हैं; वरना बिना number के भी line विशिष्ट है।
 
-Ek aur copy prompt: In project notes se teen concise bullets banao. Har bullet mein ek main action rakho. Team leadership tabhi likho jab notes mein uska evidence ho. Beginner-level contribution ko senior-level architecture language mein mat badlo. Aakhri mein batao ki interview mein mujhe kaunse implementation details explain karne aane chahiye.
+एक और कॉपी करने योग्य prompt: इन project notes से तीन संक्षिप्त bullets बनाओ। हर bullet में एक मुख्य action रखो। Team leadership तभी लिखो जब notes में उसका evidence हो। Beginner-स्तर के योगदान को senior-स्तर की architecture भाषा में मत बदलो। अंत में बताओ कि interview में मुझे कौन-से implementation details समझाने आने चाहिए।
 
-## Job switchers: responsibility ko contribution mein badliye
+## नौकरी बदलने वाले: ज़िम्मेदारी को योगदान में बदलिए
 
-### Example: customer support work
+### उदाहरण: customer support का काम
 
-Before: Customer queries handle karta tha aur reports banata tha. After: Customer enquiries ko issue type ke hisaab se log kiya, unresolved cases ko supervisor tak escalate kiya aur shift handover ke liye pending list maintain ki. Yeh rewrite process aur ownership dikhata hai, bina fake satisfaction score ya response-time improvement add kiye.
+पहले: Customer queries संभालता था और reports बनाता था। बाद में: Customer enquiries को issue type के हिसाब से log किया, अनसुलझे cases को supervisor तक escalate किया और shift handover के लिए pending list बनाए रखी। यह rewrite प्रक्रिया और ownership दिखाता है, बिना fake satisfaction score या response-time सुधार जोड़े।
 
-### Example: operations aur accounts support
+### उदाहरण: operations और accounts support
 
-Before: Invoices aur vendors manage kiye. After: Vendor invoices ko purchase records se match kiya, mismatched entries ko review ke liye flag kiya aur payment follow-up sheet update ki. Agar aap approval authority nahi the, toh approved payments likhna misleading hoga. Assisted, reviewed aur approved jaise verbs responsibility ke alag levels dikhate hain.
+पहले: Invoices और vendors manage किए। बाद में: Vendor invoices को purchase records से मिलाया, mismatched entries को review के लिए flag किया और payment follow-up sheet update की। अगर आप approval authority नहीं थे, तो "approved payments" लिखना भ्रामक होगा। Assisted, reviewed और approved जैसे verbs ज़िम्मेदारी के अलग स्तर दिखाते हैं।
 
-AI kabhi routine work ko transformed, revolutionised ya spearheaded jaisi inflated language de deta hai. Simple verbs zyada credible ho sakte hain: checked, drafted, tracked, tested, reconciled. Career switch mein transferable skills dikhaiye, lekin purane role ko naya designation mat banaiye. Sales support ka experience valuable hai; use fictional product manager experience banana zaroori nahi.
+AI कभी-कभी नियमित काम को transformed, revolutionised या spearheaded जैसी बढ़ा-चढ़ाकर कही भाषा दे देता है। सरल verbs ज़्यादा विश्वसनीय हो सकते हैं: checked, drafted, tracked, tested, reconciled। Career switch में transferable skills दिखाइए, लेकिन पुरानी भूमिका को नया designation मत बनाइए। Sales support का अनुभव मूल्यवान है; उसे काल्पनिक product manager अनुभव बनाना ज़रूरी नहीं।
 
-## Har job post ke liye targeted version banaiye
+## हर job post के लिए लक्षित version बनाइए
 
-Job description ko requirements ki list mein badaliye: essential skills, daily work, preferred experience aur application instructions. Phir apne evidence bank se matching facts chuniye. Jis skill ka evidence nahi hai, use gap maaniye. AI ko keyword stuffing ka kaam dene ke bajay relevant experience ka order aur wording improve karne ko kahiye.
+Job description को आवश्यकताओं की सूची में बदलिए: अनिवार्य skills, रोज़ का काम, पसंदीदा अनुभव और application निर्देश। फिर अपने evidence bank से मेल खाते तथ्य चुनिए। जिस skill का evidence नहीं है, उसे कमी मानिए। AI को keyword stuffing का काम देने के बजाय प्रासंगिक अनुभव का क्रम और शब्दावली सुधारने को कहिए।
 
-Copy prompt: Yeh job description aur mere verified experience notes hain. Har major requirement ke saamne matching evidence ya no evidence likho. Sirf supported requirements ke liye bullets suggest karo. Job post ki wording copy mat karo. Mere paas jo skill nahi hai use skills section mein add mat karo, aur missing requirements ko learning gaps ke roop mein alag batao.
+कॉपी करने योग्य prompt: यह job description और मेरे verified अनुभव notes हैं। हर मुख्य आवश्यकता के सामने मेल खाता evidence या "no evidence" लिखो। सिर्फ़ समर्थित आवश्यकताओं के लिए bullets सुझाओ। Job post की शब्दावली copy मत करो। मेरे पास जो skill नहीं है उसे skills section में मत जोड़ो, और ग़ायब आवश्यकताओं को सीखने की कमियों के रूप में अलग बताओ।
 
-Maan lijiye ek operations role spreadsheet tracking par focus karta hai aur doosra customer communication par. Pehle version mein reconciliation aur tracking bullets ko upar rakhiye; doosre mein query handling aur escalation ko. Facts same rahenge, emphasis badlega. Har application ke liye poora career history dobara invent karna tailoring nahi hai. Employer ke requested file format aur submission instructions ko priority dijiye.
+मान लीजिए एक operations भूमिका spreadsheet tracking पर ध्यान देती है और दूसरी customer communication पर। पहले version में reconciliation और tracking bullets को ऊपर रखिए; दूसरे में query handling और escalation को। तथ्य वही रहेंगे, ज़ोर बदलेगा। हर application के लिए पूरा career इतिहास दोबारा invent करना tailoring नहीं है। Employer के माँगे file format और submission निर्देशों को प्राथमिकता दीजिए।
 
-## Final wording ka interview test kariye
+## अंतिम शब्दावली का interview test कीजिए
 
-Har rewritten bullet ko zor se padhkar teen sawaal poochhiye: maine exactly kya kiya, kaise kiya, aur iska evidence kya hai? Agar aap explanation nahi de sakte, toh bullet simplify kariye. Technical term sirf impressive lagne ke liye mat rakhiye. Interviewer us term se related practical example pooch sakta hai.
+हर rewritten bullet को ज़ोर से पढ़कर तीन सवाल पूछिए: मैंने ठीक क्या किया, कैसे किया, और इसका evidence क्या है? अगर आप व्याख्या नहीं दे सकते, तो bullet सरल कीजिए। Technical term सिर्फ़ प्रभावशाली लगने के लिए मत रखिए। Interviewer उस term से संबंधित व्यावहारिक उदाहरण पूछ सकता है।
 
-AI Chat (/chat) mein anonymised bullets dekar mock follow-up questions maang sakte hain. Company name, client details aur confidential values hata dijiye. Prompt rakhiye: In bullets ko dekhkar interviewer ke possible clarification questions likho. Mere liye answers invent mat karo. Jo claims vague ya overconfident hain unhe identify karo aur safer alternatives suggest karo.
+AI Chat (/chat) में anonymised bullets देकर mock follow-up प्रश्न माँग सकते हैं। Company का नाम, client details और गोपनीय मान हटा दीजिए। Prompt रखिए: इन bullets को देखकर interviewer के संभावित clarification प्रश्न लिखो। मेरे लिए जवाब invent मत करो। जो दावे अस्पष्ट या अतिआत्मविश्वासी हैं उन्हें पहचानो और सुरक्षित विकल्प सुझाओ।
 
-## Submit karne se pehle final checklist
+## Submit करने से पहले अंतिम checklist
 
-Resume Builder (/resume) mein available options dekhiye, lekin final exported file khud kholkar check karein. Kisi tool ka score interview ya ATS selection guarantee nahi hota. Ek master resume aur har application ka clearly named version rakhna useful hai. Isse recruiter ki call aane par aapko pata rahega ki kis company ko kaunsa version bheja tha.
+Resume Builder (/resume) में उपलब्ध विकल्प देखिए, लेकिन अंतिम exported file ख़ुद खोलकर जाँचें। किसी tool का score interview या ATS selection की गारंटी नहीं होता। एक master रिज़्यूमे और हर application का स्पष्ट नाम वाला version रखना उपयोगी है। इससे recruiter की call आने पर आपको पता रहेगा कि किस company को कौन-सा version भेजा था।
 
-- Har number ke liye reliable source ya personal record hai.
-- Team result ko personal achievement ke roop mein nahi likha.
-- Dates, designation aur education documents se match karte hain.
-- Required keywords sirf genuine skills ke liye use hue hain.
-- Contact details aur file opening manually check ki hai.
-- PDF se text copy karke reading order dekha hai.
-- Har bullet par interview mein concrete example de sakte hain.
+- हर number के लिए विश्वसनीय source या निजी record है।
+- Team के परिणाम को निजी उपलब्धि के रूप में नहीं लिखा।
+- Dates, designation और शिक्षा documents से मेल खाते हैं।
+- आवश्यक keywords सिर्फ़ असली skills के लिए उपयोग हुए हैं।
+- Contact details और file खुलना manually जाँचा है।
+- PDF से text copy करके reading order देखा है।
+- हर bullet पर interview में ठोस उदाहरण दे सकते हैं।
 
-Final pass mein spelling ke saath consistency bhi dekhiye: current role ke liye present tense aur completed work ke liye past tense, jahan appropriate ho. Friend ya mentor se ek plain-language review maangiye. Agar unhe contribution samajh nahi aata, toh aur adjectives jodne ke bajay sentence chhota aur specific kariye. Honest clarity resume ki sabse useful editing priority hai.
+अंतिम pass में spelling के साथ निरंतरता भी देखिए: वर्तमान भूमिका के लिए present tense और पूरे हुए काम के लिए past tense, जहाँ उपयुक्त हो। दोस्त या mentor से एक सरल-भाषा review माँगिए। अगर उन्हें योगदान समझ नहीं आता, तो और adjectives जोड़ने के बजाय वाक्य छोटा और विशिष्ट कीजिए। ईमानदार स्पष्टता रिज़्यूमे की सबसे उपयोगी editing प्राथमिकता है।
 
-## Nishkarsh
+## निष्कर्ष
 
-AI se strong resume likhne ka tareeka fake achievements banana nahi, verified work ko clear language dena hai. Evidence bank banaiye, examples ko apni reality ke hisaab se rewrite kariye, job post ke liye emphasis badliye aur checklist se final version check kariye. Har line aisi ho jise aap interview mein confidently explain kar sakein.`,
+AI से मज़बूत रिज़्यूमे लिखने का तरीका fake उपलब्धियाँ बनाना नहीं, verified काम को स्पष्ट भाषा देना है। Evidence bank बनाइए, उदाहरणों को अपनी वास्तविकता के हिसाब से rewrite कीजिए, job post के लिए ज़ोर बदलिए और checklist से अंतिम version जाँचिए। हर line ऐसी हो जिसे आप interview में आत्मविश्वास से समझा सकें।`,
   ),
   G(
-    "AI for Small Businesses: A Practical Playbook for Kirana Stores, Boutiques and Local Services",
-    "Practical AI uses for small Indian businesses: customer replies, offers, posters, invoices and daily records, with cost and privacy checks.",
+    "छोटे व्यवसायों के लिए AI: किराना दुकानों, बुटीक और स्थानीय सेवाओं के लिए व्यावहारिक मार्गदर्शिका",
+    "छोटे भारतीय व्यवसायों के लिए व्यावहारिक AI उपयोग: customer जवाब, offers, posters, invoices और रोज़ के records, लागत और privacy जाँच के साथ।",
     "Artificial Intelligence",
     "2026-11-09",
     6,
-    `Kirana store, boutique ya local repair service mein AI ka useful role glamorous nahi hota. Aksar asli kaam hai baar baar aane wale sawaalon ka draft reply, festival offer ki saaf copy, invoice ke details organise karna aur stock notes ko readable banana. Owner ko replace karne ke bajay AI roz ke chhote writing aur organising tasks mein madad kar sakta hai.
+    `किराना दुकान, बुटीक या स्थानीय repair service में AI की उपयोगी भूमिका चमक-दमक वाली नहीं होती। अक्सर असली काम है बार-बार आने वाले सवालों का draft जवाब, festival offer की साफ़ copy, invoice के details व्यवस्थित करना और stock notes को पढ़ने योग्य बनाना। मालिक को बदलने के बजाय AI रोज़ के छोटे लेखन और व्यवस्था के कामों में मदद कर सकता है।
 
-Is playbook mein hum low-risk workflows se shuruaat karenge. Bharat AI Sathi ka AI Chat (/chat), Poster Maker (/poster-maker) aur Invoice generator (/invoice) relevant tools ke roop mein explore karein, lekin current options aur terms khud dekhein. **Kisi bhi draft ko customer tak bhejne se pehle owner ki approval zaroor ho**; AI ki galti bhi business ki zimmedari ban sakti hai.
+इस मार्गदर्शिका में हम कम-जोखिम वाले workflows से शुरुआत करेंगे। Bharat AI Sathi का AI Chat (/chat), Poster Maker (/poster-maker) और Invoice generator (/invoice) संबंधित tools के रूप में देखें, लेकिन वर्तमान विकल्प और शर्तें ख़ुद देखें। **किसी भी draft को customer तक भेजने से पहले मालिक की approval ज़रूर हो**; AI की ग़लती भी व्यवसाय की ज़िम्मेदारी बन सकती है।
 
-## Pehle business ki ek verified information sheet banaiye
+## पहले व्यवसाय की एक verified जानकारी sheet बनाइए
 
-Business name, opening hours, delivery area, return policy, available services aur verified prices ek simple sheet mein rakhiye. Har entry ke saath update date likhna useful hai. AI ko yahi approved information dijiye. Agar blouse stitching ka delivery time har order par depend karta hai, toh fixed deadline sheet mein mat likhiye. Jis baat par confirmation chahiye, use clearly conditional rakhein.
+व्यवसाय का नाम, खुलने का समय, delivery क्षेत्र, return policy, उपलब्ध सेवाएँ और verified कीमतें एक सरल sheet में रखिए। हर entry के साथ update date लिखना उपयोगी है। AI को यही approved जानकारी दीजिए। अगर blouse stitching का delivery समय हर order पर निर्भर करता है, तो fixed deadline sheet में मत लिखिए। जिस बात पर confirmation चाहिए, उसे स्पष्ट रूप से शर्त के साथ रखिए।
 
-### Kirana ke liye WhatsApp reply workflow
+### किराना के लिए WhatsApp जवाब workflow
 
-Customer poochta hai ki koi item available hai ya delivery hogi. AI se sirf draft banwaiye, stock ka final jawab actual shelf ya register dekhkar dijiye. Prompt: Is enquiry ka polite Roman Hindi reply banao. Availability abhi check honi hai. Customer ka naam ya address repeat mat karo. Confirmation ke bina delivery time, discount ya payment demand add mat karo.
+Customer पूछता है कि कोई item उपलब्ध है या delivery होगी। AI से सिर्फ़ draft बनवाइए, stock का अंतिम जवाब असली shelf या register देखकर दीजिए। Prompt: इस पूछताछ का विनम्र Roman Hindi जवाब बनाओ। उपलब्धता अभी जाँचनी है। Customer का नाम या पता दोहराओ मत। Confirmation के बिना delivery समय, discount या payment की माँग मत जोड़ो।
 
-Manual copy-and-send workflow se shuru karna safer hai. AI Chat par draft banana WhatsApp ke saath automatic integration hone ka claim nahi hai. Agar kabhi external automation use karein, toh platform policies, customer consent aur wrong-message recovery process samajhiye. Customer ki full chat history upload karne ke bajay sirf minimum relevant question anonymise karke use kariye.
+Manual copy-and-send workflow से शुरू करना ज़्यादा सुरक्षित है। AI Chat पर draft बनाना WhatsApp के साथ automatic integration होने का दावा नहीं है। अगर कभी बाहरी automation उपयोग करें, तो platform policies, customer की सहमति और ग़लत-संदेश सुधार प्रक्रिया समझिए। Customer की पूरी chat history upload करने के बजाय सिर्फ़ न्यूनतम प्रासंगिक प्रश्न anonymise करके उपयोग कीजिए।
 
-### Boutique ke liye order clarification
+### बुटीक के लिए order स्पष्टीकरण
 
-Boutique mein measurement, fabric aur trial dates sensitive ya changeable ho sakti hain. AI se checklist banwa sakte hain: design reference mila, fabric customer dega ya shop, fitting appointment confirm hua ya nahi. Kisi customer ka body measurement public chat mein paste na karein. Reply mein appointment ko proposed ya confirmed clearly likhiye, warna unnecessary disagreement ho sakta hai.
+बुटीक में measurement, fabric और trial dates संवेदनशील या बदलने योग्य हो सकती हैं। AI से checklist बनवा सकते हैं: design reference मिला, fabric customer देगा या दुकान, fitting appointment confirm हुआ या नहीं। किसी customer का body measurement सार्वजनिक chat में paste न करें। जवाब में appointment को proposed या confirmed स्पष्ट लिखिए, वरना अनावश्यक असहमति हो सकती है।
 
-### Local services ke liye quotation response
+### स्थानीय सेवाओं के लिए quotation जवाब
 
-Repair technician ya home service provider AI se inspection ke pehle generic response draft kar sakta hai. Prompt mein likhiye ki final quote site inspection aur parts availability par depend karega. AI ko fictional warranty, fixed repair success ya guaranteed arrival time add karne na dein. Customer ko estimate aur final approved bill ka farq samjhana trust ke liye important hai.
+Repair technician या home service provider AI से inspection से पहले का सामान्य जवाब draft कर सकता है। Prompt में लिखिए कि अंतिम quote site inspection और parts की उपलब्धता पर निर्भर करेगा। AI को काल्पनिक warranty, fixed repair सफलता या guaranteed आगमन समय जोड़ने न दें। Customer को estimate और अंतिम approved bill का फ़र्क़ समझाना भरोसे के लिए महत्वपूर्ण है।
 
-## Festival posters: pehle offer, phir design
+## Festival posters: पहले offer, फिर design
 
-Poster banane se pehle offer ka actual business decision lijiye: kis item par, kitne din, kya exclusions aur stock condition kya hai. AI se catchy headline maangna aasaan hai, lekin unclear offer customer complaints la sakta hai. Poster Maker (/poster-maker) ke available options check karein aur final creative mein phone number, address, dates aur spelling manually verify karein.
+Poster बनाने से पहले offer का असली व्यावसायिक निर्णय लीजिए: किस item पर, कितने दिन, क्या exclusions हैं और stock की शर्त क्या है। AI से आकर्षक headline माँगना आसान है, लेकिन अस्पष्ट offer customer शिकायतें ला सकता है। Poster Maker (/poster-maker) के उपलब्ध विकल्प जाँचें और अंतिम creative में phone number, पता, dates और spelling manually verify करें।
 
-Copy prompt: Hamari boutique ke festival announcement ke liye teen short headline options do. Koi discount percentage mat banao. Offer details ke liye placeholder rakho. Tone warm ho, false urgency ya guaranteed best price jaise claims na ho. Aakhir mein mujhe kaunsi business details confirm karni hain unki short checklist do.
+कॉपी करने योग्य prompt: हमारे बुटीक के festival announcement के लिए तीन छोटे headline विकल्प दो। कोई discount percentage मत बनाओ। Offer details के लिए placeholder रखो। लहजा गर्मजोशी भरा हो, झूठी जल्दबाज़ी या guaranteed best price जैसे दावे न हों। अंत में मुझे कौन-सी व्यावसायिक जानकारी confirm करनी है उसकी छोटी checklist दो।
 
-- Price aur offer owner ne approve kiya hai.
-- Validity aur exclusions clearly readable hain.
-- Photo use karne ka permission ya right hai.
-- Contact details aur shop timing current hain.
-- Language customer base ke liye natural hai.
+- कीमत और offer मालिक ने approve किया है।
+- वैधता और exclusions स्पष्ट रूप से पढ़ने योग्य हैं।
+- Photo उपयोग करने की अनुमति या अधिकार है।
+- Contact details और दुकान का समय वर्तमान हैं।
+- भाषा customer आधार के लिए स्वाभाविक है।
 
-## Invoices: AI ko accountant mat samajhiye
+## Invoices: AI को accountant मत समझिए
 
-Invoice generator (/invoice) se available invoice workflow dekhiye. Business details, item description, quantity aur approved rates reliable records se bhariye. AI rough service notes ko clean descriptions mein badal sakta hai, lekin tax applicability, GST treatment aur mandatory fields guess nahi karne chahiye. Relevant compliance ke liye accountant ya qualified adviser se confirm karein.
+Invoice generator (/invoice) से उपलब्ध invoice workflow देखिए। व्यवसाय के details, item विवरण, मात्रा और approved rates विश्वसनीय records से भरिए। AI rough service notes को साफ़ विवरणों में बदल सकता है, लेकिन tax लागू होना, GST treatment और अनिवार्य fields अनुमान नहीं लगाने चाहिए। संबंधित अनुपालन के लिए accountant या योग्य सलाहकार से confirm करें।
 
-Agar customer ne advance diya hai, toh payment record se amount milaiye. Subtotal, discount, applicable tax aur balance ko independently calculate kariye. AI ke likhe total ko final proof mat maaniye. Invoice numbering aur correction ka consistent process rakhiye, taaki staff duplicate bill na bheje. Customer bank details ya unnecessary identity information prompt mein dene ki zaroorat nahi hai.
+अगर customer ने advance दिया है, तो payment record से राशि मिलाइए। Subtotal, discount, लागू tax और balance स्वतंत्र रूप से गणना कीजिए। AI के लिखे कुल को अंतिम प्रमाण मत मानिए। Invoice numbering और सुधार की निरंतर प्रक्रिया रखिए, ताकि staff duplicate bill न भेजे। Customer के bank details या अनावश्यक पहचान जानकारी prompt में देने की ज़रूरत नहीं है।
 
-Ek practical daily routine hai: staff rough order note likhe, owner details verify kare, phir invoice draft prepare ho. Send karne se pehle item names aur units check hon. Kilogram aur packet, per piece aur per pair ka mismatch chhota lag sakta hai, par payment dispute bana sakta hai. Final invoice copy apne authorised business records mein rakhein.
+एक व्यावहारिक रोज़ की routine है: staff rough order note लिखे, मालिक details verify करे, फिर invoice draft तैयार हो। भेजने से पहले item नाम और units जाँचें। Kilogram और packet, per piece और per pair का mismatch छोटा लग सकता है, पर payment विवाद बना सकता है। अंतिम invoice copy अपने authorised व्यावसायिक records में रखें।
 
-## Google Business Profile posts ko factual rakhiye
+## Google Business Profile posts को तथ्यात्मक रखिए
 
-Google Business Profile par post karne ke liye AI se caption ideas le sakte hain. Profile manage karne ki access aur posting ka actual step alag hai; generated caption khud publish nahi hota. Current content policies aur available post options Google ke official help pages par check karein. Seasonal hours ya temporary closure ki information actual schedule se match honi chahiye.
+Google Business Profile पर post करने के लिए AI से caption विचार ले सकते हैं। Profile manage करने की access और posting का असली step अलग है; बना हुआ caption ख़ुद publish नहीं होता। वर्तमान content policies और उपलब्ध post विकल्प Google के आधिकारिक help pages पर जाँचें। मौसमी समय या अस्थायी बंद की जानकारी असली schedule से मेल खानी चाहिए।
 
-Prompt: Hamari repair shop Sunday ko band rahegi. Monday se regular timing hogi. Is update ka short Hindi aur English draft do. Koi extra service, discount ya location detail invent mat karo. Customer ko inconvenience ke liye polite acknowledgement do, lekin emergency support ka promise mat karo kyunki woh available nahi hai.
+Prompt: हमारी repair दुकान Sunday को बंद रहेगी। Monday से नियमित समय होगा। इस update का छोटा हिंदी और English draft दो। कोई अतिरिक्त सेवा, discount या location detail invent मत करो। Customer को असुविधा के लिए विनम्र acknowledgement दो, लेकिन emergency support का वादा मत करो क्योंकि वह उपलब्ध नहीं है।
 
-Fake customer reviews, fabricated testimonials aur competitor ke khilaaf claims se bachiye. Real customer feedback ka public reply likhte waqt personal order details expose na karein. Negative review par defensive response ke bajay issue acknowledge kariye aur private resolution channel dijiye. Refund ya replacement tabhi promise karein jab business ne approve kiya ho.
+Fake customer reviews, बनाए गए testimonials और प्रतिस्पर्धी के ख़िलाफ़ दावों से बचिए। असली customer feedback का सार्वजनिक जवाब लिखते समय निजी order details उजागर न करें। नकारात्मक review पर रक्षात्मक जवाब के बजाय समस्या स्वीकार कीजिए और निजी समाधान channel दीजिए। Refund या replacement तभी वादा करें जब व्यवसाय ने approve किया हो।
 
-## Inventory notes: text saaf karein, stock verify karein
+## Inventory notes: text साफ़ करें, stock verify करें
 
-AI handwritten ya rough stock notes ki wording organise karne mein help kar sakta hai, lekin available input features pehle check karein. Actual quantity register, billing system ya physical count se confirm honi chahiye. Missing unit, duplicate item aur unclear product variant ko guess karke fill karwana dangerous hai. Inventory decision ke liye generated summary ko source records ka replacement mat banaiye.
+AI हस्तलिखित या rough stock notes की शब्दावली व्यवस्थित करने में मदद कर सकता है, लेकिन उपलब्ध input features पहले जाँचें। असली मात्रा register, billing system या physical count से confirm होनी चाहिए। ग़ायब unit, duplicate item और अस्पष्ट product variant को अनुमान से भरवाना ख़तरनाक है। Inventory निर्णय के लिए बने-बनाए सारांश को source records का विकल्प मत बनाइए।
 
-- Item ka exact naam aur size alag note karein.
-- Damaged aur saleable stock ko separate rakhein.
-- Unclear quantity ke saamne recheck likhein.
-- Supplier order owner ki approval ke baad bhejein.
+- Item का exact नाम और size अलग नोट करें।
+- ख़राब और बिकने योग्य stock अलग रखें।
+- अस्पष्ट मात्रा के सामने recheck लिखें।
+- Supplier order मालिक की approval के बाद भेजें।
 
-## Costs aur rollout ka sensible tareeka
+## लागत और rollout का समझदारी भरा तरीका
 
-Free tools mein usage caps, watermarks, export restrictions ya other conditions ho sakti hain; current details official pages par confirm karein. Paid plan lene se pehle ek workflow ko kuch din manually test kariye. Subscription ke alawa staff training, editing time aur privacy controls bhi cost hain. Sirf generated messages ki quantity ko productivity mat samajhiye.
+Free tools में usage caps, watermarks, export प्रतिबंध या अन्य शर्तें हो सकती हैं; वर्तमान विवरण आधिकारिक pages पर confirm करें। Paid plan लेने से पहले एक workflow को कुछ दिन manually जाँचिए। Subscription के अलावा staff training, editing समय और privacy नियंत्रण भी लागत हैं। सिर्फ़ बने संदेशों की मात्रा को उत्पादकता मत समझिए।
 
-Ek notebook mein task, draft banane ka time, correction ka time aur final issue note kariye. Agar AI drafts baar baar wrong price add karte hain, toh prompt aur source sheet sudhariye. Sensitive billing ya customer disputes par automation badhane se pehle human review rakhiye. Pehle ek staff member ko approved templates sikhana, poori shop ko naye tools dene se easier ho sakta hai.
+एक notebook में काम, draft बनाने का समय, सुधार का समय और अंतिम समस्या नोट कीजिए। अगर AI drafts बार-बार ग़लत कीमत जोड़ते हैं, तो prompt और source sheet सुधारिए। संवेदनशील billing या customer विवादों पर automation बढ़ाने से पहले human review रखिए। पहले एक staff सदस्य को approved templates सिखाना, पूरी दुकान को नए tools देने से आसान हो सकता है।
 
-## Nishkarsh
+## निष्कर्ष
 
-Small business mein AI ka best use clear drafts aur organised information hai, unchecked promises nahi. Verified sheet se kaam shuru kariye, customer data kam share kariye aur har outward message approve kariye. Ek useful workflow reliable ho jaaye, tabhi agla add karein. Business ka trust kisi bhi generated shortcut se zyada valuable hai.`,
+छोटे व्यवसाय में AI का सर्वश्रेष्ठ उपयोग स्पष्ट drafts और व्यवस्थित जानकारी है, बिना जाँचे वादे नहीं। Verified sheet से काम शुरू कीजिए, customer data कम share कीजिए और हर बाहरी संदेश approve कीजिए। एक उपयोगी workflow विश्वसनीय हो जाए, तभी अगला जोड़ें। व्यवसाय का भरोसा किसी भी बने-बनाए shortcut से ज़्यादा मूल्यवान है।`,
   ),
   G(
-    "Government Schemes Explained: PM Kisan, Ayushman Bharat, PMAY, Mudra and Sukanya Samriddhi",
-    "A plain-language overview of major Indian government schemes, who they help, and where to check eligibility on official portals.",
+    "सरकारी योजनाएँ समझें: PM Kisan, Ayushman Bharat, PMAY, Mudra और Sukanya Samriddhi",
+    "प्रमुख भारतीय सरकारी योजनाओं का सरल भाषा में परिचय, वे किसकी मदद करती हैं, और आधिकारिक portals पर पात्रता कहाँ जाँचें।",
     "Government Services",
     "2026-11-08",
     6,
-    `PM Kisan, Ayushman Bharat, PMAY, Mudra aur Sukanya Samriddhi alag needs ke liye hain. Koi farming households ke liye income support se juda hai, koi eligible families ke hospital care se, koi housing, business credit ya girl child savings se. Inhe ek hi tarah ki free money scheme samajhna sabse pehli galti hai. Sahi scheme samajhne ke baad hi eligibility aur application route check karein.
+    `PM Kisan, Ayushman Bharat, PMAY, Mudra और Sukanya Samriddhi अलग-अलग ज़रूरतों के लिए हैं। कोई खेती करने वाले परिवारों के लिए आय सहायता से जुड़ी है, कोई पात्र परिवारों के अस्पताल इलाज से, कोई आवास, व्यवसाय ऋण या बालिका बचत से। इन्हें एक ही तरह की मुफ़्त धनराशि वाली योजना समझना सबसे पहली ग़लती है। सही योजना समझने के बाद ही पात्रता और application का रास्ता जाँचें।
 
-**Bharat AI Sathi government website nahi hai.** Government Services (/gov) aur Eligibility Checker (/gov/eligibility) ko initial information ke liye explore kar sakte hain, lekin inka output official eligibility approval nahi hai. Scheme rules, benefits, income limits, dates, documents aur local implementation badal sakte hain. Apply karne se pehle current conditions relevant official portal aur authorised office se verify karna zaroori hai.
+**Bharat AI Sathi सरकारी website नहीं है।** Government Services (/gov) और Eligibility Checker (/gov/eligibility) को शुरुआती जानकारी के लिए देख सकते हैं, लेकिन इनका output आधिकारिक पात्रता approval नहीं है। योजना के नियम, लाभ, आय सीमाएँ, dates, documents और स्थानीय कार्यान्वयन बदल सकते हैं। Apply करने से पहले वर्तमान शर्तें संबंधित आधिकारिक portal और authorised office से verify करना ज़रूरी है।
 
-## PM Kisan: eligible landholding farmer families ke liye
+## PM Kisan: पात्र भूमिधारक किसान परिवारों के लिए
 
-PM-KISAN ka broad purpose eligible landholding farmer families ko financial income support dena hai. Har farmer automatically eligible nahi hota; family definition, land records aur exclusion categories matter karte hain. Tenant farming ya kisi aur ki land cultivate karna apne aap beneficiary status establish nahi karta. Apni specific situation ko current official guidelines ke against check kariye.
+PM-KISAN का व्यापक उद्देश्य पात्र भूमिधारक किसान परिवारों को वित्तीय आय सहायता देना है। हर किसान स्वतः पात्र नहीं होता; परिवार की परिभाषा, भूमि records और बहिष्करण श्रेणियाँ मायने रखती हैं। किराये पर खेती करना या किसी और की भूमि पर खेती करना अपने आप लाभार्थी स्थिति स्थापित नहीं करता। अपनी विशेष स्थिति को वर्तमान आधिकारिक दिशानिर्देशों के अनुसार जाँचिए।
 
-### Documents aur official application route
+### Documents और आधिकारिक application रास्ता
 
-Aam taur par Aadhaar, bank account details, mobile number aur landholding records relevant hote hain. Exact document list aur verification process PM-KISAN portal pmkisan.gov.in par dekhiye. New Farmer Registration, beneficiary status aur e-KYC se related current instructions official portal par follow karein. Zaroorat pade toh authorised CSC ya local agriculture office se help lein; receipt sambhal kar rakhein.
+आम तौर पर Aadhaar, bank account details, mobile number और भूमिधारण records प्रासंगिक होते हैं। Exact document सूची और verification प्रक्रिया PM-KISAN portal pmkisan.gov.in पर देखिए। New Farmer Registration, लाभार्थी स्थिति और e-KYC से संबंधित वर्तमान निर्देश आधिकारिक portal पर follow कीजिए। ज़रूरत पड़े तो authorised CSC या स्थानीय कृषि कार्यालय से मदद लें; रसीद सँभालकर रखें।
 
-Common mistakes mein Aadhaar aur bank naam ka mismatch, outdated land entry aur incomplete required verification shamil ho sakte hain. Payment na aane par turant naya duplicate registration karna solution nahi hai. Pehle status aur rejection ya pending reason dekhiye. Agent ke guaranteed instalment claim par bharosa mat kariye, aur OTP khud enter karein.
+आम ग़लतियों में Aadhaar और bank नाम का mismatch, पुरानी भूमि entry और अधूरी आवश्यक verification शामिल हो सकती हैं। Payment न आने पर तुरंत नया duplicate registration करना समाधान नहीं है। पहले स्थिति और अस्वीकृति या pending का कारण देखिए। Agent के guaranteed किस्त के दावे पर भरोसा मत कीजिए, और OTP ख़ुद enter कीजिए।
 
-## Ayushman Bharat: PM-JAY aur health coverage samajhiye
+## Ayushman Bharat: PM-JAY और स्वास्थ्य कवरेज समझिए
 
-Ayushman Bharat ke alag components hain; yahan focus Pradhan Mantri Jan Arogya Yojana, ya PM-JAY, par hai. Yeh eligible beneficiaries ko empanelled hospitals mein covered treatment ke liye health assurance support deta hai. Isse har hospital ka har bill automatically free nahi hota. Eligibility routes, covered packages aur state arrangements ko official information se samajhna chahiye.
+Ayushman Bharat के अलग-अलग घटक हैं; यहाँ ध्यान Pradhan Mantri Jan Arogya Yojana, या PM-JAY, पर है। यह पात्र लाभार्थियों को empanelled अस्पतालों में covered इलाज के लिए स्वास्थ्य आश्वासन सहायता देती है। इससे हर अस्पताल का हर bill स्वतः मुफ़्त नहीं होता। पात्रता के रास्ते, covered packages और राज्य व्यवस्थाओं को आधिकारिक जानकारी से समझना चाहिए।
 
-### Eligibility aur hospital verification ka route
+### पात्रता और अस्पताल verification का रास्ता
 
-National Health Authority ki official site nha.gov.in aur PM-JAY portal pmjay.gov.in se authorised beneficiary services tak pahunchein. Identity proof, family details aur applicable eligibility documents maange ja sakte hain. Senior citizens ke liye applicable current provisions aur onboarding route bhi official portal par check karein; purani general eligibility list ko har case par apply na karein.
+National Health Authority की आधिकारिक site nha.gov.in और PM-JAY portal pmjay.gov.in से authorised लाभार्थी सेवाओं तक पहुँचें। पहचान प्रमाण, परिवार details और लागू पात्रता documents माँगे जा सकते हैं। वरिष्ठ नागरिकों के लिए लागू वर्तमान प्रावधान और onboarding रास्ता भी आधिकारिक portal पर जाँचें; पुरानी सामान्य पात्रता सूची को हर मामले पर लागू न करें।
 
-Hospital visit se pehle empanelment aur relevant treatment package verify karein. Ayushman desk ya authorised help channel se required documents aur approval process poochhein. Common galti hai card ko unrestricted reimbursement card samajhna, ya non-empanelled facility par coverage assume karna. Emergency mein treatment delay na karein; medical team aur official assistance se available options clarify karein.
+अस्पताल जाने से पहले empanelment और संबंधित इलाज package verify करें। Ayushman desk या authorised सहायता channel से आवश्यक documents और approval प्रक्रिया पूछें। आम ग़लती है card को अप्रतिबंधित reimbursement card समझना, या non-empanelled सुविधा पर coverage मान लेना। Emergency में इलाज में देरी न करें; चिकित्सा team और आधिकारिक सहायता से उपलब्ध विकल्प स्पष्ट करें।
 
-## PMAY: urban aur rural housing routes alag hain
+## PMAY: शहरी और ग्रामीण आवास रास्ते अलग हैं
 
-Pradhan Mantri Awas Yojana eligible households ki housing needs se judi scheme hai. PMAY-Urban 2.0 aur PMAY-Gramin ke eligibility conditions, implementation aur assistance routes alag hain. Benefit ko har applicant ke bank account mein ek fixed cash amount samajhna theek nahi. Location, household situation aur applicable component ke hisaab se process badal sakta hai.
+Pradhan Mantri Awas Yojana पात्र परिवारों की आवास ज़रूरतों से जुड़ी योजना है। PMAY-Urban 2.0 और PMAY-Gramin की पात्रता शर्तें, कार्यान्वयन और सहायता रास्ते अलग हैं। लाभ को हर आवेदक के bank account में एक fixed नकद राशि समझना ठीक नहीं। स्थान, परिवार की स्थिति और लागू घटक के हिसाब से प्रक्रिया बदल सकती है।
 
-### Documents aur kahan se shuruaat karein
+### Documents और कहाँ से शुरुआत करें
 
-Urban applicants PMAY-U ke official portal pmay-urban.gov.in aur usse linked authorised application channels par current instructions dekhein. Rural applicants PMAY-G portal pmayg.nic.in aur gram panchayat ya block office se selection aur verification process samjhein. Aadhaar, family details, bank information, income-related documents aur applicable property or land records relevant ho sakte hain; exact list official route se confirm karein.
+शहरी आवेदक PMAY-U के आधिकारिक portal pmay-urban.gov.in और उससे जुड़े authorised application channels पर वर्तमान निर्देश देखें। ग्रामीण आवेदक PMAY-G portal pmayg.nic.in और gram panchayat या block office से चयन और verification प्रक्रिया समझें। Aadhaar, परिवार details, bank जानकारी, आय-संबंधी documents और लागू संपत्ति या भूमि records प्रासंगिक हो सकते हैं; exact सूची आधिकारिक रास्ते से confirm करें।
 
-Common mistakes mein urban aur rural process mix karna, existing house ownership ki information chhupana aur wrong household details dena shamil hain. Application bhar dena allotment ya sanction ki guarantee nahi hai. Rural identification mein local verification aur official lists ka role samjhein. Middleman ko payment karke guaranteed house dilwane ke promise se savdhan rahein.
+आम ग़लतियों में शहरी और ग्रामीण प्रक्रिया मिलाना, मौजूदा घर के स्वामित्व की जानकारी छिपाना और ग़लत परिवार details देना शामिल हैं। Application भर देना आवंटन या sanction की गारंटी नहीं है। ग्रामीण पहचान में स्थानीय verification और आधिकारिक सूचियों की भूमिका समझिए। बिचौलिए को payment करके guaranteed घर दिलवाने के वादे से सावधान रहें।
 
-## Mudra: business loan hai, free grant nahi
+## Mudra: व्यवसाय ऋण है, मुफ़्त अनुदान नहीं
 
-Pradhan Mantri Mudra Yojana eligible small business activities ke liye institutional credit se judi hai. Iska broad purpose income-generating micro enterprises ko finance tak access dena hai. Loan repay karna hota hai. Category limits, permitted activities aur eligibility ki current details official guidelines par check karein; kisi old social media chart ko final rule mat maaniye.
+Pradhan Mantri Mudra Yojana पात्र छोटे व्यवसाय गतिविधियों के लिए संस्थागत ऋण से जुड़ी है। इसका व्यापक उद्देश्य आय अर्जित करने वाले micro enterprises को वित्त तक पहुँच देना है। ऋण चुकाना होता है। श्रेणी सीमाएँ, अनुमत गतिविधियाँ और पात्रता का वर्तमान विवरण आधिकारिक दिशानिर्देशों पर जाँचें; किसी पुराने social media chart को अंतिम नियम मत मानिए।
 
-Official MUDRA website mudra.org.in par scheme information dekhein, phir participating bank ya authorised lending institution se application process confirm karein. Identity aur address proof, business details, bank statements, proposed fund use aur applicable registration documents maange ja sakte hain. Lender credit appraisal karta hai; interest, tenure aur charges ko sanction documents mein samajhna zaroori hai.
+आधिकारिक MUDRA website mudra.org.in पर योजना जानकारी देखें, फिर भाग लेने वाले bank या authorised ऋण संस्थान से application प्रक्रिया confirm करें। पहचान और पता प्रमाण, व्यवसाय details, bank statements, प्रस्तावित धन उपयोग और लागू registration documents माँगे जा सकते हैं। ऋणदाता credit मूल्यांकन करता है; ब्याज, अवधि और charges को sanction documents में समझना ज़रूरी है।
 
-Common mistakes hain weak business estimate dena, repayment capacity ignore karna aur loan ko subsidy samajhna. Business plan mein sales ya profit ke fake figures mat daliye. Processing ke naam par unknown personal UPI account mein payment mat karein. Written terms padhkar poochhein ki total repayment kya hoga aur delay par kya conditions apply hongi.
+आम ग़लतियाँ हैं कमज़ोर व्यवसाय अनुमान देना, चुकाने की क्षमता अनदेखा करना और ऋण को subsidy समझना। व्यवसाय योजना में बिक्री या लाभ के fake आँकड़े मत डालिए। Processing के नाम पर अज्ञात निजी UPI account में payment मत कीजिए। लिखित शर्तें पढ़कर पूछिए कि कुल चुकौती क्या होगी और देरी पर क्या शर्तें लागू होंगी।
 
-## Sukanya Samriddhi: girl child ke liye savings account
+## Sukanya Samriddhi: बालिका के लिए बचत account
 
-Sukanya Samriddhi Account ek small savings option hai jo eligible girl child ke future savings goals se juda hai. Yeh instant scholarship ya freely withdraw hone wala wallet nahi hai. Guardian, account-opening age, deposits, withdrawal aur maturity ke rules apply hote hain. Current interest rate aur deposit conditions India Post ya relevant government small savings notifications se confirm karein.
+Sukanya Samriddhi Account एक छोटा बचत विकल्प है जो पात्र बालिका के भविष्य के बचत लक्ष्यों से जुड़ा है। यह तुरंत scholarship या स्वतंत्र रूप से निकाला जाने वाला wallet नहीं है। अभिभावक, account खोलने की आयु, जमा, निकासी और परिपक्वता के नियम लागू होते हैं। वर्तमान ब्याज दर और जमा शर्तें India Post या संबंधित सरकारी small savings अधिसूचनाओं से confirm करें।
 
-India Post ki official website indiapost.gov.in par Sukanya Samriddhi information dekhein, ya authorised post office aur participating bank se account-opening process poochhein. Girl child ka birth certificate, guardian ki identity aur address proof, photographs aur account form aam taur par relevant hote hain. Institution se exact KYC requirements aur current forms confirm karke hi visit karein.
+India Post की आधिकारिक website indiapost.gov.in पर Sukanya Samriddhi जानकारी देखें, या authorised post office और भाग लेने वाले bank से account खोलने की प्रक्रिया पूछें। बालिका का जन्म प्रमाणपत्र, अभिभावक की पहचान और पता प्रमाण, photographs और account form आम तौर पर प्रासंगिक होते हैं। संस्थान से exact KYC आवश्यकताएँ और वर्तमान forms confirm करके ही जाएँ।
 
-Common mistakes mein age eligibility check kiye bina documents le jaana, deposit rules bhoolna aur money ko short-term expenses ke liye available maan lena shamil hain. Withdrawal aur closure conditions pehle samjhein. Tax treatment individual situation aur current law par depend kar sakta hai; sirf marketing message dekhkar investment decision na lein. Apni liquidity needs ka bhi dhyan rakhein.
+आम ग़लतियों में आयु पात्रता जाँचे बिना documents ले जाना, जमा नियम भूलना और धन को अल्पकालिक ख़र्चों के लिए उपलब्ध मान लेना शामिल हैं। निकासी और बंद करने की शर्तें पहले समझिए। Tax उपचार व्यक्तिगत स्थिति और वर्तमान कानून पर निर्भर कर सकता है; सिर्फ़ marketing संदेश देखकर निवेश निर्णय न लें। अपनी तरलता ज़रूरतों का भी ध्यान रखें।
 
-## Apply karne se pehle shared safety checklist
+## Apply करने से पहले साझा सुरक्षा checklist
 
-Pehle apni need likhiye: support, treatment, house, loan ya long-term savings. Phir official information ki date dekhiye aur relevant office se unclear point poochhiye. Browser mein portal address khud type karein ya ministry ki verified website se navigate karein. Search ad, forwarded message aur similar-looking domain ko official maan lena safe nahi hai.
+पहले अपनी ज़रूरत लिखिए: सहायता, इलाज, घर, ऋण या दीर्घकालिक बचत। फिर आधिकारिक जानकारी की date देखिए और संबंधित कार्यालय से अस्पष्ट बिंदु पूछिए। Browser में portal पता ख़ुद type कीजिए या मंत्रालय की verified website से navigate कीजिए। Search ad, forwarded संदेश और मिलते-जुलते domain को आधिकारिक मान लेना सुरक्षित नहीं है।
 
-- Aadhaar, bank aur application mein spelling consistency check karein.
-- Sirf required documents share karein, unnecessary copies nahi.
-- Original documents aur blank signed forms agent ke paas na chhodein.
-- Application number, acknowledgement aur authorised payment receipt rakhein.
-- OTP, PIN aur passwords kisi helper ko na batayein.
-- Rejection ya pending status ka official reason pehle samjhein.
+- Aadhaar, bank और application में spelling निरंतरता जाँचें।
+- सिर्फ़ आवश्यक documents share करें, अनावश्यक copies नहीं।
+- मूल documents और खाली हस्ताक्षरित forms agent के पास न छोड़ें।
+- Application number, पावती और authorised payment रसीद रखें।
+- OTP, PIN और passwords किसी सहायक को न बताएँ।
+- अस्वीकृति या pending स्थिति का आधिकारिक कारण पहले समझें।
 
-Agar portal ka process samajh na aaye, toh authorised assistance lein aur submitted details khud dekhein. Kisi informational website ka eligibility result sanction letter nahi hota. Family member ki taraf se form bharte waqt unki consent lein aur bank details double-check karein. Duplicate application ya false declaration future verification ko aur difficult bana sakte hain.
+अगर portal की प्रक्रिया समझ न आए, तो authorised सहायता लें और submit किए details ख़ुद देखें। किसी जानकारी website का पात्रता परिणाम sanction पत्र नहीं होता। परिवार के सदस्य की तरफ़ से form भरते समय उनकी सहमति लें और bank details दोबारा जाँचें। Duplicate application या झूठी घोषणा भविष्य की verification को और कठिन बना सकती है।
 
-## Nishkarsh
+## निष्कर्ष
 
-In paanch schemes ko ek list ke bajay alag financial aur social needs ke tools samjhiye. Bharat AI Sathi government website nahi hai aur approval guarantee nahi deta. Current rules official portals par verify kariye, documents match kariye aur authorised application route use kariye. Sahi information aur careful checking, jaldi mein submit kiye form se zyada useful hain.`,
+इन पाँच योजनाओं को एक सूची के बजाय अलग-अलग वित्तीय और सामाजिक ज़रूरतों के tools समझिए। Bharat AI Sathi सरकारी website नहीं है और approval की गारंटी नहीं देता। वर्तमान नियम आधिकारिक portals पर verify कीजिए, documents मिलाइए और authorised application रास्ता उपयोग कीजिए। सही जानकारी और सावधानीपूर्वक जाँच, जल्दबाज़ी में submit किए form से ज़्यादा उपयोगी हैं।`,
   ),
 ];

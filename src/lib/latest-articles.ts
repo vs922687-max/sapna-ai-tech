@@ -5,23 +5,23 @@
 export const LATEST_ARTICLES = [
   {
     slug: "ayushman-card-kaise-banayein-pm-jay-eligibility-check-e-kyc-aur-card-download-ka-poora-tareeka",
-    title: "How to Make an Ayushman Card: PM-JAY Eligibility Check, e-KYC and Card Download",
+    title: "आयुष्मान कार्ड कैसे बनाएं: PM-JAY पात्रता जांच, e-KYC और कार्ड डाउनलोड",
     description:
-      "How to check PM-JAY eligibility, complete Aadhaar e-KYC and download the Ayushman card for cashless treatment, including the Vay Vandana card for citizens above 70, documents, common mistakes and FAQs.",
+      "कैशलेस उपचार के लिए PM-JAY पात्रता कैसे जांचें, Aadhaar e-KYC कैसे पूरी करें और आयुष्मान कार्ड कैसे डाउनलोड करें — 70 वर्ष से अधिक आयु के नागरिकों के लिए वय वंदना कार्ड, दस्तावेज़, आम गलतियों और अक्सर पूछे जाने वाले प्रश्नों सहित।",
     category: "Government Services",
   },
   {
     slug: "driving-licence-kaise-banayein-learning-licence-se-permanent-licence-tak-poora-tareeka",
-    title: "How to Get a Driving Licence: From Learning Licence to Permanent Licence",
+    title: "ड्राइविंग लाइसेंस कैसे बनवाएं: लर्निंग लाइसेंस से स्थायी लाइसेंस तक",
     description:
-      "Age rules, documents, online application on the Sarathi portal, learner test and driving test preparation, common mistakes and FAQs.",
+      "आयु के नियम, दस्तावेज़, Sarathi पोर्टल पर ऑनलाइन आवेदन, लर्नर टेस्ट और ड्राइविंग टेस्ट की तैयारी, आम गलतियां और अक्सर पूछे जाने वाले प्रश्न।",
     category: "Government Services",
   },
   {
     slug: "voter-id-card-kaise-banayein-form-6-se-naya-naam-form-8-se-correction-aur-e-epic-download",
-    title: "How to Make a Voter ID Card: Form 6, Form 8 Corrections and e-EPIC Download",
+    title: "वोटर ID कार्ड कैसे बनाएं: Form 6, Form 8 में सुधार और e-EPIC डाउनलोड",
     description:
-      "How to add your name to the voter list after turning 18, the difference between Form 6 and Form 8, documents needed, status checks and e-EPIC download on your phone.",
+      "18 वर्ष पूरे करने के बाद मतदाता सूची में नाम कैसे जोड़ें, Form 6 और Form 8 का अंतर, आवश्यक दस्तावेज़, स्थिति की जांच और फोन पर e-EPIC डाउनलोड।",
     category: "Government Services",
   },
 ] as const;

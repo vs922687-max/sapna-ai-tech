@@ -5,14 +5,14 @@
 import type { BlogPost } from "./blog-posts";
 
 const SLUG_OVERRIDES: Record<string, string> = {
-  "PM Awas Yojana 2026: Eligibility, Documents and How to Apply": "pm-awas-yojana-2026-eligibility-documents-aur-apply-karne-ka-poora-tarika",
-  "Aadhaar Update 2026: How to Change Name, Address, Mobile Number and Photo": "aadhaar-update-2026-naam-address-mobile-aur-photo-badalne-ki-complete-guide",
-  "PAN Card Guide: Apply, Correct Details, Link Aadhaar and Download e-PAN": "pan-card-guide-apply-correction-aadhaar-linking-aur-e-pan-download",
-  "How to Apply for a Passport: Fresh, Tatkaal, Renewal and Police Verification": "passport-apply-kaise-karein-fresh-tatkaal-renewal-aur-police-verification",
-  "How to Build a Professional Resume with AI: A Practical 2026 Guide": "ai-se-professional-resume-kaise-banayein-2026-ka-practical-guide",
-  "How to Understand PDFs with AI: Contracts, Reports and Government Documents": "pdf-ko-ai-se-kaise-samjhein-contracts-reports-aur-sarkari-documents",
-  "AI in Hindi and Indian Languages: What Works and What Does Not": "hindi-aur-indian-languages-mein-ai-kya-kaam-karta-hai-kya-nahi",
-  "Digital India: 12 Government Apps and Portals That Save You Time": "digital-india-12-sarkari-apps-aur-portals-jo-aapka-samay-bachaate-hain",
+  "PM Awas Yojana 2026: पात्रता, दस्तावेज़ और आवेदन कैसे करें": "pm-awas-yojana-2026-eligibility-documents-aur-apply-karne-ka-poora-tarika",
+  "Aadhaar Update 2026: नाम, पता, मोबाइल नंबर और फोटो कैसे बदलें": "aadhaar-update-2026-naam-address-mobile-aur-photo-badalne-ki-complete-guide",
+  "PAN Card गाइड: आवेदन, विवरण सुधार, Aadhaar लिंक और e-PAN डाउनलोड": "pan-card-guide-apply-correction-aadhaar-linking-aur-e-pan-download",
+  "पासपोर्ट के लिए आवेदन कैसे करें: नया, Tatkaal, नवीनीकरण और पुलिस सत्यापन": "passport-apply-kaise-karein-fresh-tatkaal-renewal-aur-police-verification",
+  "AI से पेशेवर रिज़्यूमे कैसे बनाएँ: 2026 की व्यावहारिक गाइड": "ai-se-professional-resume-kaise-banayein-2026-ka-practical-guide",
+  "AI से PDF कैसे समझें: अनुबंध, रिपोर्ट और सरकारी दस्तावेज़": "pdf-ko-ai-se-kaise-samjhein-contracts-reports-aur-sarkari-documents",
+  "हिंदी और भारतीय भाषाओं में AI: क्या काम करता है और क्या नहीं": "hindi-aur-indian-languages-mein-ai-kya-kaam-karta-hai-kya-nahi",
+  "Digital India: 12 सरकारी ऐप और पोर्टल जो आपका समय बचाते हैं": "digital-india-12-sarkari-apps-aur-portals-jo-aapka-samay-bachaate-hain",
 };
 const G = (
   title: string,
@@ -38,794 +38,794 @@ const G = (
 
 export const GUIDE_POSTS_A: BlogPost[] = [
   G(
-    "PM Awas Yojana 2026: Eligibility, Documents and How to Apply",
-    "A complete guide to PMAY-Urban 2.0 and PMAY-Gramin: who is eligible, how much subsidy is available, which documents are needed, the online application steps and how to avoid rejection.",
+    "PM Awas Yojana 2026: पात्रता, दस्तावेज़ और आवेदन कैसे करें",
+    "PMAY-Urban 2.0 और PMAY-Gramin की पूरी जानकारी: कौन पात्र है, कितनी सब्सिडी उपलब्ध है, कौन-से दस्तावेज़ चाहिए, ऑनलाइन आवेदन के चरण और अस्वीकृति से कैसे बचें।",
     "Government Services",
     "2026-07-28",
     15,
-    `Pradhan Mantri Awas Yojana (PMAY) India ka sabse bada housing mission hai. 2026 mein yeh scheme PMAY-Urban 2.0 aur PMAY-Gramin — do dhaaron mein chal rahi hai. Har saal lakhon parivaar apply karte hain, lekin ek badi sankhya sirf isliye reject ho jaati hai kyunki unhone galat vertical chuna, ya document mismatch ho gaya. Yeh guide us poore process ko step-by-step kholti hai, taaki aapki application pehli baar mein hi sahi jaaye.
+    `प्रधानमंत्री आवास योजना (PMAY) भारत का सबसे बड़ा आवास मिशन है। 2026 में यह योजना PMAY-Urban 2.0 और PMAY-Gramin — दो धाराओं में चल रही है। हर साल लाखों परिवार आवेदन करते हैं, लेकिन बड़ी संख्या केवल इसलिए अस्वीकार हो जाती है क्योंकि उन्होंने गलत वर्टिकल चुना या दस्तावेज़ों में मेल नहीं हुआ। यह गाइड पूरी प्रक्रिया को चरण-दर-चरण खोलती है, ताकि आपका आवेदन पहली बार में ही सही जाए।
 
-## PMAY kya hai, aur 2026 mein kya badla hai
+## PMAY क्या है, और 2026 में क्या बदला है
 
-PMAY ka maqsad simple hai: har eligible parivaar ke paas ek pakka ghar ho, jisme paani, bijli, toilet aur rasoi ho. Urban areas ke liye Ministry of Housing and Urban Affairs (MoHUA) scheme chalata hai, aur rural areas ke liye Ministry of Rural Development (PMAY-G).
+PMAY का उद्देश्य सरल है: हर पात्र परिवार के पास एक पक्का घर हो, जिसमें पानी, बिजली, शौचालय और रसोई हो। शहरी क्षेत्रों के लिए Ministry of Housing and Urban Affairs (MoHUA) योजना चलाता है, और ग्रामीण क्षेत्रों के लिए Ministry of Rural Development (PMAY-G)।
 
-PMAY 2.0 ka sabse bada badlav yeh hai ki ab focus "interest subsidy" se aage badhkar rental housing aur affordable housing partnership tak gaya hai. Isliye apply karne se pehle apni vertical samajhna zaroori hai — subsidy ka amount aur documents dono usi par depend karte hain.
+PMAY 2.0 का सबसे बड़ा बदलाव यह है कि अब ध्यान "ब्याज सब्सिडी" से आगे बढ़कर किराये के आवास और किफ़ायती आवास साझेदारी तक गया है। इसलिए आवेदन करने से पहले अपना वर्टिकल समझना ज़रूरी है — सब्सिडी की राशि और दस्तावेज़ दोनों उसी पर निर्भर करते हैं।
 
-### Char verticals, aasan bhasha mein
+### चार वर्टिकल, आसान भाषा में
 
-**1. Beneficiary-Led Construction (BLC).** Agar aapke paas apni khud ki zameen hai aur aap uspar ghar banana chahte hain, ya purane kacche ghar ko pakka karna chahte hain — yeh vertical aapke liye hai. Assistance direct bank transfer ke roop mein, kaam ki progress ke hisaab se instalments mein aati hai.
+**1. Beneficiary-Led Construction (BLC).** यदि आपके पास अपनी खुद की ज़मीन है और आप उस पर घर बनाना चाहते हैं, या पुराने कच्चे घर को पक्का करना चाहते हैं — यह वर्टिकल आपके लिए है। सहायता सीधे बैंक हस्तांतरण के रूप में, काम की प्रगति के अनुसार किस्तों में आती है।
 
-**2. Affordable Housing in Partnership (AHP).** Yahan state agency ya private developer flats banata hai, aur eligible beneficiaries ko subsidised rate par milte hain. Aapke paas zameen nahi honi chahiye — bas eligibility honi chahiye.
+**2. Affordable Housing in Partnership (AHP).** यहाँ राज्य एजेंसी या निजी डेवलपर फ्लैट बनाता है, और पात्र लाभार्थियों को सब्सिडी वाली दर पर मिलते हैं। आपके पास ज़मीन नहीं होनी चाहिए — बस पात्रता होनी चाहिए।
 
-**3. Affordable Rental Housing (ARH).** Sheher mein kaam karne wale migrant workers, students aur industrial labour ke liye — kharidne ki jagah kiraye par sasta, sarkari-supervised ghar.
+**3. Affordable Rental Housing (ARH).** शहर में काम करने वाले प्रवासी मज़दूरों, छात्रों और औद्योगिक श्रमिकों के लिए — ख़रीदने की जगह किराये पर सस्ता, सरकारी निगरानी वाला घर।
 
-**4. Interest Subsidy Scheme (ISS).** Home loan par interest subsidy. Yeh un logon ke liye hai jo bank loan lekar ghar khareedna chahte hain. Subsidy loan account mein credit hoti hai, jisse EMI kam ho jaati hai.
+**4. Interest Subsidy Scheme (ISS).** होम लोन पर ब्याज सब्सिडी। यह उन लोगों के लिए है जो बैंक लोन लेकर घर ख़रीदना चाहते हैं। सब्सिडी लोन खाते में जमा होती है, जिससे EMI कम हो जाती है।
 
-## Eligibility: kaun apply kar sakta hai
+## पात्रता: कौन आवेदन कर सकता है
 
-Teen income categories hain, aur income sabse important filter hai:
+तीन आय श्रेणियाँ हैं, और आय सबसे महत्वपूर्ण फ़िल्टर है:
 
-- **EWS (Economically Weaker Section)** — annual household income ₹3 lakh tak
-- **LIG (Low Income Group)** — ₹3 lakh se ₹6 lakh
-- **MIG (Middle Income Group)** — ₹6 lakh se ₹9 lakh (PMAY 2.0 ke ISS vertical mein)
+- **EWS (Economically Weaker Section)** — वार्षिक पारिवारिक आय ₹3 लाख तक
+- **LIG (Low Income Group)** — ₹3 लाख से ₹6 लाख
+- **MIG (Middle Income Group)** — ₹6 लाख से ₹9 लाख (PMAY 2.0 के ISS वर्टिकल में)
 
-Iske alawa teen shartein har vertical par lagti hain:
+इसके अलावा तीन शर्तें हर वर्टिकल पर लागू होती हैं:
 
-1. Bharat mein aapke parivaar ke naam par koi pakka ghar nahi hona chahiye. "Parivaar" ka matlab hai pati, patni aur unmarried bachche.
-2. Aapne pehle kisi bhi central housing scheme ka fayda nahi liya ho.
-3. Aadhaar mandatory hai — har adult family member ka.
+1. भारत में आपके परिवार के नाम पर कोई पक्का घर नहीं होना चाहिए। "परिवार" का मतलब है पति, पत्नी और अविवाहित बच्चे।
+2. आपने पहले किसी भी केंद्रीय आवास योजना का लाभ नहीं लिया हो।
+3. Aadhaar अनिवार्य है — हर वयस्क परिवार सदस्य का।
 
-### Ek galti jo sabse zyada hoti hai
+### एक ग़लती जो सबसे ज़्यादा होती है
 
-Bahut se log sochte hain ki agar ghar unke pita ke naam hai, to woh eligible nahi hain. Aisa nahi hai. Agar aap shaadi-shuda hain aur aapka apna alag "household" hai jiske naam par koi pakka makaan nahi hai, to aap alag beneficiary family maane jaate hain. Lekin dhyaan rahe — ration card, Aadhaar address aur income certificate mein yeh alagav consistent dikhna chahiye.
+बहुत से लोग सोचते हैं कि यदि घर उनके पिता के नाम है, तो वे पात्र नहीं हैं। ऐसा नहीं है। यदि आप विवाहित हैं और आपका अपना अलग "घर-परिवार" है जिसके नाम पर कोई पक्का मकान नहीं है, तो आप अलग लाभार्थी परिवार माने जाते हैं। लेकिन ध्यान रहे — राशन कार्ड, Aadhaar पते और आय प्रमाणपत्र में यह अलगाव एकसमान दिखना चाहिए।
 
-## Documents ki checklist
+## दस्तावेज़ों की जाँच-सूची
 
-Application se pehle in sabki scanned copies (PDF/JPEG, mostly 200 KB se 2 MB tak) tayyar rakhein:
+आवेदन से पहले इन सबकी स्कैन की हुई प्रतियाँ (PDF/JPEG, अधिकतर 200 KB से 2 MB तक) तैयार रखें:
 
-- Aadhaar card — applicant aur sabhi family members ke
-- Income proof — salary slip, Form 16, ya tehsildar ka income certificate
-- Bank passbook ka pehla page (Aadhaar-linked account)
-- Property/land documents — BLC vertical ke liye zaroori (patta, khasra, registry)
-- Caste/category certificate — agar SC/ST/OBC reservation claim kar rahe hain
-- Passport-size photo
-- Self-declaration ki aapke paas pakka ghar nahi hai
+- Aadhaar कार्ड — आवेदक और सभी परिवार सदस्यों के
+- आय प्रमाण — वेतन पर्ची, Form 16, या तहसीलदार का आय प्रमाणपत्र
+- बैंक पासबुक का पहला पृष्ठ (Aadhaar से जुड़ा खाता)
+- संपत्ति/ज़मीन के दस्तावेज़ — BLC वर्टिकल के लिए ज़रूरी (पट्टा, खसरा, रजिस्ट्री)
+- जाति/श्रेणी प्रमाणपत्र — यदि SC/ST/OBC आरक्षण का दावा कर रहे हैं
+- पासपोर्ट आकार की फ़ोटो
+- स्व-घोषणा कि आपके पास पक्का घर नहीं है
 
-Ek chhota sa tip: file ke naam mein space aur special characters mat rakhiye. "income-proof.pdf" chalega, "income proof (final)#2.pdf" aksar upload par error deta hai.
+एक छोटा सा सुझाव: फ़ाइल के नाम में खाली स्थान और विशेष चिह्न न रखें। "income-proof.pdf" चलेगा, "income proof (final)#2.pdf" अक्सर अपलोड पर त्रुटि देता है।
 
-## Online apply karne ka process
+## ऑनलाइन आवेदन की प्रक्रिया
 
-1. Official PMAY-U portal kholiye. Sirf "pmay-urban.gov.in" ya state housing board ki official site use kariye — Google par dikhne wale "PMAY apply ₹99" type sites fraud hote hain.
-2. "Apply for PMAY-U 2.0" par click kariye aur eligibility questionnaire bhariye. Yeh aapko sahi vertical par bhej dega.
-3. Aadhaar number daaliye aur OTP se verify kariye. Naam bilkul wahi hona chahiye jo Aadhaar par hai.
-4. Personal, income aur bank details bhariye.
-5. Documents upload kariye.
-6. Submit karke **application number** note kar lijiye. Screenshot bhi rakh lijiye.
+1. आधिकारिक PMAY-U पोर्टल खोलें। केवल "pmay-urban.gov.in" या राज्य आवास बोर्ड की आधिकारिक साइट का उपयोग करें — Google पर दिखने वाली "PMAY apply ₹99" जैसी साइटें धोखाधड़ी होती हैं।
+2. "Apply for PMAY-U 2.0" पर क्लिक करें और पात्रता प्रश्नावली भरें। यह आपको सही वर्टिकल पर भेज देगी।
+3. Aadhaar नंबर डालें और OTP से सत्यापित करें। नाम बिल्कुल वही होना चाहिए जो Aadhaar पर है।
+4. व्यक्तिगत, आय और बैंक विवरण भरें।
+5. दस्तावेज़ अपलोड करें।
+6. जमा करके **आवेदन संख्या** नोट कर लें। स्क्रीनशॉट भी रख लें।
 
-Gramin areas ke liye process alag hai: PMAY-G mein aap khud portal par apply nahi karte. Gram Panchayat SECC/Awaas+ data ke aadhaar par list banati hai, jise Gram Sabha approve karti hai. Aapka kaam hai apna naam Awaas+ survey mein darj karwana — iske liye Panchayat Secretary ya Block Development Office se sampark kariye.
+ग्रामीण क्षेत्रों के लिए प्रक्रिया अलग है: PMAY-G में आप स्वयं पोर्टल पर आवेदन नहीं करते। ग्राम पंचायत SECC/Awaas+ डेटा के आधार पर सूची बनाती है, जिसे ग्राम सभा स्वीकृत करती है। आपका काम है अपना नाम Awaas+ सर्वेक्षण में दर्ज करवाना — इसके लिए पंचायत सचिव या Block Development Office से संपर्क करें।
 
-## Application status kaise track karein
+## आवेदन की स्थिति कैसे देखें
 
-Portal par "Track Your Assessment Status" section hota hai. Aap teen tareeke se dekh sakte hain: assessment ID se, naam + mobile + city se, ya Aadhaar number se. Status update hone mein 30-90 din lag sakte hain, aur sanction ke baad funds instalments mein aate hain — foundation, lintel, aur roof stage par.
+पोर्टल पर "Track Your Assessment Status" खंड होता है। आप तीन तरीक़ों से देख सकते हैं: आकलन ID से, नाम + मोबाइल + शहर से, या Aadhaar नंबर से। स्थिति अद्यतन होने में 30-90 दिन लग सकते हैं, और स्वीकृति के बाद धन किस्तों में आता है — नींव, लिंटल और छत के चरण पर।
 
-## Rejection ke top 5 kaaran
+## अस्वीकृति के शीर्ष 5 कारण
 
-1. **Aadhaar naam mismatch** — application mein "Ram Kumar Singh", Aadhaar par "Ramkumar Singh". Pehle Aadhaar update kariye, phir apply.
-2. **Income proof aur declared income alag** — self-employed logon ke saath yeh sabse zyada hota hai. Tehsildar ka income certificate lein.
-3. **Duplicate application** — ek hi parivaar se do log apply kar dete hain. Sirf ek.
-4. **Bank account Aadhaar-linked nahi** — DBT tabhi hoga jab account seeded ho. Bank se NPCI mapping confirm karwaiye.
-5. **Land document clear nahi** — BLC mein zameen ka ownership proof crystal clear hona chahiye.
+1. **Aadhaar नाम में मेल न होना** — आवेदन में "Ram Kumar Singh", Aadhaar पर "Ramkumar Singh"। पहले Aadhaar अद्यतन करें, फिर आवेदन करें।
+2. **आय प्रमाण और घोषित आय अलग होना** — स्वरोज़गार वाले लोगों के साथ यह सबसे ज़्यादा होता है। तहसीलदार का आय प्रमाणपत्र लें।
+3. **दोहरा आवेदन** — एक ही परिवार से दो लोग आवेदन कर देते हैं। केवल एक।
+4. **बैंक खाता Aadhaar से जुड़ा न होना** — DBT तभी होगा जब खाता सीड किया गया हो। बैंक से NPCI मैपिंग की पुष्टि करवाएँ।
+5. **ज़मीन का दस्तावेज़ स्पष्ट न होना** — BLC में ज़मीन के स्वामित्व का प्रमाण बिल्कुल स्पष्ट होना चाहिए।
 
-## Fraud se bachiye
+## धोखाधड़ी से बचें
 
-PMAY ke liye **koi application fee nahi hai** (CSC centre par nominal service charge lag sakta hai, jo displayed hota hai). Koi bhi vyakti jo "list mein naam lagwa dunga" bolkar paisa maange, woh scam hai. Sarkari communication kabhi bhi OTP ya bank PIN nahi maangti.
+PMAY के लिए **कोई आवेदन शुल्क नहीं है** (CSC केंद्र पर नाममात्र सेवा शुल्क लग सकता है, जो प्रदर्शित होता है)। कोई भी व्यक्ति जो "सूची में नाम लगवा दूँगा" कहकर पैसा माँगे, वह धोखा है। सरकारी संचार कभी भी OTP या बैंक PIN नहीं माँगता।
 
-## Aage kya
+## आगे क्या
 
-Agar aapko yeh confirm karna hai ki aap eligible hain ya nahi, hamare AI Eligibility Checker se aap apni income, state aur family details daalkar ek indicative answer paa sakte hain. Lekin final faisla hamesha official portal aur aapke ULB (Urban Local Body) ka hota hai. Bharat AI Sathi ek independent platform hai — hum sarkari website nahi hain, aur hum aapki taraf se koi application submit nahi karte. Hum sirf process ko samajhne mein madad karte hain.`,
+यदि आपको यह पुष्टि करनी है कि आप पात्र हैं या नहीं, हमारे AI Eligibility Checker से आप अपनी आय, राज्य और परिवार का विवरण डालकर एक संकेतात्मक उत्तर पा सकते हैं। लेकिन अंतिम निर्णय हमेशा आधिकारिक पोर्टल और आपके ULB (Urban Local Body) का होता है। Bharat AI Sathi एक स्वतंत्र मंच है — हम सरकारी वेबसाइट नहीं हैं, और हम आपकी ओर से कोई आवेदन जमा नहीं करते। हम केवल प्रक्रिया को समझने में मदद करते हैं।`,
   ),
 
   G(
-    "Aadhaar Update 2026: How to Change Name, Address, Mobile Number and Photo",
-    "A complete guide to updating Aadhaar details online and at an authorised centre, with documents, fees and common mistakes to avoid.",
+    "Aadhaar Update 2026: नाम, पता, मोबाइल नंबर और फोटो कैसे बदलें",
+    "Aadhaar विवरण ऑनलाइन और अधिकृत केंद्र पर अद्यतन करने की पूरी गाइड, दस्तावेज़ों, शुल्क और बचने योग्य सामान्य ग़लतियों के साथ।",
     "Government Services",
     "2026-07-27",
     13,
-    `Aadhaar bank account, school admission aur pension jaise kaamon mein istemal hota hai. Isliye galat detail ko sahi karana zaroori hai. Har update ghar se nahi hota: web portal ki address aur document-update services ko centre ki demographic aur biometric services se alag samjhein.
+    `Aadhaar बैंक खाते, विद्यालय प्रवेश और पेंशन जैसे कामों में उपयोग होता है। इसलिए ग़लत विवरण को सही कराना ज़रूरी है। हर अद्यतन घर से नहीं होता: वेब पोर्टल की पता और दस्तावेज़-अद्यतन सेवाओं को केंद्र की जनसांख्यिकीय और बायोमेट्रिक सेवाओं से अलग समझें।
 
-## Pehle yeh samajhiye: kaunsa update online ho sakta hai
+## पहले यह समझें: कौन-सा अद्यतन ऑनलाइन हो सकता है
 
-UIDAI do tarah ke updates alag karta hai — **demographic** (naam, janm-tithi, address, gender, mobile, email) aur **biometric** (fingerprint, iris, photo).
+UIDAI दो तरह के अद्यतन अलग करता है — **जनसांख्यिकीय** (नाम, जन्म-तिथि, पता, लिंग, मोबाइल, ईमेल) और **बायोमेट्रिक** (फ़िंगरप्रिंट, आइरिस, फ़ोटो)।
 
-myAadhaar web portal par yeh services dekhein:
+myAadhaar वेब पोर्टल पर ये सेवाएँ देखें:
 
-- Address update — supporting document ke saath
-- Document update — existing details ke support mein identity/address documents dobara dena; yeh address change se alag service hai
+- पता अद्यतन — सहायक दस्तावेज़ के साथ
+- दस्तावेज़ अद्यतन — मौजूदा विवरण के समर्थन में पहचान/पता दस्तावेज़ फिर से देना; यह पता परिवर्तन से अलग सेवा है
 
-Enrolment / Aadhaar Seva Kendra jaana zaroori hai in cases mein:
+नामांकन / Aadhaar Seva Kendra जाना ज़रूरी है इन मामलों में:
 
-- Naam, date of birth, gender ya mobile number badalna: authorised centre ka process aur UIDAI ke current app options check karein; web address-update form ko in sab ke liye na samjhein
-- Photo update
-- Fingerprint ya iris update
-- 5 aur 15 saal ki umar par bachchon ka mandatory biometric update (MBU)
+- नाम, जन्म-तिथि, लिंग या मोबाइल नंबर बदलना: अधिकृत केंद्र की प्रक्रिया और UIDAI के वर्तमान ऐप विकल्प जाँचें; वेब पता-अद्यतन फ़ॉर्म को इन सबके लिए न समझें
+- फ़ोटो अद्यतन
+- फ़िंगरप्रिंट या आइरिस अद्यतन
+- 5 और 15 वर्ष की आयु पर बच्चों का अनिवार्य बायोमेट्रिक अद्यतन (MBU)
 
-Yeh distinction bahut important hai. Kisi unofficial website ko mobile-update fee ya OTP na dein. UIDAI app aur centre ki services badal sakti hain; latest available option official UIDAI site se hi confirm karein.
+यह अंतर बहुत महत्वपूर्ण है। किसी अनधिकृत वेबसाइट को मोबाइल-अद्यतन शुल्क या OTP न दें। UIDAI ऐप और केंद्र की सेवाएँ बदल सकती हैं; नवीनतम उपलब्ध विकल्प आधिकारिक UIDAI साइट से ही पुष्टि करें।
 
-## Online address update: step by step
+## ऑनलाइन पता अद्यतन: चरण-दर-चरण
 
-1. "myaadhaar.uidai.gov.in" par jaaiye. Aadhaar number daaliye, captcha bhariye, aur registered mobile par aaye OTP se login kariye.
-2. Dashboard par "Update Aadhaar Online" chuniye.
-3. "Address" select karke Proceed kariye.
-4. Naya address English aur apni local language dono mein bhariye. Portal transliteration suggest karta hai — usse verify zaroor kariye, kyunki auto-transliteration aksar naam-gaon galat likh deta hai.
-5. Proof of Address (PoA) upload kariye — original scanned colour copy, 2 MB se kam, JPEG/PNG/PDF.
-6. Alag demographic/address update ki ₹75 fee portal par confirm karke pay kariye.
-7. **URN (Update Request Number)** note kar lijiye. Yahi aapka tracking number hai.
+1. "myaadhaar.uidai.gov.in" पर जाएँ। Aadhaar नंबर डालें, कैप्चा भरें, और पंजीकृत मोबाइल पर आए OTP से लॉगिन करें।
+2. डैशबोर्ड पर "Update Aadhaar Online" चुनें।
+3. "Address" चुनकर Proceed करें।
+4. नया पता अंग्रेज़ी और अपनी स्थानीय भाषा दोनों में भरें। पोर्टल लिप्यंतरण सुझाता है — उसकी पुष्टि ज़रूर करें, क्योंकि स्वचालित लिप्यंतरण अक्सर नाम-गाँव ग़लत लिख देता है।
+5. पते का प्रमाण (PoA) अपलोड करें — मूल स्कैन की हुई रंगीन प्रति, 2 MB से कम, JPEG/PNG/PDF।
+6. अलग जनसांख्यिकीय/पता अद्यतन का ₹75 शुल्क पोर्टल पर पुष्टि करके भुगतान करें।
+7. **URN (Update Request Number)** नोट कर लें। यही आपका ट्रैकिंग नंबर है।
 
-Processing normally 7 se 30 din leti hai. Update hone par SMS aata hai, aur aap naya e-Aadhaar download kar sakte hain.
+प्रसंस्करण में सामान्यतः 7 से 30 दिन लगते हैं। अद्यतन होने पर SMS आता है, और आप नया e-Aadhaar डाउनलोड कर सकते हैं।
 
-### Valid Proof of Address ki list
+### पते के मान्य प्रमाणों की सूची
 
-Passport, bank passbook ya statement, ration card, voter ID, driving licence, electricity/water/gas/telephone bill (3 mahine se purana nahi), registered rent agreement, property tax receipt, insurance policy, gazetted officer ka signed address certificate, aur employer ka certificate (kuch categories ke liye).
+पासपोर्ट, बैंक पासबुक या विवरण, राशन कार्ड, मतदाता पहचान पत्र, ड्राइविंग लाइसेंस, बिजली/पानी/गैस/टेलीफ़ोन बिल (3 महीने से पुराना नहीं), पंजीकृत किराया समझौता, संपत्ति कर रसीद, बीमा पॉलिसी, राजपत्रित अधिकारी का हस्ताक्षरित पता प्रमाणपत्र, और नियोक्ता का प्रमाणपत्र (कुछ श्रेणियों के लिए)।
 
-Agar aapke paas apne naam par koi document nahi hai — jaise students ya newly-married mahilaayein — to **Head of Family (HoF) based update** ka option hai. Isme parivaar ka mukhiya apna Aadhaar aur relationship proof (ration card, marriage certificate, passport) deta hai, aur uske Aadhaar par OTP consent aata hai.
+यदि आपके पास अपने नाम पर कोई दस्तावेज़ नहीं है — जैसे छात्र या नवविवाहित महिलाएँ — तो **परिवार के मुखिया (HoF) आधारित अद्यतन** का विकल्प है। इसमें परिवार का मुखिया अपना Aadhaar और संबंध का प्रमाण (राशन कार्ड, विवाह प्रमाणपत्र, पासपोर्ट) देता है, और उसके Aadhaar पर OTP सहमति आती है।
 
-## Naam update ka nazuk mamla
+## नाम अद्यतन का नाज़ुक मामला
 
-Naam update ke do case hote hain: spelling correction (Rahul Kumr → Rahul Kumar) aur legal name change (shaadi ke baad surname). Dono ke liye document alag hote hain.
+नाम अद्यतन के दो मामले होते हैं: वर्तनी सुधार (Rahul Kumr → Rahul Kumar) और कानूनी नाम परिवर्तन (विवाह के बाद उपनाम)। दोनों के लिए दस्तावेज़ अलग होते हैं।
 
-Spelling correction ke liye PAN, passport, voter ID, ya service photo ID chal jaata hai. Legal name change ke liye marriage certificate, gazette notification, ya court order jaisa strong proof chahiye. UIDAI naam update life mein sirf **do baar** allow karta hai — isliye pehli baar mein hi bilkul sahi spelling dijiye, jaise aap chahte hain ki woh har jagah dikhe.
+वर्तनी सुधार के लिए PAN, पासपोर्ट, मतदाता पहचान पत्र, या सेवा फ़ोटो पहचान पत्र चल जाता है। कानूनी नाम परिवर्तन के लिए विवाह प्रमाणपत्र, राजपत्र अधिसूचना, या न्यायालय आदेश जैसा मज़बूत प्रमाण चाहिए। UIDAI नाम अद्यतन जीवन में केवल **दो बार** अनुमति देता है — इसलिए पहली बार में ही बिल्कुल सही वर्तनी दें, जैसी आप चाहते हैं कि वह हर जगह दिखे।
 
-## Mobile number update — centre par
+## मोबाइल नंबर अद्यतन — केंद्र पर
 
-Mobile number Aadhaar ka sabse critical field hai, kyunki har OTP wahin jaata hai. Agar aapka purana number band ho gaya hai:
+मोबाइल नंबर Aadhaar का सबसे महत्वपूर्ण क्षेत्र है, क्योंकि हर OTP वहीं जाता है। यदि आपका पुराना नंबर बंद हो गया है:
 
-1. Nazdeeki Aadhaar Seva Kendra ya authorised bank/post office centre par jaaiye.
-2. Aadhaar update form bhariye ya operator ko details bataiye.
-3. Fingerprint se biometric authentication kariye — koi document zaroori nahi.
-4. Alag demographic update ki ₹75 fee confirm karke dijiye aur acknowledgement slip lijiye.
+1. निकटतम Aadhaar Seva Kendra या अधिकृत बैंक/डाकघर केंद्र पर जाएँ।
+2. Aadhaar अद्यतन फ़ॉर्म भरें या संचालक को विवरण बताएँ।
+3. फ़िंगरप्रिंट से बायोमेट्रिक प्रमाणीकरण करें — कोई दस्तावेज़ ज़रूरी नहीं।
+4. अलग जनसांख्यिकीय अद्यतन का ₹75 शुल्क पुष्टि करके दें और पावती पर्ची लें।
 
-Acknowledgement par diya reference sambhal kar rakhein. Completion time ki guarantee nahi hai; UIDAI status service par progress check karein.
+पावती पर दिया संदर्भ सँभाल कर रखें। पूरा होने के समय की गारंटी नहीं है; UIDAI स्थिति सेवा पर प्रगति जाँचें।
 
-## Bachchon ka Aadhaar aur MBU
+## बच्चों का Aadhaar और MBU
 
-5 saal se chhote bachche ka Aadhaar "Baal Aadhaar" hota hai — usme biometrics nahi hote. 5 saal aur phir 15 saal ki umar par Mandatory Biometric Update karana zaroori hai, warna Aadhaar inactive ho sakta hai. Yeh update nishulk hai agar samay par karayein.
+5 वर्ष से छोटे बच्चे का Aadhaar "Baal Aadhaar" होता है — उसमें बायोमेट्रिक्स नहीं होते। 5 वर्ष और फिर 15 वर्ष की आयु पर अनिवार्य बायोमेट्रिक अद्यतन कराना ज़रूरी है, वरना Aadhaar निष्क्रिय हो सकता है। यह अद्यतन निःशुल्क है यदि समय पर कराएँ।
 
-## Aadhaar ko 10 saal baad update karna
+## Aadhaar को 10 वर्ष बाद अद्यतन करना
 
-UIDAI ne salaah di hai ki agar aapka Aadhaar 10 saal se update nahi hua hai, to aap identity aur address proof dobara upload karein. Yeh compulsory nahi hai lekin isse aapka record verified rehta hai aur baad mein bank ya passport verification mein dikkat nahi aati.
+UIDAI ने सलाह दी है कि यदि आपका Aadhaar 10 वर्ष से अद्यतन नहीं हुआ है, तो आप पहचान और पता प्रमाण फिर से अपलोड करें। यह अनिवार्य नहीं है लेकिन इससे आपका रिकॉर्ड सत्यापित रहता है और बाद में बैंक या पासपोर्ट सत्यापन में कठिनाई नहीं आती।
 
-## Fees, ek nazar mein
+## शुल्क, एक नज़र में
 
-- Alag demographic update: ₹75
-- Standard biometric update: ₹125; biometric update ke saath demographic update ki alag fee nahi
-- Pehla MBU age 5–7 aur pehla/dooosra MBU age 15–17: UIDAI ki conditions ke mutabik free; age 7–15 wali temporary waiver 30 September 2026 ko khatam ho chuki hai
-- Document update: myAadhaar par 14 June 2027 tak free; centre par ₹75
-- e-Aadhaar download: free
-- PVC Aadhaar card order: ₹75
+- अलग जनसांख्यिकीय अद्यतन: ₹75
+- मानक बायोमेट्रिक अद्यतन: ₹125; बायोमेट्रिक अद्यतन के साथ जनसांख्यिकीय अद्यतन का अलग शुल्क नहीं
+- पहला MBU आयु 5–7 और पहला/दूसरा MBU आयु 15–17: UIDAI की शर्तों के अनुसार निःशुल्क; आयु 7–15 वाली अस्थायी छूट 30 September 2026 को समाप्त हो चुकी है
+- दस्तावेज़ अद्यतन: myAadhaar पर 14 June 2027 तक निःशुल्क; केंद्र पर ₹75
+- e-Aadhaar डाउनलोड: निःशुल्क
+- PVC Aadhaar कार्ड आदेश: ₹75
 
-Fees aur web-service correction 20 December 2026 ko UIDAI ki current fee sheet aur My Aadhaar page se check ki gayi. Payment se pehle official amount aur exemptions phir confirm karein.
+शुल्क और वेब-सेवा सुधार 20 December 2026 को UIDAI की वर्तमान शुल्क सूची और My Aadhaar पृष्ठ से जाँच किए गए। भुगतान से पहले आधिकारिक राशि और छूट फिर पुष्टि करें।
 
-Agar koi operator isse zyada maange, to receipt maangiye aur UIDAI helpline 1947 par shikayat kariye.
+यदि कोई संचालक इससे अधिक माँगे, तो रसीद माँगें और UIDAI हेल्पलाइन 1947 पर शिकायत करें।
 
-## Status track karna aur rejection
+## स्थिति देखना और अस्वीकृति
 
-"myaadhaar.uidai.gov.in" par "Check Enrolment & Update Status" mein URN daalkar status dekhiye. Agar request reject ho jaaye, to reason bataya jaata hai — sabse aam kaaran hain: document blurry hona, document par naam aur Aadhaar naam ka mismatch, aur address document 3 mahine se purana hona.
+"myaadhaar.uidai.gov.in" पर "Check Enrolment & Update Status" में URN डालकर स्थिति देखें। यदि अनुरोध अस्वीकार हो जाए, तो कारण बताया जाता है — सबसे सामान्य कारण हैं: दस्तावेज़ धुंधला होना, दस्तावेज़ पर नाम और Aadhaar नाम का मेल न होना, और पता दस्तावेज़ 3 महीने से पुराना होना।
 
-Reject hone par fee wapas nahi milti, isliye upload se pehle scan ko zoom karke padhiye — agar aap nahi padh paa rahe, verifier bhi nahi padh payega.
+अस्वीकार होने पर शुल्क वापस नहीं मिलता, इसलिए अपलोड से पहले स्कैन को बड़ा करके पढ़ें — यदि आप नहीं पढ़ पा रहे, सत्यापनकर्ता भी नहीं पढ़ पाएगा।
 
-## Suraksha: yeh zaroor kariye
+## सुरक्षा: यह ज़रूर करें
 
-- **Aadhaar lock** kar dijiye jab tak zaroorat na ho, aur biometric lock hamesha on rakhiye.
-- Kisi ko bhi Aadhaar OTP mat batayiye. UIDAI kabhi call karke OTP nahi maangta.
-- Public computer par e-Aadhaar download mat kariye; agar karna pade, download folder khaali kar dijiye.
-- Saal mein ek baar "Aadhaar Authentication History" check kariye — isse pata chalta hai ki aapka Aadhaar kahan-kahan use hua.
+- **Aadhaar लॉक** कर दें जब तक ज़रूरत न हो, और बायोमेट्रिक लॉक हमेशा चालू रखें।
+- किसी को भी Aadhaar OTP न बताएँ। UIDAI कभी कॉल करके OTP नहीं माँगता।
+- सार्वजनिक कंप्यूटर पर e-Aadhaar डाउनलोड न करें; यदि करना पड़े, डाउनलोड फ़ोल्डर ख़ाली कर दें।
+- वर्ष में एक बार "Aadhaar Authentication History" जाँचें — इससे पता चलता है कि आपका Aadhaar कहाँ-कहाँ उपयोग हुआ।
 
-Bharat AI Sathi ek independent platform hai, UIDAI se juda nahi. Hum sirf process samjhaate hain; koi bhi update sirf official UIDAI portal ya authorised centre par hi kariye.`,
+Bharat AI Sathi एक स्वतंत्र मंच है, UIDAI से जुड़ा नहीं। हम केवल प्रक्रिया समझाते हैं; कोई भी अद्यतन केवल आधिकारिक UIDAI पोर्टल या अधिकृत केंद्र पर ही करें।`,
   ),
 
   G(
-    "PAN Card Guide: Apply, Correct Details, Link Aadhaar and Download e-PAN",
-    "How to apply for a PAN card, correct details, link Aadhaar and download e-PAN through official channels, with documents and fees explained.",
+    "PAN Card गाइड: आवेदन, विवरण सुधार, Aadhaar लिंक और e-PAN डाउनलोड",
+    "आधिकारिक माध्यमों से PAN कार्ड के लिए आवेदन कैसे करें, विवरण कैसे सुधारें, Aadhaar कैसे जोड़ें और e-PAN कैसे डाउनलोड करें, दस्तावेज़ों और शुल्क की जानकारी के साथ।",
     "Government Services",
     "2026-07-26",
     12,
-    `PAN (Permanent Account Number) India ka financial identity number hai. Bank account, income tax return, ₹50,000 se upar ke transactions, property purchase, mutual funds — sab jagah PAN chahiye. Yeh guide PAN se judi har common zaroorat ko cover karti hai.
+    `PAN (Permanent Account Number) भारत का वित्तीय पहचान नंबर है। बैंक खाता, आयकर विवरणी, ₹50,000 से ऊपर के लेनदेन, संपत्ति ख़रीद, म्यूचुअल फ़ंड — सब जगह PAN चाहिए। यह गाइड PAN से जुड़ी हर सामान्य आवश्यकता को शामिल करती है।
 
-## PAN kya hai aur kaise structure hota hai
+## PAN क्या है और इसकी संरचना कैसी होती है
 
-PAN ek 10-character alphanumeric code hota hai, jaise ABCDE1234F. Isme pehle paanch letters, phir chaar digits, phir ek letter hota hai. Chautha character card-holder ka type batata hai — 'P' individual person ke liye, 'C' company, 'H' HUF, 'F' firm. Paanchwa character aapke surname ka pehla akshar hota hai. Isliye agar aapka PAN 'P' aur phir aapke surname ke akshar se match nahi karta, to kahin data entry error hui hai.
+PAN एक 10-अक्षरों वाला अल्फ़ान्यूमेरिक कोड होता है, जैसे ABCDE1234F। इसमें पहले पाँच अक्षर, फिर चार अंक, फिर एक अक्षर होता है। चौथा अक्षर कार्ड-धारक का प्रकार बताता है — 'P' व्यक्तिगत व्यक्ति के लिए, 'C' कंपनी, 'H' HUF, 'F' फ़र्म। पाँचवाँ अक्षर आपके उपनाम का पहला अक्षर होता है। इसलिए यदि आपका PAN 'P' और फिर आपके उपनाम के अक्षर से मेल नहीं खाता, तो कहीं डेटा प्रविष्टि में ग़लती हुई है।
 
-## Naya PAN kaise apply karein
+## नया PAN कैसे आवेदन करें
 
-Do official channels hain: **NSDL/Protean** aur **UTIITSL**. Dono valid hain, dono ka result ek hi PAN hota hai.
+दो आधिकारिक माध्यम हैं: **NSDL/Protean** और **UTIITSL**। दोनों मान्य हैं, दोनों का परिणाम एक ही PAN होता है।
 
-### Steps
+### चरण
 
-1. Portal par "New PAN — Indian Citizen (Form 49A)" chuniye. NRI ke liye Form 49AA hota hai.
-2. Application type aur category (Individual/HUF/Company) select kariye.
-3. Naam, janm-tithi, pita ka naam (ya maa ka naam — ab option hai), address, aur contact details bhariye.
-4. AO code (Assessing Officer code) — portal aapke pincode se auto-suggest karta hai. Usi ko rakhiye.
-5. Documents: identity proof, address proof, date of birth proof. Aadhaar akela teenon ka kaam kar deta hai.
-6. Fee pay kariye — Indian address ke liye lagbhag ₹107 (physical card) aur e-PAN ke liye kam.
-7. Aadhaar-based e-KYC chuniye to koi physical document bhejna nahi padta; sab OTP se ho jaata hai.
+1. पोर्टल पर "New PAN — Indian Citizen (Form 49A)" चुनें। NRI के लिए Form 49AA होता है।
+2. आवेदन का प्रकार और श्रेणी (Individual/HUF/Company) चुनें।
+3. नाम, जन्म-तिथि, पिता का नाम (या माँ का नाम — अब विकल्प है), पता, और संपर्क विवरण भरें।
+4. AO कोड (Assessing Officer कोड) — पोर्टल आपके पिनकोड से स्वतः सुझाता है। उसी को रखें।
+5. दस्तावेज़: पहचान प्रमाण, पता प्रमाण, जन्म-तिथि प्रमाण। Aadhaar अकेला तीनों का काम कर देता है।
+6. शुल्क भुगतान करें — भारतीय पते के लिए लगभग ₹107 (भौतिक कार्ड) और e-PAN के लिए कम।
+7. Aadhaar-आधारित e-KYC चुनें तो कोई भौतिक दस्तावेज़ भेजना नहीं पड़ता; सब OTP से हो जाता है।
 
-Physical card 15-20 working days mein aata hai; e-PAN aksar 3-7 din mein email par.
+भौतिक कार्ड 15-20 कार्य दिवसों में आता है; e-PAN अक्सर 3-7 दिन में ईमेल पर।
 
-## Instant e-PAN — 10 minute mein, bilkul free
+## Instant e-PAN — 10 मिनट में, बिल्कुल निःशुल्क
 
-Income Tax portal ("incometax.gov.in") par "Instant e-PAN" service hai. Shart sirf itni hai ki aapke paas Aadhaar ho, usme mobile linked ho, aur aapke paas pehle se PAN na ho.
+Income Tax पोर्टल ("incometax.gov.in") पर "Instant e-PAN" सेवा है। शर्त केवल इतनी है कि आपके पास Aadhaar हो, उसमें मोबाइल जुड़ा हो, और आपके पास पहले से PAN न हो।
 
-1. Portal par "Instant e-PAN" → "Get New e-PAN"
-2. Aadhaar number daaliye, consent tick kariye
-3. OTP verify kariye
-4. Aadhaar se details auto-fill hongi — confirm kariye
-5. e-PAN turant generate hota hai aur PDF download ho jaata hai
+1. पोर्टल पर "Instant e-PAN" → "Get New e-PAN"
+2. Aadhaar नंबर डालें, सहमति पर टिक करें
+3. OTP सत्यापित करें
+4. Aadhaar से विवरण स्वतः भरेंगे — पुष्टि करें
+5. e-PAN तुरंत बनता है और PDF डाउनलोड हो जाता है
 
-Yeh e-PAN poori tarah valid hai — digitally signed, aur har jagah accept hota hai. Fees zero.
+यह e-PAN पूरी तरह मान्य है — डिजिटल हस्ताक्षरित, और हर जगह स्वीकार होता है। शुल्क शून्य।
 
-## PAN correction ya update
+## PAN सुधार या अद्यतन
 
-Naam, janm-tithi, photo, signature ya address badalna ho to "Changes or Correction in existing PAN" form use kariye. Zaroori baat: correction form mein aapko **sirf woh field tick karni hai jo badalni hai**. Baaki fields ko chhed diya to unke liye bhi proof maanga jaayega.
+नाम, जन्म-तिथि, फ़ोटो, हस्ताक्षर या पता बदलना हो तो "Changes or Correction in existing PAN" फ़ॉर्म उपयोग करें। ज़रूरी बात: सुधार फ़ॉर्म में आपको **केवल वह क्षेत्र टिक करना है जो बदलना है**। बाकी क्षेत्रों को छेड़ दिया तो उनके लिए भी प्रमाण माँगा जाएगा।
 
-Shaadi ke baad surname change ke liye marriage certificate ya gazette notification chahiye. Spelling correction ke liye Aadhaar kaafi hai.
+विवाह के बाद उपनाम परिवर्तन के लिए विवाह प्रमाणपत्र या राजपत्र अधिसूचना चाहिए। वर्तनी सुधार के लिए Aadhaar पर्याप्त है।
 
-Correction ki fee bhi lagbhag ₹107 hoti hai, aur naya card 15-20 din mein aata hai. Aapka PAN number nahi badalta — sirf card ke details update hote hain.
+सुधार का शुल्क भी लगभग ₹107 होता है, और नया कार्ड 15-20 दिन में आता है। आपका PAN नंबर नहीं बदलता — केवल कार्ड के विवरण अद्यतन होते हैं।
 
-## Aadhaar-PAN linking
+## Aadhaar-PAN जोड़ना
 
-Income Tax Act ke section 139AA ke tehat PAN ko Aadhaar se link karna zaroori hai. Agar link nahi hai to PAN "inoperative" ho jaata hai — matlab aap ITR file nahi kar sakte, refund nahi mil sakta, aur TDS zyada rate par katega.
+Income Tax Act की धारा 139AA के तहत PAN को Aadhaar से जोड़ना ज़रूरी है। यदि जुड़ा नहीं है तो PAN "inoperative" हो जाता है — मतलब आप ITR दाखिल नहीं कर सकते, रिफ़ंड नहीं मिल सकता, और TDS अधिक दर पर कटेगा।
 
-### Linking kaise karein
+### कैसे जोड़ें
 
-1. "incometax.gov.in" par jaaiye
-2. "Link Aadhaar" par click kariye
-3. PAN aur Aadhaar number daaliye
-4. Agar deadline nikal chuki hai to ₹1,000 late fee challan (Minor Head 500) pay karna hoga
-5. OTP se validate kariye
+1. "incometax.gov.in" पर जाएँ
+2. "Link Aadhaar" पर क्लिक करें
+3. PAN और Aadhaar नंबर डालें
+4. यदि समय-सीमा निकल चुकी है तो ₹1,000 विलंब शुल्क चालान (Minor Head 500) भुगतान करना होगा
+5. OTP से मान्य करें
 
-Status check karne ke liye usi page par "Link Aadhaar Status" hai. Agar naam mismatch ke kaaran linking fail ho rahi hai, to pehle Aadhaar ya PAN mein se ek ko correct karwaiye taaki dono par naam bilkul same ho.
+स्थिति जाँचने के लिए उसी पृष्ठ पर "Link Aadhaar Status" है। यदि नाम के मेल न होने के कारण जोड़ना विफल हो रहा है, तो पहले Aadhaar या PAN में से एक को सुधार करवाएँ ताकि दोनों पर नाम बिल्कुल एक जैसा हो।
 
-## Duplicate ya lost PAN
+## दोहरा या खोया हुआ PAN
 
-Agar card kho gaya hai lekin number yaad hai, to "Reprint of PAN card" service se ₹50 mein duplicate mangwaya ja sakta hai. Number bhi yaad nahi? Income Tax portal par "Know Your PAN" / "Verify Your PAN" service se naam aur DOB daalkar pata chal jaata hai.
+यदि कार्ड खो गया है लेकिन नंबर याद है, तो "Reprint of PAN card" सेवा से ₹50 में दोहरा मँगवाया जा सकता है। नंबर भी याद नहीं? Income Tax पोर्टल पर "Know Your PAN" / "Verify Your PAN" सेवा से नाम और DOB डालकर पता चल जाता है।
 
-**Kabhi bhi doosra naya PAN apply mat kariye.** Do PAN rakhna Income Tax Act ke section 272B ke tehat ₹10,000 tak ke jurmaane ka kaaran ban sakta hai. Agar galti se do PAN ban gaye hain, to ek ko surrender kariye — correction form mein "additional PAN" field mein purana number likhkar.
+**कभी भी दूसरा नया PAN आवेदन न करें।** दो PAN रखना Income Tax Act की धारा 272B के तहत ₹10,000 तक के जुर्माने का कारण बन सकता है। यदि ग़लती से दो PAN बन गए हैं, तो एक को समर्पित करें — सुधार फ़ॉर्म में "additional PAN" क्षेत्र में पुराना नंबर लिखकर।
 
-## Common galtiyaan
+## सामान्य ग़लतियाँ
 
-1. **Surname aur first name ki jagah badalna.** Form mein "Last Name" pehle aata hai. Log ulta bhar dete hain aur card par naam ulta chhap jaata hai.
-2. **Father's name mein initials.** Poora naam likhiye, jaise Aadhaar/certificate par hai.
-3. **Signature box se bahar.** Physical form mein signature box ke andar hona chahiye, warna reject.
-4. **Photo purani ya blurry.** Recent, plain background wali passport photo lagaiye.
-5. **Third-party agent ko documents dena.** Agent ₹500-1,500 charge karte hain aur aapke documents unke paas reh jaate hain. Official portal par khud kariye — 15 minute lagte hain.
+1. **उपनाम और पहले नाम की जगह बदलना।** फ़ॉर्म में "Last Name" पहले आता है। लोग उल्टा भर देते हैं और कार्ड पर नाम उल्टा छप जाता है।
+2. **पिता के नाम में संक्षिप्त अक्षर।** पूरा नाम लिखें, जैसा Aadhaar/प्रमाणपत्र पर है।
+3. **हस्ताक्षर ख़ाने से बाहर।** भौतिक फ़ॉर्म में हस्ताक्षर ख़ाने के अंदर होना चाहिए, वरना अस्वीकार।
+4. **फ़ोटो पुरानी या धुंधली।** हाल की, सादी पृष्ठभूमि वाली पासपोर्ट फ़ोटो लगाएँ।
+5. **तीसरे पक्ष के एजेंट को दस्तावेज़ देना।** एजेंट ₹500-1,500 शुल्क लेते हैं और आपके दस्तावेज़ उनके पास रह जाते हैं। आधिकारिक पोर्टल पर स्वयं करें — 15 मिनट लगते हैं।
 
-## PAN aur privacy
+## PAN और निजता
 
-PAN aapki poori financial identity se juda hai. Isliye:
+PAN आपकी पूरी वित्तीय पहचान से जुड़ा है। इसलिए:
 
-- PAN card ki photo WhatsApp par forward mat kariye
-- Kisi bhi random website par PAN number "verification" ke liye mat daaliye
-- Job application mein PAN tabhi dein jab offer letter mil chuka ho
-- Saal mein ek baar Form 26AS aur AIS check kariye — usme aapke PAN par hui saari transactions dikhti hain, aur koi anjaan entry ho to turant pata chal jaata hai
+- PAN कार्ड की फ़ोटो WhatsApp पर आगे न भेजें
+- किसी भी यादृच्छिक वेबसाइट पर PAN नंबर "सत्यापन" के लिए न डालें
+- नौकरी आवेदन में PAN तभी दें जब प्रस्ताव पत्र मिल चुका हो
+- वर्ष में एक बार Form 26AS और AIS जाँचें — उसमें आपके PAN पर हुए सभी लेनदेन दिखते हैं, और कोई अज्ञात प्रविष्टि हो तो तुरंत पता चल जाता है
 
-## Aage kya
+## आगे क्या
 
-Agar aapko ITR file karna hai ya PAN se judi kisi specific situation par salah chahiye, to ek qualified Chartered Accountant se baat kariye. Bharat AI Sathi ek independent guidance platform hai — hum government ya Income Tax Department se affiliated nahi hain, aur hum aapki taraf se koi application file nahi karte.`,
+यदि आपको ITR दाखिल करना है या PAN से जुड़ी किसी विशिष्ट स्थिति पर सलाह चाहिए, तो एक योग्य Chartered Accountant से बात करें। Bharat AI Sathi एक स्वतंत्र मार्गदर्शन मंच है — हम सरकार या Income Tax Department से संबद्ध नहीं हैं, और हम आपकी ओर से कोई आवेदन दाखिल नहीं करते।`,
   ),
 
   G(
-    "How to Apply for a Passport: Fresh, Tatkaal, Renewal and Police Verification",
-    "Step-by-step guidance for a fresh passport, Tatkaal application, renewal and police verification through the official Passport Seva portal.",
+    "पासपोर्ट के लिए आवेदन कैसे करें: नया, Tatkaal, नवीनीकरण और पुलिस सत्यापन",
+    "आधिकारिक Passport Seva पोर्टल से नए पासपोर्ट, Tatkaal आवेदन, नवीनीकरण और पुलिस सत्यापन के लिए चरण-दर-चरण मार्गदर्शन।",
     "Government Services",
     "2026-07-25",
     14,
-    `Passport banwana pehle ek lambi, thakane wali process thi. Aaj Passport Seva portal aur PSK/POPSK network ke saath yeh kaafi predictable ho gaya hai — agar aap documents sahi le jaayein. Yeh guide poora process cover karti hai.
+    `पासपोर्ट बनवाना पहले एक लंबी, थकाने वाली प्रक्रिया थी। आज Passport Seva पोर्टल और PSK/POPSK नेटवर्क के साथ यह काफ़ी अनुमान योग्य हो गया है — यदि आप दस्तावेज़ सही ले जाएँ। यह गाइड पूरी प्रक्रिया शामिल करती है।
 
-## Kaunsa passport aapko chahiye
+## कौन-सा पासपोर्ट आपको चाहिए
 
-- **Fresh passport** — pehli baar
-- **Re-issue** — expiry, pages khatam, ya details change
-- **Tatkaal** — urgent, extra fee ke saath
-- **Diplomatic/Official** — government officials ke liye
+- **नया पासपोर्ट** — पहली बार
+- **पुनः जारी** — समाप्ति, पृष्ठ समाप्त, या विवरण परिवर्तन
+- **Tatkaal** — अत्यावश्यक, अतिरिक्त शुल्क के साथ
+- **Diplomatic/Official** — सरकारी अधिकारियों के लिए
 
-Zyadatar log Fresh ya Re-issue category mein aate hain.
+अधिकांश लोग नए या पुनः जारी श्रेणी में आते हैं।
 
-## Step 1: Registration
+## चरण 1: पंजीकरण
 
-"passportindia.gov.in" par "New User Registration" kariye. Yahan aapko woh Passport Seva Kendra (PSK) ya Post Office Passport Seva Kendra (POPSK) chunna hota hai jo aapke present address ke district mein aata hai. Login ID aur password banaiye — email verification link aata hai.
+"passportindia.gov.in" पर "New User Registration" करें। यहाँ आपको वह Passport Seva Kendra (PSK) या Post Office Passport Seva Kendra (POPSK) चुनना होता है जो आपके वर्तमान पते के ज़िले में आता है। लॉगिन ID और पासवर्ड बनाएँ — ईमेल सत्यापन लिंक आता है।
 
-## Step 2: Application form bharna
+## चरण 2: आवेदन फ़ॉर्म भरना
 
-Login karke "Apply for Fresh Passport/Re-issue of Passport" chuniye. Do tareeke hain — online form bharna, ya XML form download karke offline bharkar upload karna. Online form aasan hai kyunki woh real-time validation deta hai.
+लॉगिन करके "Apply for Fresh Passport/Re-issue of Passport" चुनें। दो तरीक़े हैं — ऑनलाइन फ़ॉर्म भरना, या XML फ़ॉर्म डाउनलोड करके ऑफ़लाइन भरकर अपलोड करना। ऑनलाइन फ़ॉर्म आसान है क्योंकि वह वास्तविक समय में मान्यता देता है।
 
-Form mein yeh sections aate hain:
+फ़ॉर्म में ये खंड आते हैं:
 
-**Applicant details.** Naam bilkul waise likhiye jaise aap passport par chahte hain aur jaise aapke documents par hai. Agar aap ek hi naam use karte hain (koi surname nahi), to "Surname" field mein poora naam aur "Given Name" khaali chhodiye — yeh officially allowed hai.
+**आवेदक विवरण।** नाम बिल्कुल वैसे लिखें जैसे आप पासपोर्ट पर चाहते हैं और जैसे आपके दस्तावेज़ों पर है। यदि आप एक ही नाम उपयोग करते हैं (कोई उपनाम नहीं), तो "Surname" क्षेत्र में पूरा नाम और "Given Name" ख़ाली छोड़ें — यह आधिकारिक रूप से अनुमत है।
 
-**Family details.** Mata-pita ka naam. Single parent ke case mein sirf ek naam bhi chalega, declaration ke saath.
+**परिवार विवरण।** माता-पिता का नाम। एकल अभिभावक के मामले में केवल एक नाम भी चलेगा, घोषणा के साथ।
 
-**Present aur permanent address.** Present address woh hona chahiye jahan police verification ho sake. Agar aap kaam ke liye doosre sheher mein hain, to wahan ka address dijiye — lekin rent agreement ya employer letter ready rakhiye.
+**वर्तमान और स्थायी पता।** वर्तमान पता वह होना चाहिए जहाँ पुलिस सत्यापन हो सके। यदि आप काम के लिए दूसरे शहर में हैं, तो वहाँ का पता दें — लेकिन किराया समझौता या नियोक्ता पत्र तैयार रखें।
 
-**Emergency contact aur references.** Do references chahiye jo aapke area mein rehte hon aur aapko jaante hon. Unka phone number sahi hona zaroori hai — police unko call kar sakti hai.
+**आपातकालीन संपर्क और संदर्भ।** दो संदर्भ चाहिए जो आपके क्षेत्र में रहते हों और आपको जानते हों। उनका फ़ोन नंबर सही होना ज़रूरी है — पुलिस उनको कॉल कर सकती है।
 
-## Step 3: Appointment aur fee
+## चरण 3: अपॉइंटमेंट और शुल्क
 
-Form submit karne ke baad "Pay and Schedule Appointment" par jaaiye. Fee online (net banking, card, UPI) pay hoti hai. Appointment slots roz release hote hain — aksar subah ke waqt. Slot na mile to agle din phir try kariye.
+फ़ॉर्म जमा करने के बाद "Pay and Schedule Appointment" पर जाएँ। शुल्क ऑनलाइन (नेट बैंकिंग, कार्ड, UPI) भुगतान होता है। अपॉइंटमेंट स्लॉट रोज़ जारी होते हैं — अक्सर सुबह के समय। स्लॉट न मिले तो अगले दिन फिर प्रयास करें।
 
-### Fees (approx, 2026)
+### शुल्क (लगभग, 2026)
 
-- Fresh/Re-issue, 36 pages, 10 saal validity — ₹1,500
-- 60 pages — ₹2,000
-- Tatkaal additional — ₹2,000
-- Minor (18 se kam), 5 saal — ₹1,000
-- Lost/damaged passport replacement — ₹3,000
+- नया/पुनः जारी, 36 पृष्ठ, 10 वर्ष वैधता — ₹1,500
+- 60 पृष्ठ — ₹2,000
+- Tatkaal अतिरिक्त — ₹2,000
+- नाबालिग़ (18 से कम), 5 वर्ष — ₹1,000
+- खोया/क्षतिग्रस्त पासपोर्ट प्रतिस्थापन — ₹3,000
 
-## Step 4: Documents
+## चरण 4: दस्तावेज़
 
-PSK par **original documents aur ek self-attested photocopy set** le jaaiye. Original wapas mil jaate hain.
+PSK पर **मूल दस्तावेज़ और एक स्व-प्रमाणित फ़ोटोकॉपी सेट** ले जाएँ। मूल वापस मिल जाते हैं।
 
-**Proof of Date of Birth (koi ek):** Birth certificate, school leaving certificate, PAN, Aadhaar, driving licence, voter ID, LIC policy bond.
+**जन्म-तिथि का प्रमाण (कोई एक):** जन्म प्रमाणपत्र, विद्यालय छोड़ने का प्रमाणपत्र, PAN, Aadhaar, ड्राइविंग लाइसेंस, मतदाता पहचान पत्र, LIC पॉलिसी बांड।
 
-**Proof of Present Address (koi ek):** Aadhaar, electricity/water/telephone bill, bank passbook (photo ke saath), rent agreement (registered), gas connection proof, employer certificate.
+**वर्तमान पते का प्रमाण (कोई एक):** Aadhaar, बिजली/पानी/टेलीफ़ोन बिल, बैंक पासबुक (फ़ोटो के साथ), किराया समझौता (पंजीकृत), गैस कनेक्शन प्रमाण, नियोक्ता प्रमाणपत्र।
 
-**Non-ECR proof (agar applicable):** 10th pass certificate ya usse upar. Non-ECR status hone se kai deshon mein emigration clearance ki zaroorat nahi padti.
+**Non-ECR प्रमाण (यदि लागू):** 10वीं उत्तीर्ण प्रमाणपत्र या उससे ऊपर। Non-ECR स्थिति होने से कई देशों में उत्प्रवास अनुमति की ज़रूरत नहीं पड़ती।
 
-**Annexures.** Kuch cases mein specific annexure chahiye — minor ke liye parents ka declaration (Annexure D), government employee ke liye NOC ya Identity Certificate, single parent ke liye Annexure C. Ye sab portal ke "Documents Advisor" section se pata chal jaate hain — appointment se pehle woh zaroor check kariye.
+**परिशिष्ट।** कुछ मामलों में विशिष्ट परिशिष्ट चाहिए — नाबालिग़ के लिए माता-पिता की घोषणा (Annexure D), सरकारी कर्मचारी के लिए NOC या Identity Certificate, एकल अभिभावक के लिए Annexure C। ये सब पोर्टल के "Documents Advisor" खंड से पता चल जाते हैं — अपॉइंटमेंट से पहले वह ज़रूर जाँचें।
 
-## Step 5: PSK visit
+## चरण 5: PSK यात्रा
 
-PSK par teen counters hote hain:
+PSK पर तीन काउंटर होते हैं:
 
-- **Counter A** — document scanning, photo aur biometrics
-- **Counter B** — verification officer
-- **Counter C** — granting officer, final approval
+- **Counter A** — दस्तावेज़ स्कैनिंग, फ़ोटो और बायोमेट्रिक्स
+- **Counter B** — सत्यापन अधिकारी
+- **Counter C** — प्रदान अधिकारी, अंतिम स्वीकृति
 
-Appointment time se 15 minute pehle pahunchiye. Mobile allowed hai lekin photography nahi. Poora process 60-90 minute leta hai. Nikalte waqt aapko acknowledgement letter milta hai jisme file number hota hai.
+अपॉइंटमेंट समय से 15 मिनट पहले पहुँचें। मोबाइल अनुमत है लेकिन फ़ोटोग्राफ़ी नहीं। पूरी प्रक्रिया 60-90 मिनट लेती है। निकलते समय आपको पावती पत्र मिलता है जिसमें फ़ाइल नंबर होता है।
 
-## Step 6: Police verification
+## चरण 6: पुलिस सत्यापन
 
-Teen tarah ki verification hoti hai:
+तीन तरह का सत्यापन होता है:
 
-- **Pre-police verification** — passport print hone se pehle (fresh applications mein aam)
-- **Post-police verification** — passport pehle mil jaata hai, verification baad mein (kuch re-issue cases)
-- **No verification** — government employees jo Identity Certificate laate hain
+- **पूर्व-पुलिस सत्यापन** — पासपोर्ट छपने से पहले (नए आवेदनों में सामान्य)
+- **पश्चात-पुलिस सत्यापन** — पासपोर्ट पहले मिल जाता है, सत्यापन बाद में (कुछ पुनः जारी मामलों में)
+- **कोई सत्यापन नहीं** — सरकारी कर्मचारी जो Identity Certificate लाते हैं
 
-Police station se call aata hai. Unhe original documents dikhaiye. Yahan ek important baat: police verification ke liye **koi official fee nahi hai**. Agar koi paisa maange to woh bribe hai, aur aap Passport Seva ke grievance portal ya state police complaint cell mein shikayat kar sakte hain.
+पुलिस स्टेशन से कॉल आता है। उन्हें मूल दस्तावेज़ दिखाएँ। यहाँ एक महत्वपूर्ण बात: पुलिस सत्यापन के लिए **कोई आधिकारिक शुल्क नहीं है**। यदि कोई पैसा माँगे तो वह रिश्वत है, और आप Passport Seva के शिकायत पोर्टल या राज्य पुलिस शिकायत प्रकोष्ठ में शिकायत कर सकते हैं।
 
-## Tatkaal scheme
+## Tatkaal योजना
 
-Tatkaal un logon ke liye hai jinhe passport jaldi chahiye. Isme:
+Tatkaal उन लोगों के लिए है जिन्हें पासपोर्ट जल्दी चाहिए। इसमें:
 
-- Extra ₹2,000 fee lagti hai
-- Verification post-passport hoti hai (zyadatar cases mein)
-- Passport aksar 3-5 working days mein mil jaata hai
-- Verification Certificate (Annexure F) ya kuch specified documents mein se teen chahiye
+- अतिरिक्त ₹2,000 शुल्क लगता है
+- सत्यापन पासपोर्ट के बाद होता है (अधिकांश मामलों में)
+- पासपोर्ट अक्सर 3-5 कार्य दिवसों में मिल जाता है
+- Verification Certificate (Annexure F) या कुछ निर्दिष्ट दस्तावेज़ों में से तीन चाहिए
 
-Tatkaal har case mein grant nahi hota — granting officer discretion rakhta hai. Agar aapka case complicated hai (naam change, pehle passport lost, criminal case pending), to Tatkaal reject ho sakta hai aur fee refund nahi hoti.
+Tatkaal हर मामले में प्रदान नहीं होता — प्रदान अधिकारी विवेक रखता है। यदि आपका मामला जटिल है (नाम परिवर्तन, पहले पासपोर्ट खोया, आपराधिक मामला लंबित), तो Tatkaal अस्वीकार हो सकता है और शुल्क वापस नहीं होता।
 
-## Minor ka passport
+## नाबालिग़ का पासपोर्ट
 
-18 saal se kam umar walon ke liye:
+18 वर्ष से कम आयु वालों के लिए:
 
-- Dono parents ka passport ya Aadhaar chahiye
-- Annexure D (dono parents ka consent) zaroori hai
-- Agar ek parent consent nahi de raha, to Annexure G ke saath apply hota hai aur process lamba hota hai
-- Validity 5 saal ya 18 saal ki umar tak, jo pehle ho
+- दोनों माता-पिता का पासपोर्ट या Aadhaar चाहिए
+- Annexure D (दोनों माता-पिता की सहमति) ज़रूरी है
+- यदि एक अभिभावक सहमति नहीं दे रहा, तो Annexure G के साथ आवेदन होता है और प्रक्रिया लंबी होती है
+- वैधता 5 वर्ष या 18 वर्ष की आयु तक, जो पहले हो
 
-## Status tracking aur delivery
+## स्थिति देखना और वितरण
 
-Portal par ya mPassport Seva app par file number daalkar status dekhiye. Status "Passport printed and dispatched" hone ke baad Speed Post tracking number milta hai. Passport aapke present address par register post se aata hai — ghar par koi hona chahiye jo receive kar sake, ID ke saath.
+पोर्टल पर या mPassport Seva ऐप पर फ़ाइल नंबर डालकर स्थिति देखें। स्थिति "Passport printed and dispatched" होने के बाद Speed Post ट्रैकिंग नंबर मिलता है। पासपोर्ट आपके वर्तमान पते पर पंजीकृत डाक से आता है — घर पर कोई होना चाहिए जो प्राप्त कर सके, पहचान पत्र के साथ।
 
-## Common galtiyaan
+## सामान्य ग़लतियाँ
 
-1. **Address proof present address se match nahi karna** — sabse bada rejection reason.
-2. **Naam ke spelling mein inconsistency** — Aadhaar par kuch, 10th certificate par kuch aur.
-3. **References ka phone number galat** — verification ruk jaati hai.
-4. **Purana passport na le jaana** — re-issue mein original purana passport zaroori hai.
-5. **Agent ke through apply karna** — agent aksar galat address ya galat category bhar dete hain, aur baad mein aap phanste hain.
+1. **पता प्रमाण वर्तमान पते से मेल न खाना** — सबसे बड़ा अस्वीकृति कारण।
+2. **नाम की वर्तनी में असंगति** — Aadhaar पर कुछ, 10वीं प्रमाणपत्र पर कुछ और।
+3. **संदर्भों का फ़ोन नंबर ग़लत** — सत्यापन रुक जाता है।
+4. **पुराना पासपोर्ट न ले जाना** — पुनः जारी में मूल पुराना पासपोर्ट ज़रूरी है।
+5. **एजेंट के माध्यम से आवेदन करना** — एजेंट अक्सर ग़लत पता या ग़लत श्रेणी भर देते हैं, और बाद में आप फँसते हैं।
 
-Bharat AI Sathi ek independent guidance platform hai — hum Ministry of External Affairs se affiliated nahi hain. Application hamesha official Passport Seva portal se hi kariye.`,
+Bharat AI Sathi एक स्वतंत्र मार्गदर्शन मंच है — हम Ministry of External Affairs से संबद्ध नहीं हैं। आवेदन हमेशा आधिकारिक Passport Seva पोर्टल से ही करें।`,
   ),
 
   G(
-    "How to Build a Professional Resume with AI: A Practical 2026 Guide",
-    "A practical guide to preparing a truthful, well-structured resume with AI help, including what to include, what to avoid and how to check the final draft.",
+    "AI से पेशेवर रिज़्यूमे कैसे बनाएँ: 2026 की व्यावहारिक गाइड",
+    "AI की मदद से सच्चा, अच्छी तरह संरचित रिज़्यूमे तैयार करने की व्यावहारिक गाइड, जिसमें क्या शामिल करें, किससे बचें और अंतिम मसौदा कैसे जाँचें, यह बताया गया है।",
     "Jobs",
     "2026-07-24",
     12,
-    `Ek achha resume aapko job nahi dilata — woh aapko interview dilata hai. Aur 2026 ke Indian job market mein us interview tak pahunchne ke liye aapke resume ko do audiences ko khush karna hota hai: ek software (ATS) aur ek insaan jiske paas aapke resume ke liye lagbhag 7 second hain.
+    `एक अच्छा रिज़्यूमे आपको नौकरी नहीं दिलाता — वह आपको साक्षात्कार दिलाता है। और 2026 के भारतीय नौकरी बाज़ार में उस साक्षात्कार तक पहुँचने के लिए आपके रिज़्यूमे को दो दर्शकों को ख़ुश करना होता है: एक सॉफ़्टवेयर (ATS) और एक इंसान जिसके पास आपके रिज़्यूमे के लिए लगभग 7 सेकंड हैं।
 
-AI dono ke liye madad kar sakta hai — lekin sirf tab jab aap usse sahi tarah use karein.
+AI दोनों के लिए मदद कर सकता है — लेकिन केवल तब जब आप उसे सही तरह उपयोग करें।
 
-## Pehle samajhiye: ATS kya hai
+## पहले समझें: ATS क्या है
 
-ATS (Applicant Tracking System) woh software hai jo companies resumes filter karne ke liye use karti hain. Jab aap Naukri, LinkedIn ya company portal par apply karte hain, aapka resume pehle ATS mein jaata hai. Woh text extract karta hai, keywords match karta hai, aur recruiter ko ranked list deta hai.
+ATS (Applicant Tracking System) वह सॉफ़्टवेयर है जो कंपनियाँ रिज़्यूमे छाँटने के लिए उपयोग करती हैं। जब आप Naukri, LinkedIn या कंपनी पोर्टल पर आवेदन करते हैं, आपका रिज़्यूमे पहले ATS में जाता है। वह पाठ निकालता है, मुख्य शब्दों का मेल करता है, और भर्तीकर्ता को क्रमबद्ध सूची देता है।
 
-Iska matlab hai ki:
+इसका मतलब है कि:
 
-- **Fancy design aksar nuksaan karta hai.** Multi-column layouts, text boxes, tables aur graphics ATS parse nahi kar paata. Aapka beautifully designed resume machine ko khaali dikh sakta hai.
-- **PDF safest hai**, jab tak woh text-based ho (scanned image nahi).
-- **Standard section headings** use kariye: "Work Experience", "Education", "Skills". Creative headings jaise "My Journey" ATS confuse karti hain.
+- **आकर्षक डिज़ाइन अक्सर नुक़सान करता है।** बहु-स्तंभ लेआउट, पाठ ख़ाने, तालिकाएँ और ग्राफ़िक्स ATS पढ़ नहीं पाता। आपका सुंदर डिज़ाइन किया रिज़्यूमे मशीन को ख़ाली दिख सकता है।
+- **PDF सबसे सुरक्षित है**, जब तक वह पाठ-आधारित हो (स्कैन की हुई छवि नहीं)।
+- **मानक खंड शीर्षक** उपयोग करें: "Work Experience", "Education", "Skills"। रचनात्मक शीर्षक जैसे "My Journey" ATS को भ्रमित करते हैं।
 
-## Resume ka sahi structure
+## रिज़्यूमे की सही संरचना
 
-### 1. Header
-Naam, phone, email, city, LinkedIn URL. Bas. Photo India mein optional hai aur zyadatar tech/corporate roles mein zaroori nahi. Full address mat likhiye — sirf "Pune, Maharashtra" kaafi hai.
+### 1. शीर्ष भाग
+नाम, फ़ोन, ईमेल, शहर, LinkedIn URL। बस। फ़ोटो भारत में वैकल्पिक है और अधिकांश तकनीकी/कॉर्पोरेट भूमिकाओं में ज़रूरी नहीं। पूरा पता न लिखें — केवल "Pune, Maharashtra" पर्याप्त है।
 
-### 2. Professional summary (3-4 lines)
-Yeh sabse zyada padha jaane wala hissa hai. Isme aapka current role, saal ka experience, do-teen core skills, aur ek concrete achievement hona chahiye.
+### 2. पेशेवर सारांश (3-4 पंक्तियाँ)
+यह सबसे ज़्यादा पढ़ा जाने वाला हिस्सा है। इसमें आपकी वर्तमान भूमिका, वर्षों का अनुभव, दो-तीन मुख्य कौशल, और एक ठोस उपलब्धि होनी चाहिए।
 
-Kamzor: "Hardworking professional seeking a challenging role in a reputed organisation."
-Mazboot: "Backend developer with 4 years building payment systems in Node.js and PostgreSQL. Reduced transaction failure rate from 3.2% to 0.8% at a fintech handling 2 lakh daily orders."
+कमज़ोर: "Hardworking professional seeking a challenging role in a reputed organisation."
+मज़बूत: "Backend developer with 4 years building payment systems in Node.js and PostgreSQL. Reduced transaction failure rate from 3.2% to 0.8% at a fintech handling 2 lakh daily orders."
 
-### 3. Work experience
-Reverse chronological. Har role ke liye 3-5 bullet points. Har bullet ek **action verb** se shuru ho aur ek **number** par khatam ho jahan possible ho.
+### 3. कार्य अनुभव
+उल्टे कालक्रम में। हर भूमिका के लिए 3-5 बिंदु। हर बिंदु एक **क्रिया शब्द** से शुरू हो और एक **संख्या** पर समाप्त हो जहाँ संभव हो।
 
-Formula: "Kya kiya + kaise kiya + kya result nikla"
+सूत्र: "क्या किया + कैसे किया + क्या परिणाम निकला"
 
 - "Migrated 40+ microservices from EC2 to Kubernetes, cutting infra cost by ₹18 lakh annually"
 - "Led a 6-person team to deliver the Hindi UI localisation, growing tier-2 city signups by 34%"
 
-### 4. Skills
-Do groups mein baantiye: technical skills aur tools. Woh keywords include kariye jo job description mein hain — lekin sirf woh jo aap sach mein jaante hain.
+### 4. कौशल
+दो समूहों में बाँटें: तकनीकी कौशल और उपकरण। वे मुख्य शब्द शामिल करें जो नौकरी विवरण में हैं — लेकिन केवल वे जो आप सच में जानते हैं।
 
-### 5. Education aur certifications
-Degree, institute, saal. Agar aap 5+ saal ke experienced hain to marks likhna optional hai. Freshers ke liye CGPA relevant hai.
+### 5. शिक्षा और प्रमाणपत्र
+डिग्री, संस्थान, वर्ष। यदि आप 5+ वर्ष के अनुभवी हैं तो अंक लिखना वैकल्पिक है। नए स्नातकों के लिए CGPA प्रासंगिक है।
 
-### 6. Projects (freshers ke liye zaroori)
-Har project ke saath: kya banaya, kaunsi tech, aur ek live link ya GitHub repo.
+### 6. परियोजनाएँ (नए स्नातकों के लिए ज़रूरी)
+हर परियोजना के साथ: क्या बनाया, कौन-सी तकनीक, और एक लाइव लिंक या GitHub रिपॉज़िटरी।
 
-## AI ko sahi tarah prompt kaise karein
+## AI को सही तरह निर्देश कैसे दें
 
-Sabse badi galti yeh hai: "Mera resume bana do." AI ke paas aapke baare mein koi information nahi hai, isliye woh generic, khokla text likh dega jo har doosre resume jaisa lagega.
+सबसे बड़ी ग़लती यह है: "मेरा रिज़्यूमे बना दो।" AI के पास आपके बारे में कोई जानकारी नहीं है, इसलिए वह सामान्य, खोखला पाठ लिख देगा जो हर दूसरे रिज़्यूमे जैसा लगेगा।
 
-### Achha workflow
+### अच्छा कार्यप्रवाह
 
-**Step 1 — Raw material dijiye.** AI ko apna purana resume, ya bullet points mein apne kaam ka kachcha description dijiye. Jitna detail, utna behtar. Numbers, tools, team size, timeline — sab.
+**चरण 1 — कच्ची सामग्री दें।** AI को अपना पुराना रिज़्यूमे, या बिंदुओं में अपने काम का कच्चा विवरण दें। जितना विवरण, उतना बेहतर। संख्याएँ, उपकरण, टीम का आकार, समय-सीमा — सब।
 
-**Step 2 — Target job description paste kariye.** Yeh sabse powerful step hai. Prompt aisa:
+**चरण 2 — लक्षित नौकरी विवरण चिपकाएँ।** यह सबसे शक्तिशाली चरण है। निर्देश ऐसा हो:
 
-> "Yeh meri current resume hai [paste]. Yeh woh job description hai jiske liye main apply kar raha hoon [paste]. Meri work experience ke bullets ko is role ke liye rewrite karo. Sirf woh cheezein rakho jo is role se relevant hain. Har bullet action verb se shuru ho aur measurable outcome include kare. Koi aisi skill mat jodo jo meri original resume mein nahi hai."
+> "यह मेरा वर्तमान रिज़्यूमे है [paste]. यह वह नौकरी विवरण है जिसके लिए मैं आवेदन कर रहा हूँ [paste]. मेरे कार्य अनुभव के बिंदुओं को इस भूमिका के लिए फिर से लिखो। केवल वे चीज़ें रखो जो इस भूमिका से प्रासंगिक हैं। हर बिंदु क्रिया शब्द से शुरू हो और मापने योग्य परिणाम शामिल करे। कोई ऐसा कौशल न जोड़ो जो मेरे मूल रिज़्यूमे में नहीं है।"
 
-Aakhri line critical hai — warna AI woh skills likh dega jo aapke paas nahi hain, aur interview mein aap phans jaayenge.
+आख़िरी पंक्ति महत्वपूर्ण है — वरना AI वे कौशल लिख देगा जो आपके पास नहीं हैं, और साक्षात्कार में आप फँस जाएँगे।
 
-**Step 3 — Summary alag se likhwaiye.** "Upar ke details ke aadhaar par ek 3-line professional summary likho jisme mera experience, top 3 skills aur sabse bada achievement ho."
+**चरण 3 — सारांश अलग से लिखवाएँ।** "ऊपर के विवरण के आधार पर एक 3-पंक्ति पेशेवर सारांश लिखो जिसमें मेरा अनुभव, शीर्ष 3 कौशल और सबसे बड़ी उपलब्धि हो।"
 
-**Step 4 — Keyword gap check.** "Is job description ke important keywords ki list banao jo meri resume mein missing hain." Phir aap khud decide kariye ki kaunse genuinely applicable hain.
+**चरण 4 — मुख्य शब्द अंतर जाँच।** "इस नौकरी विवरण के महत्वपूर्ण मुख्य शब्दों की सूची बनाओ जो मेरे रिज़्यूमे में ग़ायब हैं।" फिर आप स्वयं तय करें कि कौन-से वास्तव में लागू हैं।
 
-**Step 5 — Tone aur length polish.** "Isse ek page mein fit karo, passive voice hatao, aur repetition kam karo."
+**चरण 5 — स्वर और लंबाई सुधार।** "इसे एक पृष्ठ में समेटो, कर्मवाच्य हटाओ, और दोहराव कम करो।"
 
-## Kya AI se nahi karwana chahiye
+## क्या AI से नहीं करवाना चाहिए
 
-**Jhooth mat likhwaiye.** AI confidently aisi achievements likh deta hai jo hui hi nahi. Har line padhiye aur poochhiye: "Kya main interview mein iske baare mein 2 minute bol sakta hoon?" Agar nahi, to hata dijiye.
+**झूठ न लिखवाएँ।** AI आत्मविश्वास से ऐसी उपलब्धियाँ लिख देता है जो हुई ही नहीं। हर पंक्ति पढ़ें और पूछें: "क्या मैं साक्षात्कार में इसके बारे में 2 मिनट बोल सकता हूँ?" यदि नहीं, तो हटा दें।
 
-**Buzzword soup se bachiye.** "Synergistic, results-driven, dynamic self-starter" — yeh shabd recruiters ko kuch nahi batate.
+**शब्द-आडंबर से बचें।** "Synergistic, results-driven, dynamic self-starter" — ये शब्द भर्तीकर्ताओं को कुछ नहीं बताते।
 
-**Blindly copy mat kariye.** AI ka output aapka pehla draft hai, aakhri nahi. Har resume ko apni aawaz mein padhiye.
+**आँख बंद करके नकल न करें।** AI का परिणाम आपका पहला मसौदा है, आख़िरी नहीं। हर रिज़्यूमे को अपनी आवाज़ में पढ़ें।
 
-## Indian job market ke liye specific tips
+## भारतीय नौकरी बाज़ार के लिए विशिष्ट सुझाव
 
-- **Notice period** likhiye agar aap currently employed hain — recruiters ke liye yeh important filter hai.
-- **Current aur expected CTC** resume mein mat daaliye. Woh baat baad mein hoti hai.
-- **Date of birth, marital status, father's name** — ab inki zaroorat nahi hai. Jagah bachaiye.
-- **Ek page** agar 5 saal se kam experience hai; do page zyada experience par. Teen page kabhi nahi.
-- **File name** professional rakhiye: "Rahul-Sharma-Backend-Engineer.pdf", na ki "resume_final_2_updated.pdf".
+- **नोटिस अवधि** लिखें यदि आप वर्तमान में कार्यरत हैं — भर्तीकर्ताओं के लिए यह महत्वपूर्ण फ़िल्टर है।
+- **वर्तमान और अपेक्षित CTC** रिज़्यूमे में न डालें। वह बात बाद में होती है।
+- **जन्म-तिथि, वैवाहिक स्थिति, पिता का नाम** — अब इनकी ज़रूरत नहीं है। जगह बचाएँ।
+- **एक पृष्ठ** यदि 5 वर्ष से कम अनुभव है; दो पृष्ठ अधिक अनुभव पर। तीन पृष्ठ कभी नहीं।
+- **फ़ाइल नाम** पेशेवर रखें: "Rahul-Sharma-Backend-Engineer.pdf", न कि "resume_final_2_updated.pdf"।
 
-## Cover letter ka role
+## कवर लेटर की भूमिका
 
-Zyadatar Indian applications mein cover letter optional hai, lekin agar aap career switch kar rahe hain ya gap explain karna hai, to ek chhota, specific cover letter bahut madad karta hai. AI se: "150 shabdon ka cover letter likho jo bataye ki main marketing se product management mein kyun jaa raha hoon, aur mere paas kaunse transferable skills hain."
+अधिकांश भारतीय आवेदनों में कवर लेटर वैकल्पिक है, लेकिन यदि आप करियर बदल रहे हैं या अंतराल समझाना है, तो एक छोटा, विशिष्ट कवर लेटर बहुत मदद करता है। AI से: "150 शब्दों का कवर लेटर लिखो जो बताए कि मैं marketing से product management में क्यों जा रहा हूँ, और मेरे पास कौन-से हस्तांतरणीय कौशल हैं।"
 
-## Final checklist
+## अंतिम जाँच-सूची
 
-1. Ek page (ya do, agar senior)
-2. PDF, text-selectable
-3. Har bullet mein ek number
-4. Job description ke keywords naturally included
-5. Koi spelling ya grammar mistake nahi
-6. Contact details sahi
-7. Kisi doosre insaan ne ek baar padh liya ho
+1. एक पृष्ठ (या दो, यदि वरिष्ठ)
+2. PDF, पाठ चुनने योग्य
+3. हर बिंदु में एक संख्या
+4. नौकरी विवरण के मुख्य शब्द स्वाभाविक रूप से शामिल
+5. कोई वर्तनी या व्याकरण ग़लती नहीं
+6. संपर्क विवरण सही
+7. किसी दूसरे इंसान ने एक बार पढ़ लिया हो
 
-Bharat AI Sathi ka Resume Builder isi workflow par bana hai — aap apni details daalte hain, AI structure aur bhasha polish karta hai, aur aap final output edit karke download karte hain. Lekin content hamesha aapka hona chahiye. AI ek acha editor hai; woh aapki kahani nahi jaanta.`,
+Bharat AI Sathi का Resume Builder इसी कार्यप्रवाह पर बना है — आप अपना विवरण डालते हैं, AI संरचना और भाषा सुधारता है, और आप अंतिम परिणाम संपादित करके डाउनलोड करते हैं। लेकिन सामग्री हमेशा आपकी होनी चाहिए। AI एक अच्छा संपादक है; वह आपकी कहानी नहीं जानता।`,
   ),
 
   G(
-    "How to Understand PDFs with AI: Contracts, Reports and Government Documents",
-    "How to use AI to read long PDFs, ask better questions and verify answers against the original document before relying on them.",
+    "AI से PDF कैसे समझें: अनुबंध, रिपोर्ट और सरकारी दस्तावेज़",
+    "लंबी PDF पढ़ने, बेहतर प्रश्न पूछने और उन पर निर्भर करने से पहले मूल दस्तावेज़ से उत्तरों की पुष्टि करने के लिए AI का उपयोग कैसे करें।",
     "Productivity",
     "2026-07-23",
     11,
-    `Hum sab ke paas aise PDF hote hain jinhe padhne ka mann nahi karta — 40 page ka rent agreement, insurance policy ka fine print, 120 page ki annual report, ya sarkari scheme ka guidelines document. AI in documents ko minute mein samajhne layak bana sakta hai. Lekin isme kuch asli risks hain jinhe jaanna zaroori hai.
+    `हम सबके पास ऐसे PDF होते हैं जिन्हें पढ़ने का मन नहीं करता — 40 पृष्ठ का किराया समझौता, बीमा पॉलिसी की बारीक शर्तें, 120 पृष्ठ की वार्षिक रिपोर्ट, या सरकारी योजना का दिशानिर्देश दस्तावेज़। AI इन दस्तावेज़ों को मिनटों में समझने योग्य बना सकता है। लेकिन इसमें कुछ वास्तविक जोखिम हैं जिन्हें जानना ज़रूरी है।
 
-## PDF Chat kaam kaise karta hai
+## PDF Chat काम कैसे करता है
 
-Jab aap PDF upload karte hain, to teen cheezein hoti hain:
+जब आप PDF अपलोड करते हैं, तो तीन चीज़ें होती हैं:
 
-1. **Text extraction.** Tool PDF se raw text nikaalta hai. Agar PDF scanned image hai (jaise photocopy), to pehle OCR chalti hai jo image se text pehchanti hai.
-2. **Chunking.** Poora document AI mein ek saath nahi jaata. Usse chhote hisson mein toda jaata hai.
-3. **Retrieval.** Jab aap sawaal poochhte hain, system un chunks ko dhoondhta hai jo aapke sawaal se sabse zyada relevant hain, aur sirf woh AI ko bhejta hai.
+1. **पाठ निकालना।** उपकरण PDF से कच्चा पाठ निकालता है। यदि PDF स्कैन की हुई छवि है (जैसे फ़ोटोकॉपी), तो पहले OCR चलती है जो छवि से पाठ पहचानती है।
+2. **खंडों में बाँटना।** पूरा दस्तावेज़ AI में एक साथ नहीं जाता। उसे छोटे हिस्सों में तोड़ा जाता है।
+3. **प्राप्ति।** जब आप प्रश्न पूछते हैं, प्रणाली उन खंडों को ढूँढती है जो आपके प्रश्न से सबसे अधिक प्रासंगिक हैं, और केवल वे AI को भेजती है।
 
-Yeh samajhna kyun zaroori hai? Kyunki isse pata chalta hai ki AI kab galat ho sakta hai. Agar aapka jawab document ke 5 alag-alag jagah bikhre hue hai, to retrieval sirf 2 hisse utha sakta hai aur AI adhoora jawab dega.
+यह समझना क्यों ज़रूरी है? क्योंकि इससे पता चलता है कि AI कब ग़लत हो सकता है। यदि आपका उत्तर दस्तावेज़ की 5 अलग-अलग जगहों पर बिखरा हुआ है, तो प्राप्ति केवल 2 हिस्से उठा सकती है और AI अधूरा उत्तर देगा।
 
-## Sahi sawaal kaise poochhein
+## सही प्रश्न कैसे पूछें
 
-### Kamzor sawaal
-"Is document ke baare mein batao."
+### कमज़ोर प्रश्न
+"इस दस्तावेज़ के बारे में बताओ।"
 
-Yeh AI ko poora document summarise karne ko kehta hai, aur aapko ek generic paragraph milta hai.
+यह AI को पूरा दस्तावेज़ संक्षेप करने को कहता है, और आपको एक सामान्य अनुच्छेद मिलता है।
 
-### Mazboot sawaal
-- "Is rent agreement mein security deposit kitna hai, kab wapas milega, aur kaunsi conditions mein katega?"
-- "Notice period ke clause ko exact shabdon mein quote karo aur phir simple Hindi mein samjhao."
-- "Is policy mein kya cover NAHI hota? Sabhi exclusions list karo."
-- "Page number ke saath batao ki penalty clauses kahan hain."
+### मज़बूत प्रश्न
+- "इस किराया समझौते में सुरक्षा जमा कितना है, कब वापस मिलेगा, और किन शर्तों में कटेगा?"
+- "नोटिस अवधि के खंड को ठीक शब्दों में उद्धृत करो और फिर सरल हिंदी में समझाओ।"
+- "इस पॉलिसी में क्या कवर नहीं होता? सभी अपवर्जन सूचीबद्ध करो।"
+- "पृष्ठ संख्या के साथ बताओ कि दंड खंड कहाँ हैं।"
 
-Pattern dekhiye: **specific + structured + source maango**.
+पैटर्न देखें: **विशिष्ट + संरचित + स्रोत माँगें**।
 
-## Sabse useful prompts
+## सबसे उपयोगी निर्देश
 
-**Summary with structure**
-> "Is document ka 10-point summary banao. Har point ek line ka ho. Sabse important point pehle."
+**संरचना के साथ सारांश**
+> "इस दस्तावेज़ का 10-बिंदु सारांश बनाओ। हर बिंदु एक पंक्ति का हो। सबसे महत्वपूर्ण बिंदु पहले।"
 
-**Red flag scan (contracts ke liye)**
-> "Ek tenant/employee/customer ke nazariye se is agreement mein kaunse clauses risky ya one-sided hain? Har ek ke liye clause ka number aur wajah batao."
+**जोखिम जाँच (अनुबंधों के लिए)**
+> "एक किरायेदार/कर्मचारी/ग्राहक के दृष्टिकोण से इस समझौते में कौन-से खंड जोखिम भरे या एकतरफ़ा हैं? हर एक के लिए खंड की संख्या और कारण बताओ।"
 
-**Obligation extraction**
-> "Is contract mein mujhpar kya-kya obligations hain aur unki deadlines kya hain? Table format mein do."
+**दायित्व निकालना**
+> "इस अनुबंध में मुझ पर क्या-क्या दायित्व हैं और उनकी समय-सीमाएँ क्या हैं? तालिका प्रारूप में दो।"
 
-**Comparison**
-> "Is scheme ke eligibility criteria aur documents ki list banao, aur bataao ki agar aavedak ke paas income certificate nahi hai to kya alternative allowed hai."
+**तुलना**
+> "इस योजना के पात्रता मानदंड और दस्तावेज़ों की सूची बनाओ, और बताओ कि यदि आवेदक के पास आय प्रमाणपत्र नहीं है तो क्या विकल्प अनुमत है।"
 
-**Plain-language translation**
-> "Section 7.3 ko aise samjhao jaise aap kisi aise vyakti ko samjha rahe ho jo legal terms nahi jaanta. Hindi mein."
+**सरल भाषा में अनुवाद**
+> "धारा 7.3 को ऐसे समझाओ जैसे तुम किसी ऐसे व्यक्ति को समझा रहे हो जो कानूनी शब्द नहीं जानता। हिंदी में।"
 
-**Jargon glossary**
-> "Is document ke sabhi technical/legal terms ki ek glossary banao, har ek ki ek-line definition ke saath."
+**शब्दावली**
+> "इस दस्तावेज़ के सभी तकनीकी/कानूनी शब्दों की एक शब्दावली बनाओ, हर एक की एक-पंक्ति परिभाषा के साथ।"
 
-## Accuracy kaise verify karein
+## सटीकता कैसे सत्यापित करें
 
-Yeh sabse important section hai. AI kabhi-kabhi "hallucinate" karta hai — matlab woh aisi baat confidently likh deta hai jo document mein hai hi nahi.
+यह सबसे महत्वपूर्ण खंड है। AI कभी-कभी "भ्रम" पैदा करता है — मतलब वह ऐसी बात आत्मविश्वास से लिख देता है जो दस्तावेज़ में है ही नहीं।
 
-**Hamesha quote maangiye.** Prompt mein likhiye: "Har jawab ke saath document se exact line quote karo. Agar document mein jawab nahi hai to bolo 'document mein yeh nahi likha'."
+**हमेशा उद्धरण माँगें।** निर्देश में लिखें: "हर उत्तर के साथ दस्तावेज़ से ठीक पंक्ति उद्धृत करो। यदि दस्तावेज़ में उत्तर नहीं है तो बोलो 'दस्तावेज़ में यह नहीं लिखा'।"
 
-**Ctrl+F se check kariye.** Jo number ya clause AI ne bataya, usse PDF mein search kariye. 30 second lagte hain aur aap galti se bach jaate hain.
+**Ctrl+F से जाँचें।** जो संख्या या खंड AI ने बताया, उसे PDF में खोजें। 30 सेकंड लगते हैं और आप ग़लती से बच जाते हैं।
 
-**Do baar alag tareeke se poochhiye.** Agar dono jawab match karte hain, confidence badhta hai. Agar alag hain, document khud padhiye.
+**दो बार अलग तरीक़े से पूछें।** यदि दोनों उत्तर मेल खाते हैं, विश्वास बढ़ता है। यदि अलग हैं, दस्तावेज़ स्वयं पढ़ें।
 
-**Numbers par extra dhyaan.** AI ke saath sabse aam galti dates, amounts aur percentages mein hoti hai. Financial ya legal figures hamesha manually verify kariye.
+**संख्याओं पर अतिरिक्त ध्यान।** AI के साथ सबसे सामान्य ग़लती तिथियों, राशियों और प्रतिशतों में होती है। वित्तीय या कानूनी आँकड़े हमेशा स्वयं सत्यापित करें।
 
-## Scanned documents aur OCR
+## स्कैन किए दस्तावेज़ और OCR
 
-Purane sarkari documents, court orders, ya photocopied certificates aksar scanned images hote hain. Inke liye OCR (Optical Character Recognition) chalti hai. OCR ki accuracy depend karti hai:
+पुराने सरकारी दस्तावेज़, न्यायालय आदेश, या फ़ोटोकॉपी किए प्रमाणपत्र अक्सर स्कैन की हुई छवियाँ होते हैं। इनके लिए OCR (Optical Character Recognition) चलती है। OCR की सटीकता निर्भर करती है:
 
-- **Scan quality par** — 300 DPI ya usse upar best hai
-- **Bhasha par** — Devanagari OCR English se thodi kam accurate hoti hai
-- **Handwriting par** — handwritten text ki accuracy bahut kam hoti hai, ispar bharosa mat kariye
-- **Table structure par** — tables aksar jumble ho jaate hain
+- **स्कैन गुणवत्ता पर** — 300 DPI या उससे ऊपर सर्वोत्तम है
+- **भाषा पर** — देवनागरी OCR अंग्रेज़ी से थोड़ी कम सटीक होती है
+- **हस्तलेखन पर** — हस्तलिखित पाठ की सटीकता बहुत कम होती है, इस पर भरोसा न करें
+- **तालिका संरचना पर** — तालिकाएँ अक्सर उलझ जाती हैं
 
-Agar OCR output mein "l" aur "1", ya "O" aur "0" mix ho gaye hain, to numbers definitely manually check kariye.
+यदि OCR परिणाम में "l" और "1", या "O" और "0" मिल गए हैं, तो संख्याएँ निश्चित रूप से स्वयं जाँचें।
 
-## Suraksha: kya PDF AI mein NAHI daalna chahiye
+## सुरक्षा: क्या PDF AI में नहीं डालना चाहिए
 
-Yeh list seriously lijiye:
+यह सूची गंभीरता से लें:
 
-- **Bank statements aur cheque images** — account number aur balance
-- **Aadhaar, PAN aur passport ki scanned copies** — identity theft ka direct risk
-- **Medical records** jo aapke ya kisi aur ke bare mein sensitive information rakhte hain
-- **Company ka confidential data** — NDA ke tehat aap legally bound ho sakte hain
-- **Doosron ka personal data** — jaise employees ki salary sheet ya customers ki list
+- **बैंक विवरण और चेक छवियाँ** — खाता नंबर और शेष राशि
+- **Aadhaar, PAN और पासपोर्ट की स्कैन की हुई प्रतियाँ** — पहचान चोरी का सीधा जोखिम
+- **चिकित्सा रिकॉर्ड** जो आपके या किसी और के बारे में संवेदनशील जानकारी रखते हैं
+- **कंपनी का गोपनीय डेटा** — NDA के तहत आप कानूनी रूप से बाध्य हो सकते हैं
+- **दूसरों का व्यक्तिगत डेटा** — जैसे कर्मचारियों की वेतन सूची या ग्राहकों की सूची
 
-Agar aapko aisa document samajhna hi hai, to pehle **redact** kariye: numbers aur naam blackout karke, ya sirf relevant paragraph copy karke. Bharat AI Sathi ka PDF tool text browser mein extract karta hai aur sirf zaroori hissa AI ko bhejta hai, lekin phir bhi principle yahi rehna chahiye — jitna kam sensitive data bahar jaaye, utna achha.
+यदि आपको ऐसा दस्तावेज़ समझना ही है, तो पहले **छिपाएँ**: नंबर और नाम काले करके, या केवल प्रासंगिक अनुच्छेद नकल करके। Bharat AI Sathi का PDF उपकरण पाठ ब्राउज़र में निकालता है और केवल ज़रूरी हिस्सा AI को भेजता है, लेकिन फिर भी सिद्धांत यही रहना चाहिए — जितना कम संवेदनशील डेटा बाहर जाए, उतना अच्छा।
 
-## Practical workflows
+## व्यावहारिक कार्यप्रवाह
 
-**Rent agreement sign karne se pehle:** Deposit terms, lock-in period, notice period, maintenance responsibility, aur rent escalation clause — in paanchon ke liye alag-alag poochhiye.
+**किराया समझौते पर हस्ताक्षर करने से पहले:** जमा शर्तें, लॉक-इन अवधि, नोटिस अवधि, रखरखाव ज़िम्मेदारी, और किराया वृद्धि खंड — इन पाँचों के लिए अलग-अलग पूछें।
 
-**Insurance policy khareedne se pehle:** Exclusions list, waiting period, claim process, aur sub-limits.
+**बीमा पॉलिसी ख़रीदने से पहले:** अपवर्जन सूची, प्रतीक्षा अवधि, दावा प्रक्रिया, और उप-सीमाएँ।
 
-**Sarkari scheme guidelines padhte waqt:** Eligibility, documents, deadline, aur competent authority (kaun approve karega).
+**सरकारी योजना दिशानिर्देश पढ़ते समय:** पात्रता, दस्तावेज़, समय-सीमा, और सक्षम प्राधिकारी (कौन स्वीकृत करेगा)।
 
-**Job offer letter:** Notice period, bond/clawback clause, non-compete, aur variable pay ki conditions.
+**नौकरी प्रस्ताव पत्र:** नोटिस अवधि, बांड/वापसी खंड, गैर-प्रतिस्पर्धा, और परिवर्तनीय वेतन की शर्तें।
 
-**Company annual report:** Revenue trend, debt levels, auditor's qualifications (agar koi hai), aur management discussion ka tone.
+**कंपनी वार्षिक रिपोर्ट:** राजस्व प्रवृत्ति, ऋण स्तर, लेखा परीक्षक की आपत्तियाँ (यदि कोई है), और प्रबंधन चर्चा का स्वर।
 
-## Ek aakhri baat
+## एक आख़िरी बात
 
-AI aapka pehla reader hai, aakhri nahi. Woh aapko document tak pahunchne ka rasta dikhata hai — 40 page ke bajaye 4 paragraph. Lekin agar faisla bada hai — paisa, naukri, property, ya kanoon — to final review ek insaan ko karna chahiye: aap khud, ya ek professional. AI ka summary kabhi bhi legal ya financial advice ki jagah nahi le sakta.`,
+AI आपका पहला पाठक है, आख़िरी नहीं। वह आपको दस्तावेज़ तक पहुँचने का रास्ता दिखाता है — 40 पृष्ठ के बजाय 4 अनुच्छेद। लेकिन यदि निर्णय बड़ा है — पैसा, नौकरी, संपत्ति, या कानून — तो अंतिम समीक्षा एक इंसान को करनी चाहिए: आप स्वयं, या एक पेशेवर। AI का सारांश कभी भी कानूनी या वित्तीय सलाह की जगह नहीं ले सकता।`,
   ),
 
   G(
-    "AI in Hindi and Indian Languages: What Works and What Does Not",
-    "An honest look at where AI works well in Hindi and other Indian languages, where it still makes mistakes, and how to check its output.",
+    "हिंदी और भारतीय भाषाओं में AI: क्या काम करता है और क्या नहीं",
+    "एक ईमानदार दृष्टि कि AI हिंदी और अन्य भारतीय भाषाओं में कहाँ अच्छा काम करता है, कहाँ अभी भी ग़लतियाँ करता है, और उसके परिणाम की जाँच कैसे करें।",
     "Artificial Intelligence",
     "2026-07-22",
     11,
-    `India mein 22 scheduled languages hain aur 120 se zyada major bhashaein. Phir bhi zyadatar AI tools angrezi ke liye bane hain, aur Indian languages ka support "translate karke chipka diya" wala hota hai. 2026 mein tasveer kaafi behtar hai — lekin ekdum ek-jaisi nahi.
+    `भारत में 22 अनुसूचित भाषाएँ हैं और 120 से अधिक प्रमुख भाषाएँ। फिर भी अधिकांश AI उपकरण अंग्रेज़ी के लिए बने हैं, और भारतीय भाषाओं का समर्थन "अनुवाद करके चिपका दिया" वाला होता है। 2026 में तस्वीर काफ़ी बेहतर है — लेकिन बिल्कुल एक जैसी नहीं।
 
-Yeh article batata hai ki aaj Indian bhashaon mein AI se kya realistically expect kiya ja sakta hai.
+यह लेख बताता है कि आज भारतीय भाषाओं में AI से क्या वास्तविक रूप से अपेक्षा की जा सकती है।
 
-## Language support ke teen levels
+## भाषा समर्थन के तीन स्तर
 
-**Level 1 — Strong.** Hindi, Bengali aur (kaafi hadd tak) Tamil, Telugu, Marathi. In bhashaon mein internet par bahut text hai, isliye models ne inhe theek se seekha hai. Chat, summary, email, translation — sab reasonable quality mein.
+**स्तर 1 — मज़बूत।** हिंदी, बांग्ला और (काफ़ी हद तक) तमिल, तेलुगु, मराठी। इन भाषाओं में इंटरनेट पर बहुत पाठ है, इसलिए मॉडल ने इन्हें ठीक से सीखा है। चैट, सारांश, ईमेल, अनुवाद — सब उचित गुणवत्ता में।
 
-**Level 2 — Workable.** Gujarati, Kannada, Malayalam, Punjabi, Odia. Simple kaam achhe hote hain, lekin lambe creative writing ya nuanced legal text mein galtiyaan badh jaati hain.
+**स्तर 2 — कार्य योग्य।** गुजराती, कन्नड़, मलयालम, पंजाबी, ओड़िया। सरल काम अच्छे होते हैं, लेकिन लंबे रचनात्मक लेखन या सूक्ष्म कानूनी पाठ में ग़लतियाँ बढ़ जाती हैं।
 
-**Level 3 — Limited.** Maithili, Santhali, Konkani, Bodo aur zyadatar tribal aur regional bhashaein. Yahan AI aksar approximate karta hai. Important kaam ke liye human verification zaroori hai.
+**स्तर 3 — सीमित।** मैथिली, संथाली, कोंकणी, बोडो और अधिकांश जनजातीय और क्षेत्रीय भाषाएँ। यहाँ AI अक्सर अनुमान लगाता है। महत्वपूर्ण काम के लिए मानव सत्यापन ज़रूरी है।
 
-Yeh ranking data ki availability se aati hai, bhasha ki complexity se nahi.
+यह क्रम डेटा की उपलब्धता से आता है, भाषा की जटिलता से नहीं।
 
-## Translation: kahan achhi hai, kahan nahi
+## अनुवाद: कहाँ अच्छा है, कहाँ नहीं
 
-**Achhi performance:** Roz-marra ki baat, product descriptions, emails, news-style content, aur simple instructions. Angrezi se Hindi aur Hindi se angrezi dono directions mein.
+**अच्छा प्रदर्शन:** रोज़मर्रा की बात, उत्पाद विवरण, ईमेल, समाचार-शैली की सामग्री, और सरल निर्देश। अंग्रेज़ी से हिंदी और हिंदी से अंग्रेज़ी दोनों दिशाओं में।
 
-**Kamzor performance:**
+**कमज़ोर प्रदर्शन:**
 
-- **Idioms aur muhaavare.** "Naach na jaane aangan tedha" ka literal translation bekaar hota hai. Achha AI meaning-based translation deta hai, lekin hamesha nahi.
-- **Legal aur administrative Hindi.** Sarkari Hindi ka apna register hai — "tatsambandhi", "yathaasthiti", "upbandh". AI aksar isse zyada simple bana deta hai, jo formal document mein galat lagta hai.
-- **Poetry aur wordplay.** Rhythm aur shabdon ka khel translation mein kho jaata hai.
-- **Technical terms.** Kya "database" ko "aankda-kosh" likhna chahiye ya "database" hi rehne dena chahiye? AI inconsistent hota hai. Aap prompt mein bata dijiye: "Technical terms angrezi mein hi rakhna."
+- **मुहावरे और कहावतें।** "नाच न जाने आँगन टेढ़ा" का शाब्दिक अनुवाद बेकार होता है। अच्छा AI अर्थ-आधारित अनुवाद देता है, लेकिन हमेशा नहीं।
+- **कानूनी और प्रशासनिक हिंदी।** सरकारी हिंदी का अपना स्तर है — "तत्संबंधी", "यथास्थिति", "उपबंध"। AI अक्सर इसे अधिक सरल बना देता है, जो औपचारिक दस्तावेज़ में ग़लत लगता है।
+- **कविता और शब्द-खेल।** लय और शब्दों का खेल अनुवाद में खो जाता है।
+- **तकनीकी शब्द।** क्या "database" को "आँकड़ा-कोष" लिखना चाहिए या "database" ही रहने देना चाहिए? AI असंगत होता है। आप निर्देश में बता दें: "तकनीकी शब्द अंग्रेज़ी में ही रखना।"
 
-### Behtar translation ke liye prompt
+### बेहतर अनुवाद के लिए निर्देश
 
-> "Is paragraph ko Hindi mein translate karo. Tone formal rakho lekin aasan shabd use karo. Technical terms (API, server, database) angrezi mein hi rakho. Literal translation mat karo — matlab sahi aana chahiye."
+> "इस अनुच्छेद को हिंदी में अनुवाद करो। स्वर औपचारिक रखो लेकिन आसान शब्द उपयोग करो। तकनीकी शब्द (API, server, database) अंग्रेज़ी में ही रखो। शाब्दिक अनुवाद मत करो — मतलब सही आना चाहिए।"
 
-## Hinglish aur code-mixing
+## हिंग्लिश और भाषा-मिश्रण
 
-Bharat mein log ek hi vaakya mein do bhashaein mila dete hain: "Kal meeting hai, please confirm kar dena." Yeh code-mixing hai, aur yeh galat Hindi nahi hai — yeh ek asli, widely-spoken register hai.
+भारत में लोग एक ही वाक्य में दो भाषाएँ मिला देते हैं: "Kal meeting hai, please confirm kar dena." यह भाषा-मिश्रण है, और यह ग़लत हिंदी नहीं है — यह एक वास्तविक, व्यापक रूप से बोला जाने वाला स्तर है।
 
-Achhi khabar: modern AI models Hinglish kaafi achhi tarah samajhte hain, khaaskar Roman script mein likhi Hindi. Aap "mujhe ek email likhna hai boss ko chhutti ke liye" likhein, to jawab sahi aayega.
+अच्छी ख़बर: आधुनिक AI मॉडल हिंग्लिश काफ़ी अच्छी तरह समझते हैं, ख़ासकर Roman लिपि में लिखी हिंदी। आप "mujhe ek email likhna hai boss ko chhutti ke liye" लिखें, तो उत्तर सही आएगा।
 
-Buri khabar: AI ka **output** aksar over-formal hota hai. Woh Hinglish input ka jawab shuddh Hindi mein de deta hai, jo natural nahi lagta. Iska solution simple hai — prompt mein explicitly bataiye:
+बुरी ख़बर: AI का **परिणाम** अक्सर अत्यधिक औपचारिक होता है। वह हिंग्लिश इनपुट का उत्तर शुद्ध हिंदी में दे देता है, जो स्वाभाविक नहीं लगता। इसका समाधान सरल है — निर्देश में स्पष्ट बताएँ:
 
 > "Jawab Hinglish mein do, Roman script mein, jaise WhatsApp par baat karte hain."
 
-## Script aur transliteration
+## लिपि और लिप्यंतरण
 
-Do alag cheezein hain jinhe log confuse karte hain:
+दो अलग चीज़ें हैं जिन्हें लोग भ्रमित करते हैं:
 
-- **Translation** — bhasha badalna (English → Hindi)
-- **Transliteration** — script badalna ("namaste" → "नमस्ते")
+- **अनुवाद** — भाषा बदलना (English → Hindi)
+- **लिप्यंतरण** — लिपि बदलना ("namaste" → "नमस्ते")
 
-Agar aap Roman mein Hindi type karte hain aur Devanagari output chahte hain, to aapko transliteration chahiye, translation nahi. Prompt: "Isse Devanagari script mein likho, shabd wahi rakhna."
+यदि आप Roman में हिंदी टाइप करते हैं और देवनागरी परिणाम चाहते हैं, तो आपको लिप्यंतरण चाहिए, अनुवाद नहीं। निर्देश: "इसे देवनागरी लिपि में लिखो, शब्द वही रखना।"
 
-Transliteration mein sabse aam galti proper nouns mein hoti hai — gaon ke naam, surname, scheme ke naam. "Bhagalpur" ko "भागलपुर" ya "भगलपुर" — yeh chhota antar sarkari form mein bada issue ban jaata hai. Isliye Aadhaar ya passport form bharte waqt AI transliteration par blindly bharosa mat kariye; original document se milaiye.
+लिप्यंतरण में सबसे सामान्य ग़लती व्यक्तिवाचक नामों में होती है — गाँव के नाम, उपनाम, योजना के नाम। "Bhagalpur" को "भागलपुर" या "भगलपुर" — यह छोटा अंतर सरकारी फ़ॉर्म में बड़ा मुद्दा बन जाता है। इसलिए Aadhaar या पासपोर्ट फ़ॉर्म भरते समय AI लिप्यंतरण पर आँख बंद करके भरोसा न करें; मूल दस्तावेज़ से मिलाएँ।
 
-## Voice aur speech
+## आवाज़ और वाणी
 
-Speech-to-text Hindi mein ab kaafi achhi hai — saaf audio mein 90%+ accuracy possible hai. Lekin:
+वाणी-से-पाठ हिंदी में अब काफ़ी अच्छा है — साफ़ ऑडियो में 90%+ सटीकता संभव है। लेकिन:
 
-- **Background noise** accuracy bahut girata hai
-- **Strong regional accents** — Bhojpuri-influenced Hindi ya Malayali-accented English — error rate badhaate hain
-- **Code-mixing** speech mein extra mushkil hai, kyunki model ko beech mein bhasha switch pakadni padti hai
-- **Technical vocabulary** aur naam aksar galat likhe jaate hain
+- **पृष्ठभूमि शोर** सटीकता बहुत गिराता है
+- **मज़बूत क्षेत्रीय लहजे** — भोजपुरी-प्रभावित हिंदी या मलयाली-लहजे वाली अंग्रेज़ी — त्रुटि दर बढ़ाते हैं
+- **भाषा-मिश्रण** वाणी में अतिरिक्त कठिन है, क्योंकि मॉडल को बीच में भाषा परिवर्तन पकड़ना पड़ता है
+- **तकनीकी शब्दावली** और नाम अक्सर ग़लत लिखे जाते हैं
 
-Practical tip: dictation ke baad hamesha text padhiye. Numbers, naam aur dates par khaas dhyaan dijiye.
+व्यावहारिक सुझाव: बोलकर लिखवाने के बाद हमेशा पाठ पढ़ें। संख्याओं, नामों और तिथियों पर ख़ास ध्यान दें।
 
-## Apni bhasha mein behtar results paane ke 7 tips
+## अपनी भाषा में बेहतर परिणाम पाने के 7 सुझाव
 
-1. **Bhasha explicitly bataiye.** "Hindi mein jawab do" ek line mein likh dena results kaafi improve karta hai.
-2. **Audience bataiye.** "Ek gaon ke kisan ko samajh aaye aisi bhasha mein" vs "ek corporate email ke liye" — dono bilkul alag output dete hain.
-3. **Length control kariye.** "150 shabdon mein" — warna AI lamba likh deta hai aur Hindi mein lamba text aksar repetitive ho jaata hai.
-4. **Example dijiye.** Ek chhota sample de dijiye jaisa aap chahte hain. Yeh sabse effective technique hai.
-5. **Do-step kaam kariye.** Pehle English mein content banwaiye (jahan model sabse strong hai), phir usse translate karwaiye. Aksar direct Hindi generation se behtar nikalta hai.
-6. **Numbers aur naam khud check kariye.** Har baar.
-7. **Iterate kariye.** "Yeh thoda zyada formal hai, aasan kariye" — AI se baat kariye, ek hi prompt par mat rukiye.
+1. **भाषा स्पष्ट बताएँ।** "हिंदी में उत्तर दो" एक पंक्ति में लिख देना परिणाम काफ़ी सुधारता है।
+2. **दर्शक बताएँ।** "एक गाँव के किसान को समझ आए ऐसी भाषा में" बनाम "एक कॉर्पोरेट ईमेल के लिए" — दोनों बिल्कुल अलग परिणाम देते हैं।
+3. **लंबाई नियंत्रित करें।** "150 शब्दों में" — वरना AI लंबा लिख देता है और हिंदी में लंबा पाठ अक्सर दोहराव वाला हो जाता है।
+4. **उदाहरण दें।** एक छोटा नमूना दे दें जैसा आप चाहते हैं। यह सबसे प्रभावी तकनीक है।
+5. **दो-चरण काम करें।** पहले अंग्रेज़ी में सामग्री बनवाएँ (जहाँ मॉडल सबसे मज़बूत है), फिर उसे अनुवाद करवाएँ। अक्सर सीधे हिंदी उत्पादन से बेहतर निकलता है।
+6. **संख्याएँ और नाम स्वयं जाँचें।** हर बार।
+7. **दोहराएँ।** "यह थोड़ा अधिक औपचारिक है, आसान करो" — AI से बात करें, एक ही निर्देश पर न रुकें।
 
-## Kya aage aa raha hai
+## क्या आगे आ रहा है
 
-Indian language AI teen dishaon mein tezi se badh raha hai: India-specific models (jaise BharatGPT-type efforts aur AI4Bharat ke open datasets), better speech models jo accents handle karte hain, aur government ke Bhashini jaise translation infrastructure projects.
+भारतीय भाषा AI तीन दिशाओं में तेज़ी से बढ़ रहा है: भारत-विशिष्ट मॉडल (जैसे BharatGPT-प्रकार के प्रयास और AI4Bharat के खुले डेटासेट), बेहतर वाणी मॉडल जो लहजे संभालते हैं, और सरकार के Bhashini जैसे अनुवाद बुनियादी ढाँचा परियोजनाएँ।
 
-Iska matlab hai ki agle kuch saal mein Level 2 aur Level 3 bhashaein kaafi upar aayengi. Lekin abhi ke liye rule simple hai: **AI ko draft banane dijiye, final approval insaan ka rakhiye** — khaaskar tab jab document kisi sarkari, kanooni ya vyavsayik kaam ke liye jaa raha ho.`,
+इसका मतलब है कि अगले कुछ वर्षों में स्तर 2 और स्तर 3 भाषाएँ काफ़ी ऊपर आएँगी। लेकिन अभी के लिए नियम सरल है: **AI को मसौदा बनाने दें, अंतिम स्वीकृति इंसान की रखें** — ख़ासकर तब जब दस्तावेज़ किसी सरकारी, कानूनी या व्यावसायिक काम के लिए जा रहा हो।`,
   ),
 
   G(
-    "Digital India: 12 Government Apps and Portals That Save You Time",
-    "Twelve official Indian government apps and portals for documents, payments, certificates and services, and what each one is used for.",
+    "Digital India: 12 सरकारी ऐप और पोर्टल जो आपका समय बचाते हैं",
+    "दस्तावेज़ों, भुगतानों, प्रमाणपत्रों और सेवाओं के लिए बारह आधिकारिक भारतीय सरकारी ऐप और पोर्टल, और प्रत्येक किस काम आता है।",
     "Digital India",
     "2026-07-21",
     12,
-    `Pichhle dus saal mein Indian government ne darjanon digital services launch ki hain. Problem yeh hai ki zyadatar logon ko sirf do-teen ke baare mein pata hai. Yeh guide un services par focus karti hai jo sach mein roz kaam aati hain — aur unhe setup karne ka sabse chhota rasta batati hai.
+    `पिछले दस वर्षों में भारतीय सरकार ने दर्जनों डिजिटल सेवाएँ शुरू की हैं। समस्या यह है कि अधिकांश लोगों को केवल दो-तीन के बारे में पता है। यह गाइड उन सेवाओं पर ध्यान देती है जो सच में रोज़ काम आती हैं — और उन्हें स्थापित करने का सबसे छोटा रास्ता बताती है।
 
-## 1. DigiLocker — aapke documents cloud mein
+## 1. DigiLocker — आपके दस्तावेज़ क्लाउड में
 
-DigiLocker sarkari documents ka digital wallet hai. Isme rakha document **legally original ke barabar** hai (IT Act ke Rule 9A ke tehat), matlab traffic police, airport, ya school admission mein accept karna hoga.
+DigiLocker सरकारी दस्तावेज़ों का डिजिटल बटुआ है। इसमें रखा दस्तावेज़ **कानूनी रूप से मूल के बराबर** है (IT Act के Rule 9A के तहत), मतलब यातायात पुलिस, हवाई अड्डे, या विद्यालय प्रवेश में स्वीकार करना होगा।
 
-**Setup:** Aadhaar aur linked mobile chahiye. App download → Aadhaar OTP → 6-digit PIN set.
+**स्थापना:** Aadhaar और जुड़ा मोबाइल चाहिए। ऐप डाउनलोड → Aadhaar OTP → 6-अंकों का PIN निर्धारित करें।
 
-**Kya milta hai:** Driving licence, RC (vehicle registration), PAN, class 10/12 marksheets (CBSE aur kai state boards), insurance policies, Ayushman card, aur kai state-level certificates.
+**क्या मिलता है:** ड्राइविंग लाइसेंस, RC (वाहन पंजीकरण), PAN, कक्षा 10/12 की अंकतालिकाएँ (CBSE और कई राज्य बोर्ड), बीमा पॉलिसियाँ, Ayushman कार्ड, और कई राज्य-स्तरीय प्रमाणपत्र।
 
-**Real use:** Traffic stop par phone se DL dikhaiye. Hotel check-in par Aadhaar ka masked version share kariye. Job application mein marksheet turant.
+**वास्तविक उपयोग:** यातायात रोक पर फ़ोन से DL दिखाएँ। होटल चेक-इन पर Aadhaar का छिपा हुआ संस्करण साझा करें। नौकरी आवेदन में अंकतालिका तुरंत।
 
-## 2. UMANG — 2,000+ services ek app mein
+## 2. UMANG — 2,000+ सेवाएँ एक ऐप में
 
-UMANG (Unified Mobile Application for New-age Governance) ek chhatri app hai jisme central aur state, dono ki services hain.
+UMANG (Unified Mobile Application for New-age Governance) एक छत्र ऐप है जिसमें केंद्रीय और राज्य, दोनों की सेवाएँ हैं।
 
-**Sabse useful:** EPFO passbook aur claim status, PAN services, gas cylinder booking, electricity bill, Bharat Bill Pay, crop insurance status, aur pension services.
+**सबसे उपयोगी:** EPFO पासबुक और दावा स्थिति, PAN सेवाएँ, गैस सिलेंडर बुकिंग, बिजली बिल, Bharat Bill Pay, फ़सल बीमा स्थिति, और पेंशन सेवाएँ।
 
-**Tip:** Login Aadhaar OTP ya MPIN se hota hai. Ek baar login karke apne favourite services "pin" kar lijiye, warna 2,000 services mein dhoondhna mushkil hai.
+**सुझाव:** लॉगिन Aadhaar OTP या MPIN से होता है। एक बार लॉगिन करके अपनी पसंदीदा सेवाएँ "pin" कर लें, वरना 2,000 सेवाओं में ढूँढना मुश्किल है।
 
-## 3. e-Shram — unorganised workers ka registry
+## 3. e-Shram — असंगठित श्रमिकों का पंजीकरण
 
-Agar aap unorganised sector mein kaam karte hain — construction, domestic work, street vending, gig work, farming labour — to e-Shram card banwaiye.
+यदि आप असंगठित क्षेत्र में काम करते हैं — निर्माण, घरेलू काम, सड़क विक्रय, गिग काम, कृषि श्रम — तो e-Shram कार्ड बनवाएँ।
 
-**Kyun:** Yeh ek Universal Account Number (UAN) deta hai, ₹2 lakh ka accidental insurance cover (PMSBY-linked) aata hai, aur bahut si welfare schemes ka delivery ab e-Shram database se hoti hai.
+**क्यों:** यह एक Universal Account Number (UAN) देता है, ₹2 लाख का दुर्घटना बीमा कवर (PMSBY से जुड़ा) आता है, और बहुत-सी कल्याण योजनाओं का वितरण अब e-Shram डेटाबेस से होता है।
 
-**Kaise:** "eshram.gov.in" par Aadhaar-linked mobile se self-registration, ya CSC centre par. Free hai.
+**कैसे:** "eshram.gov.in" पर Aadhaar से जुड़े मोबाइल से स्व-पंजीकरण, या CSC केंद्र पर। निःशुल्क है।
 
-## 4. ABHA (Ayushman Bharat Health Account) — health records
+## 4. ABHA (Ayushman Bharat Health Account) — स्वास्थ्य रिकॉर्ड
 
-ABHA ek 14-digit health ID hai jo aapke medical records ko digitally link karta hai.
+ABHA एक 14-अंकों की स्वास्थ्य ID है जो आपके चिकित्सा रिकॉर्ड को डिजिटल रूप से जोड़ती है।
 
-**Kyun useful:** Doctor badalne par purani reports dobara nahi banwaani padti. Hospital, lab aur pharmacy ke records ek jagah.
+**क्यों उपयोगी:** डॉक्टर बदलने पर पुरानी रिपोर्ट फिर से नहीं बनवानी पड़ती। अस्पताल, प्रयोगशाला और फ़ार्मेसी के रिकॉर्ड एक जगह।
 
-**Setup:** "abha.abdm.gov.in" par Aadhaar ya driving licence se. 2 minute lagte hain.
+**स्थापना:** "abha.abdm.gov.in" पर Aadhaar या ड्राइविंग लाइसेंस से। 2 मिनट लगते हैं।
 
-**Privacy note:** Records tabhi share hote hain jab aap consent dete hain, har baar. Consent ki history bhi app mein dikhti hai — usse review karte rahiye.
+**निजता नोट:** रिकॉर्ड तभी साझा होते हैं जब आप सहमति देते हैं, हर बार। सहमति का इतिहास भी ऐप में दिखता है — उसकी समीक्षा करते रहें।
 
-## 5. FASTag — toll ke liye zaroori
+## 5. FASTag — टोल के लिए ज़रूरी
 
-FASTag ab har four-wheeler ke liye practically compulsory hai; bina iske toll double lagta hai.
+FASTag अब हर चार-पहिया वाहन के लिए व्यावहारिक रूप से अनिवार्य है; बिना इसके टोल दोगुना लगता है।
 
-**Tip jo log nahi jaante:** Ek gaadi par sirf ek active FASTag hona chahiye. Purani gaadi bechte waqt FASTag close karwana zaroori hai, warna naye maalik ke toll aapke account se katenge. Aur "Annual Pass" jaise naye options highway commuters ke liye bahut paisa bachate hain.
+**सुझाव जो लोग नहीं जानते:** एक गाड़ी पर केवल एक सक्रिय FASTag होना चाहिए। पुरानी गाड़ी बेचते समय FASTag बंद करवाना ज़रूरी है, वरना नए मालिक के टोल आपके खाते से कटेंगे। और "Annual Pass" जैसे नए विकल्प राजमार्ग यात्रियों के लिए बहुत पैसा बचाते हैं।
 
-## 6. mParivahan — DL aur RC digital
+## 6. mParivahan — DL और RC डिजिटल
 
-Transport ministry ka app. Virtual DL aur RC, vehicle details by number, challan status aur payment, aur pollution certificate validity.
+परिवहन मंत्रालय का ऐप। आभासी DL और RC, नंबर से वाहन विवरण, चालान स्थिति और भुगतान, और प्रदूषण प्रमाणपत्र वैधता।
 
-**Real use:** Purani gaadi khareedne se pehle uska number daalkar check kariye — registration date, insurance validity, aur pending challan sab dikh jaate hain. Yeh 30-second check hazaaron rupaye bacha sakta hai.
+**वास्तविक उपयोग:** पुरानी गाड़ी ख़रीदने से पहले उसका नंबर डालकर जाँचें — पंजीकरण तिथि, बीमा वैधता, और लंबित चालान सब दिख जाते हैं। यह 30-सेकंड जाँच हज़ारों रुपये बचा सकती है।
 
-## 7. Income Tax e-filing portal
+## 7. Income Tax ई-फ़ाइलिंग पोर्टल
 
-"incometax.gov.in" sirf ITR file karne ke liye nahi hai. Yahan aap dekh sakte hain:
+"incometax.gov.in" केवल ITR दाखिल करने के लिए नहीं है। यहाँ आप देख सकते हैं:
 
-- **Form 26AS** — aapke PAN par kata hua saara TDS
-- **AIS (Annual Information Statement)** — aapki saari reported financial transactions
-- **e-Verify** — return ko Aadhaar OTP se verify kariye (bina iske ITR invalid hai)
-- **Grievance** — refund atka ho to yahin se shikayat
+- **Form 26AS** — आपके PAN पर कटा हुआ सारा TDS
+- **AIS (Annual Information Statement)** — आपके सभी सूचित वित्तीय लेनदेन
+- **e-Verify** — विवरणी को Aadhaar OTP से सत्यापित करें (बिना इसके ITR अमान्य है)
+- **शिकायत** — रिफ़ंड अटका हो तो यहीं से शिकायत
 
-Saal mein ek baar AIS dekhna acchi aadat hai — kabhi-kabhi usme aisi transaction dikhti hai jo aapne ki hi nahi.
+वर्ष में एक बार AIS देखना अच्छी आदत है — कभी-कभी उसमें ऐसा लेनदेन दिखता है जो आपने किया ही नहीं।
 
-## 8. GST portal (business ke liye)
+## 8. GST पोर्टल (व्यवसाय के लिए)
 
-Agar aap business chalate hain: return filing, e-way bill, aur sabse useful — **counterparty GSTIN verification**. Naye vendor ke saath kaam shuru karne se pehle uska GSTIN check kariye ki active hai ya nahi.
+यदि आप व्यवसाय चलाते हैं: विवरणी दाखिल करना, e-way bill, और सबसे उपयोगी — **प्रतिपक्ष GSTIN सत्यापन**। नए विक्रेता के साथ काम शुरू करने से पहले उसका GSTIN जाँचें कि सक्रिय है या नहीं।
 
-## 9. NPS aur EPFO portals
+## 9. NPS और EPFO पोर्टल
 
-**EPFO:** UAN activate karke passbook, KYC, aur online claim. Job change par transfer ab online ho jaata hai — pehle jaisa physical form nahi chahiye.
+**EPFO:** UAN सक्रिय करके पासबुक, KYC, और ऑनलाइन दावा। नौकरी बदलने पर हस्तांतरण अब ऑनलाइन हो जाता है — पहले जैसा भौतिक फ़ॉर्म नहीं चाहिए।
 
-**NPS:** Retirement corpus track karna, aur Tier-II account se tax-efficient investing.
+**NPS:** सेवानिवृत्ति कोष देखना, और Tier-II खाते से कर-कुशल निवेश।
 
 ## 10. National Scholarship Portal
 
-Students ke liye ek hi jagah par central aur state scholarships. Deadlines aksar October-November mein hoti hain. Yahan sabse badi galti bank account mismatch hoti hai — account Aadhaar-seeded hona chahiye.
+छात्रों के लिए एक ही जगह पर केंद्रीय और राज्य छात्रवृत्तियाँ। समय-सीमाएँ अक्सर October-November में होती हैं। यहाँ सबसे बड़ी ग़लती बैंक खाता मेल न खाना होती है — खाता Aadhaar से जुड़ा होना चाहिए।
 
-## 11. CPGRAMS — shikayat ka official rasta
+## 11. CPGRAMS — शिकायत का आधिकारिक रास्ता
 
-"pgportal.gov.in" central government ka grievance system hai. Kisi bhi ministry ya department ke against complaint file kar sakte hain, aur usse track kar sakte hain. Har complaint ko ek registration number milta hai aur nodal officer assign hota hai.
+"pgportal.gov.in" केंद्रीय सरकार की शिकायत प्रणाली है। किसी भी मंत्रालय या विभाग के विरुद्ध शिकायत दाखिल कर सकते हैं, और उसे देख सकते हैं। हर शिकायत को एक पंजीकरण संख्या मिलती है और नोडल अधिकारी नियुक्त होता है।
 
-**Practical tip:** Complaint mein emotion kam, facts zyada rakhiye — date, reference number, kya hua, kya expected tha, kya chahiye. Attachments lagaiye. Escalation ka option bhi hota hai agar reply satisfactory na ho.
+**व्यावहारिक सुझाव:** शिकायत में भावना कम, तथ्य अधिक रखें — तिथि, संदर्भ संख्या, क्या हुआ, क्या अपेक्षित था, क्या चाहिए। संलग्नक लगाएँ। आगे बढ़ाने का विकल्प भी होता है यदि उत्तर संतोषजनक न हो।
 
-## 12. Bhashini — bhasha ki deewar todne ke liye
+## 12. Bhashini — भाषा की दीवार तोड़ने के लिए
 
-Government ka translation aur speech platform, jo kai sarkari apps mein integrate ho raha hai. Iska sabse bada asar yeh hai ki aane wale saalon mein sarkari services aur zyada bhashaon mein available hongi.
+सरकार का अनुवाद और वाणी मंच, जो कई सरकारी ऐप में एकीकृत हो रहा है। इसका सबसे बड़ा प्रभाव यह है कि आने वाले वर्षों में सरकारी सेवाएँ और अधिक भाषाओं में उपलब्ध होंगी।
 
-## Setup karne ka smart order
+## स्थापना का समझदार क्रम
 
-Agar aap shuru se kar rahe hain, is sequence mein kariye:
+यदि आप शुरू से कर रहे हैं, इस क्रम में करें:
 
-1. **Aadhaar mein mobile number update** — sab kuch iske upar chalta hai
-2. **DigiLocker** — documents ek jagah
-3. **UMANG** — ek app, kai services
-4. **e-Shram ya EPFO** — aapke kaam ke hisaab se
-5. **ABHA** — health records
-6. **Income Tax portal** — saal mein kam se kam ek baar
+1. **Aadhaar में मोबाइल नंबर अद्यतन** — सब कुछ इसके ऊपर चलता है
+2. **DigiLocker** — दस्तावेज़ एक जगह
+3. **UMANG** — एक ऐप, कई सेवाएँ
+4. **e-Shram या EPFO** — आपके काम के अनुसार
+5. **ABHA** — स्वास्थ्य रिकॉर्ड
+6. **Income Tax पोर्टल** — वर्ष में कम से कम एक बार
 
-## Suraksha ke chaar niyam
+## सुरक्षा के चार नियम
 
-1. **Sirf official app store se download kariye.** APK links WhatsApp par forward hote hain — woh aksar malware hote hain.
-2. **URL check kariye.** Official government sites ".gov.in" ya ".nic.in" par hoti hain.
-3. **OTP kabhi share mat kariye.** Koi bhi sarkari adhikari OTP nahi maangta.
-4. **Screen sharing apps se bachiye.** "Main aapki madad karta hoon, AnyDesk download kariye" — yeh fraud ka sabse aam pattern hai.
+1. **केवल आधिकारिक ऐप स्टोर से डाउनलोड करें।** APK लिंक WhatsApp पर आगे भेजे जाते हैं — वे अक्सर मैलवेयर होते हैं।
+2. **URL जाँचें।** आधिकारिक सरकारी साइटें ".gov.in" या ".nic.in" पर होती हैं।
+3. **OTP कभी साझा न करें।** कोई भी सरकारी अधिकारी OTP नहीं माँगता।
+4. **स्क्रीन साझा करने वाले ऐप से बचें।** "मैं आपकी मदद करता हूँ, AnyDesk डाउनलोड करें" — यह धोखाधड़ी का सबसे सामान्य पैटर्न है।
 
-Bharat AI Sathi in services ka official partner nahi hai. Hum sirf process samjhaate hain aur official links par bhejte hain — application hamesha official portal se hi kariye.`,
+Bharat AI Sathi इन सेवाओं का आधिकारिक साझेदार नहीं है। हम केवल प्रक्रिया समझाते हैं और आधिकारिक लिंक पर भेजते हैं — आवेदन हमेशा आधिकारिक पोर्टल से ही करें।`,
   ),
 ];

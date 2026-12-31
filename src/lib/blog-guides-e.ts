@@ -1,15 +1,15 @@
 // Bharat AI Sathi — long-form editorial guides (part E).
 // Each article is 1,000+ words, written for Indian readers, with
-// H2 (##) and H3 (###) structure in simple Hinglish.
+// H2 (##) and H3 (###) structure in clean Hindi (Devanagari).
 
 import type { BlogPost } from "./blog-posts";
 
 const SLUG_OVERRIDES: Record<string, string> = {
-  "UPI Payment Failed but Money Was Debited? Refunds, Complaints and Wrong Transfers": "upi-payment-fail-ho-gaya-par-paise-kat-gaye-refund-complaint-aur-galat-upi-transfer-ka-poora-tareeka",
-  "Government Job Application Checklist: Photo, Signature, Fees and Final Checks": "sarkari-naukri-ka-online-form-bharne-ki-poori-checklist-photo-signature-fees-aur-final-submit-se-pehle-jaanch",
-  "12 Google Sheets and Excel Formulas for Shop, Office and Home Accounts": "google-sheets-aur-excel-ke-12-formulas-jo-dukaan-office-aur-ghar-ka-hisaab-aasaan-karein",
-  "How to Choose a Career After Class 10 and 12: Streams, Courses and Entrance Exams": "10th-aur-12th-ke-baad-career-kaise-chunein-stream-course-aur-entrance-exams-ki-seedhi-guide",
-  "How to Protect Gmail, WhatsApp and Bank Accounts: Passwords and Two-Step Verification": "gmail-whatsapp-aur-bank-account-ko-hack-hone-se-kaise-bachayein-strong-password-aur-two-step-verification-guide",
+  "UPI पेमेंट फ़ेल हो गया, लेकिन पैसे कट गए? रिफ़ंड, शिकायत और गलत ट्रांसफ़र का पूरा तरीका": "upi-payment-fail-ho-gaya-par-paise-kat-gaye-refund-complaint-aur-galat-upi-transfer-ka-poora-tareeka",
+  "सरकारी नौकरी के ऑनलाइन फ़ॉर्म की पूरी चेकलिस्ट: फ़ोटो, हस्ताक्षर, फ़ीस और अंतिम जाँच": "sarkari-naukri-ka-online-form-bharne-ki-poori-checklist-photo-signature-fees-aur-final-submit-se-pehle-jaanch",
+  "दुकान, ऑफ़िस और घर के हिसाब के लिए Google Sheets और Excel के 12 फ़ॉर्मूले": "google-sheets-aur-excel-ke-12-formulas-jo-dukaan-office-aur-ghar-ka-hisaab-aasaan-karein",
+  "कक्षा 10 और 12 के बाद करियर कैसे चुनें: स्ट्रीम, कोर्स और प्रवेश परीक्षाएँ": "10th-aur-12th-ke-baad-career-kaise-chunein-stream-course-aur-entrance-exams-ki-seedhi-guide",
+  "Gmail, WhatsApp और बैंक खातों की सुरक्षा कैसे करें: पासवर्ड और टू-स्टेप वेरिफ़िकेशन": "gmail-whatsapp-aur-bank-account-ko-hack-hone-se-kaise-bachayein-strong-password-aur-two-step-verification-guide",
 };
 const G = (
   title: string,
@@ -35,516 +35,516 @@ const G = (
 
 export const GUIDE_POSTS_E: BlogPost[] = [
   G(
-    "UPI Payment Failed but Money Was Debited? Refunds, Complaints and Wrong Transfers",
-    "What to do when a UPI payment fails but money is debited, how refunds and complaints work, and how to handle a wrong UPI transfer.",
+    "UPI पेमेंट फ़ेल हो गया, लेकिन पैसे कट गए? रिफ़ंड, शिकायत और गलत ट्रांसफ़र का पूरा तरीका",
+    "UPI पेमेंट फ़ेल होने पर भी पैसे कट जाएँ तो क्या करें, रिफ़ंड और शिकायत कैसे काम करती है, और गलत UPI ट्रांसफ़र की स्थिति में क्या करना चाहिए।",
     "Finance",
     "2026-11-22",
     7,
-    `UPI ne roz ka lena-dena bahut aasaan kar diya hai, lekin kabhi-kabhi ek ajeeb situation aati hai: screen par "Failed" ya "Pending" likha aata hai, phir bhi bank ka SMS bata deta hai ki account se paise kat gaye. Pehli baar aisa ho toh ghabrahat hoti hai. Achhi baat yeh hai ki zyaadatar failed transactions mein paise apne-aap wapas aa jaate hain. Is guide mein hum samjhenge ki kis situation mein kitna intezaar karna sahi hai, complaint kahan aur kaise karein, aur galat UPI ID par paise chale jaayein toh kya karein.
+    `UPI ने रोज़ का लेन-देन बहुत आसान कर दिया है, लेकिन कभी-कभी एक अजीब स्थिति आती है: स्क्रीन पर "Failed" या "Pending" लिखा आता है, फिर भी बैंक का SMS बता देता है कि खाते से पैसे कट गए। पहली बार ऐसा हो तो घबराहट होती है। अच्छी बात यह है कि ज़्यादातर फ़ेल हुए ट्रांज़ैक्शन में पैसे अपने आप वापस आ जाते हैं। इस गाइड में हम समझेंगे कि किस स्थिति में कितना इंतज़ार करना सही है, शिकायत कहाँ और कैसे करें, और गलत UPI ID पर पैसे चले जाएँ तो क्या करें।
 
-Ek zaroori baat shuru mein hi: refund ke naam par koi bhi call, SMS ya social media account aapse UPI PIN, OTP ya "collect request approve" karne ko kahe toh samajh lijiye ki yeh fraud hai. Paise wapas lene ke liye kabhi bhi PIN daalne ki zaroorat nahi padti.
+एक ज़रूरी बात शुरुआत में ही: रिफ़ंड के नाम पर कोई भी कॉल, SMS या सोशल मीडिया खाता आपसे UPI PIN, OTP या "collect request approve" करने को कहे तो समझ लीजिए कि यह धोखाधड़ी है। पैसे वापस लेने के लिए कभी भी PIN डालने की ज़रूरत नहीं पड़ती।
 
-## Pehle samjhein: aapka transaction kis category mein hai
+## पहले समझें: आपका ट्रांज़ैक्शन किस श्रेणी में है
 
-Har problem ka hal alag hai. Isliye sabse pehle apne case ko pehchaanein.
+हर समस्या का हल अलग है। इसलिए सबसे पहले अपने मामले को पहचानें।
 
-### 1. Failed, par account se debit ho gaya
+### 1. फ़ेल, पर खाते से पैसे कट गए
 
-Yeh sabse aam case hai. Network ya bank server ki dikkat ki wajah se payment beech mein ruk jaata hai. Aise mein system aam taur par paise apne-aap reverse kar deta hai. RBI ke failed transactions wale turnaround time ke niyam ke anusaar, UPI mein agar aapka account debit hua aur saamne wale ko credit nahi hua, toh auto-reversal aam taur par agle working din (T+1) tak ho jaana chahiye. Der hone par bank ki taraf se compensation ka bhi pravdhaan hai. Niyam samay ke saath badal sakte hain, isliye current details RBI ya apne bank ki website par check karein.
+यह सबसे आम मामला है। नेटवर्क या बैंक सर्वर की दिक्कत की वजह से पेमेंट बीच में रुक जाता है। ऐसे में सिस्टम आम तौर पर पैसे अपने आप वापस कर देता है। RBI के फ़ेल हुए ट्रांज़ैक्शन के टर्नअराउंड समय के नियम के अनुसार, UPI में अगर आपका खाता डेबिट हुआ और सामने वाले को क्रेडिट नहीं हुआ, तो ऑटो-रिवर्सल आम तौर पर अगले कार्यदिवस (T+1) तक हो जाना चाहिए। देरी होने पर बैंक की ओर से मुआवज़े का भी प्रावधान है। नियम समय के साथ बदल सकते हैं, इसलिए वर्तमान जानकारी RBI या अपने बैंक की वेबसाइट पर जाँचें।
 
-### 2. Pending ya "processing"
+### 2. Pending या "processing"
 
-Pending ka matlab hai ki final status abhi tay nahi hua. Is dauraan baar-baar wahi payment dobara na karein, warna dono payment success ho sakte hain. Kuch ghante ya agle working din tak status update hone ka intezaar karein. Dukaandaar ke saath ho toh unke app ya bank statement mein bhi check karwa lein.
+Pending का मतलब है कि अंतिम स्थिति अभी तय नहीं हुई है। इस दौरान बार-बार वही पेमेंट दोबारा न करें, वरना दोनों पेमेंट सफल हो सकते हैं। कुछ घंटे या अगले कार्यदिवस तक स्थिति अपडेट होने का इंतज़ार करें। दुकानदार के साथ हों तो उनके ऐप या बैंक स्टेटमेंट में भी जाँच करवा लें।
 
-### 3. Success, par merchant keh raha hai paise nahi mile
+### 3. Success, पर व्यापारी कह रहा है कि पैसे नहीं मिले
 
-Agar aapke app mein Success dikh raha hai aur UTR/UPI reference number bana hai, toh merchant ko woh number dein. Bahut baar paise merchant ke account mein aa chuke hote hain, bas unka notification late hota hai.
+अगर आपके ऐप में Success दिख रहा है और UTR/UPI रेफ़रेंस नंबर बना है, तो व्यापारी को वह नंबर दें। बहुत बार पैसे व्यापारी के खाते में आ चुके होते हैं, बस उनका नोटिफ़िकेशन देर से आता है।
 
-### 4. Galat UPI ID ya number par paise bhej diye
+### 4. गलत UPI ID या नंबर पर पैसे भेज दिए
 
-Yeh failed transaction nahi hai. Paise sahi tareeke se doosre vyakti ko pahunch gaye hain, isliye auto-reversal nahi hota. Ismein saamne wale ki sahmati aur bank ki madad chahiye hoti hai. Iske steps neeche alag se diye gaye hain.
+यह फ़ेल हुआ ट्रांज़ैक्शन नहीं है। पैसे सही तरीके से दूसरे व्यक्ति को पहुँच गए हैं, इसलिए ऑटो-रिवर्सल नहीं होता। इसमें सामने वाले की सहमति और बैंक की मदद चाहिए होती है। इसके चरण नीचे अलग से दिए गए हैं।
 
-## Turant kya karein: pehle 10 minute ki checklist
+## तुरंत क्या करें: पहले 10 मिनट की चेकलिस्ट
 
-- App ki transaction history mein jaakar status dekhein aur screenshot lein.
-- UPI transaction ID ya UTR number note karein. Yeh 12 digit ka reference hota hai.
-- Bank ka debit SMS ya statement entry sambhaal kar rakhein.
-- Date, samay, amount aur jisko bheja uska naam ya UPI ID likh lein.
-- Wahi payment dobara karne se pehle pakka kar lein ki pehla wala fail hi hua hai.
+- ऐप की ट्रांज़ैक्शन हिस्ट्री में जाकर स्थिति देखें और स्क्रीनशॉट लें।
+- UPI ट्रांज़ैक्शन ID या UTR नंबर नोट करें। यह 12 अंकों का रेफ़रेंस होता है।
+- बैंक का डेबिट SMS या स्टेटमेंट एंट्री संभालकर रखें।
+- तारीख़, समय, राशि और जिसे भेजा उसका नाम या UPI ID लिख लें।
+- वही पेमेंट दोबारा करने से पहले पक्का कर लें कि पहला वाला फ़ेल ही हुआ है।
 
-Yeh details aage har complaint mein kaam aayengi. Bina UTR ke complaint ko track karna mushkil hota hai.
+ये जानकारी आगे हर शिकायत में काम आएगी। बिना UTR के शिकायत को ट्रैक करना मुश्किल होता है।
 
-## Complaint kahan karein: sahi kram
+## शिकायत कहाँ करें: सही क्रम
 
-Seedha RBI ke paas jaane se pehle ek tay kram follow karna zaroori hai. Har level par complaint number zaroor lein.
+सीधे RBI के पास जाने से पहले एक तय क्रम का पालन करना ज़रूरी है। हर स्तर पर शिकायत नंबर ज़रूर लें।
 
-### Step 1: UPI app ke andar
+### चरण 1: UPI ऐप के अंदर
 
-Lagbhag har UPI app mein transaction par click karne ke baad "Help", "Raise dispute" ya "Report issue" jaisa option hota hai. Wahan se complaint karna sabse tez tareeka hai, kyunki transaction ki saari details apne-aap jud jaati hain. Complaint ka reference number save karein.
+लगभग हर UPI ऐप में ट्रांज़ैक्शन पर क्लिक करने के बाद "Help", "Raise dispute" या "Report issue" जैसा विकल्प होता है। वहाँ से शिकायत करना सबसे तेज़ तरीका है, क्योंकि ट्रांज़ैक्शन की सारी जानकारी अपने आप जुड़ जाती है। शिकायत का रेफ़रेंस नंबर सुरक्षित रखें।
 
-### Step 2: Apne bank mein
+### चरण 2: अपने बैंक में
 
-Jis bank account se paise kate, uske customer care, net banking ke complaint section ya branch mein likhit complaint karein. UTR number, date aur amount saaf likhein. Bank ki official website ya passbook par diye gaye number hi istemal karein. Google search mein dikhne wale "customer care number" par bharosa na karein, kyunki fraudsters nakli number daal dete hain.
+जिस बैंक खाते से पैसे कटे, उसके कस्टमर केयर, नेट बैंकिंग के शिकायत अनुभाग या शाखा में लिखित शिकायत करें। UTR नंबर, तारीख़ और राशि साफ़ लिखें। बैंक की आधिकारिक वेबसाइट या पासबुक पर दिए गए नंबर ही इस्तेमाल करें। Google सर्च में दिखने वाले "customer care number" पर भरोसा न करें, क्योंकि धोखेबाज़ नकली नंबर डाल देते हैं।
 
-### Step 3: NPCI ka UPI complaint section
+### चरण 3: NPCI का UPI शिकायत अनुभाग
 
-NPCI ki official website (npci.org.in) par UPI ke liye dispute redressal ki jaankari aur complaint form hota hai. Agar app aur bank se samadhan na mile toh yahan transaction ki details ke saath complaint darj kar sakte hain.
+NPCI की आधिकारिक वेबसाइट (npci.org.in) पर UPI के लिए विवाद निवारण की जानकारी और शिकायत फ़ॉर्म होता है। अगर ऐप और बैंक से समाधान न मिले तो यहाँ ट्रांज़ैक्शन की जानकारी के साथ शिकायत दर्ज कर सकते हैं।
 
-### Step 4: RBI Ombudsman
+### चरण 4: RBI Ombudsman
 
-Agar bank ne complaint ka jawab 30 din mein nahi diya, ya jawab se aap santusht nahi hain, toh RBI ki Integrated Ombudsman Scheme ke tahat cms.rbi.org.in par complaint kar sakte hain. Isme pehle bank ko di gayi complaint ki copy aur reference number kaam aate hain. Yeh service free hai; iske liye kisi agent ko paise dene ki zaroorat nahi.
+अगर बैंक ने शिकायत का जवाब 30 दिन में नहीं दिया, या जवाब से आप संतुष्ट नहीं हैं, तो RBI की Integrated Ombudsman Scheme के तहत cms.rbi.org.in पर शिकायत कर सकते हैं। इसमें पहले बैंक को दी गई शिकायत की प्रति और रेफ़रेंस नंबर काम आते हैं। यह सेवा मुफ़्त है; इसके लिए किसी एजेंट को पैसे देने की ज़रूरत नहीं।
 
-## Galat UPI ID par paise chale gaye: kya karein
+## गलत UPI ID पर पैसे चले गए: क्या करें
 
-Jaldi action lena sabse zaroori hai.
+जल्दी कार्रवाई करना सबसे ज़रूरी है।
 
-1. Agar aap us vyakti ko jaante hain, toh seedha sampark karke politely paise wapas maangein. Kai baar log khud lauta dete hain.
-2. Apne UPI app mein us transaction par complaint darj karein aur "sent to wrong account" chunein.
-3. Apne bank ko turant likhit mein batayein. Bank saamne wale bank se sampark kar sakta hai, lekin paise lautana aam taur par saamne wale ki sahmati par nirbhar karta hai.
-4. Agar saamne wala mana kare ya maamla dhokhe ka lage, toh bank aur zaroorat ho toh police ki salah lein.
+1. अगर आप उस व्यक्ति को जानते हैं, तो सीधे संपर्क करके विनम्रता से पैसे वापस माँगें। कई बार लोग खुद लौटा देते हैं।
+2. अपने UPI ऐप में उस ट्रांज़ैक्शन पर शिकायत दर्ज करें और "sent to wrong account" चुनें।
+3. अपने बैंक को तुरंत लिखित में बताएँ। बैंक सामने वाले बैंक से संपर्क कर सकता है, लेकिन पैसे लौटाना आम तौर पर सामने वाले की सहमति पर निर्भर करता है।
+4. अगर सामने वाला मना करे या मामला धोखे का लगे, तो बैंक और ज़रूरत हो तो पुलिस की सलाह लें।
 
-Seedhi baat yeh hai ki galat transfer mein wapsi ki guarantee nahi hoti. Isliye bachav hi sabse achha ilaaj hai.
+सीधी बात यह है कि गलत ट्रांसफ़र में वापसी की गारंटी नहीं होती। इसलिए बचाव ही सबसे अच्छा इलाज है।
 
-## Agar yeh fraud hai, failed transaction nahi
+## अगर यह धोखाधड़ी है, फ़ेल हुआ ट्रांज़ैक्शन नहीं
 
-Agar kisi ne aapko dhokhe se payment karwaya, aapke account se bina jaankari ke paise nikle, ya "refund" ke naam par PIN daalwaya, toh yeh cyber fraud hai. Aise mein turant national cyber crime helpline 1930 par call karein aur cybercrime.gov.in par complaint darj karein. Saath hi bank ko card/UPI block karne ke liye kahein. Jitni jaldi report hogi, paise rokne ki sambhavna utni behtar hogi.
+अगर किसी ने आपको धोखे से पेमेंट करवाया, आपके खाते से बिना जानकारी के पैसे निकले, या "रिफ़ंड" के नाम पर PIN डलवाया, तो यह साइबर धोखाधड़ी है। ऐसे में तुरंत राष्ट्रीय साइबर अपराध हेल्पलाइन 1930 पर कॉल करें और cybercrime.gov.in पर शिकायत दर्ज करें। साथ ही बैंक को कार्ड/UPI ब्लॉक करने के लिए कहें। जितनी जल्दी रिपोर्ट होगी, पैसे रोकने की संभावना उतनी बेहतर होगी।
 
-## Aage se bachne ke 8 aadatein
+## आगे से बचने की 8 आदतें
 
-- Paise bhejne se pehle screen par dikh raha naam (registered name) zaroor padhein.
-- Naye vyakti ko badi rakam bhejne se pehle ₹1 bhejkar confirm karein.
-- QR code sirf paise bhejne ke liye scan hota hai; paise lene ke liye kabhi scan ya PIN ki zaroorat nahi.
-- Anjaan "collect request" ko kabhi approve na karein.
-- Ek hi bank account ko UPI ke liye rakhein jismein seemit balance ho.
-- App aur phone ka software update rakhein.
-- Screen lock aur app lock on rakhein.
-- Customer care number sirf official app ya website se lein.
+- पैसे भेजने से पहले स्क्रीन पर दिख रहा नाम (registered name) ज़रूर पढ़ें।
+- नए व्यक्ति को बड़ी राशि भेजने से पहले ₹1 भेजकर पुष्टि करें।
+- QR कोड सिर्फ़ पैसे भेजने के लिए स्कैन होता है; पैसे लेने के लिए कभी स्कैन या PIN की ज़रूरत नहीं।
+- अनजान "collect request" को कभी स्वीकार न करें।
+- एक ही बैंक खाते को UPI के लिए रखें जिसमें सीमित बैलेंस हो।
+- ऐप और फ़ोन का सॉफ़्टवेयर अपडेट रखें।
+- स्क्रीन लॉक और ऐप लॉक चालू रखें।
+- कस्टमर केयर नंबर सिर्फ़ आधिकारिक ऐप या वेबसाइट से लें।
 
-## Bharat AI Sathi kaise madad kar sakta hai
+## Bharat AI Sathi कैसे मदद कर सकता है
 
-Bank ko likhit complaint ya follow-up email likhne mein dikkat ho toh Bharat AI Sathi ka Letter Writer (/letter) ya AI Chat (/chat) aapki details se ek saaf draft bana sakta hai. Draft mein sirf zaroori jaankari daalein: date, amount, UTR aur aapka naam. Apna UPI PIN, card number, CVV ya OTP kisi bhi AI tool, chat ya form mein kabhi na likhein. Final draft ko khud padhkar bank ke official channel se hi bhejein.
+बैंक को लिखित शिकायत या फ़ॉलो-अप ईमेल लिखने में दिक्कत हो तो Bharat AI Sathi का Letter Writer (/letter) या AI Chat (/chat) आपकी जानकारी से एक साफ़ ड्राफ़्ट बना सकता है। ड्राफ़्ट में सिर्फ़ ज़रूरी जानकारी डालें: तारीख़, राशि, UTR और आपका नाम। अपना UPI PIN, कार्ड नंबर, CVV या OTP किसी भी AI टूल, चैट या फ़ॉर्म में कभी न लिखें। अंतिम ड्राफ़्ट को खुद पढ़कर बैंक के आधिकारिक माध्यम से ही भेजें।
 
-## Nishkarsh
+## निष्कर्ष
 
-Zyaadatar failed UPI payments mein paise apne-aap wapas aa jaate hain; bas thoda intezaar aur sahi records chahiye. Agar samay seema ke baad bhi paise na aayein toh app, bank, NPCI aur phir RBI Ombudsman ka kram follow karein, aur har step par reference number sambhaalein. Galat transfer aur fraud alag maamle hain, isliye unmein turant action lein. Sabse badi suraksha yeh yaad rakhna hai: paise wapas lene ke liye PIN kabhi nahi lagta.`,
+ज़्यादातर फ़ेल हुए UPI पेमेंट में पैसे अपने आप वापस आ जाते हैं; बस थोड़ा इंतज़ार और सही रिकॉर्ड चाहिए। अगर समय-सीमा के बाद भी पैसे न आएँ तो ऐप, बैंक, NPCI और फिर RBI Ombudsman का क्रम अपनाएँ, और हर चरण पर रेफ़रेंस नंबर संभालें। गलत ट्रांसफ़र और धोखाधड़ी अलग मामले हैं, इसलिए उनमें तुरंत कार्रवाई करें। सबसे बड़ी सुरक्षा यह याद रखना है: पैसे वापस लेने के लिए PIN कभी नहीं लगता।`,
   ),
   G(
-    "Government Job Application Checklist: Photo, Signature, Fees and Final Checks",
-    "A complete checklist for online government job forms: photo and signature size, fee payment, document uploads and checks before final submission.",
+    "सरकारी नौकरी के ऑनलाइन फ़ॉर्म की पूरी चेकलिस्ट: फ़ोटो, हस्ताक्षर, फ़ीस और अंतिम जाँच",
+    "ऑनलाइन सरकारी नौकरी के फ़ॉर्म के लिए पूरी चेकलिस्ट: फ़ोटो और हस्ताक्षर का आकार, फ़ीस का भुगतान, दस्तावेज़ अपलोड और अंतिम सबमिशन से पहले की जाँच।",
     "Jobs",
     "2026-11-21",
     7,
-    `Sarkari naukri ki taiyari mein mahine lag jaate hain, lekin kabhi-kabhi ek chhoti si galti — galat category, dhundhli photo ya fees ka adhoora payment — saari mehnat par paani pher deti hai. Online application form dekhne mein simple lagta hai, par har recruitment ke apne niyam hote hain. Yeh guide ek practical checklist hai jo SSC, railway, banking, police, teaching ya state PSC jaise zyaadatar recruitment forms par laagu hoti hai. Har exam ke specific niyam uske official notification se hi confirm karein; yahan diye gaye points sirf general tareeka hain.
+    `सरकारी नौकरी की तैयारी में महीने लग जाते हैं, लेकिन कभी-कभी एक छोटी-सी गलती — गलत श्रेणी, धुंधली फ़ोटो या फ़ीस का अधूरा भुगतान — सारी मेहनत पर पानी फेर देती है। ऑनलाइन आवेदन फ़ॉर्म देखने में सरल लगता है, पर हर भर्ती के अपने नियम होते हैं। यह गाइड एक व्यावहारिक चेकलिस्ट है जो SSC, रेलवे, बैंकिंग, पुलिस, शिक्षण या राज्य PSC जैसी ज़्यादातर भर्तियों के फ़ॉर्म पर लागू होती है। हर परीक्षा के विशेष नियम उसके आधिकारिक नोटिफ़िकेशन से ही पुष्टि करें; यहाँ दिए गए बिंदु सिर्फ़ सामान्य तरीका हैं।
 
-## Step 1: Notification poora padhein, sirf headline nahi
+## चरण 1: नोटिफ़िकेशन पूरा पढ़ें, सिर्फ़ शीर्षक नहीं
 
-Form bharne se pehle official notification ka PDF download karein aur dhyaan se padhein. Social media post ya coaching ka summary kaafi nahi hai, kyunki usmein zaroori shartein chhoot sakti hain.
+फ़ॉर्म भरने से पहले आधिकारिक नोटिफ़िकेशन का PDF डाउनलोड करें और ध्यान से पढ़ें। सोशल मीडिया पोस्ट या कोचिंग का सारांश काफ़ी नहीं है, क्योंकि उसमें ज़रूरी शर्तें छूट सकती हैं।
 
-### Notification mein yeh cheezein dhoondhein
+### नोटिफ़िकेशन में ये चीज़ें खोजें
 
-- Last date aur fees bharne ki alag last date (kai baar dono alag hoti hain).
-- Umra seema aur kis tareekh ke hisaab se umra ginni hai.
-- Shaikshik yogyata aur kis tareekh tak result aa jaana chahiye.
-- Category ke hisaab se umra mein chhoot aur fees mein chhoot.
-- Photo, signature aur doosre documents ka size, format aur dimension.
-- Exam centre chunne ke niyam aur kitne options milte hain.
-- Correction window milegi ya nahi.
+- अंतिम तारीख़ और फ़ीस भरने की अलग अंतिम तारीख़ (कई बार दोनों अलग होती हैं)।
+- आयु-सीमा और किस तारीख़ के हिसाब से आयु गिनी है।
+- शैक्षणिक योग्यता और किस तारीख़ तक परिणाम आ जाना चाहिए।
+- श्रेणी के हिसाब से आयु में छूट और फ़ीस में छूट।
+- फ़ोटो, हस्ताक्षर और दूसरे दस्तावेज़ों का आकार, फ़ॉर्मेट और आयाम।
+- परीक्षा केंद्र चुनने के नियम और कितने विकल्प मिलते हैं।
+- सुधार विंडो (correction window) मिलेगी या नहीं।
 
-Ek kaagaz par apni eligibility ka chhota summary likh lein. Agar koi shart samajh na aaye toh helpdesk number ya FAQ section dekhein jo notification mein diya hota hai.
+एक कागज़ पर अपनी पात्रता का छोटा सारांश लिख लें। अगर कोई शर्त समझ न आए तो हेल्पडेस्क नंबर या FAQ अनुभाग देखें जो नोटिफ़िकेशन में दिया होता है।
 
-## Step 2: Sirf official website se apply karein
+## चरण 2: सिर्फ़ आधिकारिक वेबसाइट से आवेदन करें
 
-Har saal nakli websites aur fake links failte hain jo bilkul sarkari portal jaise dikhte hain. Website ka address notification PDF se milayein. Sarkari portals ka domain aam taur par gov.in ya nic.in hota hai, lekin kuch recruitment bodies apne alag official domain bhi use karti hain, isliye notification mein diya link hi sabse bharosemand hai. WhatsApp par aaye "direct apply" link par click na karein.
+हर साल नकली वेबसाइटें और फ़ेक लिंक फैलते हैं जो बिल्कुल सरकारी पोर्टल जैसे दिखते हैं। वेबसाइट का पता नोटिफ़िकेशन PDF से मिलाएँ। सरकारी पोर्टल का डोमेन आम तौर पर gov.in या nic.in होता है, लेकिन कुछ भर्ती संस्थाएँ अपने अलग आधिकारिक डोमेन भी इस्तेमाल करती हैं, इसलिए नोटिफ़िकेशन में दिया लिंक ही सबसे भरोसेमंद है। WhatsApp पर आए "direct apply" लिंक पर क्लिक न करें।
 
-## Step 3: Documents pehle se taiyar rakhein
+## चरण 3: दस्तावेज़ पहले से तैयार रखें
 
-Form bharte waqt documents dhoondhne se session timeout ho sakta hai. Ek folder banakar sab kuch pehle se ready rakhein.
+फ़ॉर्म भरते समय दस्तावेज़ खोजने से सेशन टाइमआउट हो सकता है। एक फ़ोल्डर बनाकर सब कुछ पहले से तैयार रखें।
 
-### Aam taur par zaroori documents
+### आम तौर पर ज़रूरी दस्तावेज़
 
-- 10th ki marksheet ya certificate (naam aur janm tithi ke liye).
-- Highest qualification ki marksheet/degree.
-- Category certificate (SC/ST/OBC/EWS) — validity aur format notification ke hisaab se.
-- Domicile, PwBD ya ex-serviceman certificate, agar laagu ho.
-- Aadhaar ya doosra photo ID.
-- Kaam karne wala mobile number aur email ID jo aap khud chalaate hain.
+- 10वीं की मार्कशीट या प्रमाणपत्र (नाम और जन्म तिथि के लिए)।
+- उच्चतम योग्यता की मार्कशीट/डिग्री।
+- श्रेणी प्रमाणपत्र (SC/ST/OBC/EWS) — वैधता और फ़ॉर्मेट नोटिफ़िकेशन के हिसाब से।
+- निवास प्रमाणपत्र, PwBD या पूर्व सैनिक प्रमाणपत्र, अगर लागू हो।
+- Aadhaar या दूसरा फ़ोटो ID।
+- चालू मोबाइल नंबर और ईमेल ID जो आप खुद चलाते हैं।
 
-Ek important baat: OBC (non-creamy layer) aur EWS certificate mein aksar ek tay financial year ya tareekh ki shart hoti hai. Purana certificate kaam nahi bhi aa sakta. Notification mein diya format zaroor dekhein.
+एक महत्वपूर्ण बात: OBC (non-creamy layer) और EWS प्रमाणपत्र में अक्सर एक तय वित्तीय वर्ष या तारीख़ की शर्त होती है। पुराना प्रमाणपत्र काम नहीं भी आ सकता। नोटिफ़िकेशन में दिया फ़ॉर्मेट ज़रूर देखें।
 
-## Step 4: Photo aur signature sahi banayein
+## चरण 4: फ़ोटो और हस्ताक्षर सही बनाएँ
 
-Photo-signature ki galti sabse zyaada rejection ki wajah banti hai. Har recruitment ka size alag hota hai, isliye koi bhi fixed number yaad karke na chalein; notification mein diya size (KB mein) aur dimension hi follow karein.
+फ़ोटो-हस्ताक्षर की गलती सबसे ज़्यादा अस्वीकृति की वजह बनती है। हर भर्ती का आकार अलग होता है, इसलिए कोई भी तय संख्या याद करके न चलें; नोटिफ़िकेशन में दिया आकार (KB में) और आयाम ही अपनाएँ।
 
-### Photo ke liye dhyaan rakhein
+### फ़ोटो के लिए ध्यान रखें
 
-- Haal hi ki rangeen photo, saaf safed ya halke rang ka background.
-- Chehra seedha, aankhein khuli, chashma ho toh reflection na ho.
-- Selfie ya filter wali photo na lagayein.
-- Kuch forms mein photo par naam aur tareekh likhi honi chahiye — notification check karein.
+- हाल ही की रंगीन फ़ोटो, साफ़ सफ़ेद या हल्के रंग की पृष्ठभूमि।
+- चेहरा सीधा, आँखें खुली, चश्मा हो तो रिफ़्लेक्शन न हो।
+- सेल्फ़ी या फ़िल्टर वाली फ़ोटो न लगाएँ।
+- कुछ फ़ॉर्म में फ़ोटो पर नाम और तारीख़ लिखी होनी चाहिए — नोटिफ़िकेशन जाँचें।
 
-### Signature ke liye dhyaan rakhein
+### हस्ताक्षर के लिए ध्यान रखें
 
-- Safed kaagaz par kaale ya neele pen se sign karein.
-- Capital letters mein naam likhna aam taur par signature nahi maana jaata.
-- Wahi signature baad mein exam hall aur joining par bhi karna hoga, isliye apna asli sign hi karein.
+- सफ़ेद कागज़ पर काले या नीले पेन से हस्ताक्षर करें।
+- बड़े अक्षरों (capital letters) में नाम लिखना आम तौर पर हस्ताक्षर नहीं माना जाता।
+- वही हस्ताक्षर बाद में परीक्षा हॉल और जॉइनिंग पर भी करना होगा, इसलिए अपना असली हस्ताक्षर ही करें।
 
-Image ka size kam-zyada karne ke liye Bharat AI Sathi ke tools section (/tools) mein image se jude utility tools dekh sakte hain. Resize karne ke baad photo ko zoom karke dekhein ki chehra dhundhla toh nahi hua.
+इमेज का आकार कम-ज़्यादा करने के लिए Bharat AI Sathi के tools अनुभाग (/tools) में इमेज से जुड़े यूटिलिटी टूल देख सकते हैं। आकार बदलने के बाद फ़ोटो को ज़ूम करके देखें कि चेहरा धुंधला तो नहीं हुआ।
 
-## Step 5: Registration aur form bharna
+## चरण 5: पंजीकरण और फ़ॉर्म भरना
 
-### Naam aur janm tithi
+### नाम और जन्म तिथि
 
-Naam bilkul waise hi likhein jaise 10th ke certificate mein hai. Spelling ka chhota sa farak bhi document verification ke samay dikkat de sakta hai. Janm tithi DD/MM/YYYY format mein dhyaan se bharein.
+नाम बिल्कुल वैसे ही लिखें जैसे 10वीं के प्रमाणपत्र में है। वर्तनी का छोटा-सा फ़र्क भी दस्तावेज़ सत्यापन के समय दिक्कत दे सकता है। जन्म तिथि DD/MM/YYYY फ़ॉर्मेट में ध्यान से भरें।
 
-### Category aur chhoot
+### श्रेणी और छूट
 
-Sirf wahi category chunein jiska valid certificate aapke paas hai. Galat category chunne par form baad mein reject ho sakta hai, chahe aap exam pass kar lein.
+सिर्फ़ वही श्रेणी चुनें जिसका वैध प्रमाणपत्र आपके पास है। गलत श्रेणी चुनने पर फ़ॉर्म बाद में अस्वीकृत हो सकता है, चाहे आप परीक्षा पास कर लें।
 
-### Exam centre aur post preference
+### परीक्षा केंद्र और पद की प्राथमिकता
 
-Centre aur post ki preference sochkar bharein. Kai exams mein submit ke baad ise badalna sambhav nahi hota.
+केंद्र और पद की प्राथमिकता सोचकर भरें। कई परीक्षाओं में सबमिट के बाद इसे बदलना संभव नहीं होता।
 
-### Registration number sambhaalein
+### पंजीकरण नंबर संभालें
 
-Registration ke baad mila number aur password kahin likh lein ya screenshot lein. Admit card aur result ke samay iski zaroorat padegi.
+पंजीकरण के बाद मिला नंबर और पासवर्ड कहीं लिख लें या स्क्रीनशॉट लें। एडमिट कार्ड और परिणाम के समय इसकी ज़रूरत पड़ेगी।
 
-## Step 6: Fees payment
+## चरण 6: फ़ीस का भुगतान
 
-- Payment sirf form ke andar diye gaye official payment gateway se karein.
-- Network achha ho tab payment karein; beech mein page refresh na karein.
-- Payment ke baad status "Success" dikhe aur transaction ID mile, tab tak page band na karein.
-- Agar paise kat gaye par status pending hai, toh turant dobara payment na karein. Portal par "verify payment" ya "payment status" option dekhein ya helpdesk se sampark karein.
+- भुगतान सिर्फ़ फ़ॉर्म के अंदर दिए गए आधिकारिक पेमेंट गेटवे से करें।
+- नेटवर्क अच्छा हो तब भुगतान करें; बीच में पेज रिफ़्रेश न करें।
+- भुगतान के बाद स्थिति "Success" दिखे और ट्रांज़ैक्शन ID मिले, तब तक पेज बंद न करें।
+- अगर पैसे कट गए पर स्थिति pending है, तो तुरंत दोबारा भुगतान न करें। पोर्टल पर "verify payment" या "payment status" विकल्प देखें या हेल्पडेस्क से संपर्क करें।
 
-Fees ki last date ka intezaar na karein. Aakhri din server par bheed hoti hai aur payment fail hone ki sambhavna badh jaati hai.
+फ़ीस की अंतिम तारीख़ का इंतज़ार न करें। आख़िरी दिन सर्वर पर भीड़ होती है और भुगतान फ़ेल होने की संभावना बढ़ जाती है।
 
-## Step 7: Final submit se pehle 10-point jaanch
+## चरण 7: अंतिम सबमिट से पहले 10-बिंदु जाँच
 
-1. Naam, pita/mata ka naam aur janm tithi certificate se milte hain.
-2. Category, gender aur PwBD status sahi hai.
-3. Qualification aur marks sahi bhare gaye hain.
-4. Photo aur signature apni sahi jagah par hain, ulte nahi lage.
-5. Mobile number aur email sahi hai.
-6. Exam centre ki choice sahi hai.
-7. Post preference sahi order mein hai.
-8. Fees ka status Success hai.
-9. Preview page ka PDF save kiya.
-10. Final submit ke baad confirmation page download kiya.
+1. नाम, पिता/माता का नाम और जन्म तिथि प्रमाणपत्र से मिलते हैं।
+2. श्रेणी, लिंग और PwBD स्थिति सही है।
+3. योग्यता और अंक सही भरे गए हैं।
+4. फ़ोटो और हस्ताक्षर अपनी सही जगह पर हैं, उल्टे नहीं लगे।
+5. मोबाइल नंबर और ईमेल सही है।
+6. परीक्षा केंद्र का विकल्प सही है।
+7. पद की प्राथमिकता सही क्रम में है।
+8. फ़ीस की स्थिति Success है।
+9. प्रीव्यू पेज का PDF सुरक्षित किया।
+10. अंतिम सबमिट के बाद पुष्टि पेज डाउनलोड किया।
 
-Preview ko jaldi-jaldi scroll na karein. Har field ko ek baar zor se padhkar dekhein — isse galti pakadna aasaan hota hai.
+प्रीव्यू को जल्दी-जल्दी स्क्रॉल न करें। हर फ़ील्ड को एक बार ज़ोर से पढ़कर देखें — इससे गलती पकड़ना आसान होता है।
 
-## Step 8: Submit ke baad kya karein
+## चरण 8: सबमिट के बाद क्या करें
 
-- Confirmation page aur fees receipt ki do printout nikaal kar rakhein.
-- Email aur SMS par aane wale updates dekhte rahein.
-- Correction window khule toh zaroorat ho tabhi aur dhyaan se badlaav karein.
-- Admit card ki tareekh official website par check karte rahein.
+- पुष्टि पेज और फ़ीस रसीद की दो प्रिंटआउट निकालकर रखें।
+- ईमेल और SMS पर आने वाले अपडेट देखते रहें।
+- सुधार विंडो खुले तो ज़रूरत हो तभी और ध्यान से बदलाव करें।
+- एडमिट कार्ड की तारीख़ आधिकारिक वेबसाइट पर जाँचते रहें।
 
-Apni saari applications ki list ek jagah rakhne ke liye Bharat AI Sathi ka Government Hub (/gov) dekh sakte hain. Kisi bhi online service mein apna Aadhaar number, bank details ya password share karne se pehle samjhein ki woh kahan aur kyun store ho raha hai.
+अपने सभी आवेदनों की सूची एक जगह रखने के लिए Bharat AI Sathi का Government Hub (/gov) देख सकते हैं। किसी भी ऑनलाइन सेवा में अपना Aadhaar नंबर, बैंक जानकारी या पासवर्ड साझा करने से पहले समझें कि वह कहाँ और क्यों संग्रहीत हो रहा है।
 
-## Fraud se savdhaan
+## धोखाधड़ी से सावधान
 
-Koi bhi vyakti jo paise lekar "pakki naukri" ya "setting" ka vaada kare, woh dhokha hai. Sarkari recruitment ki fees sirf official portal par bharti jaati hai. Agar aisa koi call ya message aaye toh cybercrime.gov.in par ya 1930 helpline par report karein.
+कोई भी व्यक्ति जो पैसे लेकर "पक्की नौकरी" या "सेटिंग" का वादा करे, वह धोखा है। सरकारी भर्ती की फ़ीस सिर्फ़ आधिकारिक पोर्टल पर भरी जाती है। अगर ऐसा कोई कॉल या संदेश आए तो cybercrime.gov.in पर या 1930 हेल्पलाइन पर रिपोर्ट करें।
 
-## Nishkarsh
+## निष्कर्ष
 
-Sarkari naukri ka form bharna mushkil nahi, bas dhyaan aur taiyari chahiye. Notification poora padhein, documents pehle se ready rakhein, photo-signature notification ke hisaab se banayein, aur final submit se pehle har field jaanch lein. Aakhri din ka intezaar na karein. Ek baar sahi bhara form aapki mehnat ko exam hall tak pahunchata hai.`,
+सरकारी नौकरी का फ़ॉर्म भरना मुश्किल नहीं, बस ध्यान और तैयारी चाहिए। नोटिफ़िकेशन पूरा पढ़ें, दस्तावेज़ पहले से तैयार रखें, फ़ोटो-हस्ताक्षर नोटिफ़िकेशन के हिसाब से बनाएँ, और अंतिम सबमिट से पहले हर फ़ील्ड जाँच लें। आख़िरी दिन का इंतज़ार न करें। एक बार सही भरा फ़ॉर्म आपकी मेहनत को परीक्षा हॉल तक पहुँचाता है।`,
   ),
   G(
-    "12 Google Sheets and Excel Formulas for Shop, Office and Home Accounts",
-    "Twelve useful spreadsheet formulas for daily accounts, stock, totals and reports, explained with simple Indian examples.",
+    "दुकान, ऑफ़िस और घर के हिसाब के लिए Google Sheets और Excel के 12 फ़ॉर्मूले",
+    "रोज़ के हिसाब, स्टॉक, कुल योग और रिपोर्ट के लिए बारह उपयोगी स्प्रेडशीट फ़ॉर्मूले, सरल भारतीय उदाहरणों के साथ समझाए गए।",
     "Productivity",
     "2026-11-20",
     8,
-    `Bahut se log spreadsheet ko sirf ek badi table samajhte hain jismein numbers likhe jaate hain. Lekin kuch basic formulas seekh lene se wahi sheet aapka hisaab apne-aap laga sakti hai: din ki bikri, mahine ka kharcha, staff ki haaziri ya class ke marks. Is guide mein hum 12 aise formulas dekhenge jo Google Sheets aur Microsoft Excel dono mein lagbhag ek jaise chalte hain, aur har ek ka asli zindagi ka example denge. Aapko coding nahi aani chahiye — bas thoda practice chahiye.
+    `बहुत से लोग स्प्रेडशीट को सिर्फ़ एक बड़ी तालिका समझते हैं जिसमें संख्याएँ लिखी जाती हैं। लेकिन कुछ बुनियादी फ़ॉर्मूले सीख लेने से वही शीट आपका हिसाब अपने आप लगा सकती है: दिन की बिक्री, महीने का ख़र्च, स्टाफ़ की हाज़िरी या कक्षा के अंक। इस गाइड में हम 12 ऐसे फ़ॉर्मूले देखेंगे जो Google Sheets और Microsoft Excel दोनों में लगभग एक जैसे चलते हैं, और हर एक का असली ज़िंदगी का उदाहरण देंगे। आपको कोडिंग नहीं आनी चाहिए — बस थोड़ा अभ्यास चाहिए।
 
-## Shuru karne se pehle 3 basic baatein
+## शुरू करने से पहले 3 बुनियादी बातें
 
-### Cell address samjhein
+### सेल का पता समझें
 
-Har cell ka ek address hota hai, jaise A1 (column A, row 1). Range ka matlab hai cells ka group, jaise A2:A31 yaani A2 se A31 tak.
+हर सेल का एक पता होता है, जैसे A1 (कॉलम A, पंक्ति 1)। रेंज का मतलब है सेल का समूह, जैसे A2:A31 यानी A2 से A31 तक।
 
-### Har formula = se shuru hota hai
+### हर फ़ॉर्मूला = से शुरू होता है
 
-Cell mein =SUM(B2:B10) likhenge toh sheet use formula samjhegi. Bina = ke woh sirf text hai.
+सेल में =SUM(B2:B10) लिखेंगे तो शीट उसे फ़ॉर्मूला समझेगी। बिना = के वह सिर्फ़ टेक्स्ट है।
 
-### Data saaf rakhein
+### डेटा साफ़ रखें
 
-Ek column mein ek hi tarah ka data rakhein: date ke column mein sirf dates, amount ke column mein sirf numbers. "₹500" ko text ki tarah type karne ki jagah 500 likhein aur format se ₹ lagayein. Saaf data ke bina koi formula sahi kaam nahi karega.
+एक कॉलम में एक ही तरह का डेटा रखें: तारीख़ के कॉलम में सिर्फ़ तारीख़ें, राशि के कॉलम में सिर्फ़ संख्याएँ। "₹500" को टेक्स्ट की तरह टाइप करने की जगह 500 लिखें और फ़ॉर्मेट से ₹ लगाएँ। साफ़ डेटा के बिना कोई फ़ॉर्मूला सही काम नहीं करेगा।
 
-## Roz ke hisaab ke formulas
+## रोज़ के हिसाब के फ़ॉर्मूले
 
-### 1. SUM — kul jod
+### 1. SUM — कुल योग
 
-Example: Column B mein mahine bhar ki roz ki bikri hai. =SUM(B2:B31) poore mahine ka total de dega. Naya din jodne par total apne-aap update hoga.
+उदाहरण: कॉलम B में महीने भर की रोज़ की बिक्री है। =SUM(B2:B31) पूरे महीने का कुल योग दे देगा। नया दिन जोड़ने पर कुल योग अपने आप अपडेट होगा।
 
-### 2. AVERAGE — ausat
+### 2. AVERAGE — औसत
 
-=AVERAGE(B2:B31) se pata chalega ki ek din mein ausatan kitni bikri hui. Student ke marks ka average nikaalne mein bhi yahi kaam aata hai.
+=AVERAGE(B2:B31) से पता चलेगा कि एक दिन में औसतन कितनी बिक्री हुई। विद्यार्थी के अंकों का औसत निकालने में भी यही काम आता है।
 
-### 3. MAX aur MIN — sabse zyaada aur sabse kam
+### 3. MAX और MIN — सबसे ज़्यादा और सबसे कम
 
-=MAX(B2:B31) sabse achhe din ki bikri batayega, =MIN(B2:B31) sabse kamzor din ki. Isse aap samajh sakte hain ki kaunse din offers chalaane chahiye.
+=MAX(B2:B31) सबसे अच्छे दिन की बिक्री बताएगा, =MIN(B2:B31) सबसे कमज़ोर दिन की। इससे आप समझ सकते हैं कि किन दिनों ऑफ़र चलाने चाहिए।
 
-### 4. ROUND — decimal theek karna
+### 4. ROUND — दशमलव ठीक करना
 
-GST ya discount ke baad amount 1,234.5678 jaisa aa sakta hai. =ROUND(C2, 2) use do decimal tak kar dega. Rupaye mein poora number chahiye toh =ROUND(C2, 0).
+GST या छूट के बाद राशि 1,234.5678 जैसी आ सकती है। =ROUND(C2, 2) उसे दो दशमलव तक कर देगा। रुपयों में पूरी संख्या चाहिए तो =ROUND(C2, 0)।
 
-## Shart (condition) wale formulas
+## शर्त वाले फ़ॉर्मूले
 
-### 5. IF — haan ya na ka faisla
+### 5. IF — हाँ या ना का फ़ैसला
 
-Example: Column C mein student ke marks hain aur pass hone ke liye 33 chahiye. =IF(C2>=33, "Pass", "Fail"). Dukaan mein: =IF(D2<10, "Stock mangwao", "Theek hai") batayega ki kis item ka stock kam ho raha hai.
+उदाहरण: कॉलम C में विद्यार्थी के अंक हैं और पास होने के लिए 33 चाहिए। =IF(C2>=33, "Pass", "Fail")। दुकान में: =IF(D2<10, "स्टॉक मँगवाओ", "ठीक है") बताएगा कि किस वस्तु का स्टॉक कम हो रहा है।
 
-### 6. COUNTIF — ginti shart ke saath
+### 6. COUNTIF — शर्त के साथ गिनती
 
-Staff attendance sheet mein P aur A likha hai. =COUNTIF(B2:AF2, "P") batayega ki us vyakti ne mahine mein kitne din haaziri di. Class mein kitne bachche pass hue: =COUNTIF(D2:D50, "Pass").
+स्टाफ़ उपस्थिति शीट में P और A लिखा है। =COUNTIF(B2:AF2, "P") बताएगा कि उस व्यक्ति ने महीने में कितने दिन हाज़िरी दी। कक्षा में कितने बच्चे पास हुए: =COUNTIF(D2:D50, "Pass")।
 
-### 7. SUMIF — jod shart ke saath
+### 7. SUMIF — शर्त के साथ योग
 
-Ghar ke budget mein Column A mein category (Ration, Bijli, Petrol, Dawai) aur Column B mein amount hai. =SUMIF(A2:A100, "Petrol", B2:B100) poore mahine ka petrol ka kharcha jod dega. Dukaan mein yahi formula "Cash" aur "UPI" bikri alag-alag nikaalne mein madad karta hai.
+घर के बजट में कॉलम A में श्रेणी (राशन, बिजली, पेट्रोल, दवाई) और कॉलम B में राशि है। =SUMIF(A2:A100, "पेट्रोल", B2:B100) पूरे महीने का पेट्रोल का ख़र्च जोड़ देगा। दुकान में यही फ़ॉर्मूला "Cash" और "UPI" बिक्री अलग-अलग निकालने में मदद करता है।
 
-### 8. COUNTIFS aur SUMIFS — ek se zyaada shartein
+### 8. COUNTIFS और SUMIFS — एक से ज़्यादा शर्तें
 
-Agar aapko "November mein UPI se hui bikri" chahiye, toh ek se zyaada shart lagani hogi. =SUMIFS(C2:C500, B2:B500, "UPI", A2:A500, ">="&DATE(2026,11,1)) jaisa formula do shartein ek saath lagata hai. Pehle chhote data par practice karein, phir bade par lagayein.
+अगर आपको "नवंबर में UPI से हुई बिक्री" चाहिए, तो एक से ज़्यादा शर्त लगानी होगी। =SUMIFS(C2:C500, B2:B500, "UPI", A2:A500, ">="&DATE(2026,11,1)) जैसा फ़ॉर्मूला दो शर्तें एक साथ लगाता है। पहले छोटे डेटा पर अभ्यास करें, फिर बड़े पर लगाएँ।
 
-## Dhoondhne wale formulas
+## खोजने वाले फ़ॉर्मूले
 
-### 9. VLOOKUP — table mein se value dhoondhna
+### 9. VLOOKUP — तालिका में से मान खोजना
 
-Maan lijiye Sheet2 mein item ka naam aur rate likha hai. Bill banate waqt =VLOOKUP("Chini", Sheet2!A2:B100, 2, FALSE) Chini ka rate de dega. Aakhri FALSE ka matlab hai exact match — ise bhoolne par galat rate aa sakta hai.
+मान लीजिए Sheet2 में वस्तु का नाम और दर लिखी है। बिल बनाते समय =VLOOKUP("चीनी", Sheet2!A2:B100, 2, FALSE) चीनी की दर दे देगा। आख़िरी FALSE का मतलब है exact match — इसे भूलने पर गलत दर आ सकती है।
 
-### 10. XLOOKUP — VLOOKUP ka naya aur aasaan roop
+### 10. XLOOKUP — VLOOKUP का नया और आसान रूप
 
-Naye Excel aur Google Sheets mein XLOOKUP bhi milta hai: =XLOOKUP("Chini", Sheet2!A2:A100, Sheet2!B2:B100, "Nahi mila"). Ismein column number ginne ki zaroorat nahi, aur item na mile toh aapka diya hua message dikhta hai. Agar aapke version mein XLOOKUP nahi chalta, toh VLOOKUP use karein.
+नए Excel और Google Sheets में XLOOKUP भी मिलता है: =XLOOKUP("चीनी", Sheet2!A2:A100, Sheet2!B2:B100, "नहीं मिला")। इसमें कॉलम नंबर गिनने की ज़रूरत नहीं, और वस्तु न मिले तो आपका दिया हुआ संदेश दिखता है। अगर आपके संस्करण में XLOOKUP नहीं चलता, तो VLOOKUP इस्तेमाल करें।
 
-## Data ko saaf aur chhota karne wale formulas
+## डेटा को साफ़ और छोटा करने वाले फ़ॉर्मूले
 
-### 11. UNIQUE — duplicate hataana
+### 11. UNIQUE — डुप्लिकेट हटाना
 
-Customer list mein ek hi naam kai baar aa gaya ho, toh =UNIQUE(A2:A500) har naam ek baar dikha dega. Isse pata chalta hai ki asal mein kitne alag customers hain.
+ग्राहक सूची में एक ही नाम कई बार आ गया हो, तो =UNIQUE(A2:A500) हर नाम एक बार दिखा देगा। इससे पता चलता है कि असल में कितने अलग ग्राहक हैं।
 
-### 12. FILTER — shart ke hisaab se list
+### 12. FILTER — शर्त के हिसाब से सूची
 
-=FILTER(A2:C500, C2:C500>5000) sirf woh rows dikhayega jinmein amount 5,000 se zyaada hai. Bade orders ya bade kharche alag se dekhne ke liye yeh bahut kaam ka hai. UNIQUE aur FILTER Google Sheets aur naye Excel versions mein chalte hain.
+=FILTER(A2:C500, C2:C500>5000) सिर्फ़ वे पंक्तियाँ दिखाएगा जिनमें राशि 5,000 से ज़्यादा है। बड़े ऑर्डर या बड़े ख़र्च अलग से देखने के लिए यह बहुत काम का है। UNIQUE और FILTER Google Sheets और नए Excel संस्करणों में चलते हैं।
 
-## Bonus: kaam ki chhoti tricks
+## बोनस: काम की छोटी तरकीबें
 
-- =TODAY() aaj ki tareekh deta hai. Due date ke din ginne ho toh =D2-TODAY().
-- =TRIM(A2) naam ke aage-peeche ke faltu space hata deta hai, jisse lookup sahi chalta hai.
-- =PROPER(A2) "ramesh kumar" ko "Ramesh Kumar" bana deta hai.
-- Data Validation se kisi column mein sirf list wale options (jaise Cash/UPI/Card) hi chunne dein, taaki spelling ki galti na ho.
-- Header row ko "Freeze" karein taaki neeche scroll karne par bhi column ke naam dikhte rahein.
+- =TODAY() आज की तारीख़ देता है। नियत तारीख़ के दिन गिनने हों तो =D2-TODAY()।
+- =TRIM(A2) नाम के आगे-पीछे के फ़ालतू स्पेस हटा देता है, जिससे लुकअप सही चलता है।
+- =PROPER(A2) "ramesh kumar" को "Ramesh Kumar" बना देता है।
+- Data Validation से किसी कॉलम में सिर्फ़ सूची वाले विकल्प (जैसे Cash/UPI/Card) ही चुनने दें, ताकि वर्तनी की गलती न हो।
+- हेडर पंक्ति को "Freeze" करें ताकि नीचे स्क्रॉल करने पर भी कॉलम के नाम दिखते रहें।
 
-## Aam galtiyan jinse formula galat jawab deta hai
+## आम गलतियाँ जिनसे फ़ॉर्मूला गलत जवाब देता है
 
-### Numbers text ki tarah save hona
+### संख्याएँ टेक्स्ट की तरह सुरक्षित होना
 
-Kai baar copy-paste ke baad number left side mein chipak jaate hain aur SUM unhe nahi jodta. Column ka format "Number" karein ya faltu space hatayein.
+कई बार कॉपी-पेस्ट के बाद संख्याएँ बाईं ओर चिपक जाती हैं और SUM उन्हें नहीं जोड़ता। कॉलम का फ़ॉर्मेट "Number" करें या फ़ालतू स्पेस हटाएँ।
 
-### Range copy karte waqt khisakna
+### रेंज कॉपी करते समय खिसकना
 
-Formula ko neeche drag karne par range bhi khisak jaati hai. Agar rate wali table fix rakhni hai toh $ lagayein: Sheet2!$A$2:$B$100.
+फ़ॉर्मूले को नीचे ड्रैग करने पर रेंज भी खिसक जाती है। अगर दर वाली तालिका स्थिर रखनी है तो $ लगाएँ: Sheet2!$A$2:$B$100।
 
 ### Merged cells
 
-Merged cells dekhne mein achhe lagte hain par formulas aur sorting ko bigaad dete hain. Data wali sheet mein inse bachein.
+Merged cells देखने में अच्छे लगते हैं पर फ़ॉर्मूलों और सॉर्टिंग को बिगाड़ देते हैं। डेटा वाली शीट में इनसे बचें।
 
-## AI se formula kaise banwayein
+## AI से फ़ॉर्मूला कैसे बनवाएँ
 
-Agar aap formula ka naam nahi jaante, toh Bharat AI Sathi ke AI Chat (/chat) mein simple bhasha mein likhein: "Column A mein category hai, Column B mein amount. Mujhe sirf Petrol ka total chahiye. Google Sheets formula batao." AI formula aur uska matlab samjha dega. Use pehle 5–10 rows ke chhote data par test karein aur haath se jodkar milayein. Data samajhne ke liye Data Analyzer (/data-analyzer) bhi dekh sakte hain. Customer ke phone number, bank details ya kisi ki personal jaankari wali poori sheet kisi bhi AI tool mein paste na karein; sirf column ke naam aur example values kaafi hain.
+अगर आप फ़ॉर्मूले का नाम नहीं जानते, तो Bharat AI Sathi के AI Chat (/chat) में सरल भाषा में लिखें: "कॉलम A में श्रेणी है, कॉलम B में राशि। मुझे सिर्फ़ पेट्रोल का कुल योग चाहिए। Google Sheets फ़ॉर्मूला बताओ।" AI फ़ॉर्मूला और उसका मतलब समझा देगा। उसे पहले 5–10 पंक्तियों के छोटे डेटा पर परखें और हाथ से जोड़कर मिलाएँ। डेटा समझने के लिए Data Analyzer (/data-analyzer) भी देख सकते हैं। ग्राहक के फ़ोन नंबर, बैंक जानकारी या किसी की व्यक्तिगत जानकारी वाली पूरी शीट किसी भी AI टूल में पेस्ट न करें; सिर्फ़ कॉलम के नाम और उदाहरण मान काफ़ी हैं।
 
-## Nishkarsh
+## निष्कर्ष
 
-SUM, IF, COUNTIF, SUMIF aur VLOOKUP jaise paanch formulas hi roz ka 80% hisaab sambhal lete hain. Baaki formulas tab seekhein jab zaroorat ho. Data saaf rakhein, chhote example par test karein aur har mahine ek nayi trick jodein. Kuch hi hafton mein aapki spreadsheet aapka sabse bharosemand munshi ban jayegi.`,
+SUM, IF, COUNTIF, SUMIF और VLOOKUP जैसे पाँच फ़ॉर्मूले ही रोज़ का 80% हिसाब संभाल लेते हैं। बाकी फ़ॉर्मूले तब सीखें जब ज़रूरत हो। डेटा साफ़ रखें, छोटे उदाहरण पर परखें और हर महीने एक नई तरकीब जोड़ें। कुछ ही हफ़्तों में आपकी स्प्रेडशीट आपकी सबसे भरोसेमंद मुंशी बन जाएगी।`,
   ),
   G(
-    "How to Choose a Career After Class 10 and 12: Streams, Courses and Entrance Exams",
-    "A clear guide to choosing a stream and course after Class 10 and 12, with entrance exams and questions to ask before deciding.",
+    "कक्षा 10 और 12 के बाद करियर कैसे चुनें: स्ट्रीम, कोर्स और प्रवेश परीक्षाएँ",
+    "कक्षा 10 और 12 के बाद स्ट्रीम और कोर्स चुनने की स्पष्ट गाइड, प्रवेश परीक्षाओं और फ़ैसला लेने से पहले पूछने वाले सवालों के साथ।",
     "Education",
     "2026-11-19",
     8,
-    `Class 10 aur Class 12 ke result ke baad ghar mein ek hi sawaal goonjta hai: "Ab aage kya?" Padosi ka beta engineer ban gaya, rishtedaar ki beti doctor ki taiyari kar rahi hai, aur dost kisi aur course mein ja raha hai. In sab awaazon ke beech apna faisla lena mushkil lagta hai. Is guide ka maqsad aapko koi ek "best career" batana nahi hai, kyunki aisa koi career sabke liye best nahi hota. Hum ek seedha tareeka batayenge jisse aap apni ruchi, kshamata, kharche aur mauke ko dekhkar sochkar faisla le sakein.
+    `कक्षा 10 और कक्षा 12 के परिणाम के बाद घर में एक ही सवाल गूँजता है: "अब आगे क्या?" पड़ोसी का बेटा इंजीनियर बन गया, रिश्तेदार की बेटी डॉक्टर की तैयारी कर रही है, और दोस्त किसी और कोर्स में जा रहा है। इन सब आवाज़ों के बीच अपना फ़ैसला लेना मुश्किल लगता है। इस गाइड का उद्देश्य आपको कोई एक "सबसे अच्छा करियर" बताना नहीं है, क्योंकि ऐसा कोई करियर सबके लिए सबसे अच्छा नहीं होता। हम एक सीधा तरीका बताएँगे जिससे आप अपनी रुचि, क्षमता, ख़र्च और अवसर को देखकर सोचकर फ़ैसला ले सकें।
 
-## Pehle khud ko samjhein, phir course ko
+## पहले खुद को समझें, फिर कोर्स को
 
-### Teen sawaal apne aap se poochhein
+### तीन सवाल अपने आप से पूछें
 
-1. Mujhe kaunse kaam mein samay ka pata nahi chalta? (jaise cheezein banana, logon se baat karna, hisaab lagana, likhna, drawing, machines)
-2. Kaunse subject mein mehnat karne par bhi mujhe achha lagta hai?
-3. Mere ghar ki aarthik sthiti kitne saal ki padhai aur coaching ka kharcha utha sakti hai?
+1. मुझे किस काम में समय का पता नहीं चलता? (जैसे चीज़ें बनाना, लोगों से बात करना, हिसाब लगाना, लिखना, ड्रॉइंग, मशीनें)
+2. किस विषय में मेहनत करने पर भी मुझे अच्छा लगता है?
+3. मेरे घर की आर्थिक स्थिति कितने साल की पढ़ाई और कोचिंग का ख़र्च उठा सकती है?
 
-Inke jawab kaagaz par likhein. Sirf marks ke basis par faisla na karein; ek subject mein kam marks ka matlab yeh nahi ki aap us field mein achha nahi kar sakte, aur zyaada marks ka matlab yeh nahi ki wahi aapki ruchi hai.
+इनके जवाब कागज़ पर लिखें। सिर्फ़ अंकों के आधार पर फ़ैसला न करें; एक विषय में कम अंकों का मतलब यह नहीं कि आप उस क्षेत्र में अच्छा नहीं कर सकते, और ज़्यादा अंकों का मतलब यह नहीं कि वही आपकी रुचि है।
 
-### Ruchi aur "trend" mein farak
+### रुचि और "trend" में फ़र्क
 
-Har saal kuch courses "hot" ho jaate hain. Trend dekhna galat nahi, lekin sirf trend ke liye 4–5 saal ki padhai chunna risky hai. Job market badalta rehta hai; jo field aapko pasand hai, usmein aap lambe samay tak seekhte rehte hain, aur yahi aage badhne ki asli taakat hai.
+हर साल कुछ कोर्स "hot" हो जाते हैं। ट्रेंड देखना गलत नहीं, लेकिन सिर्फ़ ट्रेंड के लिए 4–5 साल की पढ़ाई चुनना जोखिम भरा है। नौकरी का बाज़ार बदलता रहता है; जो क्षेत्र आपको पसंद है, उसमें आप लंबे समय तक सीखते रहते हैं, और यही आगे बढ़ने की असली ताक़त है।
 
-## Class 10 ke baad ke raste
+## कक्षा 10 के बाद के रास्ते
 
-### Science (PCM ya PCB)
+### Science (PCM या PCB)
 
-PCM (Physics, Chemistry, Maths) engineering, architecture, defence (jaise NDA), data aur technology se jude courses ke raaste kholta hai. PCB (Biology ke saath) medicine, nursing, pharmacy, agriculture aur life sciences ki taraf le jaata hai. Kai schools mein PCMB bhi milta hai. Science mein lagatar padhai aur practice chahiye, isliye sirf dabav mein yeh stream na lein.
+PCM (Physics, Chemistry, Maths) इंजीनियरिंग, आर्किटेक्चर, रक्षा (जैसे NDA), डेटा और तकनीक से जुड़े कोर्स के रास्ते खोलता है। PCB (Biology के साथ) चिकित्सा, नर्सिंग, फ़ार्मेसी, कृषि और जीवन विज्ञान की ओर ले जाता है। कई स्कूलों में PCMB भी मिलता है। Science में लगातार पढ़ाई और अभ्यास चाहिए, इसलिए सिर्फ़ दबाव में यह स्ट्रीम न लें।
 
 ### Commerce
 
-Accounts, business studies aur economics wala stream CA, CS, CMA, B.Com, BBA, banking, finance aur apna business chalane ki samajh ke liye achha hai. Maths ke saath Commerce lene se aage economics, data aur finance ke zyaada options khulte hain.
+अकाउंट्स, बिज़नेस स्टडीज़ और अर्थशास्त्र वाला स्ट्रीम CA, CS, CMA, B.Com, BBA, बैंकिंग, वित्त और अपना व्यवसाय चलाने की समझ के लिए अच्छा है। Maths के साथ Commerce लेने से आगे अर्थशास्त्र, डेटा और वित्त के ज़्यादा विकल्प खुलते हैं।
 
 ### Arts / Humanities
 
-History, political science, psychology, sociology, languages, geography jaise subjects law, civil services ki taiyari, journalism, teaching, design, social work aur research ki taraf le jaate hain. Yeh "kam marks walon ka stream" nahi hai — yeh ek alag aur mazboot raasta hai.
+इतिहास, राजनीति विज्ञान, मनोविज्ञान, समाजशास्त्र, भाषाएँ, भूगोल जैसे विषय कानून, सिविल सेवाओं की तैयारी, पत्रकारिता, शिक्षण, डिज़ाइन, समाज सेवा और शोध की ओर ले जाते हैं। यह "कम अंकों वालों का स्ट्रीम" नहीं है — यह एक अलग और मज़बूत रास्ता है।
 
-### ITI aur Polytechnic Diploma
+### ITI और Polytechnic Diploma
 
-Agar aapko haath se kaam karna, machines, wiring ya technical skills pasand hain, toh ITI (electrician, fitter, mechanic jaise trades) ya polytechnic diploma (engineering ki alag-alag branches) achha vikalp hai. Inse jaldi kaam ke mauke mil sakte hain, aur diploma ke baad kai states mein lateral entry se engineering degree ke doosre saal mein admission ka raasta bhi hota hai — apne state ke niyam check karein.
+अगर आपको हाथ से काम करना, मशीनें, वायरिंग या तकनीकी कौशल पसंद हैं, तो ITI (electrician, fitter, mechanic जैसे ट्रेड) या पॉलीटेक्निक डिप्लोमा (इंजीनियरिंग की अलग-अलग शाखाएँ) अच्छा विकल्प है। इनसे जल्दी काम के अवसर मिल सकते हैं, और डिप्लोमा के बाद कई राज्यों में लैटरल एंट्री से इंजीनियरिंग डिग्री के दूसरे साल में प्रवेश का रास्ता भी होता है — अपने राज्य के नियम जाँचें।
 
-## Class 12 ke baad ke raste
+## कक्षा 12 के बाद के रास्ते
 
-### Degree courses
+### डिग्री कोर्स
 
-- Science ke baad: B.Tech/B.E., B.Sc, MBBS/BDS, nursing, pharmacy, agriculture, B.Sc (IT/computer science).
-- Commerce ke baad: B.Com, BBA, CA/CS/CMA foundation, economics, banking.
-- Arts ke baad: BA (alag subjects), BA LLB, journalism, design, hotel management, social work.
+- Science के बाद: B.Tech/B.E., B.Sc, MBBS/BDS, नर्सिंग, फ़ार्मेसी, कृषि, B.Sc (IT/computer science)।
+- Commerce के बाद: B.Com, BBA, CA/CS/CMA foundation, अर्थशास्त्र, बैंकिंग।
+- Arts के बाद: BA (अलग विषय), BA LLB, पत्रकारिता, डिज़ाइन, होटल प्रबंधन, समाज सेवा।
 
-Kai courses, jaise BBA, BCA, design ya law, kisi bhi stream ke baad kiye ja sakte hain. Eligibility har college ke niyam se check karein.
+कई कोर्स, जैसे BBA, BCA, डिज़ाइन या कानून, किसी भी स्ट्रीम के बाद किए जा सकते हैं। पात्रता हर कॉलेज के नियम से जाँचें।
 
-### Mukhya entrance exams (general jaankari)
+### मुख्य प्रवेश परीक्षाएँ (सामान्य जानकारी)
 
-- Engineering: JEE Main aur uske baad JEE Advanced (IITs ke liye), plus state level engineering exams.
-- Medical: NEET-UG (MBBS, BDS, AYUSH aur kuch doosre courses ke liye).
-- Central aur kai doosri universities ke UG courses: CUET-UG.
-- Law: CLAT aur kuch universities ke apne exams.
-- Defence: NDA (UPSC dwara).
-- Design aur architecture ke liye alag exams hote hain.
+- इंजीनियरिंग: JEE Main और उसके बाद JEE Advanced (IITs के लिए), साथ ही राज्य स्तर की इंजीनियरिंग परीक्षाएँ।
+- चिकित्सा: NEET-UG (MBBS, BDS, AYUSH और कुछ दूसरे कोर्स के लिए)।
+- केंद्रीय और कई दूसरी विश्वविद्यालयों के UG कोर्स: CUET-UG।
+- कानून: CLAT और कुछ विश्वविद्यालयों की अपनी परीक्षाएँ।
+- रक्षा: NDA (UPSC द्वारा)।
+- डिज़ाइन और आर्किटेक्चर के लिए अलग परीक्षाएँ होती हैं।
 
-Exam pattern, eligibility aur tareekhein har saal badal sakti hain, isliye sirf official websites aur notifications par bharosa karein. Coaching ke ads mein bataye gaye "guaranteed selection" ke vaadon se savdhaan rahein.
+परीक्षा पैटर्न, पात्रता और तारीख़ें हर साल बदल सकती हैं, इसलिए सिर्फ़ आधिकारिक वेबसाइटों और नोटिफ़िकेशन पर भरोसा करें। कोचिंग के विज्ञापनों में बताए गए "guaranteed selection" के वादों से सावधान रहें।
 
-### Skill aur short courses
+### कौशल और छोटे कोर्स
 
-Har kisi ko turant degree ki zaroorat nahi hoti. Digital marketing, graphic design, accounting software, coding basics, data entry, beauty aur wellness, ya mobile repair jaise short courses se bhi aap kamai shuru kar sakte hain aur saath mein padhai jaari rakh sakte hain. Course chunne se pehle uska syllabus, practical training aur pehle ke students ka anubhav zaroor dekhein.
+हर किसी को तुरंत डिग्री की ज़रूरत नहीं होती। डिजिटल मार्केटिंग, ग्राफ़िक डिज़ाइन, अकाउंटिंग सॉफ़्टवेयर, कोडिंग की बुनियादी बातें, डेटा एंट्री, ब्यूटी और वेलनेस, या मोबाइल मरम्मत जैसे छोटे कोर्स से भी आप कमाई शुरू कर सकते हैं और साथ में पढ़ाई जारी रख सकते हैं। कोर्स चुनने से पहले उसका पाठ्यक्रम, व्यावहारिक प्रशिक्षण और पहले के विद्यार्थियों का अनुभव ज़रूर देखें।
 
-## Kharcha aur scholarship: plan pehle banayein
+## ख़र्च और छात्रवृत्ति: योजना पहले बनाएँ
 
-Padhai ka kharcha sirf fees nahi hota — hostel, kitaabein, coaching, aana-jaana sab jodkar dekhein. Sarkari colleges aur central/state universities mein fees aksar kam hoti hai. Scholarship ke liye National Scholarship Portal (NSP) aur apne state ke scholarship portal par regularly check karein. Education loan lene se pehle interest rate, moratorium period aur repayment ki shartein samajhein. Hamari scholarship guide bhi blog par padh sakte hain.
+पढ़ाई का ख़र्च सिर्फ़ फ़ीस नहीं होता — हॉस्टल, किताबें, कोचिंग, आना-जाना सब जोड़कर देखें। सरकारी कॉलेजों और केंद्रीय/राज्य विश्वविद्यालयों में फ़ीस अक्सर कम होती है। छात्रवृत्ति के लिए National Scholarship Portal (NSP) और अपने राज्य के छात्रवृत्ति पोर्टल पर नियमित रूप से जाँचें। शिक्षा ऋण लेने से पहले ब्याज दर, मोरेटोरियम अवधि और चुकौती की शर्तें समझें। हमारी छात्रवृत्ति गाइड भी ब्लॉग पर पढ़ सकते हैं।
 
-## Ghar walon se baat kaise karein
+## घर वालों से बात कैसे करें
 
-Kai students ka sabse bada dar ghar walon ko apni pasand batana hota hai. Bhaavnaon ki jagah jaankari ke saath baat karein:
+कई विद्यार्थियों का सबसे बड़ा डर घर वालों को अपनी पसंद बताना होता है। भावनाओं की जगह जानकारी के साथ बात करें:
 
-- Course ka naam, kitne saal ka hai aur kul kharcha kitna hai.
-- Kaunse colleges mein hai aur admission kaise hota hai.
-- Course ke baad kaunse kaam aur aage padhai ke raaste hain.
-- Agar plan A na chale toh plan B kya hai.
+- कोर्स का नाम, कितने साल का है और कुल ख़र्च कितना है।
+- किन कॉलेजों में है और प्रवेश कैसे होता है।
+- कोर्स के बाद कौन-से काम और आगे पढ़ाई के रास्ते हैं।
+- अगर योजना A न चले तो योजना B क्या है।
 
-Jab maata-pita dekhte hain ki aapne research ki hai, toh woh zyaada sunte hain.
+जब माता-पिता देखते हैं कि आपने शोध किया है, तो वे ज़्यादा सुनते हैं।
 
-## AI se career research kaise karein (sahi tareeke se)
+## AI से करियर शोध कैसे करें (सही तरीके से)
 
-Bharat AI Sathi ka Career Hub (/career) aur AI Chat (/chat) aapko courses ki tulna, roadmap aur sawaal taiyar karne mein madad kar sakte hain. Jaise poochh sakte hain: "Main 12th Commerce ki student hoon, maths achha lagta hai. Mere liye 5 career options aur har ek ka pehla saal kaisa hoga, batao." AI ke jawab ko shuruaati idea maanein. Fees, cut-off, admission ki tareekhein aur eligibility hamesha college ki official website ya notification se confirm karein, kyunki AI galat ya purani jaankari de sakta hai.
+Bharat AI Sathi का Career Hub (/career) और AI Chat (/chat) आपको कोर्स की तुलना, रोडमैप और सवाल तैयार करने में मदद कर सकते हैं। जैसे पूछ सकते हैं: "मैं 12वीं Commerce की विद्यार्थी हूँ, maths अच्छा लगता है। मेरे लिए 5 करियर विकल्प और हर एक का पहला साल कैसा होगा, बताओ।" AI के जवाब को शुरुआती विचार मानें। फ़ीस, कट-ऑफ़, प्रवेश की तारीख़ें और पात्रता हमेशा कॉलेज की आधिकारिक वेबसाइट या नोटिफ़िकेशन से पुष्टि करें, क्योंकि AI गलत या पुरानी जानकारी दे सकता है।
 
-## Galtiyan jinse bachein
+## गलतियाँ जिनसे बचें
 
-- Sirf dost ke saath rehne ke liye wahi course lena.
-- Ek hi entrance exam par saara bharosa, bina backup plan ke.
-- Fake ya bina manyata (recognition) wale colleges mein admission. UGC, AICTE ya sambandhit council ki manyata check karein.
-- Lagatar coaching ke chakkar mein mental health ko nazarandaaz karna.
-- Kisi agent ko paise dekar "pakka admission" lene ki koshish.
+- सिर्फ़ दोस्त के साथ रहने के लिए वही कोर्स लेना।
+- एक ही प्रवेश परीक्षा पर सारा भरोसा, बिना बैकअप योजना के।
+- फ़ेक या बिना मान्यता वाले कॉलेजों में प्रवेश। UGC, AICTE या संबंधित परिषद की मान्यता जाँचें।
+- लगातार कोचिंग के चक्कर में मानसिक स्वास्थ्य को नज़रअंदाज़ करना।
+- किसी एजेंट को पैसे देकर "पक्का प्रवेश" लेने की कोशिश।
 
-## Nishkarsh
+## निष्कर्ष
 
-Career chunna ek baar ka faisla nahi, balki ek safar hai. 10th ya 12th ke baad liya gaya raasta baad mein badla bhi ja sakta hai — bahut log aisa karte hain. Apni ruchi samjhein, kharche ka sach-sach hisaab lagayein, official sources se jaankari lein aur ek backup plan rakhein. Rishtedaron ki salah sunein, par faisla apni samajh se lein.`,
+करियर चुनना एक बार का फ़ैसला नहीं, बल्कि एक सफ़र है। 10वीं या 12वीं के बाद लिया गया रास्ता बाद में बदला भी जा सकता है — बहुत लोग ऐसा करते हैं। अपनी रुचि समझें, ख़र्च का सच-सच हिसाब लगाएँ, आधिकारिक स्रोतों से जानकारी लें और एक बैकअप योजना रखें। रिश्तेदारों की सलाह सुनें, पर फ़ैसला अपनी समझ से लें।`,
   ),
   G(
-    "How to Protect Gmail, WhatsApp and Bank Accounts: Passwords and Two-Step Verification",
-    "How to secure Gmail, WhatsApp and bank accounts with strong passwords, two-step verification and simple habits that stop most hacks.",
+    "Gmail, WhatsApp और बैंक खातों की सुरक्षा कैसे करें: पासवर्ड और टू-स्टेप वेरिफ़िकेशन",
+    "मज़बूत पासवर्ड, टू-स्टेप वेरिफ़िकेशन और सरल आदतों से Gmail, WhatsApp और बैंक खातों को सुरक्षित कैसे करें, जो ज़्यादातर हैक रोक देती हैं।",
     "Cyber Security",
     "2026-11-18",
     7,
-    `Aaj hamara Gmail sirf email nahi hai — usi se photos, contacts, YouTube, aur kai apps ka login juda hota hai. WhatsApp mein parivaar aur kaam ki baatein hain, aur phone mein bank ka app. Agar inmein se ek bhi account kisi aur ke haath lag jaaye, toh nuksaan paise ka bhi ho sakta hai aur izzat ka bhi. Achhi khabar yeh hai ki zyaadatar accounts kisi mushkil "hacking" se nahi, balki kamzor password, OTP share karne ya ek hi password har jagah use karne se hack hote hain. Kuch aadatein badalne se aap 90% khatron se bach sakte hain.
+    `आज हमारा Gmail सिर्फ़ ईमेल नहीं है — उसी से फ़ोटो, संपर्क, YouTube, और कई ऐप का लॉगिन जुड़ा होता है। WhatsApp में परिवार और काम की बातें हैं, और फ़ोन में बैंक का ऐप। अगर इनमें से एक भी खाता किसी और के हाथ लग जाए, तो नुकसान पैसे का भी हो सकता है और इज़्ज़त का भी। अच्छी ख़बर यह है कि ज़्यादातर खाते किसी मुश्किल "हैकिंग" से नहीं, बल्कि कमज़ोर पासवर्ड, OTP साझा करने या एक ही पासवर्ड हर जगह इस्तेमाल करने से हैक होते हैं। कुछ आदतें बदलने से आप 90% ख़तरों से बच सकते हैं।
 
-## Mazboot password ka asli matlab
+## मज़बूत पासवर्ड का असली मतलब
 
-### Kamzor password ki pehchaan
+### कमज़ोर पासवर्ड की पहचान
 
-Apna naam, janm tithi, mobile number, "123456", "password", ya pet ka naam — yeh sab sabse pehle try kiye jaate hain. "Rahul@1995" jaisa password dekhne mein complex lagta hai par asaani se guess ho jaata hai.
+अपना नाम, जन्म तिथि, मोबाइल नंबर, "123456", "password", या पालतू जानवर का नाम — ये सब सबसे पहले आज़माए जाते हैं। "Rahul@1995" जैसा पासवर्ड देखने में जटिल लगता है पर आसानी से अनुमान लगाया जा सकता है।
 
-### Lamba password, chhote se behtar
+### लंबा पासवर्ड, छोटे से बेहतर
 
-Password ki lambai uski taakat ka sabse bada hissa hai. Chaar-paanch aise shabdon ko jodein jo aapas mein sambandhit na hon, jaise "Neela-Chai-Cycle-Pahad-47". Yeh yaad rakhna aasaan hai aur todna mushkil. Kam se kam 12–14 characters ka lakshya rakhein.
+पासवर्ड की लंबाई उसकी ताक़त का सबसे बड़ा हिस्सा है। चार-पाँच ऐसे शब्दों को जोड़ें जो आपस में संबंधित न हों, जैसे "Neela-Chai-Cycle-Pahad-47"। यह याद रखना आसान है और तोड़ना मुश्किल। कम से कम 12–14 अक्षरों (characters) का लक्ष्य रखें।
 
-### Har account ka alag password
+### हर खाते का अलग पासवर्ड
 
-Sabse badi galti ek hi password har jagah use karna hai. Agar kisi chhoti website ka data leak hua, toh hackers wahi email-password aapke Gmail aur doosre accounts par try karte hain. Kam se kam email, bank aur social media ke password alag aur unique rakhein.
+सबसे बड़ी गलती एक ही पासवर्ड हर जगह इस्तेमाल करना है। अगर किसी छोटी वेबसाइट का डेटा लीक हुआ, तो हैकर वही ईमेल-पासवर्ड आपके Gmail और दूसरे खातों पर आज़माते हैं। कम से कम ईमेल, बैंक और सोशल मीडिया के पासवर्ड अलग और अनोखे रखें।
 
-### Password manager ka istemal
+### पासवर्ड मैनेजर का इस्तेमाल
 
-Itne saare password yaad rakhna mushkil hai. Google Password Manager (Chrome/Android mein), iPhone ka Passwords app ya doosre bharosemand password managers aapke liye password bana aur yaad rakh sakte hain. Aapko sirf ek mazboot master password ya phone lock yaad rakhna hota hai. Bharat AI Sathi ke Password Generator (/tools/password-generator) aur Password Strength Checker (/tools/password-strength) tools bhi password banane aur jaanchne mein madad kar sakte hain — yeh aapke browser mein hi chalte hain. Phir bhi apna asli bank password kisi bhi website par type karke "check" na karein.
+इतने सारे पासवर्ड याद रखना मुश्किल है। Google Password Manager (Chrome/Android में), iPhone का Passwords ऐप या दूसरे भरोसेमंद पासवर्ड मैनेजर आपके लिए पासवर्ड बना और याद रख सकते हैं। आपको सिर्फ़ एक मज़बूत मास्टर पासवर्ड या फ़ोन लॉक याद रखना होता है। Bharat AI Sathi के Password Generator (/tools/password-generator) और Password Strength Checker (/tools/password-strength) टूल भी पासवर्ड बनाने और जाँचने में मदद कर सकते हैं — ये आपके ब्राउज़र में ही चलते हैं। फिर भी अपना असली बैंक पासवर्ड किसी भी वेबसाइट पर टाइप करके "check" न करें।
 
-## Two-step verification: doosra tala lagayein
+## टू-स्टेप वेरिफ़िकेशन: दूसरा ताला लगाएँ
 
-Two-step verification (2SV) ya two-factor authentication (2FA) ka matlab hai ki password ke alawa ek aur saboot chahiye — jaise phone par aaya code ya app mein "Yes, it's me" dabana. Agar kisi ko aapka password pata bhi chal jaaye, toh bina doosre step ke woh login nahi kar payega.
+टू-स्टेप वेरिफ़िकेशन (2SV) या टू-फ़ैक्टर ऑथेंटिकेशन (2FA) का मतलब है कि पासवर्ड के अलावा एक और सबूत चाहिए — जैसे फ़ोन पर आया कोड या ऐप में "Yes, it's me" दबाना। अगर किसी को आपका पासवर्ड पता भी चल जाए, तो बिना दूसरे चरण के वह लॉगिन नहीं कर पाएगा।
 
-### Gmail / Google account mein
+### Gmail / Google खाते में
 
-Google Account settings mein "Security" section mein jaakar 2-Step Verification on karein. Google Prompt (phone par notification), authenticator app ya passkey jaise vikalp milte hain. Backup codes download karke surakshit jagah rakhein, taaki phone kho jaane par bhi account khol sakein. Saath hi recovery email aur recovery phone number sahi aur updated rakhein.
+Google Account सेटिंग्स में "Security" अनुभाग में जाकर 2-Step Verification चालू करें। Google Prompt (फ़ोन पर नोटिफ़िकेशन), ऑथेंटिकेटर ऐप या पासकी जैसे विकल्प मिलते हैं। बैकअप कोड डाउनलोड करके सुरक्षित जगह रखें, ताकि फ़ोन खो जाने पर भी खाता खोल सकें। साथ ही रिकवरी ईमेल और रिकवरी फ़ोन नंबर सही और अपडेट रखें।
 
-### WhatsApp mein
+### WhatsApp में
 
-WhatsApp mein Settings → Account → Two-step verification par jaakar 6 digit ka PIN set karein aur ek email jodein. Iske baad koi naye phone par aapka number register karne ki koshish karega toh use yeh PIN bhi chahiye hoga. Yeh PIN aur WhatsApp ka 6 digit registration code kabhi kisi ko na batayein — chahe woh dost ki ID se hi message kyun na aaye.
+WhatsApp में Settings → Account → Two-step verification पर जाकर 6 अंकों का PIN सेट करें और एक ईमेल जोड़ें। इसके बाद कोई नए फ़ोन पर आपका नंबर रजिस्टर करने की कोशिश करेगा तो उसे यह PIN भी चाहिए होगा। यह PIN और WhatsApp का 6 अंकों का रजिस्ट्रेशन कोड कभी किसी को न बताएँ — चाहे वह दोस्त की ID से ही संदेश क्यों न आए।
 
-### Bank aur UPI apps mein
+### बैंक और UPI ऐप में
 
-Bank app par mazboot login PIN, fingerprint ya face lock on rakhein. UPI PIN sirf paise bhejne ke liye hai; paise lene ke liye kabhi nahi chahiye. Bank kabhi bhi call karke OTP, PIN, CVV ya password nahi maangta.
+बैंक ऐप पर मज़बूत लॉगिन PIN, फ़िंगरप्रिंट या फ़ेस लॉक चालू रखें। UPI PIN सिर्फ़ पैसे भेजने के लिए है; पैसे लेने के लिए कभी नहीं चाहिए। बैंक कभी भी कॉल करके OTP, PIN, CVV या पासवर्ड नहीं माँगता।
 
-### Instagram, Facebook aur doosre apps
+### Instagram, Facebook और दूसरे ऐप
 
-Lagbhag har bade app ki security settings mein two-factor authentication ka option hota hai. SMS ke bajaye authenticator app zyaada surakshit maana jaata hai, kyunki SIM swap fraud mein SMS code chori ho sakta hai.
+लगभग हर बड़े ऐप की सुरक्षा सेटिंग्स में टू-फ़ैक्टर ऑथेंटिकेशन का विकल्प होता है। SMS के बजाय ऑथेंटिकेटर ऐप ज़्यादा सुरक्षित माना जाता है, क्योंकि SIM स्वैप धोखाधड़ी में SMS कोड चोरी हो सकता है।
 
-## OTP: sabse aam dhokha
+## OTP: सबसे आम धोखा
 
-Zyaadatar hack password todkar nahi, OTP maangkar hote hain. Kuch aam bahaane:
+ज़्यादातर हैक पासवर्ड तोड़कर नहीं, OTP माँगकर होते हैं। कुछ आम बहाने:
 
-- "Galti se aapke number par mera code aa gaya, bata do please."
-- "Aapka KYC expire ho gaya, verify karne ke liye OTP batayein."
-- "Aapne inaam jeeta hai, claim karne ke liye code bhejein."
-- "Main bank/courier/bijli vibhaag se bol raha hoon."
+- "गलती से आपके नंबर पर मेरा कोड आ गया, बता दो प्लीज़।"
+- "आपका KYC समाप्त हो गया, सत्यापन के लिए OTP बताएँ।"
+- "आपने इनाम जीता है, दावा करने के लिए कोड भेजें।"
+- "मैं बैंक/कूरियर/बिजली विभाग से बोल रहा हूँ।"
 
-Ek seedha niyam yaad rakhein: OTP sirf aapke liye hai. Koi bhi, kisi bhi bahaane se maange, toh mana karein. Message ko dhyaan se padhein — usmein aksar likha hota hai ki yeh code kis kaam ke liye hai.
+एक सीधा नियम याद रखें: OTP सिर्फ़ आपके लिए है। कोई भी, किसी भी बहाने से माँगे, तो मना करें। संदेश को ध्यान से पढ़ें — उसमें अक्सर लिखा होता है कि यह कोड किस काम के लिए है।
 
-## Phone ki suraksha bhi zaroori
+## फ़ोन की सुरक्षा भी ज़रूरी
 
-- Mazboot screen lock (PIN, pattern se behtar lambe PIN ya fingerprint) lagayein.
-- Phone aur apps ko update rakhein; updates mein security fixes hote hain.
-- Apps sirf Play Store ya App Store se install karein. Kisi link se aaye APK file install na karein.
-- Anjaan vyakti ke kehne par "screen sharing" ya "remote support" app install na karein.
-- Public Wi-Fi par bank ka kaam karne se bachein.
+- मज़बूत स्क्रीन लॉक (PIN, पैटर्न से बेहतर लंबा PIN या फ़िंगरप्रिंट) लगाएँ।
+- फ़ोन और ऐप को अपडेट रखें; अपडेट में सुरक्षा सुधार होते हैं।
+- ऐप सिर्फ़ Play Store या App Store से इंस्टॉल करें। किसी लिंक से आई APK फ़ाइल इंस्टॉल न करें।
+- अनजान व्यक्ति के कहने पर "screen sharing" या "remote support" ऐप इंस्टॉल न करें।
+- सार्वजनिक Wi-Fi पर बैंक का काम करने से बचें।
 
-### Phone kho jaaye ya chori ho jaaye
+### फ़ोन खो जाए या चोरी हो जाए
 
-1. Turant SIM band karwane ke liye apne mobile operator se sampark karein.
-2. Bank ko batakar UPI aur net banking block karwayein.
-3. Google ke "Find My Device" ya iPhone ke "Find My" se phone lock ya erase karein.
-4. Sarkar ke Sanchar Saathi portal (sancharsaathi.gov.in) par khoye/chori phone ko block karne ki request darj kar sakte hain.
-5. Police mein report darj karayein.
+1. तुरंत SIM बंद करवाने के लिए अपने मोबाइल ऑपरेटर से संपर्क करें।
+2. बैंक को बताकर UPI और नेट बैंकिंग ब्लॉक करवाएँ।
+3. Google के "Find My Device" या iPhone के "Find My" से फ़ोन लॉक या मिटाएँ (erase करें)।
+4. सरकार के Sanchar Saathi पोर्टल (sancharsaathi.gov.in) पर खोए/चोरी फ़ोन को ब्लॉक करने का अनुरोध दर्ज कर सकते हैं।
+5. पुलिस में रिपोर्ट दर्ज कराएँ।
 
-## Account hack ho gaya? Pehle ghante mein yeh karein
+## खाता हैक हो गया? पहले घंटे में यह करें
 
-1. Agar abhi bhi login kar pa rahe hain, toh turant password badlein aur "sign out of all devices" chunein.
-2. Two-step verification on karein ya uske settings check karein.
-3. Recovery email aur phone number dekhein — hacker ne badal diya ho toh wapas sahi karein.
-4. Login nahi ho raha toh official recovery page (jaise Google Account Recovery) se account wapas lein.
-5. Doston aur parivaar ko batayein ki aapke naam se paise ya OTP maangne wale message ko ignore karein.
-6. Agar paise ka nuksaan hua hai, toh turant 1930 par call karein aur cybercrime.gov.in par complaint darj karein, aur bank ko inform karein.
+1. अगर अभी भी लॉगिन कर पा रहे हैं, तो तुरंत पासवर्ड बदलें और "sign out of all devices" चुनें।
+2. टू-स्टेप वेरिफ़िकेशन चालू करें या उसकी सेटिंग्स जाँचें।
+3. रिकवरी ईमेल और फ़ोन नंबर देखें — हैकर ने बदल दिया हो तो वापस सही करें।
+4. लॉगिन नहीं हो रहा तो आधिकारिक रिकवरी पेज (जैसे Google Account Recovery) से खाता वापस लें।
+5. दोस्तों और परिवार को बताएँ कि आपके नाम से पैसे या OTP माँगने वाले संदेश को अनदेखा करें।
+6. अगर पैसे का नुकसान हुआ है, तो तुरंत 1930 पर कॉल करें और cybercrime.gov.in पर शिकायत दर्ज करें, और बैंक को सूचित करें।
 
-## Har 3 mahine ki 5 minute wali jaanch
+## हर 3 महीने की 5 मिनट वाली जाँच
 
-- Google Account ke "Security Checkup" ko chalayein.
-- WhatsApp mein "Linked devices" dekhein; anjaan device ho toh log out karein.
-- Social media apps mein "Where you're logged in" check karein.
-- Purane, bekaar apps ko apne Google account ki access se hata dein.
-- Bank statement dhyaan se dekhein.
+- Google Account के "Security Checkup" को चलाएँ।
+- WhatsApp में "Linked devices" देखें; अनजान डिवाइस हो तो लॉग आउट करें।
+- सोशल मीडिया ऐप में "Where you're logged in" जाँचें।
+- पुराने, बेकार ऐप को अपने Google खाते की पहुँच से हटा दें।
+- बैंक स्टेटमेंट ध्यान से देखें।
 
-## Nishkarsh
+## निष्कर्ष
 
-Online suraksha ke liye technical expert hona zaroori nahi. Lamba aur alag password, har zaroori account mein two-step verification, OTP kabhi share na karna aur phone ko update rakhna — yeh chaar aadatein zyaadatar hacking ko rok deti hain. Aaj hi 15 minute nikaalkar apne Gmail, WhatsApp aur bank app ki settings check karein. Kal ki pareshani se aaj ki thodi mehnat kahin behtar hai.`,
+ऑनलाइन सुरक्षा के लिए तकनीकी विशेषज्ञ होना ज़रूरी नहीं। लंबा और अलग पासवर्ड, हर ज़रूरी खाते में टू-स्टेप वेरिफ़िकेशन, OTP कभी साझा न करना और फ़ोन को अपडेट रखना — ये चार आदतें ज़्यादातर हैकिंग को रोक देती हैं। आज ही 15 मिनट निकालकर अपने Gmail, WhatsApp और बैंक ऐप की सेटिंग्स जाँचें। कल की परेशानी से आज की थोड़ी मेहनत कहीं बेहतर है।`,
   ),
 ];

@@ -44,8 +44,8 @@ export function validateSathiMessages(input: unknown): SathiMessage[] | null {
 }
 
 export const SATHI_SUGGESTIONS = [
-  "Mujhe kaun si sarkari yojana mil sakti hai?",
-  "Form bharne ke liye kaun se documents chahiye?",
-  "Photo aur signature ka size kaise sahi karun?",
-  "Document ki PDF kaise banaun?",
+  "मुझे कौन-सी सरकारी योजना मिल सकती है?",
+  "फ़ॉर्म भरने के लिए कौन-से दस्तावेज़ चाहिए?",
+  "फ़ोटो और हस्ताक्षर का आकार कैसे सही करूँ?",
+  "दस्तावेज़ की PDF कैसे बनाऊँ?",
 ] as const;
