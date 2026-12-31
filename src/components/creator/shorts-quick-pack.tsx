@@ -12,9 +12,9 @@ function CopyBlock({ title, text }: { title: string; text: string }) {
       await navigator.clipboard.writeText(text);
       setCopied(true);
       window.setTimeout(() => setCopied(false), 1600);
-      toast.success(`${title} copy ho gaya`);
+      toast.success(`${title} copied`);
     } catch {
-      toast.error("Copy nahi hua — text select karke copy karein.");
+      toast.error("Copy failed — select the text and copy it.");
     }
   };
   return (
@@ -42,11 +42,11 @@ export function ShortsQuickPack({ topic }: { topic: string }) {
     <section className="mt-6 rounded-2xl border border-primary/25 bg-gradient-to-b from-primary/5 to-transparent p-4 sm:p-5">
       <div className="flex flex-wrap items-center gap-2">
         <Zap className="h-5 w-5 text-primary" />
-        <h3 className="font-display text-base font-bold sm:text-lg">Viral Quick Pack — Free, bina AI</h3>
-        <span className="rounded-full bg-primary/15 px-2 py-0.5 text-[11px] font-semibold text-primary">Login/AI credits nahi chahiye</span>
+        <h3 className="font-display text-base font-bold sm:text-lg">Viral Quick Pack — Free, no AI needed</h3>
+        <span className="rounded-full bg-primary/15 px-2 py-0.5 text-[11px] font-semibold text-primary">No login or AI credits needed</span>
       </div>
       <p className="mt-1.5 text-sm text-muted-foreground">
-        Upar topic likho, hook chuno — 30-second script, caption, hashtags aur pinned comment turant taiyar.
+        Enter a topic above and choose a hook — a 30-second script, caption, hashtags and pinned comment are ready instantly.
       </p>
 
       <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label="Hook language">

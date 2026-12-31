@@ -118,13 +118,13 @@ export function YoutubePublisher({ video, defaultTitle }: { video: Blob | null; 
 
   const upload = async () => {
     const accessToken = token.current;
-    if (!readyVideo || !channel || !accessToken) { toast.error("Pehle video banayein aur YouTube channel connect karein."); return; }
+    if (!readyVideo || !channel || !accessToken) { toast.error("Create the video first and connect your YouTube channel."); return; }
     setUploading(true); setUploadedUrl("");
     try {
       const url = await uploadYoutubeVideo(readyVideo, accessToken, details);
-      if (mounted.current) { setUploadedUrl(url); toast.success("Video YouTube par upload ho gaya."); }
+      if (mounted.current) { setUploadedUrl(url); toast.success("Video uploaded to YouTube."); }
     } catch (error) {
-      if (mounted.current) toast.error(error instanceof Error ? error.message : "YouTube upload fail hua.");
+      if (mounted.current) toast.error(error instanceof Error ? error.message : "YouTube upload failed.");
     } finally { if (mounted.current) setUploading(false); }
   };
 
@@ -155,7 +155,7 @@ export function YoutubePublisher({ video, defaultTitle }: { video: Blob | null; 
           <Input id="studio-youtube-file" type="file" accept="video/mp4,.mp4" className="mt-2 h-auto py-2" onChange={(event) => {
             const file = event.target.files?.[0];
             if (!file) { setSelectedVideo(null); return; }
-            if (!file.name.toLowerCase().endsWith(".mp4") || !file.size) { toast.error("Valid MP4 video chunein."); event.target.value = ""; setSelectedVideo(null); return; }
+            if (!file.name.toLowerCase().endsWith(".mp4") || !file.size) { toast.error("Please choose a valid MP4 video."); event.target.value = ""; setSelectedVideo(null); return; }
             setSelectedVideo(file);
           }} />
         </div>}

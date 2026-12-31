@@ -26,7 +26,7 @@ export function CreatorBrief({
   patch,
   fields = ["topic", "platform", "language", "duration", "contentType", "tone"],
   topicLabel = "Topic / idea",
-  topicPlaceholder = 'जैसे "PM Kisan ki 19th installment kab aayegi"',
+  topicPlaceholder = 'जैसे "PM Kisan की 19वीं किस्त कब आएगी"',
 }: {
   project: CreatorProject;
   patch: (updates: Partial<CreatorProject>) => void;

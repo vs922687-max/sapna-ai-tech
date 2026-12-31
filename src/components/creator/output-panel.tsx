@@ -15,7 +15,7 @@ export function OutputPanel({
   onSave,
   loading,
   filename,
-  emptyHint = "Output yahan dikhega — pehle details bharke Generate dabaayein.",
+  emptyHint = "Your output will appear here — fill in the details above, then press Generate.",
   minHeight = 320,
 }: {
   value: string;
@@ -39,7 +39,7 @@ export function OutputPanel({
   if (loading && !draft) {
     return (
       <div className="flex min-h-[200px] items-center justify-center gap-2 rounded-xl border border-border/60 bg-card/40 text-sm text-muted-foreground">
-        <Loader2 className="h-4 w-4 animate-spin text-primary" /> AI likh raha hai… (thoda samay lag sakta hai)
+        <Loader2 className="h-4 w-4 animate-spin text-primary" /> AI is writing… (this may take a little time)
       </div>
     );
   }
@@ -70,9 +70,9 @@ export function OutputPanel({
           onClick={async () => {
             try {
               await navigator.clipboard.writeText(draft);
-              toast.success("Copy ho gaya");
+              toast.success("Copied");
             } catch {
-              toast.error("Copy nahi hua — text select karke manually copy karein.");
+              toast.error("Copy failed — select the text and copy it manually.");
             }
           }}
         >
@@ -94,7 +94,7 @@ export function OutputPanel({
         )}
       </div>
       <p className="mt-2 text-xs text-muted-foreground">
-        Output edit kar sakte hain — AI se bani cheezein publish karne se pehle check karein.
+        You can edit the output — check AI-generated content before publishing it.
       </p>
     </div>
   );
