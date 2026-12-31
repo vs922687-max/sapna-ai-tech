@@ -11,14 +11,14 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/gov/ask")({
   head: () => ({
     meta: [
-      { title: "AI Government Expert — Ask Any Sarkari Question | Bharat AI Sathi" },
+      { title: "AI Government Expert — Ask Any Government Question | Bharat AI Sathi" },
       {
         name: "description",
         content:
           "Ask India's AI Government Expert about any scheme, document, eligibility, fees or process — in Hindi, English or Hinglish. Streaming answers with voice support.",
       },
       { property: "og:title", content: "AI Government Expert — Bharat AI Sathi" },
-      { property: "og:description", content: "Ask any Sarkari question and get simple, verified guidance." },
+      { property: "og:description", content: "Ask any government question and get simple, verified guidance." },
     ],
     links: [{ rel: "canonical", href: "https://www.bharataisathi.com/gov/ask" }],
   }),
@@ -33,9 +33,9 @@ const LANG_LABEL: Record<Lang, string> = { hi: "हिंदी", en: "English",
 const SUGGEST: Record<Lang, string[]> = {
   hi: [
     "मेरे लिए कौन सी सरकारी योजना सबसे अच्छी है?",
-    "PM Kisan के लिए documents क्या चाहिए?",
-    "Aadhaar में address update कैसे करें?",
-    "Ayushman Bharat card कैसे बनवाएँ?",
+    "PM Kisan के लिए कौन से दस्तावेज़ चाहिए?",
+    "Aadhaar में पता कैसे बदलें?",
+    "आयुष्मान भारत कार्ड कैसे बनवाएँ?",
   ],
   en: [
     "Which government scheme is best for a small farmer?",
@@ -204,7 +204,7 @@ function GovAsk() {
             </div>
             <div>
               <p className="text-[10px] font-semibold uppercase tracking-widest text-primary">AI Government Expert</p>
-              <h1 className="font-display text-2xl font-bold sm:text-3xl">Ask any Sarkari question</h1>
+              <h1 className="font-display text-2xl font-bold sm:text-3xl">Ask any government question</h1>
             </div>
           </div>
           <div className="flex gap-1">
@@ -232,7 +232,7 @@ function GovAsk() {
           {msgs.length === 0 && !streaming && (
             <div className="py-6 text-center text-sm text-muted-foreground">
               {lang === "hi"
-                ? "किसी भी योजना, document या process के बारे में पूछें।"
+                ? "किसी भी योजना, दस्तावेज़ या प्रक्रिया के बारे में पूछें।"
                 : lang === "hinglish"
                 ? "Kisi bhi scheme, document ya process ke baare mein poochein."
                 : "Ask about any scheme, document or process."}

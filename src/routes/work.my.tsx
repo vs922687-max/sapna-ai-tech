@@ -127,8 +127,8 @@ function MyWork() {
     setBusyId(id);
     const { error } = await supabase.from("work_applications").update({ status }).eq("id", id);
     setBusyId(null);
-    if (error) return toast.error("Status update nahi hua. Dobara try karo.");
-    toast.success("Application status update ho gaya.");
+    if (error) return toast.error("The status could not be updated. Please try again.");
+    toast.success("Application status updated.");
     await loadData(user);
   };
 
@@ -137,8 +137,8 @@ function MyWork() {
     setBusyId(id);
     const { error } = await supabase.from("work_jobs").update({ status }).eq("id", id);
     setBusyId(null);
-    if (error) return toast.error("Job status update nahi hua.");
-    toast.success("Job status update ho gaya.");
+    if (error) return toast.error("The job status could not be updated.");
+    toast.success("Job status updated.");
     await loadData(user);
   };
 
@@ -150,8 +150,8 @@ function MyWork() {
       .update({ payment_status: paymentStatus })
       .eq("id", id);
     setBusyId(null);
-    if (error) return toast.error("Payment status update nahi hua. Dobara try karo.");
-    toast.success("Payment status update ho gaya.");
+    if (error) return toast.error("The payment status could not be updated. Please try again.");
+    toast.success("Payment status updated.");
     await loadData(user);
   };
 
@@ -159,15 +159,15 @@ function MyWork() {
     if (!user) return;
     const note = (submissionNotes[application.id] ?? "").trim();
     const url = (submissionUrls[application.id] ?? "").trim();
-    if (note.length < 10) return toast.error("Submission note kam se kam 10 characters ka likho.");
+    if (note.length < 10) return toast.error("Please write a submission note of at least 10 characters.");
     setBusyId(application.id);
     const { error } = await supabase
       .from("work_applications")
       .update({ status: "submitted", submission_note: note, submission_url: url || null })
       .eq("id", application.id);
     setBusyId(null);
-    if (error) return toast.error("Work submit nahi hua. Dobara try karo.");
-    toast.success("Work client ko submit ho gaya.");
+    if (error) return toast.error("Your work could not be submitted. Please try again.");
+    toast.success("Your work has been submitted to the client.");
     await loadData(user);
   };
 
@@ -194,7 +194,7 @@ function MyWork() {
               My <span className="text-gradient-tricolor">Work</span>
             </h1>
             <p className="mt-2 text-sm text-muted-foreground">
-              Applications, submissions, posted jobs aur applicant status ek jagah track karo.
+              Track applications, submissions, posted jobs and applicant status in one place.
             </p>
           </div>
           <div className="flex gap-2">
@@ -217,8 +217,8 @@ function MyWork() {
             {applications.length === 0 ? (
               <EmptyState
                 icon={Briefcase}
-                title="Abhi koi application nahi"
-                description="Marketplace se apni skill ke hisaab se job choose karke apply karo."
+                title="No applications yet"
+                description="Choose a job that matches your skills in the marketplace and apply."
                 action="Browse jobs"
                 to="marketplace"
               />
@@ -261,7 +261,7 @@ function MyWork() {
                           onChange={(e) =>
                             setSubmissionNotes((current) => ({ ...current, [app.id]: e.target.value }))
                           }
-                          placeholder="Kya complete kiya aur client kaise check kare, likho."
+                          placeholder="Describe what you completed and how the client can check it."
                           rows={3}
                           className="mt-1.5"
                         />
@@ -315,8 +315,8 @@ function MyWork() {
             {jobs.length === 0 ? (
               <EmptyState
                 icon={Users}
-                title="Abhi koi job post nahi kiya"
-                description="Requirements, budget aur deadline ke saath pehla job publish karo."
+                title="No jobs posted yet"
+                description="Publish your first job with its requirements, budget and deadline."
                 action="Post a job"
                 to="post"
               />
@@ -448,7 +448,7 @@ function MyWork() {
                       </div>
                     ) : (
                       <p className="mt-4 border-t border-border/60 pt-4 text-sm text-muted-foreground">
-                        Abhi koi application nahi aayi.
+                        No applications have been received yet.
                       </p>
                     )}
                   </div>
@@ -459,8 +459,7 @@ function MyWork() {
         </Tabs>
 
         <p className="mt-8 text-xs text-muted-foreground">
-          “Approved” status work approval ko show karta hai. Automated payment transfer abhi enabled
-          nahi hai; payment terms client aur worker ko pehle clear karne chahiye.
+          The “Approved” status shows that the work has been approved. Automated payment transfer is not enabled yet, so the client and worker should agree the payment terms in advance.
         </p>
       </section>
       <SiteFooter />

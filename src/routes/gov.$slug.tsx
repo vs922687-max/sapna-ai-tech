@@ -55,18 +55,25 @@ export const Route = createFileRoute("/gov/$slug")({
             provider: { "@type": "GovernmentOrganization", name: s.ministry, url: s.official },
           }),
         },
-        {
-          type: "application/ld+json",
-          children: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: s.faqs.map((f) => ({
-              "@type": "Question",
-              name: f.q,
-              acceptedAnswer: { "@type": "Answer", text: f.a },
-            })),
-          }),
-        },
+        // FAQ structured data only for hand-written guides, whose FAQs are
+        // shown on the page. Directory entries carry templated FAQs that are
+        // not rendered, so emitting FAQPage for them would misdescribe the page.
+        ...(directory
+          ? []
+          : [
+              {
+                type: "application/ld+json",
+                children: JSON.stringify({
+                  "@context": "https://schema.org",
+                  "@type": "FAQPage",
+                  mainEntity: s.faqs.map((f) => ({
+                    "@type": "Question",
+                    name: f.q,
+                    acceptedAnswer: { "@type": "Answer", text: f.a },
+                  })),
+                }),
+              },
+            ]),
       ],
     };
   },

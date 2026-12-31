@@ -5,7 +5,7 @@ import { Home, Building2, Percent, AlertTriangle, ExternalLink, CheckCircle2, La
 
 const TITLE = "Pradhan Mantri Awas Yojana (PMAY) - Simple Guide | Bharat AI Sathi";
 const DESCRIPTION =
-  "PMAY guide in Hindi/English: types of PMAY 2.0 (BLC, AHP, ISS), eligibility, documents and official application link. Simple, verified information only.";
+  "प्रधानमंत्री आवास योजना (PMAY) की सरल मार्गदर्शिका: PMAY 2.0 के प्रकार (BLC, AHP, ISS), पात्रता, दस्तावेज़ और आधिकारिक आवेदन लिंक। केवल सरल, सत्यापित जानकारी।";
 const URL = "https://www.bharataisathi.com/pmay";
 
 export const Route = createFileRoute("/pmay")({
@@ -66,51 +66,50 @@ function PmayPage() {
             Pradhan Mantri Awas Yojana (PMAY) - Simple Guide
           </h1>
           <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-            Pradhan Mantri Awas Yojana (PMAY) Government of India ki ek flagship housing scheme hai,
-            jiska maksad har parivar ke liye ek pucca ghar ensure karna hai. Yeh scheme urban aur rural
-            dono ilakon mein ghar kharidne, banane ya renovate karne mein madad karti hai — specially
-            low-income aur middle-income families ke liye.
+            प्रधानमंत्री आवास योजना (PMAY) भारत सरकार की प्रमुख आवास योजना है, जिसका उद्देश्य हर
+            परिवार को पक्का घर उपलब्ध कराना है। यह योजना शहरी और ग्रामीण दोनों क्षेत्रों में घर
+            खरीदने, बनाने या उसकी मरम्मत करने में सहायता करती है — विशेष रूप से निम्न-आय और
+            मध्यम-आय वाले परिवारों के लिए।
           </p>
         </header>
 
         <section className="mt-10">
-          <h2 className="font-display text-xl font-bold sm:text-2xl">PMAY 2.0 ke 3 Types</h2>
+          <h2 className="font-display text-xl font-bold sm:text-2xl">PMAY 2.0 के 3 प्रकार</h2>
           <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             <TypeCard
               icon={<Home className="h-5 w-5" />}
               title="Beneficiary Led Construction (BLC)"
               hindi="लाभार्थी निर्माण"
             >
-              Agar aapke paas apni zameen hai aur wahan naya ghar banana hai ya purana ghar
-              renovate karna hai, to BLC aapke liye hai. Government financial assistance deti hai
-              construction ya upgradation ke liye.
+              यदि आपके पास अपनी ज़मीन है और वहाँ नया घर बनाना है या पुराने घर की मरम्मत करनी है,
+              तो BLC आपके लिए है। सरकार निर्माण या उन्नयन के लिए वित्तीय सहायता देती है।
             </TypeCard>
             <TypeCard
               icon={<Building2 className="h-5 w-5" />}
               title="Affordable Housing in Partnership (AHP)"
               hindi="साझेदारी में किफायती आवास"
             >
-              Yeh tab kaam aata hai jab aap builder ya government-partnership projects se ready ghar
-              khareedna chahte hain. AHP affordable housing projects ko subsidy aur support deta hai.
+              यह तब उपयोगी है जब आप किसी बिल्डर या सरकार की साझेदारी वाली परियोजना से बना-बनाया
+              घर खरीदना चाहते हैं। AHP किफायती आवास परियोजनाओं को अनुदान और सहायता देता है।
             </TypeCard>
             <TypeCard
               icon={<Percent className="h-5 w-5" />}
               title="Interest Subsidy Scheme (ISS)"
               hindi="ब्याज सब्सिडी योजना"
             >
-              Agar aap home loan le rahe hain, to ISS ke tehat aapko interest rate par subsidy milti
-              hai. Isse EMI ka bojh kam hota hai aur ghar khareedna aasan ho jata hai.
+              यदि आप गृह ऋण ले रहे हैं, तो ISS के अंतर्गत आपको ब्याज दर पर अनुदान मिलता है। इससे
+              मासिक किस्त (EMI) का बोझ कम होता है और घर खरीदना आसान हो जाता है।
             </TypeCard>
           </div>
         </section>
 
         <section className="mt-10">
-          <h2 className="font-display text-xl font-bold sm:text-2xl">Eligibility ke liye zaroori baatein</h2>
+          <h2 className="font-display text-xl font-bold sm:text-2xl">पात्रता के लिए ज़रूरी बातें</h2>
           <ul className="mt-5 space-y-3 rounded-2xl border border-border/60 bg-card/40 p-5 sm:p-6">
-            <EligibilityItem>Aapka Aadhaar card zaroori hai.</EligibilityItem>
-            <EligibilityItem>Aapke household ki annual income details chahiye honge.</EligibilityItem>
-            <EligibilityItem>Aapke paas India mein kahin bhi pucca ghar nahi hona chahiye.</EligibilityItem>
-            <EligibilityItem>Pehle kisi bhi government housing scheme ka benefit nahi liya hona chahiye.</EligibilityItem>
+            <EligibilityItem>आपका आधार कार्ड ज़रूरी है।</EligibilityItem>
+            <EligibilityItem>आपके परिवार की वार्षिक आय का विवरण चाहिए होगा।</EligibilityItem>
+            <EligibilityItem>आपके पास भारत में कहीं भी पक्का घर नहीं होना चाहिए।</EligibilityItem>
+            <EligibilityItem>पहले किसी भी सरकारी आवास योजना का लाभ नहीं लिया होना चाहिए।</EligibilityItem>
           </ul>
         </section>
 
@@ -118,11 +117,11 @@ function PmayPage() {
           <div className="flex items-start gap-3">
             <AlertTriangle className="mt-0.5 h-5 w-5 shrink-0 text-[oklch(0.76_0.17_55)]" />
             <div>
-              <h3 className="font-display text-base font-semibold sm:text-lg">Important Note</h3>
+              <h3 className="font-display text-base font-semibold sm:text-lg">महत्वपूर्ण सूचना</h3>
               <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-                Ye site sirf jaankari ke liye hai. Application, Aadhaar verification aur OTP jaisa
-                sensitive kaam sirf official government portal par hi karein. Kabhi bhi apna OTP ya
-                Aadhaar details kisi third-party site par share na karein.
+                यह वेबसाइट केवल जानकारी के लिए है। आवेदन, आधार सत्यापन और OTP जैसा संवेदनशील
+                कार्य केवल आधिकारिक सरकारी पोर्टल पर ही करें। अपना OTP या आधार विवरण किसी
+                तीसरे पक्ष की वेबसाइट पर कभी साझा न करें।
               </p>
             </div>
           </div>
@@ -130,9 +129,9 @@ function PmayPage() {
 
         <section className="mt-10 flex flex-col items-start gap-4 rounded-2xl border border-border/60 bg-card/40 p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
           <div>
-            <h2 className="font-display text-xl font-bold">Official PMAY Website par Jayein</h2>
+            <h2 className="font-display text-xl font-bold">आधिकारिक PMAY वेबसाइट पर जाएँ</h2>
             <p className="mt-1 text-sm text-muted-foreground">
-              Application aur latest updates ke liye hamesha official portal use karein.
+              आवेदन और नवीनतम जानकारी के लिए हमेशा आधिकारिक पोर्टल का ही उपयोग करें।
             </p>
           </div>
           <a
@@ -141,7 +140,7 @@ function PmayPage() {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-xl bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition hover:opacity-90 sm:text-base"
           >
-            Official PMAY Website par Jayein <ExternalLink className="h-4 w-4" />
+            आधिकारिक PMAY वेबसाइट पर जाएँ <ExternalLink className="h-4 w-4" />
           </a>
         </section>
       </main>

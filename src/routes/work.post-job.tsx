@@ -74,11 +74,11 @@ function PostJob() {
       nav({ to: "/auth" });
       return;
     }
-    if (title.trim().length < 6) return toast.error("Job title thoda detail mein likho.");
-    if (!category) return toast.error("Category select karo.");
+    if (title.trim().length < 6) return toast.error("Please write a more detailed job title.");
+    if (!category) return toast.error("Please select a category.");
     if (description.trim().length < 30)
-      return toast.error("Description kam se kam 30 characters ka likho.");
-    if (budgetNumber <= 0) return toast.error("Budget ₹ mein daalo.");
+      return toast.error("Please write a description of at least 30 characters.");
+    if (budgetNumber <= 0) return toast.error("Please enter the budget in ₹.");
 
     setSaving(true);
     const { data, error } = await supabase
@@ -102,10 +102,10 @@ function PostJob() {
       .single();
     setSaving(false);
     if (error || !data) {
-      toast.error("Job post nahi ho saka. Dobara try karo.");
+      toast.error("The job could not be posted. Please try again.");
       return;
     }
-    toast.success("Job post ho gaya!");
+    toast.success("Job posted!");
     nav({ to: "/work/job/$id", params: { id: data.id } });
   };
 
@@ -127,7 +127,7 @@ function PostJob() {
             Post a <span className="text-gradient-tricolor">Job</span>
           </h1>
           <p className="mt-2 text-sm text-muted-foreground">
-            Clear budget, requirements aur deadline likho — skilled workers apply karenge.
+            Write a clear budget, requirements and deadline so skilled workers can apply.
           </p>
 
           {!ready ? (
@@ -136,7 +136,7 @@ function PostJob() {
             </div>
           ) : !user ? (
             <div className="mt-6">
-              <p className="text-sm text-muted-foreground">Job post karne ke liye sign in karo.</p>
+              <p className="text-sm text-muted-foreground">Sign in to post a job.</p>
               <Button asChild className="mt-4">
                 <Link to="/auth">Sign in</Link>
               </Button>
@@ -149,7 +149,7 @@ function PostJob() {
                   id="title"
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
-                  placeholder="e.g. 500 product images ki Hindi tagging"
+                  placeholder="e.g. Hindi tagging for 500 product images"
                   className="mt-1.5"
                 />
               </div>
@@ -177,7 +177,7 @@ function PostJob() {
                   rows={5}
                   value={description}
                   onChange={(e) => setDescription(e.target.value)}
-                  placeholder="Kaam kya hai, kitna volume hai, kaise deliver karna hai."
+                  placeholder="What the work is, how much there is, and how it should be delivered."
                   className="mt-1.5"
                 />
               </div>
@@ -237,7 +237,7 @@ function PostJob() {
                   rows={3}
                   value={contactNote}
                   onChange={(e) => setContactNote(e.target.value)}
-                  placeholder="Kaise contact karein, kya sample chahiye."
+                  placeholder="How to contact you and what sample you need."
                   className="mt-1.5"
                 />
               </div>

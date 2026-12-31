@@ -145,7 +145,7 @@ function AuthPage() {
           </h1>
           <p className="mt-1 text-sm text-muted-foreground">
             {mode === "login"
-              ? "Sign in to continue to your AI saathi."
+              ? "Sign in to continue to Bharat AI Sathi."
               : "Join thousands using AI in Hindi and English."}
           </p>
 
