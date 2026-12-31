@@ -122,7 +122,7 @@ const _BASE_GOV_SERVICES: GovService[] = [
   {
     slug: "driving-licence", name: "Driving Licence", hindi: "ड्राइविंग लाइसेंस", category: "Identity",
     tagline: "Legal permit to drive issued by RTO.",
-    icon: Car, accent: A.saffron, official: "https://parivahan.gov.in/parivahan/",
+    icon: Car, accent: A.saffron, official: "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
     ministry: "Ministry of Road Transport & Highways",
     eligibility: ["16+ for gearless two-wheeler (≤50cc)", "18+ for cars/geared vehicles", "20+ for commercial vehicles"],
     documents: ["Aadhaar / age proof", "Address proof", "Learner's Licence", "Form 1 (self-declaration of health)"],

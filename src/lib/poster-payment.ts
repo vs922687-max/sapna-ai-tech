@@ -17,6 +17,6 @@ export function posterPaymentUrl() {
 }
 
 export function posterPaymentReceiptUrl(shopName: string, festival: string) {
-  const text = `Namaste! HD festival poster ke liye ₹${POSTER_PAYMENT.amount} payment ki receipt bhej raha/rahi hoon. Dukaan: ${shopName.trim()}. Festival: ${festival}. Kripya payment check karke watermark-free poster bhej dein.`;
+  const text = `Hello! I am sending the payment receipt of ₹${POSTER_PAYMENT.amount} for an HD festival poster. Shop: ${shopName.trim()}. Festival: ${festival}. Please check the payment and send the watermark-free poster.`;
   return `https://wa.me/${POSTER_PAYMENT.whatsappNumber}?text=${encodeURIComponent(text)}`;
 }

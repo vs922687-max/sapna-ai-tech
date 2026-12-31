@@ -181,7 +181,7 @@ export async function streamGeminiOnlyChat(
     return Response.json(
       {
         code: "agent_not_configured",
-        error: "Sathi Agent jald aa reha hai. Thodi der baad phir try karo, ja website de free tools use karo.",
+        error: "The Sathi Agent is coming soon. Please try again later, or use the free tools on this website.",
       },
       { status: 503, headers: { "Cache-Control": "no-store" } },
     );
@@ -195,7 +195,7 @@ export async function streamGeminiOnlyChat(
     return Response.json(
       {
         code: "agent_limit",
-        error: "Ajj di free limit khatam ho gayi hai. Kal phir try karo, ja Starter plan vekho.",
+        error: "Today's free limit has been used up. Please try again tomorrow, or view the Starter plan.",
       },
       { status: 429, headers: { "Cache-Control": "no-store" } },
     );

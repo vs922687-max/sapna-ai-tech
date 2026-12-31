@@ -85,15 +85,15 @@ export function drawShortsPreview(canvas: HTMLCanvasElement, script: string, tit
 }
 
 export async function exportShortsVideo(audio: AudioBuffer, script: string, title: string, style: CharacterStyle, onProgress: (value: number) => void): Promise<Blob> {
-  if (!audio.duration || audio.duration > 60) throw new Error("Recording 60 seconds se chhoti rakhein.");
+  if (!audio.duration || audio.duration > 60) throw new Error("Please keep the recording under 60 seconds.");
   if (!await canEncodeVideo("avc", { width: W, height: H, bitrate: 1_000_000 }) || !await canEncodeAudio("aac")) {
-    throw new Error("Is browser mein MP4 export available nahi hai. Latest Chrome ya Edge desktop par kholein.");
+    throw new Error("MP4 export is not available in this browser. Please open this page in the latest Chrome or Edge on desktop.");
   }
   const segments = captionSegments(script);
-  if (!segments.length) throw new Error("Video script likhein.");
+  if (!segments.length) throw new Error("Please write a video script.");
   const canvas = document.createElement("canvas"); canvas.width = W; canvas.height = H;
   const ctx = canvas.getContext("2d");
-  if (!ctx) throw new Error("Video canvas available nahi hai.");
+  if (!ctx) throw new Error("The video canvas is not available.");
   const output = new Output({ format: new Mp4OutputFormat(), target: new BufferTarget() });
   const video = new CanvasSource(canvas, { codec: "avc", bitrate: new Quality("medium") });
   const narration = new AudioBufferSource({ codec: "aac", bitrate: 96000 });
@@ -110,7 +110,7 @@ export async function exportShortsVideo(audio: AudioBuffer, script: string, titl
     }
     await output.finalize();
     const buffer = output.target.buffer;
-    if (!buffer) throw new Error("MP4 export empty hai.");
+    if (!buffer) throw new Error("The MP4 export is empty.");
     onProgress(100);
     return new Blob([buffer], { type: "video/mp4" });
   } catch (error) { await output.cancel(); throw error; }

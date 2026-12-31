@@ -9,7 +9,7 @@ export type YoutubePublishDetails = {
 /** Upload directly from the browser. Neither video nor Google token reaches our server. */
 export async function uploadYoutubeVideo(video: Blob, token: string, details: YoutubePublishDetails): Promise<string> {
   if (!video.size) throw new Error("Video file is empty.");
-  if (!details.title.trim()) throw new Error("Video title likhein.");
+  if (!details.title.trim()) throw new Error("Please enter a video title.");
   const boundary = `shorts_${crypto.randomUUID().replaceAll("-", "")}`;
   const metadata = {
     snippet: {

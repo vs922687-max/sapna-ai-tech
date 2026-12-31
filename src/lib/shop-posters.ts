@@ -1,7 +1,7 @@
 import { drawStyledPoster, styleContent, EMPTY_STYLE_FIELDS, type PosterLook, type PosterStyleFields, type StyledPosterContent } from "./poster-styles";
 export const SHOP_POSTER_TYPES = [
   { id: "sale", label: "Sale / Discount" },
-  { id: "opening", label: "Grand Opening / Udghatan" },
+  { id: "opening", label: "Grand Opening" },
   { id: "menu", label: "Menu / Rate List" },
   { id: "wishes", label: "Birthday / Anniversary" },
   { id: "arrival", label: "New Product / New Arrival" },
@@ -27,14 +27,14 @@ export function posterDate(value: string) {
 }
 
 export function validateShopPoster(type: ShopPosterType, details: ShopPosterDetails): string | null {
-  if (!details.shopName.trim()) return "Dukaan / sender ka naam likhein.";
+  if (!details.shopName.trim()) return "Please enter the shop or sender name.";
   if (type === "sale") {
-    if (!details.offer.trim()) return "Discount / offer likhein.";
-    if (details.startDate && details.endDate && details.endDate < details.startDate) return "Offer ki end date, start date se pehle nahi ho sakti.";
+    if (!details.offer.trim()) return "Please enter the discount or offer.";
+    if (details.startDate && details.endDate && details.endDate < details.startDate) return "The offer end date cannot be before the start date.";
   }
-  if (type === "menu" && (!details.items.length || details.items.some((item) => !item.name.trim() || !item.price.trim()))) return "Har menu item ka naam aur price likhein.";
-  if (type === "wishes" && !details.personName.trim()) return "Birthday / anniversary ke liye naam likhein.";
-  if (type === "arrival" && (!details.productName.trim() || !details.productPrice.trim())) return "Product ka naam aur price likhein.";
+  if (type === "menu" && (!details.items.length || details.items.some((item) => !item.name.trim() || !item.price.trim()))) return "Please enter a name and price for every menu item.";
+  if (type === "wishes" && !details.personName.trim()) return "Please enter a name for the birthday or anniversary poster.";
+  if (type === "arrival" && (!details.productName.trim() || !details.productPrice.trim())) return "Please enter the product name and price.";
   return null;
 }
 

@@ -27,7 +27,7 @@ export function planPaymentUrl(planName: PaidPlanName, amount: number) {
 }
 
 export function planReceiptWhatsappUrl(planName: PaidPlanName, amount: number, utr: string) {
-  const text = `Namaste! Maine Bharat AI Sathi ${planName} plan ke liye ₹${amount} pay kiya hai. UTR: ${utr}. Screenshot bhej raha/rahi hoon.`;
+  const text = `Hello! I have paid ₹${amount} for the Bharat AI Sathi ${planName} plan. UTR: ${utr}. I am sending the screenshot.`;
   return `https://wa.me/${PLAN_PAYMENT.whatsappNumber}?text=${encodeURIComponent(text)}`;
 }
 

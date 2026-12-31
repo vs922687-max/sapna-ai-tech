@@ -51,6 +51,6 @@ export const generateShorts = createServerFn({ method: "POST" })
       status: "generated",
     });
 
-    if (error) throw new Error("Script bana, lekin save nahi ho saka. Please try again.");
+    if (error) throw new Error("The script was created but could not be saved. Please try again.");
     return result;
   });
