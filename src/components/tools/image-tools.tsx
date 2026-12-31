@@ -60,8 +60,8 @@ export function ImageCompressor() {
           <Field label={`Quality: ${q}%`}><input type="range" min={10} max={100} value={q} onChange={(e) => setQ(+e.target.value)} className="w-full" /></Field>
           {out && (
             <div className="mt-4 grid gap-4 sm:grid-cols-2">
-              <div><p className="mb-1 text-xs">Original</p><img src={img.src} className="w-full rounded-lg border border-border/60" /></div>
-              <div><p className="mb-1 text-xs">Compressed — {(out.size / 1024).toFixed(1)} KB</p><img src={out.url} className="w-full rounded-lg border border-border/60" /></div>
+              <div><p className="mb-1 text-xs">Original</p><img src={img.src} alt="Preview of your image" className="w-full rounded-lg border border-border/60" /></div>
+              <div><p className="mb-1 text-xs">Compressed — {(out.size / 1024).toFixed(1)} KB</p><img src={out.url} alt="Preview of your image" className="w-full rounded-lg border border-border/60" /></div>
             </div>
           )}
           {out && <Button className="mt-4" onClick={async () => downloadBlob("compressed-" + name.replace(/\.\w+$/, "") + ".jpg", await (await fetch(out.url)).blob())}>Download</Button>}
@@ -92,7 +92,7 @@ export function ResizeImage() {
             <label className="flex items-end gap-2 text-sm"><input type="checkbox" checked={keep} onChange={(e) => setKeep(e.target.checked)} /> Keep aspect ratio</label>
           </div>
           <Button onClick={doResize}>Resize</Button>
-          {out && <div><img src={out} className="w-full rounded-lg border border-border/60" /><Button className="mt-3" onClick={async () => downloadBlob("resized-" + name, await (await fetch(out)).blob())}>Download</Button></div>}
+          {out && <div><img src={out} alt="Preview of your image" className="w-full rounded-lg border border-border/60" /><Button className="mt-3" onClick={async () => downloadBlob("resized-" + name, await (await fetch(out)).blob())}>Download</Button></div>}
         </div>
       )}
     </div>
@@ -122,7 +122,7 @@ export function CropImage() {
           </div>
           <p className="text-xs text-muted-foreground">Original size: {img.width} × {img.height}px</p>
           <Button onClick={doCrop}>Crop</Button>
-          {out && <div><img src={out} className="max-w-full rounded-lg border border-border/60" /><Button className="mt-3" onClick={async () => downloadBlob("cropped-" + name, await (await fetch(out)).blob())}>Download</Button></div>}
+          {out && <div><img src={out} alt="Preview of your image" className="max-w-full rounded-lg border border-border/60" /><Button className="mt-3" onClick={async () => downloadBlob("cropped-" + name, await (await fetch(out)).blob())}>Download</Button></div>}
         </div>
       )}
     </div>
@@ -143,7 +143,7 @@ function Converter({ fromExt, toType, toExt }: { fromExt: string; toType: string
       <FileDrop onFile={load} accept={`image/${fromExt},image/*`} />
       {out && img && (
         <div className="mt-4">
-          <img src={out} className="w-full rounded-lg border border-border/60" />
+          <img src={out} alt="Preview of your image" className="w-full rounded-lg border border-border/60" />
           <Button className="mt-3" onClick={async () => downloadBlob(name.replace(/\.\w+$/, "") + "." + toExt, await (await fetch(out)).blob())}>Download {toExt.toUpperCase()}</Button>
         </div>
       )}
@@ -178,7 +178,7 @@ export function Base64ToImage() {
   return (
     <div>
       <textarea className={T} placeholder="Paste data:image/... base64 URL" value={t} onChange={(e) => setT(e.target.value)} />
-      {ok && <div className="mt-4"><img src={t} className="max-w-full rounded-lg border border-border/60" /><Button className="mt-3" onClick={async () => downloadBlob("image.png", await (await fetch(t)).blob())}>Download</Button></div>}
+      {ok && <div className="mt-4"><img src={t} alt="Preview of your image" className="max-w-full rounded-lg border border-border/60" /><Button className="mt-3" onClick={async () => downloadBlob("image.png", await (await fetch(t)).blob())}>Download</Button></div>}
       {t && !ok && <p className="mt-2 text-sm text-destructive">Invalid data URL — must start with data:image/</p>}
     </div>
   );
@@ -211,7 +211,7 @@ export function RotateImage() {
         <div className="mt-4">
           <div className="flex flex-wrap gap-2">{[90, 180, 270, 45].map(d => <Button key={d} size="sm" variant={deg === d ? "default" : "outline"} onClick={() => setDeg(d)}>{d}°</Button>)}</div>
           <Button className="mt-3" onClick={doRotate}>Rotate</Button>
-          {out && <div className="mt-3"><img src={out} className="max-w-full rounded-lg border border-border/60" /><Button className="mt-3" onClick={async () => downloadBlob("rotated-" + name, await (await fetch(out)).blob())}>Download</Button></div>}
+          {out && <div className="mt-3"><img src={out} alt="Preview of your image" className="max-w-full rounded-lg border border-border/60" /><Button className="mt-3" onClick={async () => downloadBlob("rotated-" + name, await (await fetch(out)).blob())}>Download</Button></div>}
         </div>
       )}
     </div>
@@ -240,7 +240,7 @@ export function FlipImage() {
           <Button variant="outline" onClick={() => doFlip("v")}>Flip vertical</Button>
         </div>
       )}
-      {out && <div className="mt-3"><img src={out} className="max-w-full rounded-lg border border-border/60" /><Button className="mt-3" onClick={async () => downloadBlob("flipped-" + name, await (await fetch(out)).blob())}>Download</Button></div>}
+      {out && <div className="mt-3"><img src={out} alt="Preview of your image" className="max-w-full rounded-lg border border-border/60" /><Button className="mt-3" onClick={async () => downloadBlob("flipped-" + name, await (await fetch(out)).blob())}>Download</Button></div>}
     </div>
   );
 }
