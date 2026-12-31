@@ -28,6 +28,127 @@ const G = (
 
 export const GUIDE_POSTS_F: BlogPost[] = [
   G(
+    "Ayushman card kaise banayein: PM-JAY eligibility check, e-KYC aur card download ka poora tareeka",
+    "Ayushman Bharat PM-JAY mein 5 lakh tak cashless ilaaj ke liye card kaise banayein — pehle eligibility list mein naam check karein, phir Aadhaar e-KYC karke card download karein. 70 saal se upar walon ke liye Vay Vandana card, documents, aam galtiyaan aur FAQ simple Hinglish mein.",
+    "Government Services",
+    "2026-12-31",
+    10,
+    `Ghar mein koi bimaar pad jaaye aur aspataal ka kharcha lakhon mein jaane lage, toh sabse pehla sawaal yahi hota hai: kya hamara Ayushman card bana hai? Ayushman Bharat Pradhan Mantri Jan Arogya Yojana, jise PM-JAY kehte hain, mein paatra parivaaron ko har saal parivaar ke hisaab se 5 lakh rupaye tak ka cashless ilaaj suchibaddh (empanelled) sarkari aur private aspataalon mein mil sakta hai. Card banana muft hai, lekin ek baat bahut se log galat samajhte hain: yeh card har koi form bharkar nahi bana sakta. Pehle aapke parivaar ka naam yojana ki paatrata list mein hona chahiye, uske baad hi e-KYC karke card banta hai.
+
+Is guide mein hum poora tareeka samjhayenge: kaun paatra hai, list mein naam kaise check karein, mobile se e-KYC karke card kaise download karein, 70 saal se upar ke buzurgon ke liye Ayushman Vay Vandana card kya hai, naam na mile toh kya karein, aur card ka istemal aspataal mein kaise hota hai. Ek baat pehle saaf kar dein — Bharat AI Sathi kisi sarkari vibhaag ya National Health Authority se juda nahi hai aur card banne ya ilaaj milne ki guarantee nahi deta. Paatrata aur card ka final faisla official vyavastha hi karti hai. Kaam hamesha sirf official portal beneficiary.nha.gov.in, official Ayushman App, najdeeki Common Service Centre (CSC) ya suchibaddh aspataal ke Ayushman desk se karein. Kisi ko card banane ke naam par paise ya OTP na dein.
+
+## Pehle samjhein: card tabhi banta hai jab naam list mein ho
+
+PM-JAY koi aisi yojana nahi hai jismein aap nayi arzi dekar apna naam judwa lein. Paatra parivaar pehle se tay soochi se aate hain. Isliye pehla kadam hamesha yahi hai: apna naam list mein dhoondhna. Agar naam mil gaya, toh e-KYC karke card turant download ho sakta hai. Agar naam nahi mila, toh sirf form bharne se card nahi banega — aage ke vikalp hum neeche batayenge.
+
+### Kaun paatra ho sakta hai
+
+- Woh parivaar jo Socio-Economic Caste Census 2011 (SECC 2011) ke aadhaar par vanchit maane gaye the.
+- Woh parivaar jinhein rajya sarkaron ne apni soochi se joda hai, kyunki kai rajyon ki apni swasthya yojana PM-JAY ke saath judi hui hai. Isliye ek rajya ki list doosre rajya se alag ho sakti hai.
+- ASHA aur Anganwadi karyakarta aur unke parivaar, jinhein baad mein yojana mein shaamil kiya gaya.
+- 70 saal ya usse zyada umar ke sabhi buzurg, aay chahe kitni bhi ho. Unke liye alag Ayushman Vay Vandana card banta hai, jiski jaankari neeche di gayi hai.
+
+Apne parivaar ke liye aur kaunsi sarkari yojanaen dekhni chahiye, iska shuruaati idea Bharat AI Sathi ke free Mera Haq Checker (/mera-haq-checker) se le sakte hain. Yeh sirf disha deta hai; eligibility ka final faisla official portal aur sambandhit vibhaag hi karta hai.
+
+## Documents aur cheezein jo pehle taiyar rakhein
+
+Card banane ke liye kagazon ka bada gathar nahi chahiye, lekin sahi cheezein paas hon toh kaam ek baar mein ho jaata hai.
+
+- **Aadhaar card** — har us sadasya ka jiska card banana hai. e-KYC Aadhaar se hi hoti hai.
+- **Aadhaar se juda mobile number** — OTP usi number par aata hai. Agar mobile number Aadhaar se juda nahi hai, toh pehle use update karwana pad sakta hai, ya CSC/aspataal desk par fingerprint ya face authentication se e-KYC karwayein.
+- **Ration card number ya PM-JAY family ID** — agar aapke paas hai toh list mein parivaar dhoondhna aasaan ho jaata hai. Ration card se juda kaam ho toh hamari guide "Ration card mein naam jodna, naam katwana aur correction kaise karein" (/blog/ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka) padh sakte hain.
+- **Ek chalta hua mobile number** — portal par login ke liye OTP aayega. Yeh number Aadhaar wala hi ho, yeh zaroori nahi, lekin OTP aapke paas aana chahiye.
+
+Naam ki spelling Aadhaar aur ration card mein ek jaisi ho toh e-KYC jaldi approve hoti hai. Agar dono mein farak hai, toh card approval ke liye jaa sakta hai aur samay lag sakta hai. Documents ki taiyari ki poori jaankari ke liye hamari guide "Sarkari yojana ke liye documents taiyar karne ki poori checklist" (/blog/sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan) bhi kaam aayegi.
+
+## Tareeka 1: Mobile se khud card banayein (portal ya Ayushman App)
+
+Yeh sabse tez tareeka hai aur poora muft hai. Official portal beneficiary.nha.gov.in kholein ya National Health Authority ki official Ayushman App install karein. App install karte samay publisher ka naam zaroor jaanchein, kyunki milte-julte naam wali nakli apps bhi hoti hain.
+
+### Step-by-step tareeka
+
+1. Portal ya app mein **Beneficiary** ke roop mein login chunein.
+2. Apna mobile number daalein, captcha bharein aur OTP se verify karein.
+3. Yojana chunein: aam parivaar ke liye **PM-JAY**, aur 70 saal ya usse zyada umar ke buzurg ke liye **Ayushman Vay Vandana**.
+4. Apna rajya aur jila chunein. Rajya wahi chunein jahan ki list mein aapke parivaar ka naam hone ki sambhavna hai, aam taur par jahan ka ration card bana hai.
+5. Parivaar dhoondhein: Aadhaar number, family ID, ration card number ya naam aur pate se search karein, jo vikalp portal par dikhe.
+6. Naam mil jaaye toh us sadasya ko chunein jiska card banana hai aur **e-KYC** shuru karein.
+7. e-KYC ke liye Aadhaar OTP, fingerprint, iris ya face authentication mein se jo vikalp mile, use poora karein. Live photo bhi maangi jaa sakti hai, isliye roshni achhi rakhein aur chehra saaf dikhayein.
+8. Jaankari mil jaaye toh card approve ho jaata hai. Kuchh mamlo mein approval mein kuchh samay lag sakta hai.
+9. Approve hone ke baad dobara login karke **Download Card** par click karein aur card ki PDF phone mein surakshit rakhein. Print nikaal kar ghar mein rakhna bhi achha rehta hai, taaki zaroorat ke samay dhoondhna na pade.
+
+Parivaar ke har sadasya ka card alag-alag e-KYC se banta hai. Ek sadasya ka card ban jaane se baaki sabka apne aap nahi ban jaata, isliye har sadasya ke liye yahi process dohraayein.
+
+## Tareeka 2: CSC ya aspataal ke Ayushman desk se banwayein
+
+Agar mobile se e-KYC na ho paaye, Aadhaar se mobile juda na ho, ya naam dhoondhne mein dikkat aaye, toh najdeeki Common Service Centre (CSC) ya kisi suchibaddh aspataal ke Ayushman desk par jaayein. Wahan Pradhan Mantri Arogya Mitra aapki madad karta hai. Aadhaar card aur ration card saath le jaayein. Card banana muft hai; agar koi card banane ke badle paise maange ya OTP maange, toh savdhaan ho jaayein aur official helpline 14555 par shikayat karein.
+
+## 70 saal se upar ke buzurgon ke liye Ayushman Vay Vandana card
+
+October 2024 se 70 saal ya usse zyada umar ke sabhi buzurgon ko, aay ki parwah kiye bina, Ayushman Vay Vandana card mil sakta hai. Iske liye aam taur par sirf Aadhaar ki zaroorat padti hai, kyunki umar Aadhaar se hi saabit hoti hai. Tareeka wahi hai: portal ya app mein login karke yojana mein **Ayushman Vay Vandana** chunein, rajya-jila chunein, Aadhaar se search karke e-KYC poori karein aur card download karein. Agar buzurg ka parivaar pehle se PM-JAY mein hai, toh unke liye alag se top-up cover ki vyavastha bhi batayi jaati hai; vartamaan niyam official portal par confirm karein. Ghar mein buzurg hain toh unka card pehle banwa lein, kyunki ilaaj ki zaroorat sabse zyada unhi ko padti hai aur bimaari ke samay card banwana mushkil hota hai.
+
+## Naam list mein na mile toh kya karein
+
+Naam na milna aam baat hai aur iska matlab yeh nahi ki aapne kuchh galat kiya. Pehle yeh jaanch lein:
+
+- Rajya aur jila sahi chuna hai ya nahi. Ration card jis rajya ka hai, pehle wahi rajya try karein.
+- Search ke alag tareeke try karein: kabhi Aadhaar se nahi milta, ration card number ya family ID se mil jaata hai.
+- Naam ki spelling ke alag roop try karein, kyunki purani soochi mein naam alag tareeke se likha ho sakta hai.
+- Parivaar ke kisi doosre sadasya ke naam se search karke dekhein.
+
+Phir bhi naam na mile toh samajh lein ki aapka parivaar vartamaan PM-JAY list mein nahi hai, aur sirf online form bharkar naam nahi jud sakta. Aisi haalat mein najdeeki CSC ya aspataal ke Ayushman desk par poochhein ki aapke rajya mein naye parivaar jodne ki koi vyavastha hai ya rajya ki apni swasthya yojana mein aap paatra hain ya nahi. Saath hi official helpline 14555 par bhi jaankari le sakte hain. Kisi agent ke kehne par paise dekar naam judwane ka vaada kabhi na maanein.
+
+## Card banne ke baad ilaaj kaise milta hai
+
+Card haath mein hona hi kaafi nahi hai, sahi tareeka jaanna bhi zaroori hai.
+
+- Ilaaj sirf suchibaddh (empanelled) aspataalon mein cashless milta hai. Aspataal jaane se pehle official portal ya helpline 14555 se confirm kar lein ki woh aspataal PM-JAY mein suchibaddh hai ya nahi.
+- Aspataal pahunchkar seedha Ayushman desk par jaayein aur card ya Aadhaar dikhayein. Wahan Pradhan Mantri Arogya Mitra aapka ilaaj yojana ke tahat shuru karne mein madad karta hai.
+- Cover parivaar ke hisaab se har saal 5 lakh rupaye tak hota hai, har sadasya ke liye alag-alag nahi. Kaunsi bimari aur kaunsa ilaaj cover hoga, yeh yojana ke package niyamon par nirbhar karta hai.
+- Agar aspataal card hone ke baad bhi ilaaj ke liye paise maange ya mana kare, toh pehle Ayushman desk aur phir helpline 14555 par shikayat karein. Raseed aur kagaz sambhaal kar rakhein.
+
+## Aam galtiyaan aur unse kaise bachein
+
+1. **Galat rajya chunnna** — list rajya ke hisaab se hoti hai. Ration card wale rajya se shuru karein.
+2. **Aadhaar se juda mobile band hona** — OTP nahi aayega aur e-KYC atak jaayegi. Pehle mobile number update karwayein ya CSC jaayein.
+3. **Naam ki spelling ka farak** — Aadhaar aur list ke naam mein bada farak ho toh approval ruk sakta hai. Pehle documents mein naam ka milaan jaanchein.
+4. **Nakli website ya app par jaankari dena** — sirf beneficiary.nha.gov.in aur official Ayushman App istemal karein. Search mein upar dikhne wali har website official nahi hoti.
+5. **Card ke naam par paise dena** — card muft banta hai. Paise ya OTP maangne wala vyakti galat hai.
+6. **Sirf ek sadasya ka card banana** — har sadasya ki e-KYC alag hoti hai. Poore parivaar ke card pehle se bana lein.
+7. **Bimaari ke samay card banana** — tab samay bhi kam hota hai aur approval mein der bhi ho sakti hai. Card aaj hi bana kar rakhein.
+8. **Card download karke bhool jaana** — PDF phone mein aur print ghar mein, dono jagah rakhein, aur parivaar ko bata dein ki card kahan hai.
+
+## Aksar poochhe jaane wale sawaal (FAQ)
+
+### Kya Ayushman card banane ki koi fees hai?
+
+Nahi. Portal, app, CSC ya aspataal desk, har jagah card banana muft hai. Koi paise maange toh helpline 14555 par shikayat karein.
+
+### Mera ration card hai, kya mera Ayushman card pakka banega?
+
+Zaroori nahi. Paatrata PM-JAY ki soochi se tay hoti hai, sirf ration card hone se nahi. Pehle portal par naam check karein.
+
+### Naam list mein hai, lekin e-KYC fail ho rahi hai. Kya karoon?
+
+Pehle jaanchein ki OTP wala mobile Aadhaar se juda hai ya nahi aur naam-janm tithi ka milaan sahi hai ya nahi. Phir bhi na ho toh CSC ya aspataal desk par fingerprint ya face authentication se e-KYC karwayein.
+
+### Card kho gaya hai. Dobara kaise milega?
+
+Portal ya app mein dobara login karke card phir se download kar sakte hain. Card ki PDF phone mein surakshit rakhna isiliye zaroori hai.
+
+### 70 saal se upar ke maa-pita ka card kaise banega?
+
+Portal ya app mein Ayushman Vay Vandana yojana chunein aur Aadhaar se e-KYC karke card download karein. Aay ki koi shart nahi hai.
+
+### Kya card doosre rajya ke aspataal mein chalega?
+
+PM-JAY mein ilaaj suchibaddh aspataalon mein desh bhar mein mil sakta hai, lekin aspataal ka suchibaddh hona zaroori hai. Jaane se pehle portal ya helpline se confirm kar lein.
+
+## Nishkarsh
+
+Ayushman card banana mushkil nahi hai; mushkil tab hoti hai jab bimaari ke samay pata chale ki naam list mein hai hi nahi ya e-KYC atki hui hai. Aaj hi official portal beneficiary.nha.gov.in ya Ayushman App par apne parivaar ka naam check karein, har sadasya ki e-KYC karke card download karein, 70 saal se upar ke buzurgon ka Vay Vandana card zaroor banwayein, aur card ki copy phone aur ghar dono jagah rakhein. Naam na mile toh CSC, aspataal desk ya helpline 14555 se sahi jaankari lein, kisi agent ko paise na dein. Aur yaad rakhein: paatrata, cover aur niyam samay ke saath badal sakte hain, isliye final jaankari hamesha official portal se hi confirm karein. Card pehle se taiyar ho, toh mushkil samay mein parivaar ko sirf ilaaj ki chinta rehti hai, kharche ki nahi.`,
+  ),
+  G(
     "Driving licence kaise banayein: learning licence se permanent licence tak poora tareeka",
     "Pehle learning licence, phir 30 din baad permanent driving licence — umar ki shart, kaunse documents lagenge, Sarathi portal par online apply, learner test aur driving test ki taiyari, aam galtiyaan aur FAQ simple Hinglish mein.",
     "Government Services",

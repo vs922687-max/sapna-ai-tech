@@ -4,6 +4,13 @@
 // BLOG_POSTS, so update it whenever a newer post is published.
 export const LATEST_ARTICLES = [
   {
+    slug: "ayushman-card-kaise-banayein-pm-jay-eligibility-check-e-kyc-aur-card-download-ka-poora-tareeka",
+    title: "Ayushman card kaise banayein: PM-JAY eligibility check, e-KYC aur card download ka poora tareeka",
+    description:
+      "Ayushman Bharat PM-JAY mein 5 lakh tak cashless ilaaj ke liye card kaise banayein — pehle eligibility list mein naam check karein, phir Aadhaar e-KYC karke card download karein. 70 saal se upar walon ke liye Vay Vandana card, documents, aam galtiyaan aur FAQ simple Hinglish mein.",
+    category: "Government Services",
+  },
+  {
     slug: "driving-licence-kaise-banayein-learning-licence-se-permanent-licence-tak-poora-tareeka",
     title: "Driving licence kaise banayein: learning licence se permanent licence tak poora tareeka",
     description:
@@ -15,13 +22,6 @@ export const LATEST_ARTICLES = [
     title: "Voter ID card kaise banayein: Form 6 se naya naam, Form 8 se correction aur e-EPIC download",
     description:
       "18 saal ke baad voter list mein naam kaise jodein, Form 6 aur Form 8 mein kya farak hai, kaunse documents lagenge, application status kaise dekhein aur e-EPIC card phone par kaise download karein — poori jaankari simple Hinglish mein.",
-    category: "Government Services",
-  },
-  {
-    slug: "janam-praman-patra-birth-certificate-kaise-banayein-21-din-ka-niyam-late-registration-aur-correction",
-    title: "Janam praman patra (birth certificate) kaise banayein: 21 din ka niyam, late registration aur correction",
-    description:
-      "Bachche ka janam praman patra samay par kaise banwayein, 21 din ke andar muft registration, der ho jaane par late registration ke niyam, naam baad mein jodna aur galti sudharna — poori jaankari simple Hinglish mein.",
     category: "Government Services",
   },
 ] as const;
