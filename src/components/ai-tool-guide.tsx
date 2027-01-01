@@ -41,6 +41,80 @@ const GUIDES: Record<string, { title: string; intro: string; steps: string[]; ex
 };
 
 
+
+const UNIQUE_GUIDES: Record<string, { title: string; intro: string; steps: string[]; example: string; checks: string[]; limits: string }> = {
+  agreement: {
+    title: "How to prepare an agreement draft safely",
+    intro: "The Agreement Generator helps you organise the points of a simple agreement — who the parties are, what each side will do, payment, dates and what happens if something goes wrong. It produces a starting draft for discussion, not a legally verified contract. For property, employment, loans or any agreement involving significant money, have the final text checked by a qualified lawyer before signing, and check stamp-duty and registration requirements that may apply in your state.",
+    steps: [
+      "Write down both parties' full legal names, addresses and roles. Do not enter Aadhaar numbers, bank account numbers or OTPs into the tool.",
+      "Describe the subject in plain words: what is being rented, sold, built or delivered, with exact quantities, dates and payment schedule.",
+      "Add the practical clauses people forget: notice period, who pays for repairs or delays, how disputes will be discussed, and how the agreement can end.",
+      "Generate the draft, then read every clause aloud with the other party. Replace vague words like 'soon' or 'as discussed' with exact dates and amounts.",
+      "Save the reviewed version, get it checked professionally where the value or risk is high, and only then print, stamp and sign as required.",
+    ],
+    example: "Illustrative example: a shop owner renting a small godown lists the monthly rent, security deposit, electricity responsibility, repair limits and one-month notice period. The draft organises these points into clauses, but both sides still verify the property details and local registration rules before signing.",
+    checks: ["Names, amounts, dates and addresses match your documents exactly.", "Payment schedule, deposit refund and notice period are unambiguous.", "No clause promises something you cannot actually do.", "Stamp duty, registration and witness requirements checked for your state and agreement type."],
+    limits: "AI can invent clauses, miss legal requirements or use wording that does not suit Indian law or your state. This tool is not a lawyer and the output is not legal advice. Never sign a draft you have not fully read and understood.",
+  },
+  blog: {
+    title: "How to draft a blog post readers can trust",
+    intro: "The Blog Writer helps you turn your own notes into a structured article with a clear opening, headings and conclusion. It works best when you supply real facts, your own experience and the questions your readers actually ask. Search engines and readers both reward original, accurate content, so treat the output as a skeleton you must fill with verified information, not as a finished article to publish unchanged.",
+    steps: [
+      "Choose one reader and one question. Write the working title as the question your reader would type into search.",
+      "Paste your own notes: facts, steps, prices, dates and examples you personally verified. Mark anything you are unsure about so the draft does not present it as fact.",
+      "Generate the draft, then rewrite the opening in your own voice and add at least one real example, photo description or local detail only you can provide.",
+      "Check every number, date and claim against its source. Remove sentences that sound impressive but say nothing specific.",
+      "Add internal links to your related pages, a clear conclusion and one honest next step for the reader before publishing.",
+    ],
+    example: "Illustrative example: a teacher writing about free study apps lists the three apps her students actually use, what each one costs, and where each falls short. The draft arranges this into headings, but her classroom experience is what makes the article worth reading.",
+    checks: ["Every fact, price and date verified against a source you can name.", "No copied paragraphs, invented statistics or fake testimonials.", "Headings answer real reader questions in a logical order.", "The article says something your competitors' pages do not."],
+    limits: "AI text can be generic, outdated or wrong, and publishing unedited AI articles can harm reader trust and search visibility. You are responsible for accuracy, originality and copyright in anything you publish.",
+  },
+  coder: {
+    title: "How to use the Coding Assistant without breaking your project",
+    intro: "The Coding Assistant can explain errors, suggest small functions and help you plan the next step in a program. It is most useful when you share the exact error message, the relevant code and what you expected to happen. It does not run your project, so every suggestion must be tested in your own environment before you rely on it, especially code that touches payments, logins or user data.",
+    steps: [
+      "Copy the exact error message and the smallest piece of code that reproduces the problem. Remove passwords, API keys and private data first.",
+      "State your language, framework and versions, what you tried already, and what result you expected.",
+      "Ask for an explanation first, then the smallest change that fixes it. Avoid accepting a full rewrite you do not understand.",
+      "Apply the change in a copy or a separate branch, run your tests, and check the surrounding features still work.",
+      "Keep a note of what the bug was and why the fix works, so you can recognise the same pattern later.",
+    ],
+    example: "Illustrative example: a student pastes a Python error showing a missing module, mentions Python 3.12, and learns the package must be installed in the same environment that runs the script. The fix is one command, verified by running the script again.",
+    checks: ["No secrets, tokens or personal data pasted into the prompt.", "Suggested code read line by line before running.", "Tests or manual checks pass after the change, including nearby features.", "Library versions and commands match your actual setup."],
+    limits: "AI code can contain security flaws, outdated APIs or subtle logic errors that look correct. Never deploy unreviewed code to a live site handling money or personal data, and keep backups so any change can be undone.",
+  },
+  email: {
+    title: "How to write a clear, polite email",
+    intro: "The Email Writer turns your rough points into a structured email with a subject line, greeting, clear request and closing. It is useful for job applications, customer replies, leave requests and follow-ups. A good email is short, specific and easy to answer, so give the tool your real facts and the one action you want the reader to take, then adjust the tone so it sounds like you.",
+    steps: [
+      "Decide the single purpose: apply, ask, remind, apologise or confirm. Emails with one purpose get faster replies.",
+      "Provide the reader's name or role, the key facts, dates and amounts, and what you need from them and by when.",
+      "Choose the tone — formal for officials and employers, friendly for known customers — and generate the draft.",
+      "Shorten it. Remove repeated points, check names and dates, and make the subject line specific enough to find later.",
+      "Read it once as the reader. If the next step is not obvious in ten seconds, rewrite the opening line before sending.",
+    ],
+    example: "Illustrative example: a freelancer following up on an unpaid invoice states the invoice number, amount, due date and a polite request for payment status, offering to resend the invoice if needed. The draft keeps the tone firm but professional.",
+    checks: ["Recipient name, dates, amounts and attachments are correct.", "Subject line states the topic, not just 'Hello' or 'Request'.", "No promise, discount or deadline you did not intend to offer.", "Tone matches your relationship with the reader."],
+    limits: "AI can sound overly formal, invent details or miss cultural context. For legal notices, complaints with consequences or sensitive negotiations, review carefully or seek professional advice before sending.",
+  },
+  grammar: {
+    title: "How to check grammar without losing your voice",
+    intro: "The Grammar Checker reviews your English text for spelling, punctuation, tense and sentence structure, and suggests cleaner wording. It is helpful for applications, emails, essays and social posts, especially when English is not your first language. Accept suggestions one by one rather than all at once, because correct grammar should still preserve your meaning, names and natural style.",
+    steps: [
+      "Paste a complete paragraph or message, not isolated fragments, so the checker can judge tense and flow in context.",
+      "Review each suggestion and ask whether it changes your meaning. Pay special attention to names, numbers, dates and technical terms it may try to 'correct'.",
+      "Check verb tense consistency, subject-verb agreement and articles — the three errors that most affect clarity for Indian English writers.",
+      "Read the corrected text aloud. If a sentence is grammatically correct but sounds unnatural, rewrite it in simpler words.",
+      "Keep your original beside the corrected version until you are confident, then copy the final text where you need it.",
+    ],
+    example: "Illustrative example: 'I has submitted the form yesterday and waiting for reply' becomes 'I submitted the form yesterday and am waiting for a reply.' The meaning stays the same while tense and agreement are fixed.",
+    checks: ["Names, places, numbers and quoted text unchanged unless truly wrong.", "Tense is consistent with when events happened.", "Corrections did not make the tone too formal or change your intent.", "Final text read aloud once for natural flow."],
+    limits: "Grammar tools miss context, humour and regional usage, and can suggest changes that flatten your voice. For exams, legal documents or published work, a human proofread remains valuable.",
+  },
+};
+
 const FALLBACK_TITLES: Record<string, string> = {
   agreement: "Agreement Generator", blog: "Blog Writer", coder: "Coding Assistant",
   "content-creator": "Content Creator", "data-analyzer": "Data Analyzer", email: "Email Writer",
@@ -74,7 +148,7 @@ function fallbackGuide(slug: string) {
 }
 
 export function AiToolGuide({ slug }: { slug: string }) {
-  const guide = GUIDES[slug] ?? fallbackGuide(slug);
+  const guide = GUIDES[slug] ?? UNIQUE_GUIDES[slug] ?? fallbackGuide(slug);
   if (!guide) return null;
   return <section aria-labelledby="tool-guide-title" className="mt-12 space-y-5 border-t border-border/60 pt-8 text-sm leading-relaxed text-muted-foreground">
     <h2 id="tool-guide-title" className="font-display text-2xl font-bold text-foreground">{guide.title}</h2>
