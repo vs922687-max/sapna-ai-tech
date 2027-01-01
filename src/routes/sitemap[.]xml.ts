@@ -3,6 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 import { BLOG_POSTS, isIndexableBlogPost } from "@/lib/blog-posts";
 import { GOV_SERVICES } from "@/lib/gov-services";
+import { INDEXABLE_TOOL_SLUGS } from "@/lib/indexable-utility-tools";
 
 const BASE_URL = "https://www.bharataisathi.com";
 
@@ -97,6 +98,12 @@ export const Route = createFileRoute("/sitemap.xml")({
             path: `/gov/${s.slug}`,
             changefreq: "monthly" as const,
             priority: "0.7",
+          })),
+          // Phased indexing: only the first 10 high-demand utility tools.
+          ...INDEXABLE_TOOL_SLUGS.map((slug) => ({
+            path: `/tools/${slug}`,
+            changefreq: "monthly" as const,
+            priority: "0.8",
           })),
           ...BLOG_POSTS.filter(isIndexableBlogPost).map((p) => ({
             path: `/blog/${p.slug}`,

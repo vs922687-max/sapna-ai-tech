@@ -1,8 +1,8 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { ArrowLeft, ArrowRight, Calendar, Clock, Home, PenLine, User } from "lucide-react";
-import { BLOG_POSTS, getPostBySlug, isIndexableBlogPost, type BlogPost } from "@/lib/blog-posts";
+import { BLOG_POSTS, BLOG_REDIRECTS, getPostBySlug, isIndexableBlogPost, type BlogPost } from "@/lib/blog-posts";
 import { AdSlot } from "@/components/ad-slot";
 import { ShareButtons } from "@/components/share-buttons";
 import { coverImageForPost, ogImageForPost } from "@/lib/og-image";
@@ -11,6 +11,8 @@ const BASE = "https://www.bharataisathi.com";
 
 export const Route = createFileRoute("/blog/$slug")({
   loader: ({ params }) => {
+    const target = BLOG_REDIRECTS[params.slug];
+    if (target) throw redirect({ to: "/blog/$slug", params: { slug: target }, statusCode: 301 });
     const post = getPostBySlug(params.slug);
     if (!post) throw notFound();
     return { post };

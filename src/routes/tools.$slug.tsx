@@ -1,5 +1,6 @@
 import { createFileRoute, notFound, Link } from "@tanstack/react-router";
 import { TOOL_BY_SLUG } from "@/lib/utility-tools";
+import { isIndexableTool } from "@/lib/indexable-utility-tools";
 import { TOOL_COMPONENTS } from "@/lib/tool-components";
 import { ToolLayout } from "@/components/tool-layout";
 import { SiteHeader } from "@/components/site-header";
@@ -26,8 +27,9 @@ export const Route = createFileRoute("/tools/$slug")({
         { title },
         { name: "description", content: desc },
         { name: "keywords", content: tool.keywords },
-        // Short single-purpose tool pages share template FAQ text; keep them out of search so they are not judged as thin content.
-        { name: "robots", content: "noindex, follow" },
+        // Phased indexing: first 10 high-demand tools (unique guide + FAQs)
+        // are indexable; the rest stay noindex until that batch proves clean.
+        { name: "robots", content: isIndexableTool(params.slug) ? "index, follow" : "noindex, follow" },
         { property: "og:title", content: title },
         { property: "og:description", content: desc },
         { property: "og:url", content: url },
