@@ -39,9 +39,9 @@ export const Route = createFileRoute("/cookies")({
         Our visitor analytics, provided by Lovable, uses no cookies and stores nothing on your device. It counts page visits, time on page, page speed and errors for every visitor without identifying anyone. Click measurement follows your Analytics choice in Cookie settings. Details are in our <a href="/privacy">Privacy Policy</a>.
       </p>
 
-      <h2>3. Advertising (Google AdSense)</h2>
+      <h2>3. Advertising (Google AdSense and Adsterra)</h2>
       <p>
-        We show ads through Google AdSense. Google and its partners may use cookies to show and measure ads, including ads based on your visits to this and other websites. Your Advertising choice in Cookie settings is passed to Google through Google Consent Mode. You can also manage ad personalisation at <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>.
+        We show ads through Google AdSense and Adsterra (a labelled native banner, a social bar and a clearly labelled sponsored link). Google and its partners may use cookies to show and measure ads, including ads based on your visits to this and other websites. Your Advertising choice in Cookie settings is passed to Google through Google Consent Mode. You can also manage ad personalisation at <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>.
       </p>
 
       <p>Google advertising follows the advertising permission in our consent controls. Refusal or your browser's Global Privacy Control blocks the Google advertising script. Withdrawing permission may refresh the page once to stop advertising code that was already running; it does not change your analytics choice. See <a href="/privacy">Privacy Policy</a> for the provider disclosure.</p>

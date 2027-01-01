@@ -11,6 +11,7 @@ import {
 import { Suspense, lazy, useEffect, useState, type ReactNode } from "react";
 import { CookieConsent } from "@/components/cookie-consent";
 import { AdSenseLoader } from "@/components/adsense-loader";
+import { AdsterraSocialBar } from "@/components/adsterra-ads";
 import { CONSENT_DEFAULTS_SCRIPT } from "@/lib/consent-defaults";
 
 import appCss from "../styles.css?url";
@@ -218,6 +219,7 @@ function RootComponent() {
       <Toaster position="top-right" richColors />
       <CookieConsent />
       <AdSenseLoader />
+      <AdsterraSocialBar />
       {showAgent && (
         <Suspense fallback={null}>
           <SathiAgentWidget />
