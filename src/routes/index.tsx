@@ -152,7 +152,7 @@ function Hero({ query, onQuery }: { query: string; onQuery: (value: string) => v
           </div>
         </div>
         <div className="future-stats">
-          {[{ icon: Users, value: "98", label: "Free Tools", detail: "From content to creativity — all in one place" }, { icon: Landmark, value: "275", label: "Govt Guides", detail: "Schemes, jobs, exams and more" }, { icon: () => <span className="text-3xl">₹</span>, value: "₹0", label: "To Start", detail: "Powerful tools. No cost to begin." }].map((stat) => <div key={stat.label} className="future-stat"><div className="future-stat-icon"><stat.icon /></div><div><strong>{stat.value}</strong><p>{stat.label}</p></div><p className="future-stat-detail">{stat.detail}</p></div>)}
+          {[{ icon: Users, value: "109", label: "Free Tools", detail: "From content to creativity — all in one place" }, { icon: Landmark, value: "275", label: "Govt Guides", detail: "Schemes, jobs, exams and more" }, { icon: () => <span className="text-3xl">₹</span>, value: "₹0", label: "To Start", detail: "Powerful tools. No cost to begin." }].map((stat) => <div key={stat.label} className="future-stat"><div className="future-stat-icon"><stat.icon /></div><div><strong>{stat.value}</strong><p>{stat.label}</p></div><p className="future-stat-detail">{stat.detail}</p></div>)}
         </div>
       </div>
     </section>
@@ -245,7 +245,7 @@ function ToolCard({ tool }: { tool: AiTool; i: number }) {
 }
 
 function ToolsGrid({ query }: { query: string }) {
-  const matches = (tool: AiTool) => `${tool.title} ${tool.hindi} ${tool.description}`.toLowerCase().includes(query.trim().toLowerCase());
+  const matches = (tool: AiTool) => `${tool.title} ${tool.hindi} ${tool.description} ${tool.keywords ?? ""}`.toLowerCase().includes(query.trim().toLowerCase());
   return (
     <section id="tools" className="mx-auto max-w-7xl px-4 py-16 sm:px-6">
       <div className="future-tools-heading">

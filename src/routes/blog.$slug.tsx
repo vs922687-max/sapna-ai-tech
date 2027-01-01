@@ -27,6 +27,7 @@ export const Route = createFileRoute("/blog/$slug")({
     const post = loaderData.post;
     const url = `${BASE}/blog/${params.slug}`;
     const ogImage = ogImageForPost(post);
+    const isHindi = /[\u0900-\u097F]/.test(post.title + post.body.slice(0, 500));
     return {
       meta: [
         { title: `${post.title} — Bharat AI Sathi` },
@@ -42,7 +43,7 @@ export const Route = createFileRoute("/blog/$slug")({
         { property: "og:type", content: "article" },
         { property: "og:url", content: url },
         { property: "og:site_name", content: "Bharat AI Sathi" },
-        { property: "og:locale", content: "en_IN" },
+        { property: "og:locale", content: isHindi ? "hi_IN" : "en_IN" },
         { property: "og:image", content: ogImage },
         { property: "og:image:width", content: "1200" },
         { property: "og:image:height", content: "630" },
@@ -66,7 +67,7 @@ export const Route = createFileRoute("/blog/$slug")({
             dateModified: post.updated ?? post.date,
             articleSection: post.category,
             image: [ogImage],
-            inLanguage: "en-IN",
+            inLanguage: isHindi ? "hi-IN" : "en-IN",
             author: { "@type": "Person", name: post.author },
             publisher: {
               "@type": "Organization",

@@ -5,7 +5,7 @@ import { SiteFooter } from "@/components/site-footer";
 const FAQS = [
   {
     q: "What is Bharat AI Sathi?",
-    a: "Bharat AI Sathi is a premium, made-for-India AI suite that includes chat, a translator, PDF chat, a voice assistant, a coding assistant and 98 free tools — in Hindi, English and 10+ Indian languages.",
+    a: "Bharat AI Sathi is a premium, made-for-India AI suite that includes chat, a translator, PDF chat, a voice assistant, a coding assistant and 109 free tools — in Hindi, English and 10+ Indian languages.",
   },
   {
     q: "Is Bharat AI Sathi free?",

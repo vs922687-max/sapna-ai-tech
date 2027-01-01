@@ -90,7 +90,7 @@ function AboutPage() {
           <h2 className="font-display text-2xl font-bold">What we offer</h2>
           <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             <Feature icon={<Wrench className="h-5 w-5" />} title="AI Tools" to="/tools">
-              98 free tools for chat, images, PDFs, translation, code, resume and more.
+              109 free tools for chat, images, PDFs, translation, code, resume and more.
             </Feature>
             <Feature icon={<Landmark className="h-5 w-5" />} title="Government Services" to="/gov">
               275 Central & State services with eligibility, documents and step-by-step guides.
