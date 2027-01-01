@@ -4,6 +4,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { ArrowRight, Home } from "lucide-react";
 import type { UtilityTool } from "@/lib/utility-tools";
 import { relatedTools, CATEGORIES } from "@/lib/utility-tools";
+import { UTILITY_TOOL_GUIDES } from "@/lib/utility-tool-guides";
 import type { ReactNode } from "react";
 
 
@@ -19,6 +20,7 @@ const CATEGORY_EXAMPLES: Record<string, string> = {
 export function ToolLayout({ tool, children }: { tool: UtilityTool; children: ReactNode }) {
   const Icon = tool.icon;
   const related = relatedTools(tool.slug, tool.category);
+  const guide = UTILITY_TOOL_GUIDES[tool.slug];
   const cat = CATEGORIES.find((c) => c.id === tool.category)!;
 
   return (
@@ -54,6 +56,26 @@ export function ToolLayout({ tool, children }: { tool: UtilityTool; children: Re
 
 
         {/* Guide */}
+        {guide ? (
+          <section className="mt-10 space-y-5 text-sm leading-relaxed text-muted-foreground">
+            <h2 className="font-display text-xl font-bold text-foreground sm:text-2xl">{guide.title}</h2>
+            <p>{guide.intro}</p>
+            <h3 className="font-display text-lg font-semibold text-foreground">Step-by-step use</h3>
+            <ol className="list-decimal space-y-2 pl-5">
+              {guide.steps.map((step) => <li key={step}>{step}</li>)}
+            </ol>
+            <div className="rounded-xl border border-border/60 bg-card/40 p-4">
+              <h3 className="mb-2 font-semibold text-foreground">Illustrative example</h3>
+              <p>{guide.example}</p>
+            </div>
+            <h3 className="font-display text-lg font-semibold text-foreground">Before you use the result</h3>
+            <ul className="list-disc space-y-2 pl-5">
+              {guide.checks.map((check) => <li key={check}>{check}</li>)}
+            </ul>
+            <h3 className="font-display text-lg font-semibold text-foreground">Limitations and privacy</h3>
+            <p>{guide.limits}</p>
+          </section>
+        ) : (
         <section className="mt-10 space-y-5 text-sm leading-relaxed text-muted-foreground">
           <h2 className="font-display text-xl font-bold text-foreground sm:text-2xl">About the {tool.title}</h2>
           <p>
@@ -97,6 +119,7 @@ export function ToolLayout({ tool, children }: { tool: UtilityTool; children: Re
             confirm the outcome with the relevant professional or official source.
           </p>
         </section>
+        )}
 
         {/* FAQ */}
         <section className="mt-10">

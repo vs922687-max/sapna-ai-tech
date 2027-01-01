@@ -5,6 +5,7 @@ import { ArrowLeft } from "lucide-react";
 import { AI_TOOLS, accentClass, type AiTool } from "@/lib/ai-tools";
 import type { ReactNode } from "react";
 import { AiToolGuide } from "@/components/ai-tool-guide";
+import { AiChatGuide } from "@/components/ai-chat-guide";
 
 export function AiToolShell({ slug, children }: { slug: string; children: ReactNode }) {
   const tool = AI_TOOLS.find((t) => t.slug === slug) as AiTool;
@@ -30,7 +31,7 @@ export function AiToolShell({ slug, children }: { slug: string; children: ReactN
           AI generation requires <Link to="/auth" className="text-primary underline">sign-in</Link>. Usage and plan limits may apply. Review generated answers before using them, and do not enter passwords, OTPs or private financial details.
         </p>
         <div className="mt-8">{children}</div>
-        <AiToolGuide slug={slug} />
+        {slug === "chat" ? <AiChatGuide /> : <AiToolGuide slug={slug} />}
       </section>
       <SiteFooter />
     </div>
