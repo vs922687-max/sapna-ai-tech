@@ -28,18 +28,28 @@ export function validateSathiMessages(input: unknown): SathiMessage[] | null {
   const messages = (input as { messages?: unknown }).messages;
   if (!Array.isArray(messages) || messages.length === 0 || messages.length > 12) return null;
   const out: SathiMessage[] = [];
-  let total = 0;
   for (const item of messages) {
     if (!item || typeof item !== "object") return null;
     const { role, content } = item as { role?: unknown; content?: unknown };
     if ((role !== "user" && role !== "assistant") || typeof content !== "string") return null;
     const trimmed = content.trim();
-    if (!trimmed || trimmed.length > 1000) return null;
-    total += trimmed.length;
-    if (total > 6000) return null;
-    out.push({ role, content: trimmed });
+    if (!trimmed) return null;
+    // A visitor's own question stays capped at 1000 characters. The agent's
+    // earlier replies can be far longer than that, and they come back in the
+    // history with every follow-up — rejecting them here broke every
+    // follow-up after a detailed answer ("Invalid chat request"). Trim old
+    // assistant replies to a useful size instead of refusing the request.
+    if (role === "user" && trimmed.length > 1000) return null;
+    out.push({ role, content: role === "assistant" ? trimmed.slice(0, 2000) : trimmed });
   }
   if (out[out.length - 1]?.role !== "user") return null;
+  // Keep the newest turns within the total budget; drop the oldest first
+  // rather than rejecting a long conversation outright.
+  let total = out.reduce((sum, m) => sum + m.content.length, 0);
+  while (total > 6000 && out.length > 1) {
+    total -= out[0].content.length;
+    out.shift();
+  }
   return out;
 }
 
