@@ -13,6 +13,7 @@ import {
   ImageIcon, Maximize2, Crop, FileImage, ArrowUpFromLine, RotateCw, FlipHorizontal2,
   type LucideIcon,
 } from "lucide-react";
+import { UTILITY_TOOL_FAQS } from "./utility-tool-faqs";
 
 export type ToolCategory = "text" | "calculator" | "seo" | "developer" | "utility" | "image";
 
@@ -41,7 +42,7 @@ export const CATEGORIES: { id: ToolCategory; label: string; hindi: string; descr
   { id: "image", label: "Image Tools", hindi: "इमेज टूल्स", description: "Convert, resize, crop and compress images in your browser." },
 ];
 
-export const UTILITY_TOOLS: UtilityTool[] = [
+const UTILITY_TOOL_CATALOG: UtilityTool[] = [
   // TEXT
   { slug: "word-counter", title: "Word Counter", category: "text", description: "Count words, characters, sentences and paragraphs instantly.", keywords: "word counter, count words online", icon: Type, faqs: commonFaqs("Word Counter") },
   { slug: "character-counter", title: "Character Counter", category: "text", description: "Count characters with and without spaces in real time.", keywords: "character counter, letter count", icon: Hash, faqs: commonFaqs("Character Counter") },
@@ -133,6 +134,12 @@ export const UTILITY_TOOLS: UtilityTool[] = [
   { slug: "rotate-image", title: "Rotate Image", category: "image", description: "Rotate images 90°, 180° or 270° and download the result.", keywords: "rotate image online", icon: RotateCw, faqs: commonFaqs("Image Rotator") },
   { slug: "flip-image", title: "Flip Image", category: "image", description: "Flip images horizontally or vertically in your browser.", keywords: "flip image online", icon: FlipHorizontal2, faqs: commonFaqs("Image Flipper") },
 ];
+
+// Each tool carries its own unique FAQs; commonFaqs above is only a fallback.
+export const UTILITY_TOOLS: UtilityTool[] = UTILITY_TOOL_CATALOG.map((tool) => ({
+  ...tool,
+  faqs: UTILITY_TOOL_FAQS[tool.slug] ?? tool.faqs,
+}));
 
 export const TOOL_BY_SLUG: Record<string, UtilityTool> = Object.fromEntries(
   UTILITY_TOOLS.map((t) => [t.slug, t]),
