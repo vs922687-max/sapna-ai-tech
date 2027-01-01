@@ -47,7 +47,11 @@ export function SathiAgentChat({ className }: { className?: string }) {
       setInput("");
       return;
     }
-    const next = [...messages.filter((m) => m !== WELCOME), { role: "user" as const, content: text }].slice(-12);
+    const next = [...messages.filter((m) => m !== WELCOME), { role: "user" as const, content: text }]
+      .slice(-12)
+      // Long earlier answers are trimmed before sending so a follow-up
+      // question is never rejected for carrying a detailed reply.
+      .map((m) => (m.role === "assistant" ? { ...m, content: m.content.slice(0, 2000) } : m));
     setMessages((m) => [...m, { role: "user", content: text }, { role: "assistant", content: "" }]);
     setInput("");
     setBusy(true);
