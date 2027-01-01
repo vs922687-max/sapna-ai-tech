@@ -19,6 +19,13 @@ const WELCOME: SathiMessage = {
     "Hello! I am the Sathi Agent. If you need help with any task, you can use me — answers to 10 questions are free. Ask about forms, schemes or documents. You may ask in English, Hindi, Punjabi or Hinglish.",
 };
 
+
+function renderRich(text: string) {
+  return text.split(/(\*\*[^*]+\*\*)/g).map((part, k) =>
+    part.startsWith("**") && part.endsWith("**") ? <strong key={k}>{part.slice(2, -2)}</strong> : part.replace(/^#{1,3}\s+/gm, ""),
+  );
+}
+
 export function SathiAgentChat({ className }: { className?: string }) {
   const [messages, setMessages] = useState<SathiMessage[]>([WELCOME]);
   const [input, setInput] = useState("");
@@ -127,7 +134,7 @@ export function SathiAgentChat({ className }: { className?: string }) {
         {messages.map((m, i) => (
           <div key={i} className={cn("max-w-[88%] whitespace-pre-wrap rounded-2xl px-4 py-3 text-sm leading-relaxed",
             m.role === "user" ? "ml-auto bg-primary text-primary-foreground" : "bg-muted text-foreground")}>
-            {m.content || (busy ? "Thinking…" : "")}
+            {m.content ? renderRich(m.content) : busy ? "Thinking…" : ""}
           </div>
         ))}
         {messages.length <= 1 && (
