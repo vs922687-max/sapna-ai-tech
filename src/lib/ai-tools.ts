@@ -19,6 +19,10 @@ import {
   FileSignature,
   Presentation,
   TrendingUp,
+  Image,
+  Palette,
+  LayoutTemplate,
+  Eraser,
   type LucideIcon,
 } from "lucide-react";
 
@@ -233,6 +237,17 @@ export const AI_TOOLS: AiTool[] = [
     accent: "saffron",
     status: "live",
   },
+  { slug: "poster-maker", to: "/poster-maker", title: "Poster Maker", hindi: "पोस्टर मेकर", description: "Make festival, shop offer and birthday posters free on your phone.", icon: Palette, accent: "saffron", status: "live" },
+  { slug: "background-remover", to: "/background-remover", title: "Background Remover", hindi: "बैकग्राउंड रिमूवर", description: "Remove photo background free and download a transparent PNG.", icon: Eraser, accent: "green", status: "live" },
+  { slug: "thumbnail-maker", to: "/thumbnail-maker", title: "Thumbnail Maker", hindi: "थंबनेल मेकर", description: "Make YouTube, Reel and Facebook thumbnails free with 26 templates.", icon: Image, accent: "royal", status: "live" },
+  { slug: "banner-maker", to: "/banner-maker", title: "Channel Banner Maker", hindi: "बैनर मेकर", description: "Make YouTube, Facebook and X channel banners free with 25 templates.", icon: LayoutTemplate, accent: "saffron", status: "live" },
+  { slug: "photo-signature-size", to: "/photo-signature-size", title: "Photo and Signature Size", hindi: "फोटो सिग्नेचर साइज़", description: "Resize photo and signature for SSC, IBPS, UPSC and other exam forms.", icon: Image, accent: "green", status: "live" },
+  { slug: "document-pdf-maker", to: "/document-pdf-maker", title: "Document PDF Maker", hindi: "दस्तावेज़ PDF मेकर", description: "Turn document photos into a size-target PDF for online forms.", icon: FileText, accent: "royal", status: "live" },
+  { slug: "mera-haq-checker", to: "/mera-haq-checker", title: "Scheme Eligibility Checker", hindi: "योजना पात्रता जाँच", description: "Check which government schemes you may be eligible for, with document checklists.", icon: ClipboardList, accent: "saffron", status: "live" },
+  { slug: "deadline-reminder", to: "/deadline-reminder", title: "Sarkari Deadline Reminder", hindi: "सरकारी अंतिम तिथि रिमाइंडर", description: "Track government form deadlines and documents needed.", icon: ClipboardList, accent: "green", status: "live" },
+  { slug: "english-speaking-practice", to: "/english-speaking-practice", title: "English Speaking Practice", hindi: "अंग्रेज़ी बोलने का अभ्यास", description: "Practice daily English sentences with Hindi and Punjabi meanings.", icon: Languages, accent: "royal", status: "live" },
+  { slug: "voice-to-text-notes", to: "/voice-to-text-notes", title: "Voice to Text Notes", hindi: "आवाज़ से टेक्स्ट नोट्स", description: "Speak in English, Hindi or Punjabi and save it as text notes.", icon: Mic, accent: "saffron", status: "live" },
+  { slug: "sathi-agent", to: "/sathi-agent", title: "Sathi Agent", hindi: "साथी एजेंट", description: "Ask form, scheme and document questions; 10 questions free.", icon: Sparkles, accent: "green", status: "live" },
 ];
 
 export const CORE_TOOLS = AI_TOOLS.filter((t) => t.category !== "office");
