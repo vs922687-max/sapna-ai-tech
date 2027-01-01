@@ -30,9 +30,8 @@ describe("blog indexability (thin-content guard)", () => {
         post.slug,
       );
     }
-    // The catalog currently has both substantial and short posts; the guard
-    // must actually exclude the short ones from sitemap/indexing.
-    assert.ok(BLOG_POSTS.some((p) => !isIndexableBlogPost(p)));
-    assert.ok(BLOG_POSTS.some((p) => isIndexableBlogPost(p)));
+    // Thin duplicate posts were removed (2027-01-01); every remaining
+    // catalog post is substantial and indexable.
+    assert.ok(BLOG_POSTS.every((p) => isIndexableBlogPost(p)));
   });
 });

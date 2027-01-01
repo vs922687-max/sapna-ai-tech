@@ -42,31 +42,6 @@ const T = (title: string, description: string, category: BlogPost["category"], d
 });
 
 const CORE_POSTS: BlogPost[] = [
-  // DUPLICATE of long guide "small-business-ke-liye-ai-kirana-boutique-aur-local-services-ka-practical-playbook" — intentionally kept thin
-  // (<400 words) so isIndexableBlogPost() noindexes it and the
-  // sitemap excludes it. Do not expand; the guide covers this topic.
-  T(
-    "भारतीय छोटे व्यवसाय रोज़ के कामों में AI कैसे परखें",
-    "ग्राहक जवाब, उत्पाद विवरण और कोटेशन जैसे रोज़ के कामों में AI को परखने का व्यावहारिक तरीका, समय की असली बचत खुद मापकर।",
-    "Artificial Intelligence",
-    "2026-07-15",
-    `## Start with one repeatable task
-
-AI can draft customer replies, product descriptions and quotations, but a ten-hour saving is a goal to measure, not a result we have demonstrated. Choose one task you repeat daily and record its current time, including checking and sending. Do not automate payments, tax decisions or refunds from an unreviewed response.
-
-## Worked example: a repair-shop enquiry
-
-Illustrative scenario: a customer asks whether a phone battery can be replaced today. Supply your actual opening hours, model compatibility and inspection policy. Ask: “Draft a polite Hindi reply under 60 words. Say the price and completion time are confirmed only after inspection. Ask for the model, not passwords or identity documents.” Read the draft for invented prices before sending it yourself.
-
-## Build a small operating checklist
-
-Save approved wording for opening hours, delivery areas and return conditions. Keep customer identifiers out of the reusable prompt. For a quotation, provide each line item and calculate the total separately; fluent text is not a reliable calculator. Compare a drafted invoice against your records and obtain tax advice where needed.
-
-## Decide whether it really helps
-
-Run the same task for a week. Record drafting time, correction time and errors. If a reply takes two minutes manually and three minutes to repair after AI, stop using AI for that task. Expand only when your own records show a benefit. These are suggested experiments, not customer testimonials or measured business outcomes.`,
-    "how-indian-small-businesses-can-use-ai-to-save-10-hours-a-week",
-  ),
   T(
     "Aadhaar update online: the complete 2026 walkthrough",
     "Understand the myAadhaar address-update flow, how centre-based updates differ, current sourced fees, document preparation and common rejection reasons.",
@@ -172,31 +147,6 @@ Correction on 20 December 2026: the unsupported claim of an in-house 500-prompt 
 
 अंत में याद रखें कि भाषा बदलने से गलत जानकारी सही नहीं हो जाती। सरकारी नियम, दवा, कानून और पैसे से जुड़े उत्तर हमेशा आधिकारिक स्रोत से मिलाएं। प्रॉम्प्ट को सहायक समझें, प्रमाण नहीं।`,
   ),
-  // DUPLICATE of long guide "pan-card-guide-apply-correction-aadhaar-linking-aur-e-pan-download" — intentionally kept thin
-  // (<400 words) so isIndexableBlogPost() noindexes it and the
-  // sitemap excludes it. Do not expand; the guide covers this topic.
-  T(
-    "PAN कार्ड ऑनलाइन आवेदन: नया PAN, सुधार और पुनर्मुद्रण में अंतर",
-    "Instant e-PAN, अधिकृत प्रदाता से नया आवेदन, विवरण सुधार और पुनर्मुद्रण — सही रास्ता कैसे चुनें और आम गलतियों से कैसे बचें।",
-    "Government Services",
-    "2026-07-05",
-    `## Choose a new application or a correction
-
-First establish whether you already have PAN. Do not request another number to fix your name or replace a lost card. The Income Tax Department's Instant e-PAN FAQ describes a free service for eligible individuals without an existing PAN; minors and representative assessees are excluded. Its current prerequisites include Aadhaar-linked mobile access and DigiLocker access.
-
-## Compare the correct routes
-
-Use the Income Tax portal for Instant e-PAN or the authorised provider's current new-application, correction or reprint route. Protean and UTIITSL are not interchangeable shopping carts: delivery, authentication and document choices can differ. Check the fee displayed for your selected service and delivery address. This guide does not promise a universal ₹107 charge or a ten-minute issue time.
-
-## Illustrative decision
-
-An adult applying for a first PAN with the required Aadhaar and DigiLocker access can first check Instant e-PAN eligibility. Someone who already has PAN but moved home should instead inspect the correction/update route. Someone needing only a replacement card should inspect reprint instructions. The exact documents are determined by that route.
-
-## After submitting
-
-Compare name, date of birth and address with supporting records before paying. Save the acknowledgement and check status on the same official service. A submitted request is not an issued PAN. If authentication fails, follow the provider's alternative process rather than paying a social-media agent for “instant approval”. Never disclose an OTP to that agent.`,
-    "pan-card-apply-online-in-2026-nsdl-vs-utiitsl-fees-and-timelines",
-  ),
   T(
     "AI सहायक कैसे चुनें: हिंदी, पढ़ाई और कोडिंग के लिए सही तुलना का तरीका",
     "किसी AI टूल को रैंकिंग देखकर नहीं, अपने असली काम पर परखकर चुनें — हिंदी जवाब, पढ़ाई, सारांश और कोडिंग के लिए निष्पक्ष तुलना की व्यावहारिक विधि।",
@@ -281,31 +231,6 @@ Compare name, date of birth and address with supporting records before paying. S
 `,
     "how-to-file-itr-1-online-without-a-ca-salaried-employees",
   ),
-  // DUPLICATE of long guide "digital-india-12-sarkari-apps-aur-portals-jo-aapka-samay-bachaate-hain" — intentionally kept thin
-  // (<400 words) so isIndexableBlogPost() noindexes it and the
-  // sitemap excludes it. Do not expand; the guide covers this topic.
-  T(
-    "Digital India और आम नागरिक: ऑनलाइन सेवा का सही उपयोग कैसे जांचें",
-    "DigiLocker जैसे दस्तावेज़ साधनों और ऑनलाइन सरकारी सेवाओं को सही ढंग से जांचने और उपयोग करने का व्यावहारिक तरीका।",
-    "Digital India",
-    "2026-06-20",
-    `## Look at the service, not a national success claim
-
-Digital India covers digital infrastructure, services and citizen participation. For an individual, the useful question is whether a specific service can be completed accurately and safely. This article does not claim measured reductions in leakage or universal access to broadband.
-
-## A practical document workflow
-
-DigiLocker provides access to documents from participating issuers. Search for the actual issuing board or department, enter the identifiers it requests and compare the returned document with your records. A document you upload yourself is not the same as one fetched from an issuer. Confirm which version the receiving institution accepts.
-
-## Illustrative student example
-
-A student preparing an admission application fetches a mark sheet from their board in DigiLocker, checks name and roll number, and asks the college whether that issued document is accepted. If the board is absent or the record cannot be found, the student contacts the board instead of editing a scan to make it look issued.
-
-## Plan for incomplete online services
-
-An online application may still require verification, an appointment or an original document. Save receipts, reference numbers and official contact details. Use assisted access when needed, but ask for the service charge in advance and do not surrender control of an OTP. Evaluate the actual outcome: was the correct document received, did the institution accept it, and was the payment recorded? An attractive portal alone does not answer those questions.`,
-    "digital-india-at-10-what-actually-changed-for-the-ordinary-citizen",
-  ),
   T(
     "शुरुआती लोगों के लिए पहला React ऐप: कंपोनेंट, प्रॉप्स और स्टेट आसान भाषा में",
     "बिना किसी महंगे कोर्स के React की शुरुआत — कंपोनेंट, प्रॉप्स और स्टेट को छोटे अभ्यासों से समझें और पहला छोटा ऐप खुद बनाकर जांचें।",
@@ -349,38 +274,6 @@ An online application may still require verification, an appointment or an origi
 
 त्रुटि संदेश को ध्यान से पढ़ें, वह अक्सर फ़ाइल का नाम और पंक्ति संख्या बताता है। समझ न आए तो आधिकारिक दस्तावेज़ https://react.dev/learn में उसी विषय को खोजें। रोज़ थोड़ा अभ्यास, छोटे प्रोजेक्ट पूरे करना और अपना कोड दोबारा पढ़ना, यही तरीका शुरुआती स्तर से आगे बढ़ने का सबसे भरोसेमंद रास्ता है।`,
     "your-first-react-app-in-2026-a-plain-english-guide-for-absolute-beginners",
-  ),
-  // DUPLICATE of long guide "online-fraud-se-kaise-bachein-upi-kyc-aur-digital-arrest-scams-ki-poori-guide" — intentionally kept thin
-  // (<400 words) so isIndexableBlogPost() noindexes it and the
-  // sitemap excludes it. Do not expand; the guide covers this topic.
-  T(
-    "UPI सुरक्षित कैसे रखें: हर उपयोगकर्ता की 8 आदतें",
-    "UPI PIN, कलेक्ट अनुरोध, QR कोड और फर्जी रिफंड से बचने की आठ रोज़मर्रा की आदतें, और धोखा हो जाए तो पहला कदम।",
-    "Cyber Security",
-    "2026-06-12",
-    `## Eight habits for everyday UPI use
-
-1. Enter a UPI PIN only for a payment you intend to authorise, not to receive money.
-2. Read the recipient and amount on the confirmation screen.
-3. Reject unexpected payment or collect requests.
-4. Check your own bank or payment-app history; a stranger's screenshot is not proof of receipt.
-5. Do not scan a stranger's QR code to obtain a refund.
-6. Use bank contact details from its official website or app.
-7. Do not install remote-control apps at a caller's request.
-8. Report suspected fraud promptly to your bank and the national reporting service.
-
-## Illustrative refund scam
-
-A buyer says they will refund ₹500 after you scan a code and enter your PIN. NPCI's fraud guidance explains that scanning a QR and entering a PIN is for making payments, not receiving them. Stop and check whether your own app is asking you to send money. Do not approve it because the caller uses a bank logo.
-
-## If money has already left
-
-Contact the bank immediately, call 1930 for financial cyberfraud, and use cybercrime.gov.in. Keep the transaction reference, date, amount, recipient details and messages for the official complaint. Follow the acknowledgement's instructions. Reporting does not guarantee a refund; do not wait for an unofficial recovery agent.
-
-## Make the habit easy
-
-Teach family members to pause at the confirmation screen and verify the payment independently. Review app permissions and keep the phone updated. UPI Lite is not a substitute for checking whom you are paying.`,
-    "how-to-secure-your-upi-8-habits-every-user-should-have",
   ),
   T(
     "सरकारी नौकरी की असली सूचना कैसे खोजें: स्पैम और फर्जी अलर्ट से बचने का तरीका",
@@ -426,35 +319,6 @@ Teach family members to pause at the confirmation screen and verify the payment 
 अपने दस्तावेज़ों की एक साफ़ प्रति पहले से तैयार रखें: पहचान पत्र, शैक्षणिक प्रमाणपत्र, जाति या निवास प्रमाणपत्र यदि मांगा गया हो, और हाल की फोटो। हर भर्ती में दस्तावेज़ों की सूची अलग हो सकती है, इसलिए पुरानी सूची पर निर्भर न रहें। समय से पहले आवेदन करने से अंतिम दिन की वेबसाइट धीमी होने या भुगतान अटकने जैसी परेशानी से बचा जा सकता है।`,
     "government-job-alerts-without-the-spam-how-to-actually-find-real-openings",
   ),
-  // DUPLICATE of long guide "pdf-ko-ai-se-kaise-samjhein-contracts-reports-aur-sarkari-documents" — intentionally kept thin
-  // (<400 words) so isIndexableBlogPost() noindexes it and the
-  // sitemap excludes it. Do not expand; the guide covers this topic.
-  T(
-    "PDF सारांश का सही वर्कफ़्लो: शोध में समय बचाएं, सटीकता नहीं",
-    "AI सारांश से दस्तावेज़ में रास्ता खोजें, लेकिन हर उद्धरण मूल से जांचें — शोध और अध्ययन के लिए चार चरणों का सुरक्षित तरीका।",
-    "Productivity",
-    "2026-06-04",
-    `## Summarise to navigate, not replace the paper
-
-A PDF summary can help locate sections, but this article does not claim a measured 60–70% time saving or unchanged accuracy. Start with a public, readable document and keep the original open. Scanned pages, tables and footnotes can be extracted incorrectly.
-
-## A four-stage workflow
-
-Ask for a short overview with page or section references. Next, request the study question, method, sample and limitations separately. Verify every item you plan to quote against the original. Finally, write your own takeaway and record what the summary left uncertain.
-
-## Illustrative research prompt
-
-“Using only this supplied public paper, list the research question, sample size and three limitations. Include the page reference for each. If an item is missing, say not found. Do not invent a DOI.” If the response gives a sample of 120 but the methods section says 102, correct the note and inspect other numerical claims.
-
-## Citation and privacy checks
-
-Copy author names, title, year and DOI from the source or publisher record. An AI-generated reference can look genuine while pointing nowhere. Do not upload confidential legal, medical or customer documents without checking permission and the tool's data terms.
-
-## When to stop using the summary
-
-Read the full relevant passage when the decision depends on a caveat, equation or table. If the extracted text is incomplete, improve the scan or use another accessible copy. A shorter answer is useful only when it preserves the distinctions needed for your work.`,
-    "pdf-summariser-workflows-how-researchers-save-hours-every-week",
-  ),
   T(
     "PM-KISAN स्थिति कैसे जांचें और किस्त रुकने के कारण कैसे समझें",
     "आधिकारिक PM-KISAN पोर्टल पर स्थिति जांचने का तरीका, e-KYC, भूमि रिकॉर्ड और बैंक विवरण जैसी रुकावटों को अलग-अलग पहचानना और सही जगह सुधार कराना।",
@@ -496,68 +360,6 @@ PM-KISAN के अंतर्गत पात्र किसान परि�
 
 किस्त की तारीख और पात्रता के नियम आधिकारिक घोषणा से ही जानें। सोशल मीडिया पर घूमती तारीख को अंतिम सत्य न मानें। PM-KISAN पोर्टल का पता स्वयं लिखकर खोलें और किसी शुल्क के बदले किस्त दिलाने वाले वादे से सावधान रहें।`,
     "pm-kisan-status-check-and-rejection-reasons-explained",
-  ),
-  // DUPLICATE of long guide "ai-chatbot-se-behtar-jawab-kaise-nikalein-prompting-ka-poora-guide" — intentionally kept thin
-  // (<400 words) so isIndexableBlogPost() noindexes it and the
-  // sitemap excludes it. Do not expand; the guide covers this topic.
-  T(
-    "प्रॉम्प्ट इंजीनियरिंग: बेहतर AI जवाब के 6 व्यावहारिक पैटर्न",
-    "कार्य, सीमा, प्रारूप और स्रोत साफ बताकर AI से भरोसेमंद जवाब लेने के छह आज़माए जा सकने वाले पैटर्न।",
-    "Artificial Intelligence",
-    "2026-05-26",
-    `## Six patterns to try, not a production benchmark
-
-This guide offers practical prompt designs, not results from thousands of measured deployments. Different models and tasks respond differently. Judge the answer against the source and your requirements.
-
-## State the task and constraints
-
-Specify the audience, format and prohibited inventions. For example: “Rewrite this public notice in plain Hindi, under 100 words. Keep every amount and date unchanged.” A role such as editor can set tone but does not confer legal expertise.
-
-## Show the format and ground the facts
-
-Provide a small example of the output structure. Paste the relevant non-private source and say to use only that source. Ask the model to distinguish facts from assumptions and to say when the supplied text does not contain an answer.
-
-## Ask for missing inputs and checkable output
-
-If a quotation lacks a quantity, ask the assistant to request it rather than guess. For structured output, define the fields and validate them before another program uses them. Request a short explanation or calculation you can check, not hidden reasoning or a guarantee of correctness.
-
-## Illustrative combined prompt
-
-“Using the supplied delivery policy, return three fields: delivery area, stated timeline and missing information. Do not add a refund promise. If the timeline is absent, write not stated.” Test with a policy that deliberately omits the timeline; an answer that invents two days fails the test.
-
-## Iterate safely
-
-Change one instruction at a time and retain the examples that expose mistakes. Remove private data before testing. A well-written prompt reduces ambiguity but cannot replace independent verification.`,
-    "prompt-engineering-the-6-patterns-that-actually-work-in-production",
-  ),
-  // DUPLICATE of long guide "voter-id-card-kaise-banayein-form-6-se-naya-naam-form-8-se-correction-aur-e-epic-download" — intentionally kept thin
-  // (<400 words) so isIndexableBlogPost() noindexes it and the
-  // sitemap excludes it. Do not expand; the guide covers this topic.
-  T(
-    "Voter ID ऑनलाइन: नाम सुधार, पता परिवर्तन और डुप्लिकेट EPIC",
-    "Form 6 और Form 8 में अंतर, पता बदलने और सुधार की प्रक्रिया, और आवेदन की स्थिति व मतदाता सूची जांचने का तरीका।",
-    "Government Services",
-    "2026-05-22",
-    `## Choose the correct voter form
-
-The current Election Commission Form 8 covers shifting of residence, correction of entries, replacement EPIC without correction and marking as a person with disability. Form 6 is for new registration. Do not rely on an old guide that sends replacement-card applicants to Form 001.
-
-## Prepare the requested proof
-
-Open voters.eci.gov.in and select the service. Compare the proposed spelling, address and date information with your supporting document. The actual form specifies acceptable proof and the fields required for your selected reason. Do not submit another new-voter request merely to change an existing entry.
-
-## Illustrative address change
-
-An enrolled voter moves to a different address. They select shifting under Form 8, provide their existing EPIC details and the new ordinary-residence information, then attach the proof requested by the form. They save the acknowledgement instead of assuming the electoral roll changed immediately.
-
-## Track the application and the roll
-
-Use the portal's tracking service with the reference number. Cooperate with any verification and respond to requests through official channels. A downloaded card and an approved change are not substitutes for checking the current electoral roll before an election.
-
-## Timing and assistance
-
-This guide does not promise a 15–30-day correction or card-delivery window. Use the Election Commission's current contact and complaint options; the portal lists helpline 1950. If another site asks for payment or an OTP, confirm its role before proceeding. Bharat AI Sathi is not the Election Commission and cannot approve entries.`,
-    "voter-id-online-name-correction-address-change-and-duplicate-epic",
   ),
   T(
     "छात्रों के लिए ₹60,000 तक का लैपटॉप कैसे चुनें: खरीद से पहले की पूरी जांच",
@@ -680,35 +482,6 @@ AI से प्रारूप सुधारने में मदद ली
 
 अंत में, एक मुख्य रिज़्यूमे अपने पास रखें जिसमें आपका पूरा सच दर्ज हो, और हर आवेदन के लिए उसकी एक प्रति को उस नौकरी के अनुसार ढालें। ढालने का अर्थ तथ्य बदलना नहीं है; अर्थ है संबंधित अनुभव को आगे रखना और अप्रासंगिक विवरण को छोटा करना। यही तरीका सॉफ़्टवेयर और मनुष्य दोनों के लिए काम करता है, और यही आपके आवेदन को ईमानदार भी रखता है।`,
     "how-to-write-a-resume-that-survives-indian-ats-filters",
-  ),
-  // DUPLICATE of long guide "ayushman-card-kaise-banayein-pm-jay-eligibility-check-e-kyc-aur-card-download-ka-poora-tareeka" — intentionally kept thin
-  // (<400 words) so isIndexableBlogPost() noindexes it and the
-  // sitemap excludes it. Do not expand; the guide covers this topic.
-  T(
-    "आयुष्मान भारत PM-JAY: पात्रता कैसे जांचें और सूचीबद्ध अस्पताल कैसे खोजें",
-    "आयुष्मान भारत स्वास्थ्य कवर की स्पष्ट जानकारी — कौन पात्र है, पात्रता कैसे जांचें, आयुष्मान कार्ड कैसे प्राप्त करें और निकट के सूचीबद्ध अस्पताल कैसे खोजें।",
-    "Government Services",
-    "2026-05-06",
-    `## Confirm eligibility through the official service
-
-PM-JAY covers specified secondary and tertiary hospital care under scheme rules, not every health expense. The National Health Authority describes family cover and a separate expansion for people aged 70 or above regardless of economic status. The senior-citizen FAQ requires Aadhaar-based e-KYC for that enrolment route.
-
-## Use the appropriate route
-
-Check the official beneficiary service or authorised assistance point for your category and state. A website listing your name or accepting an application does not establish that a particular procedure is covered. Save the issued card and enrolment details after verification.
-
-## Illustrative hospital check
-
-A family finds a nearby hospital advertising Ayushman treatment. Before a planned admission, they verify current empanelment and ask the hospital's Ayushman helpdesk whether the relevant specialty and package are available and require authorisation. A hospital's logo or an old social-media post is insufficient.
-
-## Understand the senior-citizen distinction
-
-NHA's FAQ explains the 70-plus route and rules for adding eligible family members. People already covered by another public health scheme may need to make a scheme choice; read the current FAQ rather than assuming all benefits combine. This article does not promise individual eligibility or approval.
-
-## If there is a problem
-
-Keep admission, authorisation and payment records. Use official grievance channels; NHA lists 14555. Do not delay emergency care while checking a website. Ask medical professionals about treatment and the scheme helpdesk about coverage. Bharat AI Sathi cannot issue a card or authorise a hospital package.`,
-    "ayushman-bharat-pmjay-how-to-check-eligibility-and-find-empanelled-hospitals",
   ),
   T(
     "Core Web Vitals क्यों खराब आते हैं और उन्हें सच में कैसे सुधारें",
@@ -833,35 +606,6 @@ National Savings Institute के प्रकाशित सार के अ�
 सोने से पहले उपकरण साझा स्थान पर चार्ज करना, पढ़ाई के समय notification बंद रखना और भोजन के समय screen-free नियम जैसी छोटी आदतें विवाद घटाती हैं। बच्चे की तस्वीरें सार्वजनिक रूप से साझा करने से पहले स्थान, विद्यालय की वर्दी और पहचान संबंधी जानकारी की जाँच करें। ऑनलाइन उत्पीड़न, ब्लैकमेल या यौन शोषण का संदेह हो तो संदेश मिटाने के बजाय प्रमाण सुरक्षित रखें और राष्ट्रीय साइबर अपराध पोर्टल https://www.cybercrime.gov.in/ पर शिकायत करें; आपात स्थिति में स्थानीय पुलिस से संपर्क करें। MeitY की डिजिटल सुरक्षा जानकारी https://www.meity.gov.in/ भी परिवार के लिए उपयोगी है।
 `,
     "how-to-protect-kids-online-a-parent-s-toolkit-for-indian-households",
-  ),
-  // DUPLICATE of long guide "passport-apply-kaise-karein-fresh-tatkaal-renewal-aur-police-verification" — intentionally kept thin
-  // (<400 words) so isIndexableBlogPost() noindexes it and the
-  // sitemap excludes it. Do not expand; the guide covers this topic.
-  T(
-    "पासपोर्ट आवेदन और पुनः जारी करना: 2026 की वास्तविक समय-सीमा",
-    "Tatkaal बनाम सामान्य समय-सीमा की यथार्थ जानकारी, अपॉइंटमेंट के सुझाव, पुलिस सत्यापन और अपॉइंटमेंट स्लॉट न मिलने पर क्या करें।",
-    "Government Services",
-    "2026-04-20",
-    `## Choose fresh issue or reissue accurately
-
-Open the official Passport Seva service and use its application and document advisors. A change of address, expiry, lost passport or changed personal particulars can require different supporting evidence. Do not submit a fresh application merely because you cannot find the reissue option.
-
-## Use the official fee calculator
-
-Fees depend on age, booklet choice, service and application category. Compare the calculator with the amount displayed before payment. This guide does not promise a single Normal or Tatkaal end-to-end delivery time; appointment availability, document checks and police verification can affect it.
-
-## Illustrative preparation
-
-An adult reissuing a passport after moving should compare the old record, requested new address and the advisor's evidence list. They save the acknowledgement and appointment details, take the required originals and copies, and avoid booking non-refundable travel on the assumption that submission guarantees dispatch.
-
-## Understand police verification
-
-Passport Seva distinguishes pre, post and no-verification modes subject to the applicant's category and conditions. Do not assume every reissue skips verification or every fresh passport uses post-verification. The authority determines the mode.
-
-## Track and resolve
-
-Check status with the official file details. If a document objection appears, read it and provide the requested correction through official channels. For a minor, use the advisor's specific parental-consent requirements, not a blanket claim that every family needs the same annexure. Keep payment and appointment records. Bharat AI Sathi cannot reserve a slot, approve a passport or guarantee a dispatch date.`,
-    "passport-apply-and-reissue-the-actual-timeline-in-2026",
   ),
   T(
     "भारतीय कक्षाओं में AI: छात्रों की सीखने में सच में क्या मदद करता है",
@@ -1084,35 +828,6 @@ Indexing रिपोर्ट में हर excluded पृष्ठ को 
 
 मूल्य तय करते समय केवल समय न गिनें; सुधार, बैठक, सॉफ़्टवेयर खर्च और भुगतान मिलने में लगने वाला समय भी जोड़ें। बहुत कम मूल्य पर काम लेने से बाद में मूल्य बढ़ाना कठिन हो जाता है। अच्छा काम, समय पर सुपुर्दगी और साफ़ संवाद ही दोबारा काम मिलने का सबसे मजबूत आधार है।`,
     "freelance-in-india-5-platforms-that-actually-pay-in-2026",
-  ),
-  // DUPLICATE of long guide "ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka" — intentionally kept thin
-  // (<400 words) so isIndexableBlogPost() noindexes it and the
-  // sitemap excludes it. Do not expand; the guide covers this topic.
-  T(
-    "राशन कार्ड ऑनलाइन स्थिति और सुधार: राज्यवार बुनियादी जानकारी",
-    "हर राज्य का अपना PDS पोर्टल होता है। अपना पोर्टल कैसे खोजें, स्थिति कैसे जांचें, सदस्य विवरण कैसे सुधारें और e-copy कैसे डाउनलोड करें।",
-    "Government Services",
-    "2026-03-26",
-    `## Find the state-specific authority
-
-Ration-card administration and corrections depend on the state or union territory. Start with the NFSA portal and the linked state food/civil-supplies service, rather than choosing the first search result. Confirm which authority handles your district and the exact correction.
-
-## Prepare for the requested change
-
-Adding a child, removing a deceased member, changing address and transferring a card are different requests. Use the current state form and evidence list; there is no national Form 3 or Form 4 that applies universally. An uploaded application is not the same as an updated beneficiary record.
-
-## Illustrative member addition
-
-A family checks its state service for adding a newborn, compares the birth record with the existing family details and submits the required documents. They save the reference and later inspect the updated record. They do not assume an e-copy is available in every state or that the entitlement changes immediately.
-
-## Portability is a separate question
-
-One Nation One Ration Card concerns eligible NFSA benefits through the applicable portability system. It is not a universal guarantee for every card or shop transaction. Confirm the current state arrangements and authentication options with the food department or fair-price shop.
-
-## Resolve errors through official channels
-
-Keep receipts, transaction details and complaint references if a benefit is denied or a correction remains pending. Do not pay an unofficial person to guarantee inclusion. The state department controls eligibility and processing; Bharat AI Sathi does not issue cards, decide quotas or confirm a universal completion time.`,
-    "ration-card-online-status-and-correction-state-by-state-basics",
   ),
   T(
     "रोज़ के कंप्यूटर काम के 12 उपयोगी shortcut: अपने ऐप में सही कुंजियाँ कैसे खोजें और अभ्यास करें",
@@ -1338,6 +1053,22 @@ export const BLOG_POSTS: BlogPost[] = [
 ];
 
 export const BLOG_CATEGORIES = Array.from(new Set(BLOG_POSTS.map((p) => p.category)));
+
+// Removed thin duplicate posts (2027-01-01 AdSense low-value cleanup): each
+// topic is covered by the long guide it now 301-redirects to, so old links
+// keep working and no duplicate thin page remains crawlable.
+export const BLOG_REDIRECTS: Record<string, string> = {
+  "how-indian-small-businesses-can-use-ai-to-save-10-hours-a-week": "small-business-ke-liye-ai-kirana-boutique-aur-local-services-ka-practical-playbook",
+  "pan-card-apply-online-in-2026-nsdl-vs-utiitsl-fees-and-timelines": "pan-card-guide-apply-correction-aadhaar-linking-aur-e-pan-download",
+  "digital-india-at-10-what-actually-changed-for-the-ordinary-citizen": "digital-india-12-sarkari-apps-aur-portals-jo-aapka-samay-bachaate-hain",
+  "how-to-secure-your-upi-8-habits-every-user-should-have": "online-fraud-se-kaise-bachein-upi-kyc-aur-digital-arrest-scams-ki-poori-guide",
+  "pdf-summariser-workflows-how-researchers-save-hours-every-week": "pdf-ko-ai-se-kaise-samjhein-contracts-reports-aur-sarkari-documents",
+  "prompt-engineering-the-6-patterns-that-actually-work-in-production": "ai-chatbot-se-behtar-jawab-kaise-nikalein-prompting-ka-poora-guide",
+  "voter-id-online-name-correction-address-change-and-duplicate-epic": "voter-id-card-kaise-banayein-form-6-se-naya-naam-form-8-se-correction-aur-e-epic-download",
+  "ayushman-bharat-pmjay-how-to-check-eligibility-and-find-empanelled-hospitals": "ayushman-card-kaise-banayein-pm-jay-eligibility-check-e-kyc-aur-card-download-ka-poora-tareeka",
+  "passport-apply-and-reissue-the-actual-timeline-in-2026": "passport-apply-kaise-karein-fresh-tatkaal-renewal-aur-police-verification",
+  "ration-card-online-status-and-correction-state-by-state-basics": "ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka",
+};
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
   return BLOG_POSTS.find((p) => p.slug === slug);
