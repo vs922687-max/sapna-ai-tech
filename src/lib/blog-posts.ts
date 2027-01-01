@@ -106,7 +106,19 @@ Save the receipt and the reference number the portal or operator gives you. Use 
 ## Protect your OTP and payment
 Type the official portal address yourself or use the source links below. Do not send an Aadhaar OTP, downloaded identity file or payment screenshot to someone who promises instant approval. At a centre, ask for the official receipt and compare the charge with UIDAI's fee sheet. For a fee or service complaint, use UIDAI's published contact options, including helpline 1947.
 
-Bharat AI Sathi is not affiliated with UIDAI. Always cross-check the latest fee and document list on uidai.gov.in. Correction checked on 20 December 2026 against UIDAI's Aadhaar Enrolment and Update fee sheet. Standard biometric updates cost ₹125; age-based mandatory update exemptions apply.`,
+Bharat AI Sathi is not affiliated with UIDAI. Always cross-check the latest fee and document list on uidai.gov.in. Correction checked on 20 December 2026 against UIDAI's Aadhaar Enrolment and Update fee sheet. Standard biometric updates cost ₹125; age-based mandatory update exemptions apply.
+
+## आवेदन से पहले अंतिम जांच
+
+आधार अद्यतन शुरू करने से पहले यह तय करें कि आप वास्तव में क्या बदलना चाहते हैं। पता बदलना, दस्तावेज़ अद्यतन करना और मोबाइल नंबर बदलना तीन अलग-अलग काम हैं और इनकी प्रक्रिया भी अलग हो सकती है। गलत सेवा चुनने पर शुल्क भी जा सकता है और काम भी नहीं होगा। इसलिए पोर्टल पर सेवा का नाम ध्यान से पढ़ें और यह भी देखें कि वह सेवा ऑनलाइन उपलब्ध है या केंद्र पर जाना होगा।
+
+दस्तावेज़ अपलोड करते समय पूरा पृष्ठ दिखना चाहिए। नाम, पता, तारीख और मुहर कटी हुई न हो। मोबाइल से फोटो लेते समय रोशनी पर्याप्त रखें, परछाई न पड़ने दें और फाइल का आकार पोर्टल की सीमा के भीतर रखें। यदि दस्तावेज़ में नाम की वर्तनी आधार से अलग है, तो पहले यह समझें कि सुधार किस दस्तावेज़ के आधार पर होगा। दस्तावेज़ को संपादित करके मिलाना गलत है और आवेदन रद्द हो सकता है।
+
+## रसीद और स्थिति संभालकर रखें
+
+आवेदन के बाद मिली पावती और संदर्भ संख्या को सुरक्षित रखें। स्थिति जांचते समय वही संख्या उपयोग करें जो रसीद पर दी गई है। यदि आवेदन अस्वीकार हो जाए, तो कारण पढ़े बिना वही दस्तावेज़ दोबारा न भेजें। कारण अक्सर अस्पष्ट स्कैन, गलत दस्तावेज़ या जानकारी का मेल न खाना होता है। पहले कारण ठीक करें, फिर नया आवेदन करें।
+
+किसी व्यक्ति को OTP, आधार की प्रति या भुगतान का स्क्रीनशॉट भेजकर तुरंत काम करवाने का वादा स्वीकार न करें। आधिकारिक पोर्टल का पता स्वयं लिखकर खोलें। शुल्क और दस्तावेज़ सूची समय के साथ बदल सकती है, इसलिए अंतिम निर्णय से पहले UIDAI की आधिकारिक जानकारी अवश्य देखें। भारत AI साथी UIDAI से संबद्ध नहीं है।`,
   ),
   T(
     "Hindi prompts vs English prompts: which gets better AI answers?",
@@ -140,7 +152,25 @@ For translation, read numbers and deadlines separately from the rest of the sent
 ## Improve one thing at a time
 If a Hindi reply feels too formal, ask for everyday words without changing the facts. If a Hinglish answer has too much English, specify which terms should remain untranslated. If an English answer is lengthy, ask for three bullets. Keep a prompt only after you have reviewed its output on your actual task.
 
-Correction on 20 December 2026: the unsupported claim of an in-house 500-prompt study and comparative model results has been removed. These examples are guidance, not measured research.`,
+Correction on 20 December 2026: the unsupported claim of an in-house 500-prompt study and comparative model results has been removed. These examples are guidance, not measured research.
+
+## हिंदी प्रॉम्प्ट लिखने का व्यावहारिक ढांचा
+
+अच्छा हिंदी प्रॉम्प्ट केवल भाषा बदलने से नहीं बनता, उसमें काम, पाठक, सीमा और जांच का तरीका भी साफ होना चाहिए। पहले एक वाक्य में बताएं कि उत्तर किसके लिए है, जैसे छात्र, दुकानदार, शिक्षक या नौकरी खोजने वाला व्यक्ति। फिर बताएं कि उत्तर कितना लंबा हो, किस स्वर में हो और उसमें कौन-सी जानकारी अवश्य आए। यदि कोई तथ्य आपके पास नहीं है, तो स्पष्ट लिखें कि AI उसे न गढ़े और उसकी जगह खाली स्थान छोड़ दे। यह एक छोटी-सी शर्त कई गलतियों को शुरू में ही रोक देती है।
+
+उदाहरण के लिए, केवल यह न लिखें कि आवेदन पत्र लिख दो। बेहतर प्रॉम्प्ट होगा कि विद्यालय के प्रधानाचार्य के लिए दो दिन की छुट्टी का विनम्र आवेदन हिंदी में लिखो, तारीख और कारण के लिए खाली स्थान रखो, कोई झूठा कारण मत जोड़ो और अंत में नाम तथा कक्षा लिखने की जगह दो। ऐसा प्रॉम्प्ट अंग्रेज़ी में भी उतना ही अच्छा काम करेगा, क्योंकि उसकी ताकत भाषा से अधिक स्पष्ट निर्देशों में है।
+
+## अंग्रेज़ी कब अधिक उपयोगी होती है
+
+कोड, गणित के चिन्ह, सॉफ़्टवेयर के मेनू और तकनीकी शब्दों में अंग्रेज़ी अक्सर आसान रहती है, क्योंकि मूल शब्द वही होते हैं जो स्क्रीन पर दिखते हैं। ऐसे काम में प्रश्न हिंदी में पूछकर भी कह सकते हैं कि तकनीकी शब्द अंग्रेज़ी में ही रखे जाएं और व्याख्या सरल हिंदी में दी जाए। इससे समझ भी आती है और शब्द बदलने से होने वाली गलती भी घटती है।
+
+इसके विपरीत, ग्राहक संदेश, पारिवारिक पत्र, स्थानीय घोषणा और हिंदी पाठ के सार में हिंदी प्रॉम्प्ट स्वाभाविक स्वर देने में मदद करता है। मिश्रित भाषा भी ठीक है, बशर्ते अंतिम उत्तर की भाषा, लिपि और स्वर पहले से तय कर दिए जाएं।
+
+## अपनी तुलना खुद कैसे करें
+
+एक ही काम को हिंदी और अंग्रेज़ी दोनों प्रॉम्प्ट से करवाएं, लेकिन तथ्य, लंबाई और शर्तें बिल्कुल समान रखें। फिर पांच बातें जांचें: तथ्य सही हैं या नहीं, निर्देश पूरे हुए या नहीं, भाषा पाठक के लिए सरल है या नहीं, अनावश्यक वादा तो नहीं जुड़ा, और सुधार में कितना समय लगा। जो संस्करण कम सुधार मांगे, वही आपके उस काम के लिए बेहतर है।
+
+अंत में याद रखें कि भाषा बदलने से गलत जानकारी सही नहीं हो जाती। सरकारी नियम, दवा, कानून और पैसे से जुड़े उत्तर हमेशा आधिकारिक स्रोत से मिलाएं। प्रॉम्प्ट को सहायक समझें, प्रमाण नहीं।`,
   ),
   // DUPLICATE of long guide "pan-card-guide-apply-correction-aadhaar-linking-aur-e-pan-download" — intentionally kept thin
   // (<400 words) so isIndexableBlogPost() noindexes it and the
@@ -444,7 +474,15 @@ PM-KISAN के अंतर्गत पात्र किसान परि�
 
 स्थिति जांचते समय यह क्रम अपनाएं: पहले आधिकारिक पोर्टल पर स्थिति देखें, फिर रुकावट का ठीक कारण नोट करें, फिर अपने दस्तावेज़ों से नाम और बैंक विवरण मिलाएं, और अंत में उसी कार्यालय या प्रक्रिया से संपर्क करें जहां वह रिकॉर्ड सुधरता है। हर कदम का प्रमाण संभालकर रखें। शांत मन से कारण पहचानने वाला किसान अनावश्यक चक्कर और फर्जी एजेंट दोनों से बचता है, और उसका मामला सही दिशा में आगे बढ़ता है।
 
-एक और सावधानी यह है कि स्थिति जांचने के लिए किसी अपरिचित वेबसाइट पर अपना पंजीकरण संख्या, आधार विवरण या बैंक जानकारी न डालें। आधिकारिक पोर्टल का पता खुद लिखकर खोलें और किसी संदेश में आए लिंक पर आंख बंद करके न जाएं। यदि कोई व्यक्ति किस्त जल्दी दिलाने के बदले शुल्क मांगे, तो वह चेतावनी का संकेत है, क्योंकि सुधार और भुगतान का काम केवल विभाग की प्रक्रिया से होता है। अपने दस्तावेज़ों की प्रति किसी को भेजने से पहले यह जरूर पूछें कि वह व्यक्ति कौन है और उसे दस्तावेज़ क्यों चाहिए।`,
+एक और सावधानी यह है कि स्थिति जांचने के लिए किसी अपरिचित वेबसाइट पर अपना पंजीकरण संख्या, आधार विवरण या बैंक जानकारी न डालें। आधिकारिक पोर्टल का पता खुद लिखकर खोलें और किसी संदेश में आए लिंक पर आंख बंद करके न जाएं। यदि कोई व्यक्ति किस्त जल्दी दिलाने के बदले शुल्क मांगे, तो वह चेतावनी का संकेत है, क्योंकि सुधार और भुगतान का काम केवल विभाग की प्रक्रिया से होता है। अपने दस्तावेज़ों की प्रति किसी को भेजने से पहले यह जरूर पूछें कि वह व्यक्ति कौन है और उसे दस्तावेज़ क्यों चाहिए।
+
+## स्थिति जांचते समय क्या नोट करें
+
+पोर्टल पर स्थिति देखते समय केवल यह न देखें कि किस्त आई या नहीं, बल्कि यह भी नोट करें कि कौन-सी जांच पूरी हुई है और कहां रुकावट दिखाई दे रही है। भूमि अभिलेख, बैंक खाता, आधार से जुड़ी जानकारी और e-KYC से संबंधित स्थिति अलग-अलग हो सकती है। स्क्रीन पर दिखा संदेश शब्दशः लिख लें, ताकि सहायता मांगते समय आप सही समस्या बता सकें।
+
+यदि जानकारी गलत दिखे, तो पहले यह तय करें कि सुधार किस स्तर पर होगा। कुछ सुधार पोर्टल से शुरू होते हैं, कुछ के लिए स्थानीय कृषि विभाग या संबंधित कार्यालय जाना पड़ सकता है। बिना कारण समझे बार-बार आवेदन करने से भ्रम बढ़ता है। अपने दस्तावेज़ों की प्रति और पुरानी रसीदें संभालकर रखें, लेकिन उन्हें अनजान व्यक्ति को न भेजें।
+
+किस्त की तारीख और पात्रता के नियम आधिकारिक घोषणा से ही जानें। सोशल मीडिया पर घूमती तारीख को अंतिम सत्य न मानें। PM-KISAN पोर्टल का पता स्वयं लिखकर खोलें और किसी शुल्क के बदले किस्त दिलाने वाले वादे से सावधान रहें।`,
     "pm-kisan-status-check-and-rejection-reasons-explained",
   ),
   // DUPLICATE of long guide "ai-chatbot-se-behtar-jawab-kaise-nikalein-prompting-ka-poora-guide" — intentionally kept thin
@@ -540,7 +578,15 @@ This guide does not promise a 15–30-day correction or card-delivery window. Us
 
 पूरी रकम केवल लैपटॉप पर खर्च करने के बजाय जरूरी सहायक वस्तुओं के लिए भी जगह रखें, जैसे बैग या माउस, यदि सच में जरूरत हो। लेकिन सहायक वस्तुओं के चक्कर में मूल जरूरत — पर्याप्त मेमोरी, भंडारण और वारंटी — से समझौता न करें। अंत में वही मॉडल चुनें जो आपके कोर्स का काम आज भी चलाए और दो-तीन साल बाद भी उपयोग योग्य रहे। जरूरत, ठीक मॉडल, उन्नयन और वारंटी — इन चारों की जांच ही ₹60,000 के बजट का सबसे अच्छा उपयोग है।
 
-खरीद के बाद के पहले सप्ताह में लैपटॉप को अपने असली काम पर चलाकर देखें: ऑनलाइन कक्षा, दस्तावेज़, ब्राउज़र के कई टैब और कोर्स का सॉफ़्टवेयर एक साथ खोलें। स्क्रीन, कीबोर्ड, चार्जिंग और आवाज़ की जांच करें और कोई कमी दिखे तो वापसी या सेवा की शर्तों के भीतर तुरंत विक्रेता से संपर्क करें। बिल, वारंटी कार्ड और क्रम संख्या की प्रति अलग जगह संभालकर रखें। यह छोटी-सी जांच बाद में बड़ी परेशानी से बचाती है और यह भी सुनिश्चित करती है कि आपने जो खरीदा है वही आपको मिला है।`,
+खरीद के बाद के पहले सप्ताह में लैपटॉप को अपने असली काम पर चलाकर देखें: ऑनलाइन कक्षा, दस्तावेज़, ब्राउज़र के कई टैब और कोर्स का सॉफ़्टवेयर एक साथ खोलें। स्क्रीन, कीबोर्ड, चार्जिंग और आवाज़ की जांच करें और कोई कमी दिखे तो वापसी या सेवा की शर्तों के भीतर तुरंत विक्रेता से संपर्क करें। बिल, वारंटी कार्ड और क्रम संख्या की प्रति अलग जगह संभालकर रखें। यह छोटी-सी जांच बाद में बड़ी परेशानी से बचाती है और यह भी सुनिश्चित करती है कि आपने जो खरीदा है वही आपको मिला है।
+
+## खरीद के बाद पहले सप्ताह की जांच
+
+लैपटॉप घर लाने के बाद पहले सप्ताह में उसे अपने असली काम पर परखें। ऑनलाइन कक्षा, दस्तावेज़, ब्राउज़र के कई टैब और आवश्यक सॉफ़्टवेयर एक साथ चलाकर देखें कि गति, गर्मी और बैटरी का व्यवहार कैसा है। चार्जर लगाने और हटाने पर कोई चेतावनी तो नहीं आती, वाई-फ़ाई बार-बार तो नहीं टूटता और कैमरा तथा माइक्रोफ़ोन कक्षा के लिए पर्याप्त हैं या नहीं, यह सब शुरुआती दिनों में ही जांच लें।
+
+वारंटी की शर्तें बिल के साथ संभालकर रखें और यह समझें कि बैटरी, चार्जर और स्क्रीन पर वारंटी अलग-अलग हो सकती है। यदि दुकानदार ने अतिरिक्त सेवा का वादा किया था, तो उसका लिखित विवरण मांगें। केवल मुंहज़बानी वादे पर निर्भर रहना बाद में विवाद पैदा करता है।
+
+अंत में, सबसे महंगा मॉडल हमेशा सबसे सही नहीं होता। छात्र के लिए विश्वसनीय सेवा, पर्याप्त मेमोरी, तेज़ भंडारण और आरामदायक कीबोर्ड अक्सर दिखावटी विशेषताओं से अधिक मूल्यवान होते हैं। अपनी आवश्यकता की सूची से मिलान करके लिया गया निर्णय बजट और पढ़ाई दोनों की रक्षा करता है।`,
     "the-2026-laptop-buying-guide-for-indian-students-under-60-000",
   ),
   T(
@@ -574,7 +620,15 @@ This guide does not promise a 15–30-day correction or card-delivery window. Us
 
 गलत वीडियो भेजने वाले को अपमानित करने के बजाय आधिकारिक सूचना का लिंक भेजें और अंतर शांत ढंग से समझाएं। बहुत से लोग अनजाने में आगे भेज देते हैं। आप यह भी बता सकते हैं कि आपने जांच कैसे की, ताकि अगली बार वह व्यक्ति खुद जांच सके। चुनाव में मतदाता की सबसे बड़ी ताकत उसका विवेक है: रुकना, मूल खोजना, आधिकारिक सूचना से मिलाना और तभी साझा करना। यही आदत डीपफेक और अधूरी क्लिप दोनों से बचाती है।
 
-अंत में एक सरल नियम याद रखें: जो संदेश आपको तुरंत गुस्सा, डर या उत्साह में आगे भेजने पर मजबूर करे, उसी की जांच सबसे पहले करें। भावना जगाना गलत जानकारी फैलाने का सबसे आसान तरीका है। दो मिनट रुककर मूल स्रोत खोजना कठिन नहीं है, और यही दो मिनट किसी झूठे दावे को सैकड़ों लोगों तक पहुंचने से रोक सकते हैं। मतदान का दिन हो या प्रचार का समय, सही जानकारी ही मतदाता का सबसे मजबूत अधिकार है।`,
+अंत में एक सरल नियम याद रखें: जो संदेश आपको तुरंत गुस्सा, डर या उत्साह में आगे भेजने पर मजबूर करे, उसी की जांच सबसे पहले करें। भावना जगाना गलत जानकारी फैलाने का सबसे आसान तरीका है। दो मिनट रुककर मूल स्रोत खोजना कठिन नहीं है, और यही दो मिनट किसी झूठे दावे को सैकड़ों लोगों तक पहुंचने से रोक सकते हैं। मतदान का दिन हो या प्रचार का समय, सही जानकारी ही मतदाता का सबसे मजबूत अधिकार है।
+
+## जांच का सरल क्रम
+
+किसी वायरल वीडियो को देखकर तुरंत राय बनाने के बजाय पहले यह पूछें कि यह सबसे पहले कहां प्रकाशित हुआ था। मूल खाता, तारीख और पूरा संदर्भ खोजें। यदि वीडियो किसी पुराने भाषण का कटा हुआ हिस्सा है, तो आसपास की बातें अर्थ बदल सकती हैं। चुनाव आयोग या संबंधित उम्मीदवार के आधिकारिक खाते पर वही बयान खोजें। यदि वहां कोई पुष्टि न मिले, तो वीडियो को असत्यापित मानकर आगे न भेजें।
+
+चेहरे की हरकत, आवाज़ का मेल और पृष्ठभूमि की असंगति संकेत हो सकते हैं, लेकिन केवल इन्हीं से अंतिम निर्णय न लें। अच्छी गुणवत्ता वाला नकली वीडियो आंख से पकड़ना कठिन हो सकता है, और खराब गुणवत्ता वाला असली वीडियो भी संदिग्ध लग सकता है। इसलिए तकनीकी संकेतों के साथ स्रोत की जांच अधिक महत्वपूर्ण है।
+
+परिवार के समूह में सुधार करते समय भेजने वाले का अपमान न करें। शांत भाषा में बताएं कि आधिकारिक स्रोत पर यह जानकारी नहीं मिली या मूल वीडियो पुराना है, और सही जानकारी का लिंक साझा करें। इससे गलत सूचना रुकती है और संबंध भी बना रहता है।`,
     "deepfakes-and-elections-what-indian-voters-should-watch-for",
   ),
   T(
@@ -1164,7 +1218,7 @@ function reviewCorePost(post: BlogPost): BlogPost {
   else if (slug.includes("search-console")) sources = [SOURCE_LINKS.search];
   else if (slug.startsWith("ration-card")) sources = [SOURCE_LINKS.nfsa];
   else if (slug.includes("government-job") || slug.includes("csc-centre")) sources = [SOURCE_LINKS.services];
-  else if (slug.includes("laptop-buying")) sources = [];
+  else if (slug.includes("laptop-buying")) sources = [{ title: "Department of Consumer Affairs: consumer rights", url: "https://consumeraffairs.gov.in/" }];
   else if (slug.includes("12-shortcuts")) sources = [{ title: "Microsoft Support: keyboard shortcuts", url: "https://support.microsoft.com/" }];
   else if (slug.startsWith("freelance")) sources = [SOURCE_LINKS.cyber, { title: "Income Tax Department", url: "https://www.incometax.gov.in/" }];
   else if (slug.startsWith("aadhaar")) sources = [{ title: "UIDAI: update fees", url: "https://www.uidai.gov.in/images/Aadhaar_Enrolment__and__Update__-__English.pdf" }];
@@ -1180,13 +1234,60 @@ function reviewCorePost(post: BlogPost): BlogPost {
   return { ...post, title, description, updated: "2027-01-01", sources, readMinutes: Math.max(2, Math.ceil(post.body.split(/\s+/).length / 200)) };
 }
 
+// Official/professional sources for long guides that shipped without a
+// sources field, chosen by topic so readers can verify fees, dates and
+// rules at the issuing authority instead of trusting social-media claims.
+function guideSources(post: BlogPost): BlogPost {
+  if (post.sources?.length) return post;
+  const slug = post.slug;
+  const src = (title: string, url: string) => ({ title, url });
+  let sources: { title: string; url: string }[];
+  if (slug.includes("youtube-thumbnail") || slug.includes("youtube-shorts"))
+    sources = [src("YouTube Help: upload and thumbnail guidance", "https://support.google.com/youtube/")];
+  else if (slug.includes("ayushman")) sources = [SOURCE_LINKS.health, SOURCE_LINKS.senior];
+  else if (slug.includes("driving-licence"))
+    sources = [src("Parivahan Sewa: driving licence services", "https://parivahan.gov.in/")];
+  else if (slug.includes("voter-id")) sources = [SOURCE_LINKS.voter];
+  else if (slug.includes("janam-praman") || slug.includes("birth-certificate"))
+    sources = [src("Civil Registration System: birth registration", "https://dc.crsorgi.gov.in/")];
+  else if (slug.includes("ration-card")) sources = [SOURCE_LINKS.nfsa];
+  else if (slug.includes("upi") || slug.includes("online-fraud") || slug.includes("hack-hone"))
+    sources = [SOURCE_LINKS.upi, SOURCE_LINKS.cyber];
+  else if (slug.includes("google-sheets"))
+    sources = [src("Google Docs Editors Help: Sheets functions", "https://support.google.com/docs/"), src("Microsoft Support: Excel formulas", "https://support.microsoft.com/")];
+  else if (slug.includes("scholarship"))
+    sources = [src("National Scholarship Portal", "https://scholarships.gov.in/")];
+  else if (slug.includes("pm-awas"))
+    sources = [src("PMAY-Urban: official portal", "https://pmaymis.gov.in/")];
+  else if (slug.includes("aadhaar"))
+    sources = [src("UIDAI: Aadhaar services", "https://uidai.gov.in/")];
+  else if (slug.includes("pan-card")) sources = [SOURCE_LINKS.pan];
+  else if (slug.includes("passport")) sources = [SOURCE_LINKS.passport, SOURCE_LINKS.passportFee];
+  else if (slug.includes("gst")) sources = [SOURCE_LINKS.gst, SOURCE_LINKS.gstGuide];
+  else if (slug.includes("digital-india")) sources = [SOURCE_LINKS.digi, SOURCE_LINKS.services];
+  else if (slug.includes("whatsapp") && slug.includes("marketing"))
+    sources = [src("WhatsApp Business Help Centre", "https://faq.whatsapp.com/")];
+  else if (slug.includes("career") || slug.includes("interview") || slug.includes("resume"))
+    sources = [src("National Career Service", "https://www.ncs.gov.in/")];
+  else if (slug.includes("small-business"))
+    sources = [src("Ministry of MSME", "https://msme.gov.in/")];
+  else if (slug.includes("pdf"))
+    sources = [src("Adobe Acrobat Help: working with PDFs", "https://helpx.adobe.com/acrobat.html")];
+  else if (slug.includes("sarkari") || slug.includes("documents-taiyar") || slug.includes("photo-signature") || slug.includes("ghar-baithe"))
+    sources = [SOURCE_LINKS.services];
+  else if (slug.includes("data-kaise-surakshit") || slug.includes("privacy"))
+    sources = [SOURCE_LINKS.cyber, src("MeitY: digital safety guidance", "https://www.meity.gov.in/")];
+  else sources = [SOURCE_LINKS.ai];
+  return { ...post, sources };
+}
+
 export const BLOG_POSTS: BlogPost[] = [
-  ...GUIDE_POSTS_F,
-  ...GUIDE_POSTS_E,
-  ...GUIDE_POSTS_C,
-  ...GUIDE_POSTS_D,
-  ...GUIDE_POSTS_A,
-  ...GUIDE_POSTS_B,
+  ...GUIDE_POSTS_F.map(guideSources),
+  ...GUIDE_POSTS_E.map(guideSources),
+  ...GUIDE_POSTS_C.map(guideSources),
+  ...GUIDE_POSTS_D.map(guideSources),
+  ...GUIDE_POSTS_A.map(guideSources),
+  ...GUIDE_POSTS_B.map(guideSources),
   ...CORE_POSTS.map(reviewCorePost),
 ];
 
