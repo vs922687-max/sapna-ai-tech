@@ -97,13 +97,11 @@ export const Route = createFileRoute("/blog/$slug")({
 });
 
 function inline(text: string) {
-  return text.split(/(\*\*[^*]+\*\*)/g).map((part, k) =>
-    part.startsWith("**") && part.endsWith("**") ? (
-      <strong key={k}>{part.slice(2, -2)}</strong>
-    ) : (
-      part
-    ),
-  );
+  return text.split(/(\*\*[^*]+\*\*|(?<=[\s(])\/(?:thumbnail-maker|banner-maker|poster-maker|background-remover|photo-signature-size|document-pdf-maker|mera-haq-checker|deadline-reminder|english-speaking-practice|voice-to-text-notes|sathi-agent|chat|gov|tools|blog|services|pricing|about|contact)(?:\/[a-z0-9][a-z0-9-]*)?)/g).map((part, k) => {
+    if (part.startsWith("**") && part.endsWith("**")) return <strong key={k}>{part.slice(2, -2)}</strong>;
+    if (/^\/[a-z0-9]/.test(part)) return <a key={k} href={part} className="font-medium text-primary underline underline-offset-2">{part}</a>;
+    return part;
+  });
 }
 
 function renderBody(body: string) {
@@ -129,14 +127,14 @@ function renderBlock(block: string, i: number) {
     if (block.startsWith("## ")) {
       return (
         <h2 key={i} className="mt-8 font-display text-xl font-semibold text-foreground">
-          {block.replace(/^##\s+/, "")}
+          {inline(block.replace(/^##\s+/, ""))}
         </h2>
       );
     }
     if (block.startsWith("### ")) {
       return (
         <h3 key={i} className="mt-6 font-display text-base font-semibold text-foreground">
-          {block.replace(/^###\s+/, "")}
+          {inline(block.replace(/^###\s+/, ""))}
         </h3>
       );
     }
@@ -168,14 +166,14 @@ function renderBlock(block: string, i: number) {
 }
 
 function relatedFor(post: BlogPost) {
-  const others = BLOG_POSTS.filter((p) => p.slug !== post.slug);
+  const others = BLOG_POSTS.filter(isIndexableBlogPost).filter((p) => p.slug !== post.slug);
   const sameCategory = others.filter((p) => p.category === post.category);
   const rest = others.filter((p) => p.category !== post.category).sort((a, b) => (a.date < b.date ? 1 : -1));
   return [...sameCategory, ...rest].slice(0, 4);
 }
 
 function latestPosts(post: BlogPost) {
-  return [...BLOG_POSTS]
+  return [...BLOG_POSTS].filter(isIndexableBlogPost)
     .filter((p) => p.slug !== post.slug)
     .sort((a, b) => (a.date < b.date ? 1 : -1))
     .slice(0, 5);

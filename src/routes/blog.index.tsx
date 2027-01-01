@@ -3,7 +3,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { Calendar, Clock, User } from "lucide-react";
 import { useMemo, useState } from "react";
-import { BLOG_POSTS, BLOG_CATEGORIES } from "@/lib/blog-posts";
+import { BLOG_POSTS, BLOG_CATEGORIES, isIndexableBlogPost } from "@/lib/blog-posts";
 import { AdSlot } from "@/components/ad-slot";
 import { coverImageForPost } from "@/lib/og-image";
 
@@ -42,7 +42,7 @@ export const Route = createFileRoute("/blog/")({
             name: "Bharat AI Sathi",
             url: "https://www.bharataisathi.com",
           },
-          blogPost: BLOG_POSTS.map((p) => ({
+          blogPost: BLOG_POSTS.filter(isIndexableBlogPost).map((p) => ({
             "@type": "BlogPosting",
             headline: p.title,
             description: p.description,
@@ -65,7 +65,7 @@ function BlogPage() {
 
   const posts = useMemo(() => {
     const term = q.trim().toLowerCase();
-    return BLOG_POSTS.filter((p) => (category === "All" ? true : p.category === category))
+    return BLOG_POSTS.filter(isIndexableBlogPost).filter((p) => (category === "All" ? true : p.category === category))
       .filter((p) =>
         term === ""
           ? true

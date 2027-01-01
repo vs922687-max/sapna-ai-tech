@@ -28,6 +28,7 @@ export const Route = createFileRoute("/gov/documents/$slug")({
     return {
       meta: [
         { title },
+        { name: "robots", content: "noindex, follow" },
         { name: "description", content: tpl.description },
         { property: "og:title", content: title },
         { property: "og:description", content: tpl.description },

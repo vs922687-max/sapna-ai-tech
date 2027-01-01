@@ -2,6 +2,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 import { BLOG_POSTS, isIndexableBlogPost } from "@/lib/blog-posts";
+import { GOV_SERVICES } from "@/lib/gov-services";
 
 const BASE_URL = "https://www.bharataisathi.com";
 
@@ -92,6 +93,11 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/editorial-policy", changefreq: "yearly", priority: "0.4" },
           // Only substantial posts are submitted for indexing; short posts
           // are noindex (see blog.$slug) and stay out of the sitemap too.
+          ...GOV_SERVICES.filter((s) => s.contentKind !== "directory").map((s) => ({
+            path: `/gov/${s.slug}`,
+            changefreq: "monthly" as const,
+            priority: "0.7",
+          })),
           ...BLOG_POSTS.filter(isIndexableBlogPost).map((p) => ({
             path: `/blog/${p.slug}`,
             changefreq: "monthly" as const,

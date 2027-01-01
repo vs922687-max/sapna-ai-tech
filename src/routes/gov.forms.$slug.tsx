@@ -24,6 +24,7 @@ export const Route = createFileRoute("/gov/forms/$slug")({
     return {
       meta: [
         { title: `${f.name} — AI Auto-Fill | Bharat AI Sathi` },
+        { name: "robots", content: "noindex, follow" },
         { name: "description", content: `${f.description} Fill the ${f.name} form with AI auto-fill from your saved profile.` },
         { property: "og:title", content: `${f.name} — AI Auto-Fill | Bharat AI Sathi` },
         { property: "og:description", content: `${f.description} Fill the ${f.name} form with AI auto-fill from your saved profile.` },
