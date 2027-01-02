@@ -10,10 +10,16 @@ import {
 
 describe("Adsterra approved units", () => {
   test("contains exactly the native, social bar and smartlink units", () => {
-    expect(ADSTERRA_NATIVE.scriptSrc).toContain("9f4baecfcbfc8a83b4bf5ee6b5d2e5b4");
-    expect(ADSTERRA_NATIVE.containerId).toBe("container-9f4baecfcbfc8a83b4bf5ee6b5d2e5b4");
-    expect(ADSTERRA_SOCIAL_BAR_SRC).toContain("0f716c3e1df5a8e51a0c3c8b2a7b4ee8");
-    expect(ADSTERRA_SMARTLINK_URL).toStartWith("https://");
+    expect(ADSTERRA_NATIVE.scriptSrc).toBe(
+      "https://bauval.org/21/3094ea9f370649626b8844b2e4bbed40",
+    );
+    expect(ADSTERRA_NATIVE.containerId).toBe("container-3094ea9f370649626b8844b2e4bbed40");
+    expect(ADSTERRA_SOCIAL_BAR_SRC).toBe(
+      "https://bauval.org/14/36201817804d90b2aaa6fe67efb50391",
+    );
+    expect(ADSTERRA_SMARTLINK_URL).toBe(
+      "https://araplhn.org/4/5f4102919ec915e79916dd59aa982e51",
+    );
   });
 
   test("collapses an unfilled native slot after about fifteen seconds", () => {
