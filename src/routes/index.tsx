@@ -2,7 +2,6 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { ArrowRight, Check, Sparkles, Zap, Shield, Globe, UserPlus, MousePointerClick, Download, ChevronDown, Search, Mic, FileText, Languages, Image, Briefcase, Landmark, Grid2X2, BellRing, Palette, Play, Users, Facebook } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
-import { NewYearGreeting } from "@/components/new-year-greeting";
 import { SiteFooter } from "@/components/site-footer";
 import { AdsterraNativeAd } from "@/components/adsterra-ads";
 import { Button } from "@/components/ui/button";
@@ -53,7 +52,7 @@ export const Route = createFileRoute("/")({
               name: "Bharat AI Sathi",
               description: HOME_DESC,
               publisher: { "@id": HOME_URL + "#org" },
-              inLanguage: ["en-IN", "hi-IN"],
+              inLanguage: ["en"],
               potentialAction: {
                 "@type": "SearchAction",
                 target: {
@@ -84,7 +83,6 @@ function HomePage() {
   return (
     <div className="home-future min-h-screen">
       <SiteHeader />
-      <NewYearGreeting />
       <Hero query={query} onQuery={setQuery} />
       <WebsiteVideo />
       <ToolsGrid query={query} />

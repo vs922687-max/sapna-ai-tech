@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import { ArrowLeft, Sparkles, Save, Download, Loader2, CheckCircle2, AlertTriangle, ExternalLink, FileText } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { PublicToolGuide } from "@/components/public-tool-guide";
 import { Button } from "@/components/ui/button";
 import { getForm, type GovForm } from "@/lib/gov-forms";
 import { useGovProfile } from "@/lib/gov-profile";
@@ -249,6 +250,7 @@ function FormFiller() {
           Data stays on your device — nothing is uploaded. Always verify values before submitting on the official portal.
         </p>
       </section>
+      <PublicToolGuide slug="gov-form" />
       <SiteFooter />
     </div>
   );

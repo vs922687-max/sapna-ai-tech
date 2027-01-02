@@ -66,7 +66,7 @@ function EditorialPolicyPage() {
       <h2>5. Accuracy and corrections</h2>
       <p>
         We aim for accuracy in every article. If you spot a factual error, email
-        {" "}<a href="mailto:editorial@bharataisathi.com">editorial@bharataisathi.com</a> with the
+        {" "}<a href="mailto:support@bharataisathi.com">support@bharataisathi.com</a> with the
         URL and the correction. Confirmed corrections are made inline and noted at the bottom of
         the article with the date of change.
       </p>
@@ -89,7 +89,7 @@ function EditorialPolicyPage() {
       <h2>8. Reader feedback</h2>
       <p>
         We take reader feedback seriously. Reach us at
-        {" "}<a href="mailto:editorial@bharataisathi.com">editorial@bharataisathi.com</a> for
+        {" "}<a href="mailto:support@bharataisathi.com">support@bharataisathi.com</a> for
         editorial concerns, or use our <a href="/contact">contact page</a> for general enquiries.
       </p>
     </LegalShell>

@@ -73,23 +73,23 @@ const STEPS: Step[] = [
   { icon: Wallet, title: "Get Paid", desc: "After approved completion, earnings are recorded according to platform rules." },
 ];
 
-type Category = { slug: string; name: string; hindi: string; icon: LucideIcon; accent: string };
+type Category = { slug: string; name: string; icon: LucideIcon; accent: string };
 const CATEGORIES: Category[] = [
-  { slug: "ai-data-annotation", name: "AI Data Annotation", hindi: "एआई डेटा एनोटेशन", icon: Tags, accent: "saffron" },
-  { slug: "data-entry", name: "Data Entry", hindi: "डेटा एंट्री", icon: Keyboard, accent: "green" },
-  { slug: "punjabi-translation", name: "Punjabi Translation", hindi: "पंजाबी अनुवाद", icon: Languages, accent: "saffron" },
-  { slug: "hindi-translation", name: "Hindi Translation", hindi: "हिंदी अनुवाद", icon: Languages, accent: "green" },
-  { slug: "english-translation", name: "English Translation", hindi: "अंग्रेजी अनुवाद", icon: Languages, accent: "royal" },
-  { slug: "transcription", name: "Transcription", hindi: "ट्रांसक्रिप्शन", icon: AudioLines, accent: "royal" },
-  { slug: "content-writing", name: "Content Writing", hindi: "कंटेंट राइटिंग", icon: PenLine, accent: "green" },
-  { slug: "ai-assisted-writing", name: "AI-assisted Writing", hindi: "एआई-असिस्टेड राइटिंग", icon: Sparkles, accent: "saffron" },
-  { slug: "image-tagging", name: "Image Tagging", hindi: "इमेज टैगिंग", icon: ImageIcon, accent: "green" },
-  { slug: "document-formatting", name: "Document Formatting", hindi: "डॉक्यूमेंट फॉर्मेटिंग", icon: FileText, accent: "royal" },
-  { slug: "web-research", name: "Web Research", hindi: "वेब रिसर्च", icon: Globe, accent: "royal" },
-  { slug: "social-media-content", name: "Social Media Content", hindi: "सोशल मीडिया कंटेंट", icon: Share2, accent: "saffron" },
-  { slug: "graphic-design", name: "Graphic Design", hindi: "ग्राफिक डिज़ाइन", icon: Palette, accent: "green" },
-  { slug: "video-editing", name: "Video Editing", hindi: "वीडियो एडिटिंग", icon: Film, accent: "royal" },
-  { slug: "website-testing", name: "Website Testing", hindi: "वेबसाइट टेस्टिंग", icon: MonitorSmartphone, accent: "saffron" },
+  { slug: "ai-data-annotation", name: "AI Data Annotation", icon: Tags, accent: "saffron" },
+  { slug: "data-entry", name: "Data Entry", icon: Keyboard, accent: "green" },
+  { slug: "punjabi-translation", name: "Punjabi Translation", icon: Languages, accent: "saffron" },
+  { slug: "hindi-translation", name: "Hindi Translation", icon: Languages, accent: "green" },
+  { slug: "english-translation", name: "English Translation", icon: Languages, accent: "royal" },
+  { slug: "transcription", name: "Transcription", icon: AudioLines, accent: "royal" },
+  { slug: "content-writing", name: "Content Writing", icon: PenLine, accent: "green" },
+  { slug: "ai-assisted-writing", name: "AI-assisted Writing", icon: Sparkles, accent: "saffron" },
+  { slug: "image-tagging", name: "Image Tagging", icon: ImageIcon, accent: "green" },
+  { slug: "document-formatting", name: "Document Formatting", icon: FileText, accent: "royal" },
+  { slug: "web-research", name: "Web Research", icon: Globe, accent: "royal" },
+  { slug: "social-media-content", name: "Social Media Content", icon: Share2, accent: "saffron" },
+  { slug: "graphic-design", name: "Graphic Design", icon: Palette, accent: "green" },
+  { slug: "video-editing", name: "Video Editing", icon: Film, accent: "royal" },
+  { slug: "website-testing", name: "Website Testing", icon: MonitorSmartphone, accent: "saffron" },
 ];
 
 const accentRing: Record<string, string> = {
@@ -98,16 +98,16 @@ const accentRing: Record<string, string> = {
   royal: "text-[oklch(0.72_0.15_260)] bg-[oklch(0.62_0.19_260)]/10 ring-[oklch(0.62_0.19_260)]/30",
 };
 
-type AiToolLink = { to: string; name: string; hindi: string; desc: string };
+type AiToolLink = { to: string; name: string; desc: string };
 const WORKER_TOOLS: AiToolLink[] = [
-  { to: "/chat", name: "AI Chat", hindi: "एआई चैट", desc: "Quick help for any task or question." },
-  { to: "/translator", name: "Translator", hindi: "अनुवादक", desc: "Translate across Indian languages." },
-  { to: "/pdf", name: "PDF Tools", hindi: "पीडीएफ़ टूल्स", desc: "Read and extract from PDF documents." },
-  { to: "/resume", name: "Resume Builder", hindi: "रिज़्यूमे बिल्डर", desc: "ATS-friendly resumes in minutes." },
-  { to: "/blog-writer", name: "Content Writer", hindi: "कंटेंट राइटर", desc: "Long-form SEO-ready articles." },
-  { to: "/grammar", name: "Grammar Checker", hindi: "व्याकरण जाँच", desc: "Fix grammar, tone and clarity." },
-  { to: "/data-analyzer", name: "Data Tools", hindi: "डेटा टूल्स", desc: "Analyze CSV/Excel and get insights." },
-  { to: "/coder", name: "Coding Tools", hindi: "कोडिंग टूल्स", desc: "Write, debug and explain code." },
+  { to: "/chat", name: "AI Chat", desc: "Quick help for any task or question." },
+  { to: "/translator", name: "Translator", desc: "Translate across Indian languages." },
+  { to: "/pdf", name: "PDF Tools", desc: "Read and extract from PDF documents." },
+  { to: "/resume", name: "Resume Builder", desc: "ATS-friendly resumes in minutes." },
+  { to: "/blog-writer", name: "Content Writer", desc: "Long-form SEO-ready articles." },
+  { to: "/grammar", name: "Grammar Checker", desc: "Fix grammar, tone and clarity." },
+  { to: "/data-analyzer", name: "Data Tools", desc: "Analyze CSV/Excel and get insights." },
+  { to: "/coder", name: "Coding Tools", desc: "Write, debug and explain code." },
 ];
 
 type Trust = { icon: LucideIcon; title: string; desc: string };
