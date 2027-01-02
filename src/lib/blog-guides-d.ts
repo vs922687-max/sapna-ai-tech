@@ -1,15 +1,15 @@
 // Bharat AI Sathi — long-form editorial guides (part D).
 // Each article is 800-1000+ words, written for Indian readers, with
-// H2 (##) and H3 (###) structure and bilingual Hindi/English notes.
+// H2 (##) and H3 (###) structure.
 
 import type { BlogPost } from "./blog-posts";
 
 const SLUG_OVERRIDES: Record<string, string> = {
-  "AI के साथ इंटरव्यू की तैयारी कैसे करें: मॉक इंटरव्यू और उत्तरों का फ्रेमवर्क": "ai-se-interview-ki-taiyari-kaise-karein-mock-interview-common-questions-aur-answers-ka-framework",
-  "छात्रवृत्ति कैसे खोजें और आवेदन कैसे करें: NSP, राज्य पोर्टल और निजी छात्रवृत्तियाँ": "scholarship-kaise-dhoondhein-aur-apply-karein-nsp-state-portals-aur-private-scholarships-ki-guide",
-  "AI के साथ YouTube Shorts कैसे बनाएँ: आइडिया, स्क्रिप्ट, वॉइस-ओवर और अपलोड": "youtube-shorts-banane-ka-poora-guide-ai-ke-saath-idea-script-voice-over-aur-upload",
-  "AI टूल्स का उपयोग करते समय अपना डेटा सुरक्षित कैसे रखें: गोपनीयता के 10 नियम": "ai-tools-use-karte-waqt-apna-data-kaise-surakshit-rakhein-privacy-ke-10-niyam",
-  "WhatsApp और सोशल मीडिया पर छोटी दुकानों के लिए त्योहार मार्केटिंग": "festival-season-mein-chhoti-dukaan-ki-whatsapp-aur-social-media-marketing-poster-offers-aur-customer-replies",
+  "How to Prepare for an Interview with AI: Mock Interviews and an Answer Framework": "ai-se-interview-ki-taiyari-kaise-karein-mock-interview-common-questions-aur-answers-ka-framework",
+  "How to Find and Apply for Scholarships: NSP, State Portals and Private Scholarships": "scholarship-kaise-dhoondhein-aur-apply-karein-nsp-state-portals-aur-private-scholarships-ki-guide",
+  "How to Make YouTube Shorts with AI: Ideas, Scripts, Voice-Overs and Uploading": "youtube-shorts-banane-ka-poora-guide-ai-ke-saath-idea-script-voice-over-aur-upload",
+  "How to Keep Your Data Safe When Using AI Tools: 10 Privacy Rules": "ai-tools-use-karte-waqt-apna-data-kaise-surakshit-rakhein-privacy-ke-10-niyam",
+  "Festival Marketing for Small Shops on WhatsApp and Social Media": "festival-season-mein-chhoti-dukaan-ki-whatsapp-aur-social-media-marketing-poster-offers-aur-customer-replies",
 };
 const G = (
   title: string,
@@ -35,362 +35,362 @@ const G = (
 
 export const GUIDE_POSTS_D: BlogPost[] = [
   G(
-    "AI के साथ इंटरव्यू की तैयारी कैसे करें: मॉक इंटरव्यू और उत्तरों का फ्रेमवर्क",
-    "AI के साथ इंटरव्यू का अभ्यास कैसे करें, सामान्य प्रश्नों के उत्तर कैसे तैयार करें और रटे हुए, सामान्य उत्तरों से कैसे बचें।",
+    "How to Prepare for an Interview with AI: Mock Interviews and an Answer Framework",
+    "How to practise interviews with AI, prepare answers to common questions, and avoid memorised, generic responses.",
     "Jobs",
     "2026-11-07",
     6,
-    `इंटरव्यू की तैयारी में सबसे कठिन काम अक्सर उत्तर जानना नहीं होता, बल्कि अपने अनुभव को साफ़ और प्रासंगिक तरीके से समझाना होता है। AI आपको अभ्यास के प्रश्न, उत्तर की संरचना और दोबारा कोशिश करने का अवसर दे सकता है। लेकिन वह हायरिंग मैनेजर के मन को नहीं पढ़ सकता, न ही चयन की गारंटी दे सकता है। इस गाइड का ध्यान अभ्यास पर है, तैयार व्यक्तित्व बनाने पर नहीं।
+    `The hardest part of interview preparation is often not knowing the answer, but explaining your experience clearly and in a way that is relevant to the role. AI can give you practice questions, a structure for your answers and a chance to try again. It cannot, however, read the hiring manager's mind, and it cannot guarantee that you will be selected. This guide focuses on practice, not on building a ready-made personality.
 
-आप फ्रेशर हों, करियर ब्रेक के बाद लौट रहे हों या भूमिका बदल रहे हों, तैयारी अपनी असली कहानी से शुरू करें। Bharat AI Sathi का AI Chat (/chat), Resume Builder (/resume) और Career Hub (/career) प्रासंगिक शुरुआती बिंदु हो सकते हैं; उपलब्ध विकल्प स्वयं देखें। किसी भी टूल में व्यक्तिगत दस्तावेज़ या नियोक्ता की गोपनीय जानकारी पेस्ट करना आवश्यक नहीं है।
+Whether you are a fresher, returning after a career break or changing roles, start your preparation with your real story. Bharat AI Sathi's AI Chat (/chat), Resume Builder (/resume) and Career Hub (/career) can be relevant starting points; check the options available for yourself. There is no need to paste personal documents or an employer's confidential information into any tool.
 
-## पहले भूमिका को समझें, फिर प्रश्न बनाएँ
+## Understand the Role First, Then Create Questions
 
-जॉब डिस्क्रिप्शन को पढ़कर तीन चीजें अलग लिखें: दैनिक जिम्मेदारियाँ, आवश्यक कौशल और अपेक्षित परिणाम। हर प्रचलित शब्द को समान रूप से महत्वपूर्ण न समझें। कस्टमर सपोर्ट की भूमिका में स्पष्ट संवाद और समस्या का समाधान आवश्यक हो सकता है; एनालिस्ट की भूमिका में तर्क और डेटा की व्याख्या पर अधिक प्रश्न आ सकते हैं। अपनी तैयारी को नौकरी के वास्तविक काम से जोड़ें।
+Read the job description and write down three things separately: the day-to-day responsibilities, the skills required and the results expected. Do not treat every fashionable term as equally important. A customer support role may need clear communication and problem-solving, while an analyst role may bring more questions about reasoning and interpreting data. Connect your preparation to the actual work of the job.
 
-### जॉब डिस्क्रिप्शन का सुरक्षित सारांश
+### A Safe Summary of the Job Description
 
-सार्वजनिक नौकरी विज्ञापन से प्रासंगिक टेक्स्ट लेकर AI से पूछें: इस भूमिका के पाँच मुख्य कार्य क्या हैं, और हर कार्य के लिए उम्मीदवार कौन-सा प्रमाण दे सकता है? कंपनी का आंतरिक हायरिंग दस्तावेज़ अपलोड न करें। AI के सारांश को मूल विज्ञापन से मिलाएँ, क्योंकि कभी-कभी वह किसी गायब कौशल को अपनी ओर से आवश्यकता मान लेता है।
+Take the relevant text from a public job advertisement and ask AI: what are the five main tasks in this role, and what evidence could a candidate offer for each one? Do not upload a company's internal hiring document. Compare the AI summary with the original advertisement, because it sometimes treats a missing skill as a requirement of its own accord.
 
-- भूमिका के तीन प्राथमिक कौशल अपने शब्दों में लिखें।
-- हर कौशल के सामने एक सच्चा प्रोजेक्ट या स्थिति रखें।
-- जहाँ प्रमाण नहीं है, वहाँ सीखने की योजना तैयार करें।
-- इंटरव्यू का प्रारूप रिक्रूटर से पुष्टि करें, AI से अनुमान न लगाएँ।
+- Write the role's three primary skills in your own words.
+- Put one genuine project or situation next to each skill.
+- Where you have no evidence, prepare a learning plan.
+- Confirm the interview format with the recruiter; do not guess it with AI.
 
-## सामान्य प्रश्नों के लिए उत्तर बैंक बनाएँ
+## Build an Answer Bank for Common Questions
 
-Tell me about yourself का उत्तर पूरी जीवन कहानी नहीं होना चाहिए। अभी आप क्या करते हैं, आपका कौन-सा प्रासंगिक अनुभव है और इस अवसर में आपकी रुचि क्यों है: इन तीन बिंदुओं को स्वाभाविक क्रम में बोलिए। फ्रेशर अपनी डिग्री के साथ प्रोजेक्ट, इंटर्नशिप, स्वयंसेवा या पारिवारिक व्यवसाय में निभाई गई जिम्मेदारी का उदाहरण दे सकता है, यदि वह सच हो।
+Your answer to "Tell me about yourself" should not be your whole life story. Cover three points in a natural order: what you do now, which of your experience is relevant, and why you are interested in this opportunity. Alongside their degree, a fresher can give an example from a project, an internship, volunteering or a responsibility they handled in a family business, provided it is true.
 
-### परिचय का सीधा फ्रेमवर्क
+### A Straightforward Introduction Framework
 
-एक प्रारंभिक ड्राफ्ट ऐसा बन सकता है: मैं कॉमर्स स्नातक हूँ, कॉलेज कार्यक्रम में पंजीकरण समन्वय संभाला, और अब कस्टमर ऑपरेशंस में काम सीखना चाहता हूँ। इसे अपनी वास्तविकता के अनुसार बदलें। AI से कहें कि भाषा सरल करे, नई उपलब्धियाँ न जोड़े। अंतिम उत्तर को ज़ोर से बोलकर देखें; लिखने में प्रभावशाली लगने वाला वाक्य बोलने में अटपटा हो सकता है।
+An early draft might look like this: I am a commerce graduate, I handled registration coordination for a college event, and now I want to learn to work in customer operations. Adapt it to your own reality. Ask AI to simplify the language, not to add new achievements. Say the final answer out loud and listen to it; a sentence that looks impressive in writing can sound awkward when spoken.
 
-शक्तियों के लिए विशेषण से अधिक उदाहरण काम आता है। मैं मेहनती हूँ कहने के बजाय बताएँ कि समय-सीमा के समय काम कैसे व्यवस्थित किया। कमजोरी का उत्तर भी विश्वसनीय रखें: किस स्थिति में कठिनाई होती है, उसे संभालने के लिए क्या बदला और अब क्या अभ्यास चल रहा है। नकली कमजोरी को चतुर उत्तर समझकर दोहराएँ नहीं।
+For strengths, an example works better than an adjective. Instead of saying "I am hardworking", explain how you organised your work when a deadline was close. Keep your answer about a weakness credible too: in which situations you find things difficult, what you changed to handle that, and what you are practising now. Do not repeat a fake weakness as though it were a clever answer.
 
-## व्यवहार संबंधी उत्तरों के लिए STAR का उपयोग करें
+## Use STAR for Behavioural Answers
 
-STAR का अर्थ Situation, Task, Action और Result है। पहले संदर्भ दें, फिर अपनी जिम्मेदारी, उसके बाद अपना वास्तविक कार्य और अंत में परिणाम बताएँ। **परिणाम में संख्या तभी बोलें जब उसका विश्वसनीय आधार हो।** हर उपलब्धि को प्रतिशत बनाना आवश्यक नहीं है; प्रक्रिया स्पष्ट हुई, भ्रम कम हुआ या डिलीवरी पूरी हुई, ये भी सच्चे परिणाम हो सकते हैं।
+STAR stands for Situation, Task, Action and Result. Give the context first, then your responsibility, then what you actually did, and finally the result. **Only give a number in the result when it has a reliable basis.** Not every achievement needs to become a percentage; a process becoming clearer, confusion reducing or a delivery being completed can also be genuine results.
 
-### टीम उपलब्धि में आपकी भूमिका
+### Your Role in a Team Achievement
 
-मान लीजिए समूह प्रोजेक्ट देर से चल रहा था। केवल हमने प्रोजेक्ट पूरा किया कहने के बजाय बताएँ कि आपने लंबित कार्यों की सूची बनाई, जिम्मेदार लोगों पर सहमति करवाई और अपडेट एकत्र किए। टीम के काम का श्रेय अकेले न लें। AI से फॉलो-अप पूछवा सकते हैं: आपका व्यक्तिगत योगदान क्या था, असहमति कैसे संभाली गई, और दोबारा करते तो क्या बदलते?
+Suppose a group project was running late. Instead of only saying "we completed the project", explain that you made a list of the pending tasks, got agreement on who was responsible for them and collected updates. Do not take sole credit for the team's work. You can ask AI to pose follow-up questions: what was your personal contribution, how was disagreement handled, and what would you change if you did it again?
 
-असफलता वाले प्रश्न में दोष देने से बचें। गलती का संदर्भ छोटा रखें, जिम्मेदारी साफ़ करें और सुधार समझाएँ। यदि वास्तविक उदाहरण साझा करने से किसी क्लाइंट या सहकर्मी की पहचान खुल सकती है, तो नाम और पहचान संबंधी विवरण हटा दें। गोपनीय प्रोजेक्ट के बजाय कोई दूसरा, सार्वजनिक या व्यक्तिगत उदाहरण चुनना भी बिल्कुल ठीक है।
+Avoid blaming others in an answer about failure. Keep the context of the mistake brief, make your responsibility clear and explain the improvement. If sharing a real example could reveal the identity of a client or colleague, remove names and identifying details. Choosing a different, public or personal example instead of a confidential project is also perfectly fine.
 
-## मॉक इंटरव्यू को वास्तविक अभ्यास बनाएँ
+## Make the Mock Interview Real Practice
 
-AI को एक स्पष्ट निर्देश दें: तुम एंट्री-लेवल ऑपरेशंस इंटरव्यूअर हो। एक बार में एक प्रश्न पूछो, मेरे उत्तर की प्रतीक्षा करो, फिर एक फॉलो-अप पूछो। सारे प्रश्न और मॉडल उत्तर एक साथ माँगने से पढ़ना तो होता है, लेकिन सोचकर बोलने का अभ्यास कम होता है। पहले राउंड में बिना नोट्स के उत्तर देने का प्रयास करें।
+Give AI a clear instruction: you are an entry-level operations interviewer; ask one question at a time, wait for my answer, then ask one follow-up. Asking for all the questions and model answers together gives you reading practice, but less practice in thinking and speaking. In the first round, try to answer without notes.
 
-- पहला राउंड परिचय और भूमिका की समझ पर रखें।
-- दूसरा राउंड प्रोजेक्ट, टीमवर्क और कठिन स्थिति पर करें।
-- तीसरा राउंड भूमिका-विशिष्ट कार्य या केस चर्चा का रखें।
-- हर राउंड के बाद केवल दो सुधार प्राथमिकताएँ चुनें।
+- Keep the first round on your introduction and understanding of the role.
+- Use the second round for projects, teamwork and difficult situations.
+- Keep the third round for a role-specific task or case discussion.
+- After each round, choose only two improvement priorities.
 
-यदि टूल में वॉइस विकल्प उपलब्ध न हो, तो उत्तर स्वयं बोलकर फोन पर स्थानीय रिकॉर्डिंग कर सकते हैं। रिकॉर्डिंग अपलोड करना आवश्यक नहीं है। सुनते समय देखें कि बिंदु कितनी जल्दी स्पष्ट होता है, अनावश्यक फिलर कहाँ आता है और क्या आप प्रश्न का सीधा उत्तर देते हैं। लहजा बदलने से अधिक समझने योग्य संवाद पर ध्यान दें।
+If the tool has no voice option, you can speak your answers and make a local recording on your phone. There is no need to upload the recording. As you listen, notice how quickly your point becomes clear, where unnecessary filler words appear, and whether you answer the question directly. Focus on communication that is easy to understand, rather than on changing your accent.
 
-## फीडबैक को परखें, आँख बंद करके न मानें
+## Test the Feedback; Do Not Accept It Blindly
 
-AI से फीडबैक तीन शीर्षकों में माँगें: प्रासंगिकता, प्रमाण और स्पष्टता। उसे कह दें कि केवल दिए गए उत्तर की समीक्षा करे और गायब तथ्य न गढ़े। यदि वह कहता है कि नेतृत्व का उदाहरण जोड़ो, पहले देखें कि आपके पास वैसे अनुभव का सच्चा उदाहरण है भी या नहीं। चमकदार कल्पना इंटरव्यू के फॉलो-अप में जल्दी टूट सकती है।
+Ask AI for feedback under three headings: relevance, evidence and clarity. Tell it to review only the answer you gave and not to invent missing facts. If it says to add a leadership example, first check whether you actually have a genuine example of that kind of experience. A polished invention can fall apart quickly under interview follow-up questions.
 
-तकनीकी भूमिकाओं में AI के समाधान को दस्तावेज़ीकरण, विश्वसनीय शिक्षण सामग्री या वास्तविक टेस्ट से सत्यापित करें। कोडिंग उत्तर को केवल पढ़कर समझने का दावा न करें; तर्क समझाएँ और एज केस सोचिए। जहाँ जानकारी नहीं है, वहाँ मैं इस भाग की पुष्टि करूँगा कहना अनुमान लगाने से बेहतर है। इंटरव्यू में सीखने का दृष्टिकोण भी दिख सकता है।
+For technical roles, verify an AI solution against documentation, reliable learning material or an actual test. Do not claim to understand a coding answer just because you have read it; explain the reasoning and think through edge cases. Where you do not know something, saying "I will confirm this part" is better than guessing. A willingness to learn can also show through in an interview.
 
-## इंटरव्यू से पहले व्यावहारिक चेकलिस्ट
+## A Practical Checklist Before the Interview
 
-तैयारी का अंतिम हिस्सा लॉजिस्टिक्स है। ऑनलाइन इंटरव्यू हो तो कनेक्शन, माइक्रोफोन, शांत जगह और मीटिंग निमंत्रण जाँचें। ऑफलाइन इंटरव्यू के लिए पता और यात्रा योजना देखें। रिज्यूमे की वही प्रति पढ़ें जो नियोक्ता को भेजी थी, ताकि तारीखों और प्रोजेक्ट विवरणों में विरोधाभास न आए। वेतन चर्चा के लिए अपनी अपेक्षाएँ और सीमाएँ पहले सोच लें।
+The final part of preparation is logistics. For an online interview, check your connection, microphone, a quiet place and the meeting invitation. For an in-person interview, check the address and your travel plan. Read the same copy of your resume that you sent the employer, so that dates and project details do not contradict each other. Think through your expectations and limits for a salary discussion in advance.
 
-रिक्रूटर से भूमिका की जिम्मेदारियों, टीम की अपेक्षाओं और अगले चरणों के बारे में पूछने के लिए प्रश्न रखें। इंटरव्यू के बाद छोटा नोट बनाएँ: कौन-सा प्रश्न कठिन था, कौन-सा उदाहरण उपयोगी रहा और अगला अभ्यास विषय क्या है। चयन या अस्वीकृति का अनुमान AI के स्कोर से न लगाएँ; हायरिंग में कई कारक होते हैं जो आपको दिखते नहीं।
+Keep questions ready to ask the recruiter about the role's responsibilities, the team's expectations and the next steps. After the interview, make a short note: which question was difficult, which example worked well and what your next practice topic is. Do not estimate selection or rejection from an AI score; hiring involves many factors you cannot see.
 
-## निष्कर्ष
+## Conclusion
 
-AI को अभ्यास साथी बनाएँ, अपनी जगह बोलने वाला विशेषज्ञ नहीं। भूमिका समझना, सच्चे उदाहरण तैयार करना, मॉक राउंड करना और फीडबैक सत्यापित करना सबसे उपयोगी दिनचर्या है। आपका लक्ष्य परफेक्ट स्क्रिप्ट याद करना नहीं है, बल्कि अपने अनुभव को ईमानदारी और स्पष्टता के साथ समझाना है।`,
+Make AI a practice partner, not an expert who speaks in your place. Understanding the role, preparing genuine examples, doing mock rounds and verifying feedback form the most useful routine. Your goal is not to memorise a perfect script, but to explain your experience honestly and clearly.`,
   ),
   G(
-    "छात्रवृत्ति कैसे खोजें और आवेदन कैसे करें: NSP, राज्य पोर्टल और निजी छात्रवृत्तियाँ",
-    "भारत में असली छात्रवृत्तियाँ कहाँ खोजें, NSP और राज्य पोर्टल पर आवेदन कैसे करें, और कौन-से दस्तावेज़ तैयार रखें।",
+    "How to Find and Apply for Scholarships: NSP, State Portals and Private Scholarships",
+    "Where to find genuine scholarships in India, how to apply through NSP and state portals, and which documents to keep ready.",
     "Education",
     "2026-11-06",
     6,
-    `छात्रवृत्ति खोजते समय सबसे बड़ी कठिनाई योजनाओं की कमी नहीं होती, बल्कि सही जानकारी को अपनी स्थिति से मिलाना होता है। सोशल मीडिया पर किसी और को मिला लाभ आपके कोर्स, आय श्रेणी या संस्थान के लिए उपलब्ध हो, यह आवश्यक नहीं है। इसलिए छात्रवृत्ति खोज को फॉरवर्ड किए गए संदेश के बजाय एक छोटी शोध प्रक्रिया की तरह देखें, जहाँ हर महत्वपूर्ण बात आधिकारिक नोटिस से सत्यापित होती है।
+    `When searching for a scholarship, the biggest difficulty is usually not a lack of schemes, but matching the right information to your own situation. A benefit that someone else received on social media may not be available for your course, income category or institution. Treat a scholarship search as a small research process, rather than something based on a forwarded message, in which every important point is verified against an official notice.
 
-National Scholarship Portal, राज्य छात्रवृत्ति पोर्टल और निजी प्रदाता अलग योजनाएँ और आवेदन प्रक्रियाएँ रख सकते हैं। हर योजना NSP पर हो, ऐसा न मानें। राशि, अंतिम तिथि, आवश्यक दस्तावेज़ और चयन शर्तें बदल सकती हैं; वर्तमान शैक्षणिक चक्र की आधिकारिक अधिसूचना को अंतिम संदर्भ रखें। Bharat AI Sathi का Government Services (/gov) और Translator (/translator) समझने की शुरुआत में प्रासंगिक हो सकते हैं, लेकिन आधिकारिक नियमों का विकल्प नहीं हैं।
+The National Scholarship Portal, state scholarship portals and private providers can all have different schemes and application processes. Do not assume that every scheme is on NSP. Amounts, deadlines, required documents and selection conditions can change; keep the official notification for the current academic cycle as your final reference. Bharat AI Sathi's Government Services (/gov) and Translator (/translator) can be relevant starting points for understanding, but they are not a substitute for the official rules.
 
-## खोज से पहले अपनी छात्र प्रोफ़ाइल बनाएँ
+## Build Your Student Profile Before Searching
 
-एक नोटबुक में कोर्स, अध्ययन वर्ष, संस्थान, अधिवास, अंतिम परीक्षा परिणाम और पारिवारिक आय से जुड़ी बुनियादी जानकारी लिखें। श्रेणी, दिव्यांगता या किसी विशेष पात्रता का उल्लेख केवल तब करें जब आपके पास प्रासंगिक वैध प्रमाण हो। इस प्रोफ़ाइल को सार्वजनिक समूह में साझा न करें; इसका उद्देश्य अपनी खोज को संकीर्ण करना है, व्यक्तिगत जानकारी वितरित करना नहीं।
+In a notebook, write down basic information about your course, year of study, institution, domicile, latest examination result and family income. Mention a category, disability or any special eligibility only when you have the relevant valid proof. Do not share this profile in a public group; its purpose is to narrow your search, not to distribute personal information.
 
-### पात्रता और चयन में अंतर
+### The Difference Between Eligibility and Selection
 
-पात्र होने का अर्थ है कि आवेदन पर विचार हो सकता है; पुरस्कार मिलना गारंटीशुदा नहीं है। चयन मेरिट, आवश्यकता, सत्यापन, उपलब्ध सहायता या योजना के अन्य नियमों पर निर्भर कर सकता है। न्यूनतम अंक पूरे करना और अंतिम चयन सूची में आना अलग चीजें हैं। इसी तरह छात्रवृत्ति का पुराना पोस्टर देखकर वर्तमान चक्र में वही नियम मान लेना भी गलत हो सकता है।
+Being eligible means your application can be considered; it does not guarantee an award. Selection can depend on merit, need, verification, the support available or other rules of the scheme. Meeting the minimum marks and appearing on the final selection list are different things. In the same way, seeing an old scholarship poster and assuming the same rules apply in the current cycle can also be a mistake.
 
-- कोर्स और संस्थान मान्यता की शर्त देखें।
-- अधिवास और आय नियमों को वर्तमान नोटिस से मिलाएँ।
-- नए आवेदन और नवीनीकरण की शर्तें अलग पढ़ें।
-- दो छात्रवृत्तियाँ साथ लेने पर प्रतिबंध अवश्य जाँचें।
+- Check the conditions on course and institution recognition.
+- Match the domicile and income rules against the current notice.
+- Read the conditions for new applications and renewals separately.
+- Always check any restriction on holding two scholarships at the same time.
 
-## National Scholarship Portal पर क्या देखें
+## What to Look For on the National Scholarship Portal
 
-National Scholarship Portal पर उपलब्ध योजनाओं को अपनी श्रेणी और शिक्षा चरण के अनुसार देखें। आधिकारिक सरकारी स्रोत से पोर्टल का पता पुष्टि करके ही लॉगिन करें। खोज विज्ञापन या मैसेजिंग समूह का लिंक आधिकारिक जैसा दिख सकता है, लेकिन दिखावट प्रामाणिकता का प्रमाण नहीं है। पोर्टल पर वर्तमान निर्देश, योजना दिशानिर्देश और सहायता जानकारी पढ़ना फॉर्म भरने से पहले का आवश्यक चरण है।
+Look at the schemes available on the National Scholarship Portal according to your category and stage of education. Log in only after confirming the portal's address from an official government source. A link from a search advertisement or a messaging group can look official, but appearance is not proof of authenticity. Reading the current instructions, scheme guidelines and help information on the portal is an essential step before filling in the form.
 
-### पंजीकरण को आवेदन न समझें
+### Do Not Mistake Registration for an Application
 
-खाता बनाना, पहचान संबंधी चरण पूरे करना और विशिष्ट छात्रवृत्ति आवेदन जमा करना अलग चरण हो सकते हैं। वर्तमान पोर्टल प्रक्रिया जो माँगे, उसी के अनुसार आगे बढ़ें। पंजीकरण के बाद योजना चुननी है या कोई अतिरिक्त चरण है, यह डैशबोर्ड और निर्देशों से जाँचें। केवल खाता बनने का संदेश देखकर आवेदन पूरा मान लेना आम गलती है।
+Creating an account, completing identity-related steps and submitting a specific scholarship application can be separate stages. Proceed according to whatever the current portal process asks for. Check the dashboard and instructions to see whether you need to select a scheme after registration, or whether there is an additional step. Seeing only an account-creation message and assuming the application is complete is a common mistake.
 
-अपना मोबाइल नंबर और ईमेल ऐसा रखें जिसका एक्सेस आप बनाए रख सकें। पासवर्ड किसी ऑपरेटर या सहपाठी के पास स्थायी रूप से न छोड़ें। यदि सहायता लेकर फॉर्म भर रहे हैं, तो स्क्रीन पर प्रविष्टियाँ स्वयं जाँचें और OTP स्वयं दर्ज करें। पहचान विवरणों के असंगत होने को अनुमान से सुलझाने के बजाय आधिकारिक मार्गदर्शन या अधिकृत सहायता माध्यम से समझें।
+Use a mobile number and email address that you can continue to access. Do not leave your password permanently with an operator or a classmate. If you are filling in the form with help, check the entries on screen yourself and enter the OTP yourself. Instead of resolving inconsistent identity details by guesswork, understand them through official guidance or an authorised support channel.
 
-## राज्य पोर्टल और निजी विकल्प कैसे खोजें
+## How to Find State Portals and Private Options
 
-अपने राज्य के संबंधित शिक्षा, कल्याण या छात्रवृत्ति विभाग की आधिकारिक वेबसाइट से शुरुआत करें। योजना का नाम मिलने के बाद उसकी वर्तमान अधिसूचना पढ़ें, क्योंकि कुछ अवसर विशेष अधिवास, कोर्स या छात्र समूह के लिए होते हैं। कॉलेज छात्रवृत्ति डेस्क या छात्र कल्याण कार्यालय से भी पूछें कि संस्थान की सत्यापन प्रक्रिया क्या है और कौन-से नोटिस प्रासंगिक हैं।
+Start from the official website of your state's relevant education, welfare or scholarship department. Once you have a scheme name, read its current notification, because some opportunities are for a particular domicile, course or group of students. Also ask your college scholarship desk or student welfare office what the institution's verification process is and which notices are relevant.
 
-### निजी छात्रवृत्ति की विश्वसनीयता
+### The Credibility of a Private Scholarship
 
-निजी प्रदाता के लिए संगठन की पृष्ठभूमि, आधिकारिक संपर्क, पात्रता नियम, चयन प्रक्रिया और गोपनीयता जानकारी देखें। कॉलेज का नाम उपयोग करने या पेशेवर लोगो लगाने से प्रस्ताव असली नहीं हो जाता। गारंटीशुदा चयन, व्यक्तिगत UPI पर प्रोसेसिंग भुगतान, या OTP माँगने वाले संदेशों को चेतावनी समझें। कोई शुल्क बताया गया हो तो स्वतंत्र आधिकारिक स्रोत से सत्यापित किए बिना भुगतान न करें।
+For a private provider, look at the organisation's background, official contact details, eligibility rules, selection process and privacy information. Using a college name or a professional logo does not make an offer genuine. Treat guaranteed selection, a processing payment to a personal UPI account, or messages asking for an OTP as warning signs. If a fee is mentioned, do not pay without verifying it through an independent official source.
 
-एक सरल व्यक्तिगत ट्रैकर रखें: योजना का नाम, आधिकारिक स्रोत, पात्रता नोट्स, आवश्यक दस्तावेज़, अंतिम तिथि और वर्तमान स्थिति। तारीख के साथ यह भी नोट करें कि आपने नोटिस कब जाँचा था। विस्तार की अफवाह पर निर्भर न रहें। अंतिम तिथि से पहले आवेदन करने का समय रखें, क्योंकि दस्तावेज़ सुधार और संस्थान सत्यापन में समय लग सकता है।
+Keep a simple personal tracker: scheme name, official source, eligibility notes, documents required, deadline and current status. Also note the date on which you checked the notice. Do not rely on rumours of an extension. Allow time to apply before the deadline, because document corrections and institution verification can take time.
 
-## दस्तावेज़ों को सही और पढ़ने योग्य रखें
+## Keep Documents Correct and Readable
 
-आवश्यक दस्तावेज़ योजना के अनुसार बदलेंगे। अंकपत्र, प्रवेश प्रमाण, आय प्रमाणपत्र, अधिवास प्रमाणपत्र या बैंक संबंधी प्रमाण माँगा जा सकता है, लेकिन हर योजना को सभी दस्तावेज़ चाहिए हों, यह न मानें। नोटिस की चेकलिस्ट का पालन करें। दस्तावेज़ की वैधता, जारीकर्ता प्राधिकरण और आवेदक विवरण जाँचना केवल फ़ाइल अपलोड करने से अधिक महत्वपूर्ण है।
+The documents required will vary by scheme. A mark sheet, proof of admission, income certificate, domicile certificate or bank-related proof may be asked for, but do not assume every scheme needs all of them. Follow the checklist in the notice. Checking a document's validity, issuing authority and applicant details matters more than simply uploading a file.
 
-- स्कैन में पूरा पृष्ठ और साफ़ टेक्स्ट दिखना चाहिए।
-- फ़ाइल प्रारूप और आकार पोर्टल की आवश्यकता के अनुसार रखें।
-- नाम, जन्म तिथि और कोर्स विवरण रिकॉर्ड से मिलाएँ।
-- अपलोड के बाद प्रीव्यू खोलकर सही दस्तावेज़ की पुष्टि करें।
+- The scan should show the full page and clear text.
+- Keep the file format and size in line with the portal's requirements.
+- Match your name, date of birth and course details against your records.
+- After uploading, open the preview and confirm it is the correct document.
 
-प्रमाणपत्र में गलती हो तो इमेज एडिटिंग से सुधार न करें। संबंधित जारीकर्ता प्राधिकरण की सुधार प्रक्रिया समझें। दस्तावेज़ों को साझा कंप्यूटर के डाउनलोड फ़ोल्डर में छोड़ना भी जोखिम है। काम समाप्त होने पर लॉगआउट करें और अपनी फ़ाइलें हटाएँ। संवेदनशील कागज़ात को AI चैट में अपलोड करने के बजाय निर्देश का अनामीकृत टेक्स्ट समझने के लिए उपयोग करें।
+If there is an error in a certificate, do not correct it with image editing. Understand the correction process of the relevant issuing authority. Leaving documents in the downloads folder of a shared computer is also a risk. Log out when you finish and remove your files. Instead of uploading sensitive papers to an AI chat, use it to understand an anonymised version of the instruction text.
 
-## फॉर्म जमा करने से पहले समीक्षा
+## Review Before Submitting the Form
 
-कोर्स का नाम, शैक्षणिक वर्ष, संस्थान चयन और बैंक जानकारी ध्यान से जाँचें। एक जैसे नाम वाले कॉलेज या कोर्स ड्रॉपडाउन में हो सकते हैं। किसी फ़ील्ड का अर्थ स्पष्ट न हो तो यादृच्छिक विकल्प चुनकर आगे न बढ़ें। कॉलेज कार्यालय या पोर्टल सहायता माध्यम को सटीक फ़ील्ड और समस्या बताएँ, लेकिन सार्वजनिक शिकायत में व्यक्तिगत पहचानकर्ता उजागर न करें।
+Check the course name, academic year, institution selection and bank information carefully. Colleges or courses with similar names can appear in a dropdown. If the meaning of a field is not clear, do not pick a random option and move on. Tell the college office or the portal support channel the exact field and problem, but do not expose personal identifiers in a public complaint.
 
-अंतिम जमा से पहले पूरा प्रीव्यू पढ़ें। ड्राफ्ट सहेजा गया और जमा किया गया स्थिति अलग हो सकती हैं। जमा पावती, आवेदन संदर्भ और संबंधित नोटिस की प्रति अपने निजी फ़ोल्डर में रखें। सुधार विंडो मिलेगी ही, यह मानकर गलती न छोड़ें। यदि जमा के बाद गलती दिखे, वर्तमान आधिकारिक सुधार प्रक्रिया देखें और समय पर सहायता माँगें।
+Read the full preview before final submission. A saved draft and a submitted application can be different states. Keep the submission receipt, application reference and a copy of the relevant notice in your private folder. Do not leave an error in place assuming a correction window will definitely be available. If you spot an error after submitting, look at the current official correction process and seek help in time.
 
-## ट्रैकिंग, सत्यापन और नवीनीकरण की दिनचर्या
+## A Routine for Tracking, Verification and Renewal
 
-आवेदन स्थिति नियमित रूप से आधिकारिक डैशबोर्ड पर देखें। लंबित सत्यापन का अर्थ तुरंत अस्वीकृति नहीं होता, लेकिन कोई कार्य माँगा गया हो तो उसे अनदेखा भी न करें। संस्थान से सत्यापन संबंधी प्रश्न हो तो पावती के साथ नामित कार्यालय से बात करें। आवेदन स्वीकृत, चयनित और भुगतान संसाधित जैसे लेबल का अर्थ पोर्टल के निर्देशों से समझें; इन्हें एक ही चरण न मानें।
+Check your application status regularly on the official dashboard. Pending verification does not mean immediate rejection, but do not ignore any action that is asked for either. If you have a verification question for your institution, speak to the designated office with your receipt. Understand labels such as application approved, selected and payment processed from the portal instructions; do not treat them as the same stage.
 
-नवीनीकरण के लिए अंक, उपस्थिति, कोर्स जारी रखना या अन्य शर्तें हो सकती हैं। वर्तमान नियम पढ़कर अगले चक्र के दस्तावेज़ संभालना शुरू करें। छात्रवृत्ति स्वीकृत होने से पहले उस धन को पुष्ट आय मानकर वित्तीय प्रतिबद्धता न करें। यदि आवेदन अस्वीकृत हो, कारण और उपलब्ध शिकायत प्रक्रिया देखें; दोबारा आवेदन करना अनुमत है या नहीं, यह भी योजना से ही पुष्टि होगा।
+Renewal can involve conditions on marks, attendance, continuing the course or other requirements. Read the current rules and start keeping documents ready for the next cycle. Do not make a financial commitment treating the money as confirmed income before the scholarship is approved. If an application is rejected, look at the reason and the grievance process available; whether applying again is permitted will also be confirmed by the scheme itself.
 
-## निष्कर्ष
+## Conclusion
 
-सही छात्रवृत्ति खोज का सूत्र है: अपनी प्रोफ़ाइल समझें, आधिकारिक योजना नोटिस पढ़ें, दस्तावेज़ मिलाएँ और जमा के बाद स्थिति ट्रैक करें। कोई राशि या अंतिम तिथि सार्वभौमिक नहीं होती। थोड़ा व्यवस्थित काम आवेदन को अधिक सटीक बना सकता है, लेकिन चयन का निर्णय हमेशा संबंधित योजना के नियमों और सत्यापन पर रहेगा।`,
+The formula for a sound scholarship search is: understand your profile, read the official scheme notice, match your documents and track your status after submitting. No amount or deadline is universal. A little organised work can make an application more accurate, but the selection decision will always rest on the relevant scheme's rules and verification.`,
   ),
   G(
-    "AI के साथ YouTube Shorts कैसे बनाएँ: आइडिया, स्क्रिप्ट, वॉइस-ओवर और अपलोड",
-    "YouTube Shorts के लिए संपूर्ण कार्यप्रवाह: आइडिया खोजना, हुक-पहले स्क्रिप्ट लिखना, वॉइस-ओवर रिकॉर्ड करना और सही तरीके से अपलोड करना।",
+    "How to Make YouTube Shorts with AI: Ideas, Scripts, Voice-Overs and Uploading",
+    "A complete YouTube Shorts workflow: finding ideas, writing hook-first scripts, recording a voice-over and uploading correctly.",
     "Technology",
     "2026-11-05",
     6,
-    `YouTube Shorts बनाना केवल किसी वीडियो को छोटा कर देना नहीं है। छोटे प्रारूप में दर्शक को जल्दी समझ आना चाहिए कि वीडियो किस बारे में है और उसे देखने से क्या उपयोगी मिलेगा। AI आइडिया और ड्राफ्ट में सहायता कर सकता है, लेकिन विषय की सच्चाई, प्रस्तुति और दर्शकों के प्रति जिम्मेदारी क्रिएटर की रहती है। हर स्वचालित ड्राफ्ट प्रकाशित करना अच्छी रणनीति नहीं होती।
+    `Making a YouTube Short is not simply a matter of shortening a video. In a short format, viewers should quickly understand what the video is about and what useful thing they will get from watching it. AI can help with ideas and drafts, but the truth of the subject, the presentation and the responsibility towards viewers remain the creator's. Publishing every automated draft is not a good strategy.
 
-इस गाइड में आइडिया से अपलोड तक एक व्यावहारिक कार्यप्रवाह है, बिना वायरल होने या कमाई के वादे के। Bharat AI Sathi के Creator Studio (/creator) और Shorts Agent (/shorts-agent) को कंटेंट कार्यप्रवाह के प्रासंगिक टूल्स के रूप में देख सकते हैं; जो विकल्प वास्तविक स्क्रीन पर उपलब्ध हों, उन्हीं के अनुसार काम करें। रिकॉर्डिंग, एडिटिंग, अधिकार और अंतिम अपलोड की आवश्यकताओं की अलग से जाँच करना आवश्यक है।
+This guide sets out a practical workflow from idea to upload, without any promise of going viral or earning money. You can look at Bharat AI Sathi's Creator Studio (/creator) and Shorts Agent (/shorts-agent) as relevant tools for a content workflow; work according to the options actually available on screen. Recording, editing, rights and final upload requirements still need to be checked separately.
 
-## दर्शक और एक स्पष्ट आइडिया चुनें
+## Choose an Audience and One Clear Idea
 
-सबके लिए वीडियो बनाने के बजाय एक विशिष्ट दर्शक सोचिए। जैसे पहली बार स्मार्टफोन उपयोग करने वाला, कॉलेज छात्र या स्थानीय दुकान मालिक। उस दर्शक की एक छोटी समस्या चुनें जिसे वीडियो में स्पष्ट रूप से संबोधित कर सकें। एक Short में पाँच असंबंधित सबक देने से संदेश कमजोर हो सकता है। शुरुआत में संकीर्ण विषय का लाभ यह है कि स्क्रिप्ट और विज़ुअल दोनों केंद्रित रहते हैं।
+Instead of making a video for everyone, picture a specific viewer: for example, someone using a smartphone for the first time, a college student or a local shop owner. Choose one small problem of that viewer's that you can address clearly in the video. Giving five unrelated lessons in one Short can weaken the message. The advantage of a narrow topic at the start is that both the script and the visuals stay focused.
 
-### AI से आइडिया कैसे माँगें
+### How to Ask AI for Ideas
 
-प्रॉम्प्ट में दर्शक, भाषा और सीमा लिखें: हिंदी बोलने वाले शुरुआती लोगों के लिए फोन गोपनीयता पर छोटे वीडियो आइडिया दो; हर आइडिया में एक व्यावहारिक कार्य हो और असत्यापित दावे न हों। आउटपुट को अंतिम संपादकीय निर्णय न समझें। देखें कौन-सा आइडिया आप प्रदर्शित कर सकते हैं और किस विषय पर आधिकारिक निर्देश सत्यापित करने पड़ेंगे। जो सुविधा आपने टेस्ट नहीं की, उसका आत्मविश्वासपूर्ण ट्यूटोरियल न बनाएँ।
+Write the audience, language and limits into your prompt: give me short video ideas on phone privacy for beginners; each idea should contain one practical action and no unverified claims. Do not treat the output as the final editorial decision. See which idea you can demonstrate and which topics will need official instructions verified. Do not make a confident tutorial about a feature you have not tested.
 
-- एक वीडियो में एक मुख्य प्रश्न का उत्तर रखें।
-- विषय के तथ्य और स्रोत अपने नोट्स में सहेजें।
-- संवेदनशील विषयों पर विशेषज्ञता की सीमा स्पष्ट रखें।
-- ट्रेंड को अपने दर्शकों के संदर्भ से मिलाएँ।
+- Keep the answer to one main question in one video.
+- Save the topic's facts and sources in your notes.
+- Keep the limits of your expertise clear on sensitive topics.
+- Match a trend to your audience's context.
 
-## स्क्रिप्ट का फ्रेमवर्क: शुरुआत, मूल्य, समापन
+## A Script Framework: Opening, Value, Closing
 
-शुरुआती पंक्ति दर्शक को विषय बताए, डराए या गुमराह न करे। आपका फोन हैक हो चुका है कहने के बजाय फोन अनुमतियाँ जाँचने का एक सरल तरीका बताना अधिक ईमानदार है। बीच में स्पष्ट चरण दें और समापन में कार्य या सारांश रखें। केवल अगला वीडियो देखने के दबाव के लिए आवश्यक जानकारी छिपाना दर्शक का विश्वास कम कर सकता है।
+The opening line should tell viewers the topic, not frighten or mislead them. Instead of saying "your phone has been hacked", explaining one simple way to check phone permissions is more honest. Give clear steps in the middle and keep an action or a summary for the closing. Hiding essential information only to pressure viewers into watching the next video can reduce their trust.
 
-### बोलने योग्य स्क्रिप्ट लिखें
+### Write a Script That Can Be Spoken
 
-AI से कह सकते हैं: इस ड्राफ्ट को स्वाभाविक Roman Hindi में छोटे बोले जाने वाले वाक्यों में बदलो; तथ्य, सीमाएँ और अर्थ वही रखो। फिर स्वयं ज़ोर से पढ़ें। जहाँ साँस टूट रही है या वाक्य कक्षा के निबंध जैसा लग रहा है, उसे सरल करें। शब्दों की निश्चित संख्या से अवधि न मानें; वास्तविक पढ़ने और विरामों के साथ रिकॉर्डिंग टेस्ट करें।
+You can ask AI to turn a draft into short, speakable sentences in natural spoken language, keeping the facts, limits and meaning the same. Then read it aloud yourself. Where your breath runs out, or a sentence sounds like a classroom essay, simplify it. Do not assume a duration from a fixed word count; test the recording with your actual reading and pauses.
 
-स्क्रिप्ट में विज़ुअल नोट्स अलग सोचिए। यदि पंक्ति है सेटिंग्स खोलिए, तो स्क्रीन पर संबंधित विकल्प दिखना चाहिए। इंटरफ़ेस डिवाइस और ऐप संस्करण के साथ बदल सकता है, इसलिए ट्यूटोरियल का दायरा बताएँ। बैंक बैलेंस, नोटिफिकेशन, संपर्क नाम और व्यक्तिगत फ़ोटो जैसे विवरण स्क्रीन रिकॉर्डिंग में अनजाने में आ सकते हैं; रिकॉर्ड करने से पहले गोपनीयता जाँच करें।
+Think about visual notes in the script separately. If a line says "open Settings", the relevant option should be visible on screen. Interfaces can change with the device and app version, so state the scope of the tutorial. Details such as a bank balance, notifications, contact names and personal photos can appear in a screen recording without you noticing; do a privacy check before recording.
 
-## वॉइस-ओवर और ऑडियो का जिम्मेदार उपयोग
+## Responsible Use of Voice-Overs and Audio
 
-अपनी आवाज़ रिकॉर्ड करना सीधा विकल्प है। शांत कोना, स्थिर माइक्रोफोन दूरी और स्पष्ट उच्चारण महंगे सेटअप से पहले आते हैं। वाक्य गलत हो तो पूरी रिकॉर्डिंग छोड़ने के बजाय साफ़ दोबारा रिकॉर्डिंग ले सकते हैं। पृष्ठभूमि शोर सुनने के लिए हेडफ़ोन पर प्रीव्यू करें। अत्यधिक प्रोसेसिंग से आवाज़ अस्वाभाविक लगे तो सरल रिकॉर्डिंग अधिक अच्छी हो सकती है।
+Recording your own voice is a straightforward option. A quiet corner, a steady microphone distance and clear pronunciation come before an expensive setup. If a sentence goes wrong, you can take a clean re-recording instead of discarding the whole recording. Preview on headphones to listen for background noise. If excessive processing makes the voice sound unnatural, a simpler recording can be better.
 
-### AI वॉइस के अधिकार और सहमति
+### Rights and Consent for AI Voices
 
-AI वॉइस उपयोग करते समय प्रदाता की लाइसेंस शर्तें और अनुमत उपयोग पढ़ें। किसी सेलिब्रिटी, सहकर्मी या परिवार के सदस्य की आवाज़ बिना अनुमति नकल करके भ्रामक कंटेंट न बनाएँ। सिंथेटिक वॉइस को वास्तविक व्यक्ति का वास्तविक कथन बताना गलत प्रभाव दे सकता है। YouTube की वर्तमान परिवर्तित या सिंथेटिक कंटेंट प्रकटीकरण आवश्यकताओं की जाँच करें, विशेषकर यथार्थवादी प्रस्तुति वाले संवेदनशील मामलों में।
+When using an AI voice, read the provider's licence terms and permitted uses. Do not copy the voice of a celebrity, colleague or family member without permission to create misleading content. Presenting a synthetic voice as a real person's real statement can create a false impression. Check YouTube's current disclosure requirements for altered or synthetic content, especially in sensitive cases with a realistic presentation.
 
-संगीत के लिए भी अनुमति आवश्यक है। इंटरनेट पर मिलने वाला ऑडियो स्वचालित रूप से मुफ़्त-उपयोग योग्य नहीं होता। YouTube के उपलब्ध संगीत विकल्प और उनकी वर्तमान उपयोग शर्तें देखें; दूसरे प्लेटफ़ॉर्म का लाइसेंस प्राप्त ट्रैक डाउनलोड करके यहाँ पुनः उपयोग करना स्वचालित रूप से अनुमत नहीं है। पृष्ठभूमि संगीत इतना तेज़ न रखें कि भाषण समझ ही न आए। सुलभता के लिए स्पष्ट आवाज़ और सटीक कैप्शन उपयोगी होते हैं।
+Music needs permission too. Audio found on the internet is not automatically free to use. Look at the music options available on YouTube and their current terms of use; downloading a licensed track from another platform and reusing it here is not automatically permitted. Do not keep background music so loud that the speech cannot be understood. A clear voice and accurate captions are useful for accessibility.
 
-## विज़ुअल, कैप्शन और एडिटिंग
+## Visuals, Captions and Editing
 
-वीडियो को वर्टिकल देखने के लिए बनाएँ और वर्तमान Shorts आवश्यकताओं की पुष्टि YouTube Help पर करें। महत्वपूर्ण टेक्स्ट स्क्रीन के बिल्कुल किनारे या इंटरफ़ेस नियंत्रणों के नीचे न रखें। फोन पर प्रीव्यू करके पठनीयता देखें। छोटे फ़ॉन्ट में बहुत सारी जानकारी दिखाना शैक्षणिक लग सकता है, लेकिन दर्शक के पास उसे पढ़ने का समय नहीं होता।
+Make the video for vertical viewing and confirm the current Shorts requirements on YouTube Help. Do not place important text right at the edge of the screen or underneath interface controls. Preview on a phone to check readability. Showing a lot of information in a small font can look educational, but viewers do not have time to read it.
 
-- हर दृश्य को स्क्रिप्ट के संबंधित बिंदु से जोड़ें।
-- कैप्शन में नाम, संख्या और नकारात्मक शब्द दोबारा जाँचें।
-- आकर्षक ट्रांज़िशन को स्पष्टीकरण पर हावी न होने दें।
-- अंतिम एक्सपोर्ट का ऑडियो और टेक्स्ट सिंक अवश्य देखें।
+- Connect every scene to the relevant point in the script.
+- Recheck names, numbers and negative words in the captions.
+- Do not let an attractive transition dominate the explanation.
+- Always check the audio and text sync of the final export.
 
-AI-जनित छवि को वास्तविक घटना की दस्तावेज़ी फ़ोटो जैसा प्रस्तुत न करें। स्टॉक फुटेज और जनित विज़ुअल का लाइसेंस समझें, और आवश्यक श्रेय हो तो उसका पालन करें। दूसरे क्रिएटर की क्लिप का छोटा हिस्सा उपयोग करना अपने आप अनुमति नहीं बन जाता। अधिकार स्पष्ट न हों तो मूल फुटेज, सरल आरेख या अपनी स्क्रीन प्रदर्शन अधिक प्रबंधनीय विकल्प हो सकते हैं।
+Do not present an AI-generated image as a documentary photo of a real event. Understand the licence for stock footage and generated visuals, and follow any required credit. Using a small part of another creator's clip does not by itself become permission. If the rights are not clear, original footage, a simple diagram or a demonstration on your own screen can be more manageable options.
 
-## अपलोड से पहले संपादकीय समीक्षा
+## Editorial Review Before Uploading
 
-प्रकाशित करने से पहले वीडियो को दर्शक की तरह देखें: क्या शीर्षक और कंटेंट एक ही वादा कर रहे हैं? क्या प्रदर्शन सच में काम करता है? क्या कोई निजी जानकारी दिखाई दे रही है? यदि स्वास्थ्य, वित्त या सरकारी प्रक्रिया समझा रहे हैं, तो स्रोत और सीमाएँ दोबारा जाँचें। छोटा प्रारूप तथ्यात्मक जिम्मेदारी को कम नहीं करता; कभी-कभी संदर्भ छूटने का जोखिम और बढ़ जाता है।
+Before publishing, watch the video as a viewer: are the title and the content making the same promise? Does the demonstration actually work? Is any private information visible? If you are explaining health, finance or a government process, recheck your sources and limits. A short format does not reduce factual responsibility; sometimes the risk of context being lost increases.
 
-YouTube Studio में अपलोड के समय वर्तमान दर्शक सेटिंग्स, कंटेंट घोषणाएँ और लागू प्रकटीकरण विकल्प ध्यान से भरें। शीर्षक स्पष्ट रखें; असंबंधित लोकप्रिय कीवर्ड भरना उपयोगी खोज का विकल्प नहीं है। विवरण में प्रासंगिक संदर्भ दें। बच्चों से संबंधित दर्शक सेटिंग्स को वृद्धि की तरकीब की तरह न चुनें; कंटेंट की प्रकृति और वर्तमान प्लेटफ़ॉर्म मार्गदर्शन के अनुसार सटीक विकल्प चुनें।
+When uploading in YouTube Studio, fill in the current audience settings, content declarations and applicable disclosure options carefully. Keep the title clear; stuffing in unrelated popular keywords is not a substitute for useful discovery. Give relevant context in the description. Do not choose audience settings related to children as a growth trick; choose the accurate option according to the nature of the content and current platform guidance.
 
-## प्रकाशन के बाद सीखने का चक्र
+## A Learning Cycle After Publishing
 
-वीडियो लाइव होने के बाद केवल व्यू संख्या देखकर गुणवत्ता तय न करें। उपलब्ध एनालिटिक्स में दर्शक प्रतिक्रिया और दर्शक प्रतिधारण जैसे संकेत देखें, लेकिन छोटे नमूने से बड़ा निष्कर्ष न निकालें। एक वीडियो का परिणाम समय, विषय और वितरण से भी बदल सकता है। अगली बार केवल एक चीज बदलना, जैसे शुरुआत की स्पष्टता, सीखने को प्रबंधनीय रखता है।
+After a video goes live, do not judge its quality only by the view count. Look at signals such as viewer response and audience retention in the analytics available, but do not draw a big conclusion from a small sample. One video's result can also change with timing, topic and distribution. Changing only one thing next time, such as the clarity of the opening, keeps learning manageable.
 
-टिप्पणियों में वास्तविक प्रश्नों को अगले विषय का इनपुट बना सकते हैं। गलती पकड़ी जाए तो सत्यापित करके उचित सुधार करें; हटाकर चुप रहना हर स्थिति में सर्वोत्तम प्रतिक्रिया नहीं है। नियमित कार्यक्रम अपनी क्षमता के अनुसार रखें, ताकि शोध और समीक्षा के बिना जल्दबाज़ी वाले वीडियो न निकलें। AI से आउटपुट बढ़ाना आसान है, लेकिन हर प्रकाशित कृति की जिम्मेदारी आपकी है।
+Genuine questions in the comments can become input for your next topic. If an error is caught, verify it and make an appropriate correction; deleting it and staying silent is not the best response in every situation. Keep a regular schedule in line with your capacity, so that rushed videos do not go out without research and review. It is easy to increase output with AI, but the responsibility for every published piece is yours.
 
-## निष्कर्ष
+## Conclusion
 
-उपयोगी Shorts के लिए स्पष्ट दर्शक, सत्यापित आइडिया, बोलने योग्य स्क्रिप्ट और पठनीय एडिटिंग पर ध्यान दें। AI को ड्राफ्टिंग और योजना में सहायक रखें, अंतिम अधिकारी नहीं। अधिकार, सहमति, गोपनीयता और अपलोड सेटिंग्स जाँचकर प्रकाशित करें; फिर दर्शकों की प्रतिक्रिया से सीखें, बिना व्यू या आय की गारंटी माने।`,
+For useful Shorts, focus on a clear audience, a verified idea, a speakable script and readable editing. Keep AI as a helper in drafting and planning, not the final authority. Publish after checking rights, consent, privacy and upload settings; then learn from viewer response, without assuming any guarantee of views or income.`,
   ),
   G(
-    "AI टूल्स का उपयोग करते समय अपना डेटा सुरक्षित कैसे रखें: गोपनीयता के 10 नियम",
-    "AI टूल्स के लिए दस सरल गोपनीयता नियम: क्या कभी पेस्ट न करें, व्यक्तिगत विवरण कैसे हटाएँ और किसी टूल पर भरोसा करने से पहले उसे कैसे जाँचें।",
+    "How to Keep Your Data Safe When Using AI Tools: 10 Privacy Rules",
+    "Ten simple privacy rules for AI tools: what never to paste, how to remove personal details, and how to check a tool before trusting it.",
     "Cyber Security",
     "2026-11-04",
     6,
-    `AI टूल को संदेश भेजना आसान है, लेकिन जो जानकारी आप पेस्ट कर रहे हैं वह कभी व्यक्तिगत, वित्तीय या किसी और की गोपनीय जानकारी भी हो सकती है। हर सेवा डेटा को एक जैसा संभाल नहीं करती। भंडारण, समीक्षा, प्रशिक्षण और हटाने के नियम प्रदाता, उत्पाद और सेटिंग्स के अनुसार अलग हो सकते हैं। इसलिए गोपनीयता का पहला चरण गति कम करके इनपुट को देखना है।
+    `Sending a message to an AI tool is easy, but the information you are pasting can sometimes be personal, financial or someone else's confidential information. Not every service handles data in the same way. Rules on storage, review, training and deletion can differ by provider, product and settings. The first step in privacy is therefore to slow down and look at your input.
 
-ये दस नियम रोज़मर्रा के उपयोग के लिए हैं, किसी टूल को पूरी तरह जोखिम-मुक्त बताने के लिए नहीं। Bharat AI Sathi का AI Chat (/chat) हो या कोई दूसरी सेवा, वर्तमान गोपनीयता नीति और उपलब्ध नियंत्रण स्वयं जाँचें। संवेदनशील काम के लिए केवल सुविधाजनक इंटरफ़ेस देखकर निर्णय न लें। आपके नियोक्ता, स्कूल या क्लाइंट के डेटा नियम भी व्यक्तिगत पसंद से अधिक प्रतिबंधात्मक हो सकते हैं।
+These ten rules are for everyday use, not for calling any tool completely risk-free. Whether it is Bharat AI Sathi's AI Chat (/chat) or another service, check the current privacy policy and the controls available for yourself. For sensitive work, do not decide by looking only at a convenient interface. Your employer, school or client's data rules can also be more restrictive than your personal preference.
 
-## नियम 1: केवल आवश्यक जानकारी दें
+## Rule 1: Give Only the Information Needed
 
-प्रॉम्प्ट लिखने से पहले पूछें: इस उत्तर के लिए मॉडल को क्या जानना आवश्यक है? छुट्टी आवेदन का ड्राफ्ट बनवाने के लिए पूरी चिकित्सा रिपोर्ट या कर्मचारी डेटाबेस देना आवश्यक नहीं है। सामान्य स्थिति, आवश्यक लहजा और आउटपुट प्रारूप पर्याप्त हो सकते हैं। **डेटा न्यूनतमकरण** का सीधा अर्थ है काम जितनी जानकारी माँगता है, उतनी ही साझा करना, पूरी फ़ाइल नहीं।
+Before writing a prompt, ask: what does the model need to know for this answer? To draft a leave application, there is no need to provide a full medical report or an employee database. The general situation, the tone required and the output format can be enough. **Data minimisation** simply means sharing only as much information as the task asks for, not the whole file.
 
-### प्लेसहोल्डर का व्यावहारिक उपयोग
+### Practical Use of Placeholders
 
-नाम के स्थान पर Customer A, पते के स्थान पर City B और खाता संख्या के स्थान पर ACCOUNT लिख सकते हैं। लेकिन केवल नाम हटाने से अनामता की गारंटी नहीं होती। दुर्लभ नौकरी शीर्षक, सटीक घटना तिथि और छोटे शहर का संयोजन भी किसी को पहचान सकता है। उदाहरण को इतना सामान्य करें कि उत्तर उपयोगी रहे, पर व्यक्ति की पहचान आवश्यकता के बिना न खुले।
+You can write Customer A in place of a name, City B in place of an address and ACCOUNT in place of an account number. But removing the name alone does not guarantee anonymity. A combination of a rare job title, an exact event date and a small town can also identify someone. Generalise the example enough that the answer stays useful, but a person's identity is not revealed without need.
 
-## नियम 2: Aadhaar, PAN और बैंकिंग विवरण पेस्ट न करें
+## Rule 2: Do Not Paste Aadhaar, PAN or Banking Details
 
-सामान्य-उद्देश्य AI चैट में Aadhaar संख्या, PAN, पूर्ण बैंक खाता विवरण, कार्ड संख्या, CVV, UPI PIN या नेटबैंकिंग क्रेडेंशियल साझा न करें। फॉर्म का अर्थ समझना हो तो फ़ील्ड का नाम और सामान्य प्रश्न पूछें। पहचान सत्यापन के लिए जो जानकारी आधिकारिक सेवा को चाहिए, वह उसकी सत्यापित प्रक्रिया में ही दें; AI सहायक को बीच का सत्यापन काउंटर न बनाएँ।
+Do not share an Aadhaar number, PAN, full bank account details, card number, CVV, UPI PIN or net banking credentials in a general-purpose AI chat. If you need to understand a form, ask about the field name and a general question. Give information that an official service needs for identity verification only within its verified process; do not turn an AI assistant into an intermediary verification counter.
 
-दस्तावेज़ में जानकारी छिपाते समय केवल टेक्स्ट पर पारदर्शी बॉक्स रख देना पर्याप्त नहीं हो सकता। नीचे के टेक्स्ट, मेटाडेटा, QR कोड या अन्य दिखाई देने वाले विवरणों से जानकारी बच सकती है। सबसे सुरक्षित व्यावहारिक विकल्प अक्सर दस्तावेज़ अपलोड न करके गैर-संवेदनशील प्रश्न टाइप करना होता है। किसी और के पहचान दस्तावेज़ तो उनकी अनुमति के बिना बिल्कुल साझा न करें।
+When hiding information in a document, placing a transparent box over the text may not be enough. Information can survive in the text underneath, metadata, a QR code or other visible details. The safest practical option is often not to upload the document at all, and instead type a non-sensitive question. Never share someone else's identity documents without their permission.
 
-## नियम 3: OTP और पासवर्ड कभी साझा न करें
+## Rule 3: Never Share an OTP or Password
 
-OTP, रिकवरी कोड और पासवर्ड किसी चैट, सहायता संदेश या AI एजेंट को न दें। यदि स्क्रीन पर कोई सहायक कहे कि खाता जोड़ने के लिए OTP यहाँ पेस्ट करो, तो रुककर आधिकारिक प्रमाणीकरण प्रक्रिया सत्यापित करें। पासवर्ड या एक्सेस टोकन गलती से साझा हो गया हो तो उसे उजागर समझकर संबंधित सेवा पर बदलें या रद्द करें; केवल संदेश हटाना पर्याप्त नहीं है।
+Do not give an OTP, recovery code or password to any chat, support message or AI agent. If an assistant on screen says to paste an OTP here to connect an account, stop and verify the official authentication process. If a password or access token has been shared by mistake, treat it as exposed and change or revoke it on the relevant service; deleting the message alone is not enough.
 
-### तकनीकी रहस्य भी व्यक्तिगत रहस्य हैं
+### Technical Secrets Are Personal Secrets Too
 
-डेवलपर्स के लिए API keys, डेटाबेस URLs, निजी प्रमाणपत्र और सेशन कुकीज़ भी संवेदनशील हैं। डीबगिंग के लिए त्रुटि साझा करते समय लॉग्स की जाँच करें। उनमें ईमेल, टोकन या ग्राहक रिकॉर्ड आ सकते हैं। डमी मान उपयोग करें और न्यूनतम पुनरुत्पादनीय उदाहरण बनाएँ। मॉडल को रहस्य छिपा रखने का निर्देश देना रहस्य अपलोड न करने का विकल्प नहीं है।
+For developers, API keys, database URLs, private certificates and session cookies are also sensitive. Check logs when sharing an error for debugging. They can contain email addresses, tokens or customer records. Use dummy values and create a minimal reproducible example. Telling a model to keep a secret hidden is not a substitute for not uploading the secret.
 
-## नियम 4: गोपनीयता नीति और सेटिंग्स पढ़ें
+## Rule 4: Read the Privacy Policy and Settings
 
-सेवा की वर्तमान नीति में देखें कि प्रॉम्प्ट कैसे उपयोग होते हैं, कितने समय तक रखे जा सकते हैं और हटाने की प्रक्रिया क्या है। प्रशिक्षण ऑप्ट-आउट, अस्थायी चैट या इतिहास नियंत्रण जैसे विकल्प हों तो उनका वास्तविक दायरा समझें। हर सेटिंग का नाम और प्रभाव अलग हो सकता है। एक उत्पाद के बिज़नेस प्लान की नीति को उसके व्यक्तिगत खाते पर स्वचालित रूप से लागू न मानें।
+Look in the service's current policy at how prompts are used, how long they can be kept and what the deletion process is. If there are options such as a training opt-out, temporary chat or history controls, understand their actual scope. Every setting's name and effect can be different. Do not assume that a product's business plan policy automatically applies to its personal account.
 
-इतिहास बंद होने का अर्थ शून्य प्रतिधारण आवश्यक नहीं है, और प्रशिक्षण ऑप्ट-आउट का अर्थ हर प्रकार की प्रोसेसिंग बंद होना भी आवश्यक नहीं है। नीति स्पष्ट न हो तो अत्यधिक संवेदनशील जानकारी के लिए सेवा उपयोग न करना उचित निर्णय है। वेबसाइट पर पैडलॉक कनेक्शन एन्क्रिप्शन का संकेत है; वह प्रदाता की पूरी गोपनीयता प्रथा या व्यावसायिक पहचान की गारंटी नहीं देता।
+History being turned off does not necessarily mean zero retention, and a training opt-out does not necessarily mean every kind of processing stops. If the policy is not clear, not using the service for highly sensitive information is a reasonable decision. A padlock on a website indicates connection encryption; it does not guarantee the provider's full privacy practice or business identity.
 
-## नियम 5: नकली AI ऐप्स और फ़िशिंग से बचें
+## Rule 5: Avoid Fake AI Apps and Phishing
 
-लोकप्रिय AI टूल के नाम से क्लोन वेबसाइट, नकली विज्ञापन या संदेश आ सकता है। आधिकारिक स्रोत से डोमेन और ऐप प्रकाशक सत्यापित करें। मुफ़्त प्रीमियम एक्सेस, तत्काल खाता बंद या तुरंत रिफंड के नाम पर लॉगिन माँगना चेतावनी संकेत हो सकता है। खोज परिणाम में ऊपर आना प्रामाणिकता का प्रमाण नहीं है। अज्ञात APK या अनौपचारिक ब्राउज़र एक्सटेंशन इंस्टॉल करने से पहले अतिरिक्त सावधानी रखें।
+A clone website, fake advertisement or message can arrive using the name of a popular AI tool. Verify the domain and app publisher from an official source. Asking you to log in in the name of free premium access, an immediate account closure or an instant refund can be a warning sign. Appearing at the top of search results is not proof of authenticity. Take extra care before installing an unknown APK or an unofficial browser extension.
 
-- लिंक खोलने से पहले भेजने वाले और डोमेन की जाँच करें।
-- पासवर्ड मैनेजर की डोमेन असंगति चेतावनी अनदेखा न करें।
-- सहायता के नाम पर रिमोट स्क्रीन एक्सेस न दें।
-- संदिग्ध डाउनलोड को इंस्टॉल करके टेस्ट न करें।
+- Check the sender and the domain before opening a link.
+- Do not ignore a password manager's domain mismatch warning.
+- Do not give remote screen access in the name of support.
+- Do not install a suspicious download to test it.
 
-## नियम 6: अनुमतियाँ और जुड़े खाते सीमित करें
+## Rule 6: Limit Permissions and Connected Accounts
 
-AI ऐप को माइक्रोफोन, कैमरा, संपर्क, भंडारण या ईमेल एक्सेस देने से पहले उद्देश्य समझें। एक सुविधा के लिए अनुमति उपयोगी हो सकती है, पर हर अनुमति स्थायी रूप से चालू रखना आवश्यक नहीं है। जुड़े खातों में माँगा गया एक्सेस दायरा पढ़ें। ईमेल सारांश के लिए व्यापक मेलबॉक्स एक्सेस देना गोपनीयता निर्णय है, केवल सुविधाजनक बटन क्लिक नहीं। काम के बाद अप्रयुक्त कनेक्शन रद्द करें।
+Before giving an AI app access to your microphone, camera, contacts, storage or email, understand the purpose. A permission can be useful for one feature, but there is no need to keep every permission turned on permanently. Read the access scope requested for connected accounts. Giving broad mailbox access for email summaries is a privacy decision, not just a convenient button click. Revoke unused connections after the work is done.
 
-### साझा डिवाइस पर अतिरिक्त सावधानी
+### Extra Care on a Shared Device
 
-साइबर कैफ़े, कार्यालय रिसेप्शन या पारिवारिक कंप्यूटर पर खाता लॉगिन करना अतिरिक्त जोखिम लाता है। पासवर्ड सहेजें नहीं, काम के बाद लॉगआउट करें और डाउनलोड की गई फ़ाइलें जाँचें। निजी ब्राउज़िंग स्थानीय ब्राउज़िंग निशान कुछ हद तक सीमित करता है, लेकिन प्रदाता, नेटवर्क या डिवाइस निगरानी से अदृश्य नहीं बनाता। संवेदनशील दस्तावेज़ों के लिए विश्वसनीय डिवाइस और स्वीकृत प्रक्रिया चुनें।
+Logging into an account at a cyber cafe, an office reception or on a family computer carries extra risk. Do not save the password, log out after the work and check downloaded files. Private browsing limits local browsing traces to some extent, but it does not make you invisible to the provider, the network or device monitoring. For sensitive documents, choose a trusted device and an approved process.
 
-## नियम 7: क्लाइंट, कार्यालय और बच्चों का डेटा बचाएँ
+## Rule 7: Protect Client, Office and Children's Data
 
-ग्राहक सूचियाँ, कर्मचारी वेतन, अप्रकाशित व्यावसायिक योजनाएँ और छात्र रिकॉर्ड अपने व्यक्तिगत AI खाते में पेस्ट न करें। संगठन के स्वीकृत टूल और डेटा-हैंडलिंग नियम का पालन करें। अनुमति मिलने पर भी न्यूनतम आवश्यक जानकारी साझा करें। बच्चों की फ़ोटो, स्कूल विवरण, स्थान और स्वास्थ्य जानकारी के साथ अतिरिक्त सावधानी रखें; मनोरंजक AI आउटपुट के लिए उनकी गोपनीयता त्यागना आवश्यक नहीं है।
+Do not paste customer lists, employee salaries, unpublished business plans or student records into your personal AI account. Follow your organisation's approved tools and data-handling rules. Even with permission, share only the minimum information needed. Take extra care with children's photos, school details, location and health information; there is no need to sacrifice their privacy for an entertaining AI output.
 
-## नियम 8: AI के लिंक और निर्देश सत्यापित करें
+## Rule 8: Verify AI Links and Instructions
 
-AI का दिया लिंक या सहायक लगने वाला निर्देश स्वचालित रूप से सुरक्षित नहीं होता। बाहरी दस्तावेज़ों और वेबपृष्ठों में दुर्भावनापूर्ण निर्देश भी हो सकते हैं। किसी टूल को भुगतान, फ़ाइल हटाने या खाता बदलने का एक्सेस हो तो कार्य से पहले गंतव्य और दायरा समीक्षा करें। अज्ञात कमांड कॉपी करके चलाना, या सुझाई गई वेबसाइट पर क्रेडेंशियल दर्ज करना, बिना सत्यापन के टालें।
+A link given by AI, or an instruction that seems helpful, is not automatically safe. External documents and web pages can also contain malicious instructions. If a tool has access to make a payment, delete a file or change an account, review the destination and scope before the action. Avoid copying and running an unknown command, or entering credentials on a suggested website, without verification.
 
-## नियम 9: खाता और डिवाइस सुरक्षा बनाए रखें
+## Rule 9: Maintain Account and Device Security
 
-अद्वितीय पासवर्ड, समर्थित बहु-कारक प्रमाणीकरण और अद्यतन डिवाइस बुनियादी सुरक्षाएँ हैं। रिकवरी ईमेल का एक्सेस सुरक्षित रखें और लॉगिन अलर्ट की समीक्षा करें। एक्सटेंशन और ऐप सूची में जो उपयोग नहीं होता उसे हटा दें। सार्वजनिक रूप से साझा चैट लिंक की भी जाँच करें; बातचीत साझा करने से पहले निजी विवरण हटाएँ। साझा करने योग्य होना और सार्वजनिक करना सुरक्षित होना एक बात नहीं है।
+Unique passwords, supported multi-factor authentication and updated devices are basic protections. Keep access to your recovery email secure and review login alerts. Remove extensions and apps you do not use from your lists. Also check publicly shared chat links; remove private details before sharing a conversation. Being shareable and being safe to make public are not the same thing.
 
-## नियम 10: गलती हो तो जल्दी कार्य करें
+## Rule 10: Act Quickly If a Mistake Happens
 
-संवेदनशील जानकारी साझा हो गई हो तो पहले पहचानें क्या उजागर हुआ। पासवर्ड बदलें, टोकन रद्द करें, संदिग्ध सेशन लॉगआउट करें और संबंधित प्रदाता से संपर्क करें। बैंकिंग धोखाधड़ी का संदेह हो तो बैंक के आधिकारिक माध्यम पर तुरंत रिपोर्ट करें; भारत में साइबर अपराध रिपोर्टिंग के लिए 1930 और National Cyber Crime Reporting Portal प्रासंगिक माध्यम हैं। प्रमाण संभालें, लेकिन सार्वजनिक पोस्ट में रहस्य दोबारा उजागर न करें।
+If sensitive information has been shared, first identify what was exposed. Change passwords, revoke tokens, log out suspicious sessions and contact the relevant provider. If you suspect banking fraud, report it immediately through the bank's official channel; in India, 1930 and the National Cyber Crime Reporting Portal are relevant channels for cyber crime reporting. Preserve evidence, but do not expose the secret again in a public post.
 
-## निष्कर्ष
+## Conclusion
 
-AI गोपनीयता का व्यावहारिक नियम है: कम डेटा दें, आधिकारिक सेवा सत्यापित करें और संवेदनशील कार्यों पर रुककर समीक्षा करें। सेटिंग्स उपयोगी हैं, पर पूर्ण सुरक्षा का वादा नहीं। Aadhaar, PAN, बैंकिंग रहस्य और OTP को सामान्य चैट से दूर रखना, अनुमतियाँ सीमित करना और उजागर होने पर जल्दी कार्य करना अच्छी दैनिक आदतें हैं।`,
+The practical rule for AI privacy is: give less data, verify the official service and stop to review sensitive actions. Settings are useful, but they are not a promise of complete security. Keeping Aadhaar, PAN, banking secrets and OTPs away from general chat, limiting permissions and acting quickly when something is exposed are good daily habits.`,
   ),
   G(
-    "WhatsApp और सोशल मीडिया पर छोटी दुकानों के लिए त्योहार मार्केटिंग",
-    "छोटी दुकानें ग्राहकों को स्पैम किए बिना WhatsApp और सोशल मीडिया पर त्योहार पोस्टर, ऑफ़र और ग्राहक उत्तरों की योजना कैसे बनाएँ।",
+    "Festival Marketing for Small Shops on WhatsApp and Social Media",
+    "How small shops can plan festival posters, offers and customer replies on WhatsApp and social media without spamming customers.",
     "Productivity",
     "2026-11-03",
     6,
-    `त्योहार के मौसम में छोटी दुकान के पास काम बहुत होता है: स्टॉक देखना, ग्राहकों को उत्तर देना, पैकेजिंग करना और ऑर्डर संभालना। मार्केटिंग तब उपयोगी होती है जब वह इसी वास्तविक क्षमता के साथ चले। आकर्षक पोस्टर बनाना अच्छा प्रारंभ है, लेकिन यदि उसमें दिखाया गया सामान उपलब्ध नहीं है या ऑफ़र की शर्त स्पष्ट नहीं है, तो ग्राहक का विश्वास कम हो सकता है।
+    `During the festival season, a small shop has a great deal of work: checking stock, replying to customers, packing and handling orders. Marketing is useful when it runs alongside this real capacity. Making an attractive poster is a good start, but if the goods shown in it are not available, or the offer's conditions are not clear, customer trust can fall.
 
-इस गाइड का उद्देश्य WhatsApp और सोशल मीडिया पर एक प्रबंधनीय, ईमानदार अभियान बनाना है, बिक्री की गारंटी देना नहीं। Bharat AI Sathi का Poster Maker (/poster-maker) प्रासंगिक रचनात्मक टूल हो सकता है; उपलब्ध विकल्प देखकर उपयोग करें। AI Chat (/chat) से सामान्य संदेश ड्राफ्ट पर काम कर सकते हैं, लेकिन ग्राहक की व्यक्तिगत जानकारी पेस्ट किए बिना। अंतिम मूल्य, स्टॉक और वादे दुकानदार को स्वयं सत्यापित करने होंगे।
+The purpose of this guide is to build a manageable, honest campaign on WhatsApp and social media, not to guarantee sales. Bharat AI Sathi's Poster Maker (/poster-maker) can be a relevant creative tool; check the options available and use them accordingly. You can work on a general message draft with AI Chat (/chat), but without pasting a customer's personal information. The shopkeeper will have to verify final prices, stock and promises personally.
 
-## पहले स्टॉक, क्षमता और ग्राहक को समझें
+## Understand Stock, Capacity and Customers First
 
-प्रचार शुरू करने से पहले तय करें कि आप क्या जिम्मेदारी से पूरा कर सकते हैं। कौन-से उत्पाद तैयार हैं, किस सामान को मँगवाना पड़ेगा और पैकेजिंग में कितना समय लगता है, यह लिखें। यदि कर्मचारी कम हैं तो सीमित उत्पाद श्रेणी का प्रचार करना बेहतर हो सकता है। बहुत पूछताछ आने पर उत्तर और डिलीवरी संभाल न पाना मार्केटिंग का संचालन जोखिम है।
+Before starting promotion, decide what you can responsibly fulfil. Write down which products are ready, which goods will need to be ordered and how long packing takes. If you have few staff, promoting a limited product range can be better. Being unable to handle replies and delivery when many enquiries arrive is an operational risk of marketing.
 
-### अभियान का एक स्पष्ट उद्देश्य
+### One Clear Campaign Objective
 
-आपका उद्देश्य आस-पास के खरीदारों को नया स्टॉक दिखाना, मौजूदा ग्राहकों को समय बताना या त्योहार उपहार विकल्प समझाना हो सकता है। सभी उद्देश्यों को एक पोस्टर में भरने की आवश्यकता नहीं है। एक सरल लक्ष्य चुनें और उसके लिए स्पष्ट जानकारी दें। जैसे उपहार संग्रह के लिए उत्पाद प्रकार, मूल्य श्रेणी यदि अंतिम हो, ऑर्डर प्रक्रिया और पिकअप उपलब्धता प्रासंगिक होंगी।
+Your objective could be showing new stock to nearby buyers, telling existing customers your timings, or explaining festival gift options. There is no need to fill every objective into one poster. Choose one simple goal and give clear information for it. For a gift collection, for example, the product types, price range if it is final, the ordering process and pickup availability will be relevant.
 
-- प्रचार होने वाले उत्पादों का वर्तमान स्टॉक जाँचें।
-- मूल्य और पैकेजिंग लागत की आंतरिक सूची बनाएँ।
-- पिकअप, डिलीवरी और भुगतान प्रक्रिया पहले तय करें।
-- पूछताछ का उत्तर देने वाला व्यक्ति तय करें।
+- Check the current stock of the products being promoted.
+- Make an internal list of prices and packing costs.
+- Decide the pickup, delivery and payment process in advance.
+- Decide who will reply to enquiries.
 
-## ऑफ़र ऐसा हो जो ग्राहक समझ सके
+## Make an Offer Customers Can Understand
 
-छूट, बंडल या मुफ़्त पैकेजिंग तभी विज्ञापित करें जब आप शर्तें स्पष्ट रख सकते हैं। शुरुआती मूल्य हो तो बताएँ कि वह किस सामान या वैरिएंट पर लागू होता है। Up to लिखने से हर उत्पाद पर अधिकतम छूट समझने का जोखिम होता है; संबंधित शर्तें साफ़ लिखें। पुराना मूल्य कृत्रिम रूप से बढ़ाकर छूट दिखाना ग्राहक को गुमराह कर सकता है और विश्वास को नुकसान पहुँचाता है।
+Advertise a discount, bundle or free packing only when you can keep the conditions clear. If there is a starting price, state which goods or variant it applies to. Writing "up to" carries the risk that customers understand the maximum discount to apply to every product; write the relevant conditions clearly. Artificially raising an old price to show a discount can mislead customers and damages trust.
 
-### ऑफ़र की छोटी चेकलिस्ट
+### A Short Offer Checklist
 
-ऑफ़र किस उत्पाद पर है, कब वैध है, न्यूनतम खरीद है या नहीं, और डिलीवरी शुल्क अलग है या नहीं: ये बुनियादी बातें दिखाई दें। स्टॉक वास्तव में सीमित हो तो बताएँ; नकली तत्परता बनाने के लिए केवल आज या अंतिम पीस न लिखें। वापसी, विनिमय और कस्टम ऑर्डर की शर्तें लागू उपभोक्ता नियमों के अनुसार स्पष्ट रखें। भुगतान से पहले ग्राहक को संबंधित शर्तें मिलनी चाहिए।
+The basics should be visible: which product the offer is on, when it is valid, whether there is a minimum purchase, and whether the delivery charge is separate. If stock is genuinely limited, say so; do not write "today only" or "last piece" to create false urgency. Keep return, exchange and custom order conditions clear in line with the applicable consumer rules. Customers should receive the relevant conditions before payment.
 
-AI को प्रॉम्प्ट दे सकते हैं: मेरी स्टेशनरी दुकान के त्योहार बंडल के लिए सरल हिंदी कॉपी लिखो; केवल दी गई जानकारी उपयोग करो, छूट या उपहार न गढ़ो। फिर आउटपुट में हर दावे की जाँच करें। सर्वोत्तम गुणवत्ता, सबसे कम मूल्य या गारंटीशुदा डिलीवरी जैसे वाक्यांश स्वचालित रूप से आ सकते हैं। प्रमाण या संचालन आत्मविश्वास न हो तो उन्हें तटस्थ, विशिष्ट शब्दों से बदलें।
+You can prompt AI to write simple copy for your stationery shop's festival bundle, using only the information given and without inventing a discount or gift. Then check every claim in the output. Phrases such as best quality, lowest price or guaranteed delivery can appear automatically. If you have no proof or operational confidence, replace them with neutral, specific words.
 
-## पोस्टर में पठनीयता को प्राथमिकता दें
+## Give Readability Priority in the Poster
 
-पोस्टर का काम दुकान की पूरी कैटलॉग दिखाना नहीं है, एक स्पष्ट संदेश देना है। उत्पाद की साफ़ फ़ोटो, दुकान का नाम, संबंधित ऑफ़र और अगला चरण पर्याप्त हो सकते हैं। फोन स्क्रीन पर प्रीव्यू करें, क्योंकि ग्राहक अक्सर छोटे डिस्प्ले पर देखेगा। आकर्षक फ़ॉन्ट और बहुत सारे रंगों से महत्वपूर्ण मूल्य या संपर्क विवरण छिप रहा हो तो डिज़ाइन सरल करें।
+A poster's job is not to show the shop's whole catalogue, but to give one clear message. A clear product photo, the shop name, the relevant offer and the next step can be enough. Preview it on a phone screen, because customers will often see it on a small display. If an attractive font and many colours are hiding an important price or contact detail, simplify the design.
 
-### फ़ोटो और डिज़ाइन की ईमानदारी
+### Honesty in Photos and Design
 
-वास्तविक उत्पाद की फ़ोटो उपयोग करना सहायक है। यदि प्रतिनिधि छवि उपयोग हो, तो अंतिम सामान के रंग, आकार या पैकेजिंग में अंतर ग्राहक को पहले बताएँ। AI-जनित छवि में उत्पाद मूल से अधिक प्रीमियम दिख सकता है; ऐसे विज़ुअल को वास्तविक स्टॉक की सटीक फ़ोटो न बताएँ। दूसरे ब्रांड का लोगो, सेलिब्रिटी छवि या कॉपी किया डिज़ाइन बिना अधिकार के उपयोग न करें।
+Using a photo of the real product is helpful. If a representative image is used, tell customers in advance about any difference in the final goods' colour, size or packing. In an AI-generated image, a product can look more premium than the original; do not describe such a visual as an exact photo of real stock. Do not use another brand's logo, a celebrity image or a copied design without the right to do so.
 
-Poster Maker (/poster-maker) पर जो डिज़ाइन कार्यप्रवाह उपलब्ध हो, उसे देखकर अंतिम पोस्टर की मैन्युअल समीक्षा करें। फोन नंबर, पते और तारीखों में छोटी टाइपिंग गलती भी पूछताछ को गलत जगह भेज सकती है। देवनागरी या Roman Hindi जो दर्शकों के लिए पठनीय हो, वह चुनें। महत्वपूर्ण शर्तों को इतना छोटा न रखें कि तकनीकी रूप से मौजूद हों, पर व्यावहारिक रूप से पढ़ने योग्य न हों।
+Look at whatever design workflow is available on Poster Maker (/poster-maker) and review the final poster manually. Even a small typing error in a phone number, address or date can send enquiries to the wrong place. Choose the language and script that is readable for your audience. Do not keep important conditions so small that they are technically present but practically unreadable.
 
-## WhatsApp पर अनुमति और प्रासंगिकता रखें
+## Keep Permission and Relevance on WhatsApp
 
-हर सहेजा गया संपर्क मार्केटिंग प्राप्त करना चाहता है, ऐसा न मानें। मौजूदा ग्राहक से भी प्रचार संदेशों के लिए सहमति लेना उचित प्रथा है। अनचाहे बल्क संदेश, खरीदी गई नंबर सूचियाँ और अनौपचारिक ऑटोमेशन टूल्स से बचें। प्लेटफ़ॉर्म के वर्तमान बिज़नेस मैसेजिंग नियम जाँचें। ग्राहक को संदेश बंद करने का सरल तरीका दें और उसके अनुरोध का सम्मान करें।
+Do not assume every saved contact wants to receive marketing. Taking consent for promotional messages, even from an existing customer, is good practice. Avoid unwanted bulk messages, purchased number lists and unofficial automation tools. Check the platform's current business messaging rules. Give customers a simple way to stop messages and respect their request.
 
-- संदेश में अपनी दुकान का नाम स्पष्ट बताएँ।
-- एक उपयोगी ऑफ़र या अपडेट तक बात सीमित रखें।
-- बार-बार अनुस्मारक भेजने से पहले प्रासंगिकता सोचिए।
-- बिना अनुमति ग्राहकों को समूह में न जोड़ें।
+- State your shop's name clearly in the message.
+- Keep the message to one useful offer or update.
+- Think about relevance before sending repeated reminders.
+- Do not add customers to a group without permission.
 
-एक ड्राफ्ट हो सकता है: नमस्ते, हमारी दुकान पर त्योहार उपहार के कुछ विकल्प उपलब्ध हैं। विवरण चाहिए तो उत्तर दें। आगे प्रचार अपडेट नहीं चाहिए हों तो बता दें। इस शब्दावली को अपनी सहमति प्रक्रिया और संदर्भ के अनुसार बदलें। व्यक्तिगत चैट और सार्वजनिक स्टेटस की दृश्यता अलग होती है; ग्राहक की फ़ोटो या ऑर्डर स्क्रीनशॉट बिना अनुमति साझा न करें।
+A draft could be: Hello, some festival gift options are available at our shop. Reply if you would like the details. Please let us know if you do not want further promotional updates. Adapt this wording to your consent process and context. The visibility of a personal chat and a public status is different; do not share a customer's photo or order screenshot without permission.
 
-## सोशल पोस्ट को उपयोगी और सुसंगत बनाएँ
+## Make Social Posts Useful and Consistent
 
-हर दिन नई छूट निकालना आवश्यक नहीं है। उत्पाद का उपयोग, उपहार पैकिंग का वास्तविक उदाहरण, दुकान का समय या पिकअप प्रक्रिया भी उपयोगी कंटेंट है। एक यथार्थवादी कार्यक्रम बनाएँ जो दुकान संचालन के साथ प्रबंधित हो सके। यदि त्योहार के दिन समय बदलता है तो प्रोफ़ाइल और हाल की पोस्ट अपडेट करें। पुराना पोस्टर चल रहा हो तो पूछताछ पर वर्तमान जानकारी स्पष्ट बताएँ।
+There is no need to bring out a new discount every day. A product in use, a real example of gift packing, shop timings or the pickup process can also be useful content. Make a realistic schedule that can be managed alongside running the shop. If timings change on a festival day, update your profile and recent posts. If an old poster is circulating, state the current information clearly when enquiries come in.
 
-छोटे वीडियो में उत्पाद का आकार और विशेषताएँ ईमानदारी से दिखाएँ। फ़िल्टर से रंग बहुत बदल रहा हो तो प्राकृतिक रोशनी में दूसरा शॉट लें। प्रशंसापत्र तभी साझा करें जब वे वास्तविक हों और ग्राहक की अनुमति हो। AI से नकली समीक्षा या ग्राहक उद्धरण बनवाना टालें। स्थानीय दर्शकों के लिए लैंडमार्क और वास्तविक सेवा क्षेत्र सामान्य वायरल हैशटैग से अधिक प्रासंगिक हो सकते हैं।
+In a short video, show a product's size and features honestly. If a filter changes the colour a lot, take another shot in natural light. Share testimonials only when they are real and the customer has given permission. Avoid having AI create fake reviews or customer quotes. For a local audience, a landmark and your real service area can be more relevant than generic viral hashtags.
 
-## ग्राहक उत्तर और ऑर्डर पुष्टि
+## Customer Replies and Order Confirmation
 
-सामान्य प्रश्नों के छोटे टेम्पलेट रखें: मूल्य, उपलब्धता, आकार, डिलीवरी क्षेत्र, भुगतान और वापसी शर्तें। टेम्पलेट को हर ग्राहक पर आँख बंद करके पेस्ट न करें। स्टॉक बदल सकता है और किसी को विशिष्ट वैरिएंट चाहिए हो सकता है। यदि उत्तर पुष्ट नहीं है तो जाँचकर बताने का यथार्थवादी समय दें। तेज़ उत्तर उपयोगी है, पर गलत वादे को तेज़ भेजना सहायक नहीं है।
+Keep short templates for common questions: price, availability, size, delivery area, payment and return conditions. Do not paste a template to every customer blindly. Stock can change, and someone may need a specific variant. If an answer is not confirmed, give a realistic time by which you will check and reply. A fast reply is useful, but sending a wrong promise quickly is not helpful.
 
-ऑर्डर पुष्टि करते समय सामान, मात्रा, अंतिम कुल, लागू शुल्क और पिकअप या डिलीवरी व्यवस्था लिखित में स्पष्ट करें। भुगतान प्राप्त तभी मानें जब अपने विश्वसनीय भुगतान रिकॉर्ड में सत्यापित हो; केवल स्क्रीनशॉट प्रमाण पर निर्भर न रहें। ग्राहक से OTP या UPI PIN कभी न माँगें। पते और फोन नंबर को केवल पूर्ति के लिए आवश्यक लोगों तक सीमित रखें।
+When confirming an order, state the goods, quantity, final total, applicable charges and pickup or delivery arrangement clearly in writing. Treat payment as received only when it is verified in your own reliable payment record; do not rely only on screenshot proof. Never ask a customer for an OTP or UPI PIN. Limit addresses and phone numbers to the people who need them for fulfilment.
 
-## अभियान की सरल समीक्षा
+## A Simple Campaign Review
 
-त्योहार के बाद पूछताछ, पुष्ट ऑर्डर, रद्दीकरण और सामान्य प्रश्नों का बुनियादी रिकॉर्ड देखें। लाइक को बिक्री समझना सही नहीं है, और एक व्यस्त दिन से पूरी रणनीति सिद्ध नहीं होती। यदि बहुत लोग मूल्य पूछकर रुक गए, तो उत्पाद उपयुक्तता, स्पष्टता या बजट जैसे कारण समझें। स्टॉक और कर्मचारियों के वास्तविक अनुभव को अगले अभियान की योजना में शामिल करें।
+After the festival, look at a basic record of enquiries, confirmed orders, cancellations and common questions. Treating likes as sales is not right, and one busy day does not prove a whole strategy. If many people asked the price and stopped there, understand reasons such as product suitability, clarity or budget. Include the real experience of stock and staff in planning the next campaign.
 
-## निष्कर्ष
+## Conclusion
 
-छोटी दुकान की त्योहार मार्केटिंग तब प्रबंधनीय बनती है जब पोस्टर, ऑफ़र और ग्राहक उत्तर एक ही सच्ची जानकारी बताते हैं। अनुमति-आधारित संदेश भेजें, उत्पाद को ईमानदारी से दिखाएँ और ऑर्डर शर्तें स्पष्ट करें। AI ड्राफ्ट और डिज़ाइन में सहायता कर सकता है; ग्राहक का विश्वास आपकी वास्तविक सेवा और सुसंगत संवाद से बनेगा।`,
+Festival marketing for a small shop becomes manageable when the poster, the offer and customer replies all give the same true information. Send permission-based messages, show the product honestly and make order conditions clear. AI can help with drafts and design; customer trust will be built by your real service and consistent communication.`,
   ),
 ];

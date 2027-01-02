@@ -24,16 +24,13 @@ const nav: NavItem[] = [
     to: "/tools",
     label: "AI Tools",
     children: [
-      { to: "/tools", label: "All AI Tools" },
-      { to: "/sathi-agent", label: "Sathi Agent (10 free questions)" },
+      { to: "/chat", label: "AI Chat" },
+      { to: "/sathi-agent", label: "Sathi Agent" },
+      { to: "/tools", label: "Office Tools" },
       { to: "/creator", label: "Creator Studio" },
+      { to: "/shorts-agent", label: "Shorts Agent" },
       { to: "/poster-maker", label: "Poster Maker" },
-      { to: "/thumbnail-maker", label: "Thumbnail Maker" },
-      { to: "/banner-maker", label: "Banner Maker" },
-      { to: "/background-remover", label: "Background Remover" },
-      { to: "/services", label: "Creator Services" },
-      { to: "/work", label: "Work & Earn" },
-      { to: "/career", label: "Career Hub" },
+      { to: "/voice", label: "Voice Assistant" },
     ],
   },
   {
@@ -42,30 +39,32 @@ const nav: NavItem[] = [
     icon: Landmark,
     children: [
       { to: "/gov", label: "Government Services" },
-      { to: "/mera-haq-checker", label: "Scheme Eligibility Checker" },
-      { to: "/gov/forms", label: "AI Form Center" },
-      { to: "/photo-signature-size", label: "Photo & Signature Size" },
-      { to: "/document-pdf-maker", label: "Document PDF Maker" },
-      { to: "/deadline-reminder", label: "Deadline Reminder" },
-      { to: "/pmay", label: "PMAY Guide" },
+      { to: "/gov", label: "Schemes" },
+      { to: "/gov/forms", label: "Forms" },
+      { to: "/mera-haq-checker", label: "Eligibility Checker" },
+    ],
+  },
+  {
+    to: "/career",
+    label: "Career & Work",
+    children: [
+      { to: "/career", label: "Career Hub" },
+      { to: "/work", label: "Work & Earn" },
+      { to: "/services", label: "Business Services" },
     ],
   },
   { to: "/blog", label: "Blog" },
-  { to: "/pricing", label: "Pricing" },
   {
     to: "/about",
     label: "About",
     children: [
       { to: "/about", label: "About Us" },
+      { to: "/pricing", label: "Pricing" },
       { to: "/contact", label: "Contact" },
-      { to: "/faq", label: "FAQ" },
       { to: "/privacy", label: "Privacy Policy" },
-      { to: "/terms", label: "Terms & Conditions" },
+      { to: "/terms", label: "Terms" },
       { to: "/disclaimer", label: "Disclaimer" },
-      { to: "/refund-policy", label: "Refund Policy" },
       { to: "/cookies", label: "Cookie Policy" },
-      { to: "/editorial-policy", label: "Editorial Policy" },
-      { to: "/ai-policy", label: "AI Usage Policy" },
     ],
   },
 ];
@@ -166,7 +165,7 @@ export function SiteHeader() {
                           {item.to === "/gov" && (
                             <>
                               <div className="px-3 py-2 text-[11px] leading-snug text-muted-foreground">
-                                Guides for 275+ Indian government schemes, forms and documents. Bharat AI Sathi is independent and not affiliated with any government body.
+                                Guides for 275 Indian government schemes, forms and documents. Bharat AI Sathi is independent and not affiliated with any government body.
                               </div>
                               <div className="mx-1 my-1 h-px bg-border/60" />
                             </>
@@ -260,7 +259,7 @@ export function SiteHeader() {
                       <>
                         {item.to === "/gov" && (
                           <p className="px-3 pb-1 pt-0.5 text-[11px] leading-snug text-muted-foreground">
-                            Guides for 275+ Indian government schemes, forms and documents. Bharat AI Sathi is independent and not affiliated with any government body.
+                            Guides for 275 Indian government schemes, forms and documents. Bharat AI Sathi is independent and not affiliated with any government body.
                           </p>
                         )}
                         <div className="ml-6 space-y-1">

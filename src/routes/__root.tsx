@@ -166,7 +166,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@type": "WebSite",
           name: "Bharat AI Sathi",
           url: "https://www.bharataisathi.com",
-          inLanguage: ["en-IN", "hi-IN"],
+          inLanguage: ["en"],
           potentialAction: {
             "@type": "SearchAction",
             target: "https://www.bharataisathi.com/gov/search?q={search_term_string}",
@@ -185,7 +185,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en-IN">
+    <html lang="en">
       <head>
         <HeadContent />
       </head>

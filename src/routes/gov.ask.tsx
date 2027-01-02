@@ -46,7 +46,7 @@ const SUGGEST: Record<Lang, string[]> = {
   hinglish: [
     "Mujhe kaunsi sarkari scheme apply karni chahiye?",
     "Driving licence banwane ka process kya hai?",
-    "PM Awas Yojana ke liye eligibility batao",
+    "Tell me the eligibility for PM Awas Yojana",
     "E-Shram card ke fayde kya hain?",
   ],
 };

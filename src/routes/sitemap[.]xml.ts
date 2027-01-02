@@ -112,7 +112,8 @@ export const Route = createFileRoute("/sitemap.xml")({
           })),
         ];
 
-        const urls = entries
+        const seen = new Set<string>();
+        const urls = entries.filter((e) => (seen.has(e.path) ? false : (seen.add(e.path), true)))
           .map((e) =>
             [
               `  <url>`,

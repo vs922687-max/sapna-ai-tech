@@ -44,9 +44,9 @@ export function drawShopPoster(canvas: HTMLCanvasElement, type: ShopPosterType, 
   if (look !== "original") {
     const base: StyledPosterContent = {
       heading: { sale: "MEGA SALE", opening: "GRAND OPENING", menu: d.menuTitle || "MENU / RATE LIST", wishes: d.occasion === "Anniversary" ? "HAPPY ANNIVERSARY" : "HAPPY BIRTHDAY", arrival: "NEW ARRIVAL" }[type],
-      name: type === "arrival" ? d.productName || "PRODUCT KA NAAM" : type === "wishes" ? d.personName || "AAPKA NAAM" : d.shopName || "AAPKI DUKAAN",
+      name: type === "arrival" ? d.productName || "PRODUCT NAME" : type === "wishes" ? d.personName || "YOUR NAME" : d.shopName || "YOUR SHOP",
       price: type === "sale" ? d.offer : type === "arrival" ? d.productPrice : "",
-      shop: d.shopName || "AAPKI DUKAAN", phone: d.whatsapp,
+      shop: d.shopName || "YOUR SHOP", phone: d.whatsapp,
       ribbon: look === "premium" ? "LIMITED EDITION" : "LIMITED STOCK", action: type === "wishes" ? "Best Wishes" : type === "opening" ? "Join Us" : "Shop Now",
     };
     if (type === "menu") base.lines = d.items.map((item) => `${item.name || "Item ka naam"}  —  ₹${item.price || "—"}`);
@@ -93,7 +93,7 @@ export function drawShopPoster(canvas: HTMLCanvasElement, type: ShopPosterType, 
     } else text(type === "arrival" ? "PRODUCT PHOTO" : "AAPKI PHOTO / LOGO", x + w / 2, y + h / 2, 32, accent, w - 40);
     ctx.restore(); ctx.strokeStyle = accent; ctx.lineWidth = 6; ctx.stroke();
   }
-  text(d.shopName.trim() || "AAPKI DUKAAN", 540, 100 + top, 54, accent);
+  text(d.shopName.trim() || "YOUR SHOP", 540, 100 + top, 54, accent);
   if (type === "sale") {
     text("MEGA SALE", 540, 190 + top, 90);
     ctx.save(); ctx.translate(540, center - 40);
@@ -128,7 +128,7 @@ export function drawShopPoster(canvas: HTMLCanvasElement, type: ShopPosterType, 
     for (let i = 0; i < 28; i++) { ctx.fillStyle = `${accent}55`; ctx.beginPath(); ctx.arc(80 + (i * 233) % 920, 180 + (i * 151) % (height - 360), 5 + i % 8, 0, Math.PI * 2); ctx.fill(); }
     text(d.occasion === "Anniversary" ? "HAPPY ANNIVERSARY" : "HAPPY BIRTHDAY", 540, 230 + top, 76, accent);
     photo(320, center - 230, 440, 440, true);
-    text(d.personName || "AAPKA NAAM", 540, center + 285, 70);
+    text(d.personName || "YOUR NAME", 540, center + 285, 70);
     text(posterDate(d.eventDate), 540, center + 355, 34, accent);
     text(d.message || "Khushiyon bhara har pal ho!", 540, center + 420, 30);
   } else {
@@ -136,7 +136,7 @@ export function drawShopPoster(canvas: HTMLCanvasElement, type: ShopPosterType, 
     photo(240, center - 265, 600, 470);
     ctx.fillStyle = accent; ctx.beginPath(); ctx.roundRect(660, center + 130, 300, 95, 18); ctx.fill();
     text(d.productPrice ? `₹${d.productPrice}` : "₹ PRICE", 810, center + 178, 52, dark, 260);
-    text(d.productName || "PRODUCT KA NAAM", 540, center + 305, 64);
+    text(d.productName || "PRODUCT NAME", 540, center + 305, 64);
     text(d.productDescription || "Ab hamari dukaan par uplabdh", 540, center + 385, 32, accent);
   }
   text(d.whatsapp ? `WhatsApp: ${d.whatsapp}` : "Made with Bharat AI Sathi", 540, height - 70, 30, accent);

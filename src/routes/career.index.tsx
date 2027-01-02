@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { Briefcase, BookOpen, GraduationCap, Award, Route as RouteIcon, ArrowLeft, Sparkles, CheckCircle2, XCircle, Loader2, type LucideIcon } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
+import { PublicToolGuide } from "@/components/public-tool-guide";
 import { Button } from "@/components/ui/button";
 import { askAi } from "@/lib/ai-client";
 import { toast } from "sonner";
@@ -76,6 +77,7 @@ function CareerHub() {
           {tab === "roadmap" && <SkillsRoadmap />}
         </div>
       </section>
+      <PublicToolGuide slug="career" />
       <SiteFooter />
     </div>
   );

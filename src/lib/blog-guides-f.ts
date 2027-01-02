@@ -1,19 +1,19 @@
 // Bharat AI Sathi — long-form editorial guides (part F).
 // Each article is 900+ words, written for Indian readers, with
-// H2 (##) and H3 (###) structure in simple Hindi (Devanagari).
+// H2 (##) and H3 (###) structure in clean, simple English.
 
 import type { BlogPost } from "./blog-posts";
 
 const SLUG_OVERRIDES: Record<string, string> = {
-  "e-Shram कार्ड कैसे बनाएं: मुफ्त पंजीकरण, UAN डाउनलोड और सुधार": "e-shram-card-kaise-banayein-free-registration-uan-download-aur-correction",
-  "YouTube थंबनेल फोन से मुफ्त कैसे बनाएं: Thumbnail Maker की पूरी गाइड": "youtube-thumbnail-phone-se-free-kaise-banayein-thumbnail-maker-guide",
-  "आयुष्मान कार्ड कैसे बनाएं: PM-JAY पात्रता जांच, e-KYC और कार्ड डाउनलोड": "ayushman-card-kaise-banayein-pm-jay-eligibility-check-e-kyc-aur-card-download-ka-poora-tareeka",
-  "ड्राइविंग लाइसेंस कैसे बनवाएं: लर्निंग लाइसेंस से स्थायी लाइसेंस तक": "driving-licence-kaise-banayein-learning-licence-se-permanent-licence-tak-poora-tareeka",
-  "वोटर ID कार्ड कैसे बनाएं: Form 6, Form 8 में सुधार और e-EPIC डाउनलोड": "voter-id-card-kaise-banayein-form-6-se-naya-naam-form-8-se-correction-aur-e-epic-download",
-  "जन्म प्रमाण पत्र कैसे बनाएं: 21 दिन का नियम, देरी से पंजीकरण और सुधार": "janam-praman-patra-birth-certificate-kaise-banayein-21-din-ka-niyam-late-registration-aur-correction",
-  "राशन कार्ड: नाम कैसे जोड़ें या हटाएं और जानकारी कैसे सुधारें": "ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka",
-  "सरकारी योजनाओं के लिए दस्तावेज़ों की जांच-सूची: Aadhaar, बैंक, आय प्रमाण और आम गलतियां": "sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan",
-  "फोन पर फोटो, हस्ताक्षर और दस्तावेज़ PDF सही आकार में कैसे तैयार करें": "mobile-se-sarkari-form-ke-liye-photo-signature-aur-document-pdf-sahi-size-mein-kaise-banayein",
+  "How to Make an e-Shram Card: Free Registration, UAN Download and Corrections": "e-shram-card-kaise-banayein-free-registration-uan-download-aur-correction",
+  "How to Make a YouTube Thumbnail Free on Your Phone: Complete Thumbnail Maker Guide": "youtube-thumbnail-phone-se-free-kaise-banayein-thumbnail-maker-guide",
+  "How to Make an Ayushman Card: PM-JAY Eligibility Check, e-KYC and Card Download": "ayushman-card-kaise-banayein-pm-jay-eligibility-check-e-kyc-aur-card-download-ka-poora-tareeka",
+  "How to Get a Driving Licence: From Learning Licence to Permanent Licence": "driving-licence-kaise-banayein-learning-licence-se-permanent-licence-tak-poora-tareeka",
+  "How to Make a Voter ID Card: Form 6, Corrections with Form 8 and e-EPIC Download": "voter-id-card-kaise-banayein-form-6-se-naya-naam-form-8-se-correction-aur-e-epic-download",
+  "How to Make a Birth Certificate: The 21-Day Rule, Late Registration and Corrections": "janam-praman-patra-birth-certificate-kaise-banayein-21-din-ka-niyam-late-registration-aur-correction",
+  "Ration Card: How to Add or Remove a Name and Correct Your Details": "ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka",
+  "Document Checklist for Government Schemes: Aadhaar, Bank, Income Proof and Common Mistakes": "sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan",
+  "How to Prepare Photos, Signatures and Document PDFs in the Right Size on Your Phone": "mobile-se-sarkari-form-ke-liye-photo-signature-aur-document-pdf-sahi-size-mein-kaise-banayein",
 };
 const G = (
   title: string,
@@ -39,1105 +39,1109 @@ const G = (
 
 export const GUIDE_POSTS_F: BlogPost[] = [
   G(
-    "e-Shram कार्ड कैसे बनाएं: मुफ्त पंजीकरण, UAN डाउनलोड और सुधार",
-    "असंगठित श्रमिकों के लिए e-Shram पर मुफ्त पंजीकरण कैसे करें — पात्रता (16–59 वर्ष), Aadhaar और मोबाइल की तैयारी, चरण-दर-चरण ऑनलाइन प्रक्रिया, UAN कार्ड डाउनलोड, जानकारी सुधार, आम गलतियां और अक्सर पूछे जाने वाले प्रश्न।",
+    "How to Make an e-Shram Card: Free Registration, UAN Download and Corrections",
+    "How unorganised workers can register free on e-Shram — eligibility (age 16–59), preparing your Aadhaar and mobile, the step-by-step online process, UAN card download, correcting your details, common mistakes and frequently asked questions.",
     "Government Services",
     "2027-01-02",
     9,
-    `दिहाड़ी पर काम करने वाले, निर्माण मजदूर, खेत मजदूर, घरेलू कामगार, रेहड़ी-पटरी वाले, दर्जी, ड्राइवर, डिलीवरी और गिग काम करने वाले — ऐसे करोड़ों कामगार किसी कंपनी के स्थायी कर्मचारी नहीं होते। इनके लिए भारत सरकार के श्रम और रोजगार मंत्रालय ने e-Shram पोर्टल बनाया है, जो असंगठित श्रमिकों का राष्ट्रीय डेटाबेस है। यहां पंजीकरण करने पर हर श्रमिक को 12 अंकों का स्थायी Universal Account Number, यानी UAN, और एक e-Shram कार्ड मिलता है।
+    `Daily-wage workers, construction labourers, farm workers, domestic workers, street vendors, tailors, drivers, and people doing delivery or gig work — crores of such workers are not permanent employees of any company. For them, the Ministry of Labour and Employment, Government of India, has created the e-Shram portal, a national database of unorganised workers. When you register, you receive a permanent 12-digit Universal Account Number, or UAN, and an e-Shram card.
 
-एक बात शुरुआत में ही साफ समझ लें: e-Shram कार्ड बन जाने से अपने आप हर महीने पैसे नहीं आने लगते और न ही यह किसी एक योजना की गारंटी है। यह आपकी श्रमिक पहचान है, जिससे सरकार तक आपकी जानकारी पहुंचती है और अलग-अलग कल्याण योजनाओं के लिए आपकी पात्रता जांचना आसान होता है। हर योजना की अपनी शर्तें होती हैं। इसलिए जो कोई यह कहे कि कार्ड बनवाते ही निश्चित रकम खाते में आएगी, उससे सावधान रहें। पंजीकरण पूरी तरह मुफ्त है और आधिकारिक पोर्टल eshram.gov.in पर स्वयं किया जा सकता है।
+Understand one thing clearly at the very start: making an e-Shram card does not automatically start monthly payments, and it is not a guarantee of any single scheme. It is your identity as a worker. It helps your information reach the government and makes it easier to check your eligibility for different welfare schemes. Every scheme has its own conditions. So be careful with anyone who says a fixed amount will reach your account as soon as the card is made. Registration is completely free and can be done yourself on the official portal, eshram.gov.in.
 
-## e-Shram कार्ड कौन बनवा सकता है
+## Who can make an e-Shram card
 
-आधिकारिक FAQ के अनुसार पंजीकरण के लिए मुख्य शर्तें ये हैं:
+According to the official FAQ, the main conditions for registration are:
 
-- आयु 16 से 59 वर्ष के बीच हो।
-- आप असंगठित क्षेत्र के श्रमिक हों — घर से काम करने वाले, स्वरोजगार वाले या मजदूरी पर काम करने वाले।
-- आप EPFO (भविष्य निधि) या ESIC के सदस्य न हों।
-- आप आयकर दाता न हों। पंजीकरण के लिए आय की कोई न्यूनतम या अधिकतम सीमा अलग से नहीं बताई गई है, लेकिन आयकर देने वाला व्यक्ति पात्र नहीं है।
+- You must be between 16 and 59 years of age.
+- You must be a worker in the unorganised sector — home-based, self-employed, or working for wages.
+- You must not be a member of EPFO (the provident fund) or ESIC.
+- You must not be an income-tax payer. No separate minimum or maximum income limit is stated for registration, but a person who pays income tax is not eligible.
 
-निर्माण मजदूर, कृषि मजदूर, घरेलू कामगार, सड़क विक्रेता, छोटे दुकान कर्मचारी, आशा और आंगनवाड़ी से जुड़े कामगार, मछुआरे, बुनकर और इसी तरह के काम करने वाले लोग आमतौर पर इसी श्रेणी में आते हैं। यदि आप किसी कंपनी में स्थायी कर्मचारी हैं और आपका PF कटता है, तो यह पंजीकरण आपके लिए नहीं है। गलत जानकारी देकर पंजीकरण करना बाद में योजना का लाभ रुकने का कारण बन सकता है, इसलिए शर्तें ईमानदारी से जांचकर ही आगे बढ़ें।
+Construction workers, agricultural labourers, domestic workers, street vendors, employees of small shops, workers connected with ASHA and Anganwadi services, fisherfolk, weavers and people doing similar work usually fall in this category. If you are a permanent employee of a company and PF is deducted from your salary, this registration is not for you. Registering with wrong information can later become a reason for a scheme benefit to be stopped, so check the conditions honestly before you proceed.
 
-## पंजीकरण से पहले क्या तैयार रखें
+## What to keep ready before registering
 
-ऑनलाइन पंजीकरण के लिए ज़्यादा दस्तावेज़ नहीं चाहिए, लेकिन ये चीजें पास होना आवश्यक है:
+You do not need many documents for online registration, but these things must be with you:
 
-1. **Aadhaar नंबर** — पंजीकरण Aadhaar से जुड़ा होता है।
-2. **Aadhaar से जुड़ा मोबाइल नंबर** — OTP उसी नंबर पर आएगा। मोबाइल आपके पास चालू हालत में हो।
-3. **बैंक खाते की जानकारी** — खाता संख्या और IFSC, यदि पोर्टल मांगे। जानकारी पासबुक से मिलाकर ही भरें।
-4. **अपने काम की सही जानकारी** — आप मुख्य रूप से कौन-सा काम करते हैं, यह पोर्टल पर चुनना होता है।
+1. **Aadhaar number** — registration is linked to Aadhaar.
+2. **The mobile number linked to Aadhaar** — the OTP will come to that number. Keep the phone switched on and with you.
+3. **Bank account details** — the account number and IFSC, if the portal asks for them. Enter them only after matching them with your passbook.
+4. **Correct information about your work** — you have to select on the portal what work you mainly do.
 
-यदि आपका मोबाइल नंबर Aadhaar से जुड़ा नहीं है, तो ऑनलाइन OTP वाला तरीका काम नहीं करेगा। ऐसी स्थिति में निकटतम Common Service Centre (CSC) या State Seva Kendra जाकर बायोमेट्रिक सत्यापन से पंजीकरण करवाया जा सकता है। वहां जाते समय Aadhaar कार्ड साथ ले जाएं। याद रखें, पंजीकरण मुफ्त है; कोई व्यक्ति पंजीकरण के नाम पर पैसे मांगे तो पहले आधिकारिक पोर्टल या हेल्पडेस्क से पुष्टि करें।
+If your mobile number is not linked to Aadhaar, the online OTP method will not work. In that case, go to the nearest Common Service Centre (CSC) or State Seva Kendra and register through biometric verification. Take your Aadhaar card with you. Remember, registration is free; if someone asks for money in the name of registration, first confirm on the official portal or helpdesk.
 
-अपने दस्तावेज़ पहले से तैयार रखने की आदत हर सरकारी काम में काम आती है। हमारी दस्तावेज़ जांच-सूची वाली गाइड (/blog/sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan) में Aadhaar, बैंक और आय प्रमाण तैयार रखने का तरीका विस्तार से दिया है।
+Keeping your documents ready in advance helps in every government task. Our document checklist guide (/blog/sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan) explains in detail how to keep Aadhaar, bank and income proof ready.
 
-## चरण-दर-चरण: फोन से ऑनलाइन पंजीकरण
+## Step by step: online registration from your phone
 
-1. फोन के ब्राउज़र में स्वयं **eshram.gov.in** लिखकर आधिकारिक पोर्टल खोलें। WhatsApp या SMS में आए किसी लिंक पर आंख मूंदकर क्लिक न करें, क्योंकि मिलते-जुलते नाम वाली नकली वेबसाइटें बनाई जाती हैं। पता हमेशा स्वयं जांचें।
-2. पोर्टल पर पंजीकरण (Register on e-Shram) का विकल्प चुनें।
-3. Aadhaar से जुड़ा मोबाइल नंबर डालें, स्क्रीन पर दिखा captcha भरें और EPFO/ESIC सदस्यता से जुड़े प्रश्नों का सही उत्तर दें।
-4. मोबाइल पर आया OTP डालकर सत्यापन पूरा करें। OTP किसी को न बताएं — कोई सरकारी कर्मचारी फोन करके OTP नहीं मांगता।
-5. अब Aadhaar नंबर डालकर e-KYC की प्रक्रिया पूरी करें और सहमति (consent) ध्यान से पढ़कर ही स्वीकार करें।
-6. स्क्रीन पर Aadhaar से आई आपकी जानकारी दिखेगी — नाम, जन्म तिथि, पता। इसे ध्यान से जांचें। यदि Aadhaar में ही जानकारी गलत है, तो पहले Aadhaar सुधारना होगा, क्योंकि e-Shram में वही जानकारी आती है।
-7. आगे के चरणों में अपना व्यवसाय/काम, शिक्षा, बैंक खाते की जानकारी और नामांकित व्यक्ति (nominee) जैसी जानकारी भरें, जैसा पोर्टल मांगे। हर जानकारी सही भरें, विशेषकर बैंक खाता संख्या और IFSC।
-8. अंत में पूर्वावलोकन (preview) में सारी जानकारी एक बार फिर जांचें, स्वयं-घोषणा स्वीकार करें और जमा (submit) करें।
-9. पंजीकरण सफल होने पर आपका 12 अंकों का UAN बन जाएगा और e-Shram कार्ड डाउनलोड करने का विकल्प मिलेगा। कार्ड डाउनलोड करके फोन में सुरक्षित रखें और एक छपी प्रति भी घर पर रख लें।
+1. Type **eshram.gov.in** yourself in your phone browser and open the official portal. Do not blindly click any link that arrives on WhatsApp or SMS, because fake websites with similar names are created. Always check the address yourself.
+2. Choose the registration option (Register on e-Shram) on the portal.
+3. Enter the mobile number linked to Aadhaar, fill in the captcha shown on screen, and answer the questions about EPFO/ESIC membership correctly.
+4. Enter the OTP received on your mobile to complete verification. Do not tell the OTP to anyone — no government employee phones you to ask for an OTP.
+5. Now enter your Aadhaar number, complete the e-KYC process, and accept the consent only after reading it carefully.
+6. Your information from Aadhaar will appear on screen — name, date of birth, address. Check it carefully. If the information in Aadhaar itself is wrong, Aadhaar must be corrected first, because the same information comes into e-Shram.
+7. In the next steps, fill in your occupation or work, education, bank account details and nominee information, as the portal asks. Enter everything correctly, especially the bank account number and IFSC.
+8. At the end, check all the information once again in the preview, accept the self-declaration and submit.
+9. When registration succeeds, your 12-digit UAN will be created and you will get the option to download the e-Shram card. Download the card, keep it safe on your phone, and also keep one printed copy at home.
 
-पोर्टल की स्क्रीन समय-समय पर बदल सकती है, इसलिए बटन के नाम थोड़े अलग दिखें तो घबराएं नहीं; क्रम वही रहता है — मोबाइल सत्यापन, Aadhaar e-KYC, जानकारी भरना, पूर्वावलोकन और जमा करना। किसी चरण पर अटक जाएं तो पोर्टल का हेल्पडेस्क नंबर 14434 उपलब्ध है।
+The portal screens may change from time to time, so do not panic if button names look slightly different; the order stays the same — mobile verification, Aadhaar e-KYC, filling in details, preview and submit. If you get stuck at any step, the portal helpdesk number 14434 is available.
 
-## UAN कार्ड डाउनलोड और संभालकर रखना
+## Downloading and keeping your UAN card safe
 
-UAN आपका स्थायी नंबर है; यह बदलता नहीं और कार्ड की कोई समाप्ति तिथि नहीं होती, न ही इसे नवीनीकृत (renew) करना पड़ता है। कार्ड खो जाए या फोन बदल जाए तो पोर्टल पर लॉगिन करके कार्ड दोबारा डाउनलोड किया जा सकता है। फिर भी ये सावधानियां रखें:
+Your UAN is a permanent number; it does not change, the card has no expiry date, and it does not need to be renewed. If the card is lost or you change your phone, you can log in to the portal and download the card again. Even so, take these precautions:
 
-- UAN नंबर अपनी पासबुक या डायरी में लिखकर रखें, लेकिन Aadhaar नंबर और OTP किसी के साथ साझा न करें।
-- कार्ड की PDF फोन के सुरक्षित फोल्डर में रखें। दस्तावेज़ों को एक PDF में संभालने के लिए हमारा मुफ्त Document PDF Maker (/document-pdf-maker) भी काम आ सकता है।
-- ध्यान दें कि e-Shram का UAN और EPFO का UAN अलग-अलग हैं। दोनों 12 अंकों के होते हैं, इसलिए किसी फॉर्म में नंबर डालते समय यह जांच लें कि वहां कौन-सा UAN मांगा गया है।
+- Write the UAN number in your passbook or diary, but do not share your Aadhaar number and OTP with anyone.
+- Keep the card PDF in a safe folder on your phone. Our free Document PDF Maker (/document-pdf-maker) can also help you keep documents together in one PDF.
+- Note that the e-Shram UAN and the EPFO UAN are different. Both have 12 digits, so when entering a number in any form, check which UAN is being asked for there.
 
-## जानकारी गलत हो तो सुधार कैसे करें
+## How to correct wrong information
 
-मोबाइल नंबर, पता, व्यवसाय या बैंक जानकारी बदल जाए तो e-Shram पोर्टल पर लॉगिन करके अपनी जानकारी स्वयं अपडेट की जा सकती है, या CSC के माध्यम से भी सुधार करवाया जा सकता है। जानकारी अद्यतन रखना इसलिए आवश्यक है क्योंकि योजनाओं से जुड़ी सूचना और लाभ उसी जानकारी के आधार पर मिलते हैं। पुराना मोबाइल नंबर बंद हो चुका हो और OTP न आ रहा हो, तो CSC जाकर बायोमेट्रिक तरीके से मदद लेना सबसे सही रास्ता है। किसी अनजान व्यक्ति को OTP देकर सुधार करवाने का प्रयास न करें।
+If your mobile number, address, occupation or bank details change, you can log in to the e-Shram portal and update your information yourself, or get the correction done through a CSC. Keeping information updated is necessary because scheme-related information and benefits are given on the basis of that information. If your old mobile number is closed and the OTP is not arriving, going to a CSC for biometric help is the right path. Do not try to get a correction done by giving your OTP to an unknown person.
 
-## पंजीकरण के बाद क्या होता है
+## What happens after registration
 
-पंजीकरण के बाद आप e-Shram के माध्यम से जुड़ी योजनाओं की जानकारी देख सकते हैं और जिन योजनाओं के लिए आप पात्र हों, उनके लिए अलग से आवेदन करना होता है। कौन-सी योजना आपके लिए उपयुक्त हो सकती है, यह समझने के लिए हमारा मुफ्त Mera Haq Checker (/mera-haq-checker) देख सकते हैं, जो कुछ प्रश्नों के आधार पर संभावित योजनाओं और उनके दस्तावेज़ों की सूची देता है। अंतिम पात्रता हमेशा संबंधित योजना के आधिकारिक नियमों से ही तय होगी; Bharat AI Sathi किसी योजना के लाभ की गारंटी नहीं देता।
+After registering, you can see information about schemes linked through e-Shram, and for the schemes you are eligible for, you have to apply separately. To understand which scheme may suit you, you can look at our free Mera Haq Checker (/mera-haq-checker), which gives a list of possible schemes and their documents based on a few questions. Final eligibility is always decided by the official rules of the scheme concerned; Bharat AI Sathi does not guarantee the benefit of any scheme.
 
-60 वर्ष की आयु पूरी होने पर आपको e-Shram के लिए अलग से कुछ करने की आवश्यकता नहीं बताई गई है। कार्ड बना रहता है, लेकिन वृद्धावस्था से जुड़ी योजनाओं की शर्तें अलग होती हैं, इसलिए उस समय संबंधित योजना की जानकारी आधिकारिक स्रोत से जांचें।
+On completing 60 years of age, you are not required to do anything separately for e-Shram. The card remains, but the conditions of old-age-related schemes are different, so at that time check the information for the scheme concerned from an official source.
 
-## आम गलतियां और उनसे कैसे बचें
+## Common mistakes and how to avoid them
 
-1. **नकली वेबसाइट पर पंजीकरण** — पता स्वयं eshram.gov.in लिखकर खोलें। नाम में थोड़ा-सा अंतर वाली वेबसाइट पर Aadhaar और OTP डालना खतरनाक है।
-2. **OTP किसी को बताना** — OTP केवल पोर्टल पर स्वयं डालें। फोन करके OTP मांगने वाला व्यक्ति धोखेबाज़ हो सकता है।
-3. **पैसे देकर कार्ड बनवाना** — पंजीकरण मुफ्त है। कोई निश्चित रकम दिलाने का वादा करके पैसे मांगे तो सावधान रहें।
-4. **EPFO/ESIC सदस्य होते हुए पंजीकरण** — शर्तों के विरुद्ध पंजीकरण बाद में समस्या बन सकता है।
-5. **बैंक जानकारी गलत भरना** — खाता संख्या या IFSC में एक अंक की गलती भी लाभ रोक सकती है। पासबुक से मिलाकर भरें।
-6. **Aadhaar की गलत जानकारी वैसे ही छोड़ देना** — नाम या जन्म तिथि Aadhaar में गलत है तो पहले वही सुधारें।
-7. **कार्ड बनते ही पैसे की अपेक्षा** — कार्ड पहचान है, अपने आप भुगतान नहीं। योजना के लिए अलग आवेदन और पात्रता जांच होती है।
-8. **जानकारी अपडेट न करना** — मोबाइल या पता बदलने पर पोर्टल पर सुधार अवश्य करें।
+1. **Registering on a fake website** — type eshram.gov.in yourself and open it. Entering Aadhaar and OTP on a website whose name differs slightly is dangerous.
+2. **Telling your OTP to someone** — enter the OTP only yourself on the portal. A person who phones and asks for an OTP may be a fraudster.
+3. **Paying money to get the card made** — registration is free. Be careful if someone asks for money by promising a fixed amount.
+4. **Registering while being an EPFO/ESIC member** — registration against the conditions can become a problem later.
+5. **Filling in wrong bank details** — even a one-digit mistake in the account number or IFSC can stop a benefit. Match them with your passbook before filling them in.
+6. **Leaving wrong Aadhaar information as it is** — if your name or date of birth is wrong in Aadhaar, correct that first.
+7. **Expecting money as soon as the card is made** — the card is an identity, not a payment by itself. A scheme requires a separate application and eligibility check.
+8. **Not updating your information** — if your mobile or address changes, do correct it on the portal.
 
-## अक्सर पूछे जाने वाले प्रश्न (FAQ)
+## Frequently asked questions (FAQ)
 
-### e-Shram पंजीकरण के लिए कितने पैसे लगते हैं?
+### How much does e-Shram registration cost?
 
-पंजीकरण मुफ्त है। आधिकारिक पोर्टल पर स्वयं पंजीकरण करने का कोई शुल्क नहीं है।
+Registration is free. There is no fee for registering yourself on the official portal.
 
-### मेरी आयु 60 वर्ष से अधिक है, क्या मैं पंजीकरण कर सकता हूं?
+### I am over 60 years of age. Can I register?
 
-नहीं, पंजीकरण की आयु सीमा 16 से 59 वर्ष है। 60 वर्ष से अधिक आयु के नागरिकों के लिए वृद्धावस्था से जुड़ी अन्य योजनाएं देखनी चाहिए, जिनकी शर्तें अलग होती हैं।
+No, the age limit for registration is 16 to 59 years. Citizens above 60 should look at other old-age-related schemes, whose conditions are different.
 
-### मेरा मोबाइल Aadhaar से जुड़ा नहीं है, तो क्या करूं?
+### My mobile is not linked to Aadhaar. What should I do?
 
-ऑनलाइन OTP वाला तरीका काम नहीं करेगा। निकटतम CSC या State Seva Kendra जाकर बायोमेट्रिक सत्यापन से पंजीकरण करवाएं, या पहले Aadhaar में मोबाइल नंबर अपडेट करवाएं।
+The online OTP method will not work. Go to the nearest CSC or State Seva Kendra and register through biometric verification, or first get your mobile number updated in Aadhaar.
 
-### क्या e-Shram कार्ड हर साल नवीनीकृत करना पड़ता है?
+### Does the e-Shram card have to be renewed every year?
 
-नहीं। कार्ड की कोई समाप्ति तिथि नहीं है और UAN स्थायी रहता है। केवल अपनी जानकारी बदलने पर उसे अपडेट करना चाहिए।
+No. The card has no expiry date and the UAN remains permanent. You should only update your information when it changes.
 
-### कार्ड बन गया, अब पैसे कब आएंगे?
+### My card is made. When will the money come?
 
-कार्ड बनने से अपने आप पैसे नहीं आते। यह श्रमिक पहचान है; किसी योजना का लाभ उसकी अपनी पात्रता और आवेदन प्रक्रिया से मिलता है। कोई निश्चित रकम का वादा करे तो उस पर भरोसा न करें।
+Money does not come automatically when the card is made. It is a worker identity; the benefit of any scheme comes through its own eligibility and application process. Do not trust anyone who promises a fixed amount.
 
-### पंजीकरण में समस्या आए तो कहां संपर्क करूं?
+### Where should I contact if there is a problem with registration?
 
-आधिकारिक पोर्टल eshram.gov.in पर दी जानकारी देखें या e-Shram हेल्पडेस्क 14434 पर संपर्क करें।
+See the information given on the official portal, eshram.gov.in, or contact the e-Shram helpdesk on 14434.
 
-## निष्कर्ष
+## Conclusion
 
-यदि आप असंगठित क्षेत्र में काम करते हैं, आयु 16 से 59 वर्ष के बीच है और आप EPFO/ESIC सदस्य या आयकर दाता नहीं हैं, तो e-Shram पंजीकरण आपके लिए उपयोगी पहचान है। Aadhaar और उससे जुड़ा मोबाइल तैयार रखें, स्वयं eshram.gov.in खोलकर मुफ्त पंजीकरण करें, जानकारी पूर्वावलोकन में जांचकर जमा करें और UAN कार्ड डाउनलोड करके संभालकर रखें। OTP किसी को न दें, नकली वेबसाइट से बचें और कार्ड को पैसे की गारंटी न समझें — योजना का लाभ हमेशा उसकी अपनी शर्तों और आवेदन से मिलेगा।`,
+If you work in the unorganised sector, are between 16 and 59 years of age, and are not an EPFO/ESIC member or an income-tax payer, e-Shram registration is a useful identity for you. Keep your Aadhaar and the mobile linked to it ready, open eshram.gov.in yourself and register free of charge, check the information in the preview before submitting, and download and keep your UAN card safe. Do not give your OTP to anyone, stay away from fake websites, and do not treat the card as a guarantee of money — a scheme benefit will always come through its own conditions and application.`,
   ),
   G(
-    "YouTube थंबनेल फोन से मुफ्त कैसे बनाएं: Thumbnail Maker की पूरी गाइड",
-    "फोन से मुफ्त YouTube थंबनेल, Reel/Shorts कवर और Facebook पोस्ट कैसे बनाएं — 26 तैयार टेम्पलेट, अपनी फोटो, हिंदी-पंजाबी-English बड़ा टेक्स्ट, स्टिकर और PNG/JPG डाउनलोड, बिना लॉगिन के, चरण-दर-चरण।",
+    "How to Make a YouTube Thumbnail Free on Your Phone: Complete Thumbnail Maker Guide",
+    "How to make a free YouTube thumbnail, Reel/Shorts cover and Facebook post from your phone — 26 ready-made templates, your own photo, large Hindi, Punjabi and English text, stickers and PNG/JPG download, without logging in, step by step.",
     "Productivity",
     "2027-01-01",
     9,
-    `वीडियो कितना भी अच्छा क्यों न हो, दर्शक सबसे पहले थंबनेल देखकर ही तय करता है कि क्लिक करना है या आगे बढ़ जाना है। मोबाइल पर थंबनेल बहुत छोटा दिखता है, इसलिए धुंधली फोटो, छोटे अक्षर या बहुत ज़्यादा टेक्स्ट वाला थंबनेल अक्सर अनदेखा हो जाता है। अच्छी बात यह है कि इसके लिए कंप्यूटर या महंगा सॉफ्टवेयर आवश्यक नहीं है। Bharat AI Sathi का मुफ्त Thumbnail Maker (/thumbnail-maker) फोन के ब्राउज़र में ही चलता है, लॉगिन नहीं मांगता, और आपकी फोटो किसी सर्वर पर अपलोड नहीं होती — सारा काम आपके फोन में ही होता है।
+    `However good a video may be, the viewer first looks at the thumbnail and decides whether to click or move on. On a mobile phone the thumbnail appears very small, so a blurry photo, small letters or too much text often gets ignored. The good news is that you do not need a computer or expensive software for this. Bharat AI Sathi's free Thumbnail Maker (/thumbnail-maker) runs in your phone browser itself, does not ask you to log in, and your photo is not uploaded to any server — all the work happens on your phone.
 
-इस गाइड में हम चरण-दर-चरण समझाएंगे कि फोन से थंबनेल कैसे बनाएं: सही आकार कैसे चुनें, 26 तैयार टेम्पलेट में से अपने वीडियो के हिसाब से डिज़ाइन कैसे चुनें, अपनी फोटो कैसे जोड़ें और हिलाएं, हिंदी, पंजाबी या English में बड़ा और साफ टेक्स्ट कैसे लिखें, स्टिकर कैसे लगाएं, और अंत में PNG या JPG डाउनलोड करके YouTube, Reel या Facebook पर कैसे लगाएं। साथ में वे आम गलतियां भी बताएंगे जिनसे थंबनेल छोटी स्क्रीन पर पढ़ा ही नहीं जाता। एक बात पहले स्पष्ट कर दें — अच्छा थंबनेल क्लिक की संभावना बढ़ा सकता है, लेकिन Bharat AI Sathi views, subscribers या वायरल होने की गारंटी नहीं देता। परिणाम वीडियो की विषय-वस्तु, शीर्षक और दर्शकों की रुचि पर भी निर्भर करता है।
+In this guide we will explain step by step how to make a thumbnail from your phone: how to choose the right size, how to pick a design from 26 ready-made templates to suit your video, how to add and move your own photo, how to write large, clear text in Hindi, Punjabi or English, how to add stickers, and finally how to download a PNG or JPG and put it on YouTube, a Reel or Facebook. We will also cover the common mistakes that make a thumbnail unreadable on a small screen. Let us be clear about one thing first — a good thumbnail can increase the chance of a click, but Bharat AI Sathi does not guarantee views, subscribers or going viral. The result also depends on the subject of the video, its title and the interest of viewers.
 
-## शुरू करने से पहले: सही आकार चुनना क्यों आवश्यक है
+## Before you start: why choosing the right size matters
 
-हर प्लेटफॉर्म का आकार अलग होता है, और गलत आकार की तस्वीर कट सकती है या किनारों पर खाली जगह छोड़ सकती है। Thumbnail Maker में तीन आकार पहले से तैयार मिलते हैं:
+Every platform has a different size, and a picture of the wrong size can get cut or leave empty space at the edges. Thumbnail Maker gives you three sizes ready-made:
 
-- **YouTube Thumbnail — 1280 × 720:** सामान्य YouTube वीडियो के लिए यही सही आकार है।
-- **Reel / Shorts Cover — 1080 × 1920:** खड़े (vertical) वीडियो के कवर के लिए।
-- **Facebook Post — 1200 × 630:** Facebook पोस्ट और लिंक साझा करने के लिए।
+- **YouTube Thumbnail — 1280 × 720:** the right size for a normal YouTube video.
+- **Reel / Shorts Cover — 1080 × 1920:** for the cover of a vertical video.
+- **Facebook Post — 1200 × 630:** for Facebook posts and link sharing.
 
-सबसे पहले यही तय करें कि थंबनेल कहां लगेगा, फिर वही आकार चुनें। बाद में आकार बदलने से टेक्स्ट और फोटो की जगह बिगड़ सकती है, इसलिए आकार का निर्णय सबसे पहले लेना ही समझदारी है।
+First decide where the thumbnail will be used, then choose that size. Changing the size later can disturb the position of the text and photo, so deciding the size first is the sensible thing to do.
 
-## चरण 1: टूल खोलें और आकार चुनें
+## Step 1: Open the tool and choose a size
 
-1. फोन के ब्राउज़र में Bharat AI Sathi का Thumbnail Maker (/thumbnail-maker) खोलें। कोई ऐप इंस्टॉल नहीं करना है और लॉगिन भी नहीं करना है।
-2. ऊपर दिए आकारों में से अपना आकार चुनें — YouTube के लिए 1280 × 720, Reel/Shorts के लिए 1080 × 1920, या Facebook के लिए 1200 × 630।
-3. पृष्ठ पर आपको तैयार टेम्पलेट की सूची और एक संपादन क्षेत्र (canvas) दिखेगा, जहां आपका थंबनेल बनता हुआ दिखाई देगा।
+1. Open Bharat AI Sathi's Thumbnail Maker (/thumbnail-maker) in your phone browser. You do not have to install any app and you do not have to log in.
+2. Choose your size from the sizes given at the top — 1280 × 720 for YouTube, 1080 × 1920 for a Reel/Shorts, or 1200 × 630 for Facebook.
+3. On the page you will see a list of ready-made templates and an editing area (canvas), where your thumbnail will appear as it is made.
 
-## चरण 2: अपने वीडियो के हिसाब से टेम्पलेट चुनें
+## Step 2: Choose a template to suit your video
 
-टूल में 26 तैयार टेम्पलेट हैं, जो Horror, Vlog, Family Vlog, Gaming, Live Stream, News, Motivation, Comedy और Tech जैसी श्रेणियों में बंटे हैं। हर टेम्पलेट में पृष्ठभूमि के रंग, बड़े टेक्स्ट की जगह और एक स्टिकर पहले से तय होता है, इसलिए आपको शून्य से डिज़ाइन नहीं बनाना पड़ता।
+The tool has 26 ready-made templates, divided into categories such as Horror, Vlog, Family Vlog, Gaming, Live Stream, News, Motivation, Comedy and Tech. In every template the background colours, the place for large text and a sticker are already decided, so you do not have to design from zero.
 
-- डरावनी कहानी या रहस्य वाले वीडियो के लिए Horror टेम्पलेट देखें।
-- रोज़ के vlog या परिवार के वीडियो के लिए Vlog या Family Vlog चुनें।
-- गेमिंग वीडियो के लिए Gaming, खबर या जानकारी के लिए News, और हंसी-मज़ाक के लिए Comedy टेम्पलेट उपयोगी रहते हैं।
+- For a scary story or mystery video, look at the Horror templates.
+- For a daily vlog or family video, choose Vlog or Family Vlog.
+- For a gaming video, Gaming is useful; for news or information, News; and for fun and humour, Comedy.
 
-जो टेम्पलेट आपके वीडियो के भाव से सबसे ज़्यादा मिलता हो, उस पर टैप करें। टेम्पलेट बदलने से डिज़ाइन तुरंत संपादन क्षेत्र में आ जाएगा। घबराएं नहीं — टेम्पलेट का टेक्स्ट, रंग और स्टिकर, सब बाद में बदला जा सकता है। टेम्पलेट केवल एक शुरुआत है, अंतिम रूप आपका अपना होगा।
+Tap the template that best matches the mood of your video. The design will immediately come into the editing area. Do not worry — the template's text, colours and sticker can all be changed later. The template is only a starting point; the final form will be your own.
 
-## चरण 3: अपनी फोटो जोड़ें
+## Step 3: Add your own photo
 
-थंबनेल में अपना चेहरा या वीडियो से जुड़ी असली फोटो होने से दर्शक तुरंत समझ जाता है कि वीडियो किस बारे में है।
+Having your own face or a real photo connected with the video in the thumbnail helps the viewer understand at once what the video is about.
 
-1. फोटो जोड़ने वाले विकल्प से फोन की गैलरी से अपनी फोटो चुनें।
-2. फोटो संपादन क्षेत्र में आ जाएगी। उसे उंगली से खींचकर (drag करके) सही जगह पर ले जाएं — आमतौर पर एक किनारे पर, ताकि टेक्स्ट के लिए दूसरी ओर जगह बचे।
-3. Photo size वाले स्लाइडर से फोटो छोटी या बड़ी करें। चेहरा इतना बड़ा रखें कि छोटी स्क्रीन पर भी भाव साफ दिखे।
-4. यदि फोटो को पूरी पृष्ठभूमि बनाना हो तो full-screen वाला विकल्प भी है, लेकिन तब टेक्स्ट के ऊपर पढ़ने योग्य रहने का ध्यान रखना पड़ता है।
+1. From the add-photo option, choose your photo from your phone gallery.
+2. The photo will come into the editing area. Drag it with your finger to the right place — usually at one edge, so that space is left on the other side for the text.
+3. Use the Photo size slider to make the photo smaller or bigger. Keep the face large enough that the expression is clear even on a small screen.
+4. If you want the photo to become the full background, there is a full-screen option too, but then you must make sure the text on top stays readable.
 
-एक आवश्यक बात: आपकी फोटो फोन से बाहर नहीं जाती। टूल ब्राउज़र में चलता है और फोटो सर्वर पर अपलोड नहीं होती, इसलिए निजी फोटो के लिए भी यह सुरक्षित तरीका है। फिर भी, किसी दूसरे व्यक्ति की फोटो उसकी अनुमति के बिना उपयोग न करें, और किसी फिल्म, गाने या दूसरे चैनल की तस्वीर कॉपी करके न लगाएं — इससे कॉपीराइट की शिकायत आ सकती है।
+One important point: your photo does not leave your phone. The tool runs in the browser and the photo is not uploaded to a server, so this is a safe method even for a private photo. Even so, do not use another person's photo without their permission, and do not copy and use a picture from a film, a song or another channel — that can bring a copyright complaint.
 
-फोटो की पृष्ठभूमि हटाकर केवल चेहरा या व्यक्ति रखना हो तो पहले हमारा मुफ्त Background Remover (/background-remover) उपयोग करें, फिर वह साफ फोटो यहां जोड़ें। इससे थंबनेल और साफ दिखता है।
+If you want to remove the photo background and keep only the face or the person, first use our free Background Remover (/background-remover), then add that clean photo here. This makes the thumbnail look even cleaner.
 
-## चरण 4: टेक्स्ट लिखें — केवल 3 से 5 शब्द
+## Step 4: Write the text — only 3 to 5 words
 
-यही वह जगह है जहां सबसे ज़्यादा गलतियां होती हैं। थंबनेल पर पूरा वीडियो शीर्षक दोबारा लिखने की आवश्यकता नहीं है; शीर्षक नीचे लिखा ही दिखता है। थंबनेल का काम केवल जिज्ञासा जगाना है।
+This is where the most mistakes happen. There is no need to write the full video title again on the thumbnail; the title is already shown written below. The job of the thumbnail is only to create curiosity.
 
-1. टेम्पलेट के टेक्स्ट पर टैप करें और अपना टेक्स्ट लिखें। नया टेक्स्ट जोड़ना हो तो Add Text वाला विकल्प भी है।
-2. केवल **3 से 5 शब्द** रखें, जैसे "रात 3 बजे मत खोलना!" या "24 घंटे चैलेंज!"। छोटे टेक्स्ट को बड़े अक्षरों में लिखा जा सकता है और वही मोबाइल पर पढ़ा जाता है।
-3. Font style चुनें। English के बड़े अक्षरों के लिए Anton, Bebas Neue या Oswald जैसे बोल्ड फॉन्ट अच्छे रहते हैं। हिंदी (देवनागरी) और पंजाबी (गुरमुखी) के लिए Hind फॉन्ट शैली चुनें, इससे अक्षर साफ और मोटे दिखते हैं।
-4. Text size स्लाइडर से अक्षर इतने बड़े करें कि थंबनेल को छोटा करके देखने पर भी पढ़े जाएं।
-5. Text colour ऐसा चुनें जो पृष्ठभूमि से बिल्कुल अलग दिखे — गहरी पृष्ठभूमि पर सफेद या पीला, हल्की पृष्ठभूमि पर गहरा रंग। Outline colour देने से अक्षर फोटो के ऊपर भी साफ पढ़े जाते हैं।
-6. टेक्स्ट को उंगली से खींचकर उस जगह रखें जहां चेहरा न ढके। चेहरा और टेक्स्ट, दोनों अलग-अलग साफ दिखने चाहिए।
+1. Tap the template text and write your own text. If you want to add new text, there is an Add Text option too.
+2. Keep only **3 to 5 words**, such as "Do not open at 3 AM!" or "24-hour challenge!". Short text can be written in large letters, and that is what gets read on mobile.
+3. Choose a font style. For large English letters, bold fonts such as Anton, Bebas Neue or Oswald work well. For Hindi (Devanagari) and Punjabi (Gurmukhi), choose the Hind font style; this makes the letters look clean and thick.
+4. Use the Text size slider to make the letters large enough to be read even when the thumbnail is viewed small.
+5. Choose a text colour that stands completely apart from the background — white or yellow on a dark background, a dark colour on a light background. Giving an outline colour keeps the letters clearly readable even over a photo.
+6. Drag the text with your finger to a place where it does not cover the face. The face and the text should both be clearly visible, separately.
 
-टेक्स्ट में वही लिखें जो वीडियो में सच में है। झूठा या बढ़ा-चढ़ाकर लिखा थंबनेल क्लिक तो दिला सकता है, लेकिन दर्शक तुरंत वीडियो छोड़ देता है और चैनल पर भरोसा भी घटता है।
+Write in the text only what is truly in the video. A false or exaggerated thumbnail may get a click, but the viewer leaves the video at once and trust in the channel also falls.
 
-## चरण 5: पृष्ठभूमि के रंग और स्टिकर ठीक करें
+## Step 5: Fix the background colours and sticker
 
-- पृष्ठभूमि के दो रंग (Colour 1 और Colour 2) बदलकर आप टेम्पलेट को अपने चैनल के रंगों जैसा बना सकते हैं। हर वीडियो में एक जैसे रंग रखने से दर्शक आपके वीडियो दूर से पहचानने लगता है।
-- स्टिकर में तीर (arrow), घेरा (circle), तारा (star) और emoji मिलते हैं। तीर या घेरा उस चीज की ओर ध्यान खींचने के लिए अच्छा रहता है जो वीडियो में खास है।
-- स्टिकर का आकार और रंग भी बदला जा सकता है, लेकिन एक या दो से ज़्यादा स्टिकर न लगाएं। ज़्यादा सजावट से थंबनेल भरा हुआ और अस्पष्ट लगने लगता है।
+- By changing the two background colours (Colour 1 and Colour 2), you can make the template match your channel's colours. Keeping the same colours in every video helps viewers recognise your videos from a distance.
+- Among stickers you get an arrow, a circle, a star and emoji. An arrow or circle is good for drawing attention to the thing that is special in the video.
+- The sticker's size and colour can also be changed, but do not add more than one or two stickers. Too much decoration makes the thumbnail look crowded and unclear.
 
-## चरण 6: छोटा करके जांचें, फिर डाउनलोड करें
+## Step 6: Check it small, then download
 
-डाउनलोड से पहले एक छोटी-सी जांच अवश्य करें: फोन को थोड़ा दूर रखकर या थंबनेल को छोटा करके देखें। क्या टेक्स्ट एक नज़र में पढ़ा जा रहा है? क्या चेहरा साफ दिख रहा है? क्या एक ही चीज सबसे पहले ध्यान खींच रही है? यदि तीनों का उत्तर हां है, तो थंबनेल तैयार है।
+Before downloading, do one small check: hold the phone a little away or view the thumbnail small. Is the text readable at a glance? Is the face clearly visible? Is one single thing catching attention first? If the answer to all three is yes, the thumbnail is ready.
 
-फिर Download PNG बटन दबाएं। PNG सबसे अच्छी गुणवत्ता देता है। यदि फाइल छोटी चाहिए तो JPG भी डाउनलोड कर सकते हैं। डाउनलोड हुई फाइल फोन की गैलरी या Downloads फोल्डर में मिलेगी, बिल्कुल उसी आकार में जो आपने चुना था।
+Then press the Download PNG button. PNG gives the best quality. If you need a smaller file, you can also download a JPG. The downloaded file will be in your phone gallery or Downloads folder, in exactly the size you chose.
 
-## चरण 7: थंबनेल वीडियो पर लगाएं
+## Step 7: Put the thumbnail on your video
 
-- **YouTube:** वीडियो अपलोड करते समय या बाद में YouTube Studio में वीडियो खोलकर Custom thumbnail में यह फाइल चुनें। ध्यान दें, कस्टम थंबनेल लगाने की सुविधा चैनल की स्थिति पर निर्भर कर सकती है; यदि विकल्प न दिखे तो YouTube की वर्तमान शर्तें जांचें।
-- **Reel / Shorts:** अपलोड के समय कवर चुनने का विकल्प आए तो गैलरी से यही 1080 × 1920 वाली फाइल चुनें। ध्यान रखें कि प्रोफाइल ग्रिड में बीच का हिस्सा ज़्यादा दिखता है, इसलिए चेहरा और टेक्स्ट बीच में रखना अच्छा रहता है।
-- **Facebook:** पोस्ट बनाते समय फोटो के रूप में 1200 × 630 वाली फाइल जोड़ें।
+- **YouTube:** while uploading the video, or later by opening the video in YouTube Studio, choose this file under Custom thumbnail. Note that the facility to add a custom thumbnail can depend on the channel's status; if the option does not appear, check YouTube's current conditions.
+- **Reel / Shorts:** when the option to choose a cover appears at upload time, choose this same 1080 × 1920 file from your gallery. Remember that in the profile grid the middle part shows more, so keeping the face and text in the middle is a good idea.
+- **Facebook:** while creating the post, add the 1200 × 630 file as a photo.
 
-चैनल का बैनर या Facebook कवर भी बनाना हो तो हमारा मुफ्त Channel Banner Maker (/banner-maker) देखें, और दुकान या शुभकामना पोस्टर के लिए Poster Maker (/poster-maker) काम आएगा।
+If you also want to make a channel banner or Facebook cover, see our free Channel Banner Maker (/banner-maker), and for a shop or greeting poster, Poster Maker (/poster-maker) will help.
 
-## आम गलतियां और उनसे कैसे बचें
+## Common mistakes and how to avoid them
 
-1. **बहुत ज़्यादा टेक्स्ट** — पूरा शीर्षक थंबनेल पर लिख देने से अक्षर छोटे हो जाते हैं और कुछ पढ़ा नहीं जाता। 3 से 5 शब्द ही रखें।
-2. **चेहरे पर टेक्स्ट** — टेक्स्ट चेहरे के ऊपर आ जाए तो भाव छिप जाता है। चेहरा और टेक्स्ट अलग-अलग जगह रखें।
-3. **गलत आकार** — YouTube के लिए खड़ी तस्वीर या Reel के लिए चौड़ी तस्वीर लगाने से किनारे कट जाते हैं। पहले आकार चुनें, फिर डिज़ाइन बनाएं।
-4. **धुंधली या अंधेरी फोटो** — धुंधली फोटो थंबनेल को कमज़ोर दिखाती है। साफ रोशनी वाली, पास से ली गई फोटो उपयोग करें।
-5. **रंगों का टकराव** — पृष्ठभूमि और टेक्स्ट का रंग मिलता-जुलता हो तो अक्षर घुल जाते हैं। विपरीत रंग और outline का उपयोग करें।
-6. **दूसरे की फोटो या डिज़ाइन कॉपी करना** — कॉपीराइट शिकायत और चैनल की समस्या आ सकती है। अपनी फोटो और अपना टेक्स्ट ही उपयोग करें।
-7. **झूठा वादा** — थंबनेल में वह न लिखें जो वीडियो में है ही नहीं। दर्शक का भरोसा ही चैनल की असली पूंजी है।
-8. **हर बार बिल्कुल अलग शैली** — रंग और फॉन्ट बार-बार बदलने से पहचान नहीं बनती। अपने चैनल की एक शैली तय करके उसी पर टिके रहें।
+1. **Too much text** — writing the whole title on the thumbnail makes the letters small and nothing can be read. Keep only 3 to 5 words.
+2. **Text over the face** — if the text comes over the face, the expression is hidden. Keep the face and text in separate places.
+3. **Wrong size** — putting a vertical picture for YouTube or a wide picture for a Reel cuts the edges. Choose the size first, then make the design.
+4. **Blurry or dark photo** — a blurry photo makes the thumbnail look weak. Use a photo taken from close, in clear light.
+5. **Clashing colours** — if the background and text colours are similar, the letters dissolve into it. Use contrasting colours and an outline.
+6. **Copying someone else's photo or design** — this can bring a copyright complaint and trouble for the channel. Use only your own photo and your own text.
+7. **A false promise** — do not write in the thumbnail what is not in the video at all. The viewer's trust is the channel's real capital.
+8. **A completely different style every time** — changing colours and fonts again and again builds no identity. Decide one style for your channel and stick to it.
 
-## अक्सर पूछे जाने वाले प्रश्न (FAQ)
+## Frequently asked questions (FAQ)
 
-### क्या Thumbnail Maker सच में मुफ्त है? लॉगिन करना पड़ेगा?
+### Is Thumbnail Maker really free? Will I have to log in?
 
-हां, यह पूरी तरह मुफ्त है और लॉगिन की आवश्यकता नहीं है। टेम्पलेट चुनें, टेक्स्ट और फोटो बदलें, डाउनलोड करें — बस इतना ही है।
+Yes, it is completely free and there is no need to log in. Choose a template, change the text and photo, download — that is all.
 
-### मेरी फोटो सर्वर पर अपलोड होती है क्या?
+### Is my photo uploaded to a server?
 
-नहीं। पूरा टूल आपके फोन के ब्राउज़र में चलता है और फोटो कहीं अपलोड नहीं होती। इसलिए आपकी निजी फोटो आपके फोन में ही रहती है।
+No. The whole tool runs in your phone browser and the photo is not uploaded anywhere. So your private photo stays on your phone.
 
-### YouTube थंबनेल का सही आकार क्या है?
+### What is the right size for a YouTube thumbnail?
 
-1280 × 720 पिक्सेल। Reel/Shorts कवर के लिए 1080 × 1920 और Facebook पोस्ट के लिए 1200 × 630 सही रहता है। तीनों आकार टूल में तैयार मिलते हैं।
+1280 × 720 pixels. For a Reel/Shorts cover, 1080 × 1920 is right, and for a Facebook post, 1200 × 630. All three sizes are ready in the tool.
 
-### हिंदी या पंजाबी में टेक्स्ट लिख सकते हैं?
+### Can I write text in Hindi or Punjabi?
 
-हां, हिंदी (देवनागरी), पंजाबी (गुरमुखी) और English, तीनों चलते हैं। हिंदी-पंजाबी अक्षरों को साफ दिखाने के लिए Hind फॉन्ट शैली चुनें।
+Yes, Hindi (Devanagari), Punjabi (Gurmukhi) and English all work. To make Hindi and Punjabi letters look clear, choose the Hind font style.
 
-### PNG और JPG में कौन-सा डाउनलोड करूं?
+### Which should I download, PNG or JPG?
 
-आमतौर पर PNG चुनें, गुणवत्ता सबसे अच्छी रहती है। यदि कहीं फाइल आकार की सीमा हो और फाइल छोटी चाहिए, तो JPG डाउनलोड करें।
+Usually choose PNG; the quality stays the best. If there is a file-size limit somewhere and you need a smaller file, download the JPG.
 
-### क्या अच्छा थंबनेल बनाने से views निश्चित बढ़ेंगे?
+### Will making a good thumbnail definitely increase views?
 
-निश्चित नहीं। साफ और ईमानदार थंबनेल क्लिक की संभावना बढ़ा सकता है, लेकिन परिणाम वीडियो की विषय-वस्तु, शीर्षक और दर्शकों की रुचि पर निर्भर करता है। कोई भी टूल views की गारंटी नहीं दे सकता।
+Not definitely. A clean and honest thumbnail can increase the chance of a click, but the result depends on the subject of the video, its title and viewers' interest. No tool can guarantee views.
 
-## निष्कर्ष
+## Conclusion
 
-फोन से अच्छा थंबनेल बनाना अब कठिन काम नहीं है: Bharat AI Sathi के मुफ्त Thumbnail Maker (/thumbnail-maker) में सही आकार चुनें, अपने वीडियो के भाव से मिलता टेम्पलेट लें, अपनी साफ फोटो जोड़ें, 3 से 5 शब्दों का बड़ा टेक्स्ट लिखें, एक स्टिकर से ध्यान खींचें, छोटा करके जांचें और PNG डाउनलोड करके वीडियो पर लगा दें। बिना लॉगिन, बिना पैसे, और आपकी फोटो फोन से बाहर गए बिना। हर वीडियो के लिए यही तरीका अपनाएं और अपने चैनल की एक पहचान वाली शैली बनाए रखें — दर्शक धीरे-धीरे आपके थंबनेल देखकर ही वीडियो पहचानने लगेगा।`,
+Making a good thumbnail from your phone is no longer a difficult task: in Bharat AI Sathi's free Thumbnail Maker (/thumbnail-maker), choose the right size, take a template that matches the mood of your video, add your own clear photo, write large text of 3 to 5 words, draw attention with one sticker, check it small, download the PNG and put it on your video. Without logging in, without money, and without your photo leaving your phone. Use this same method for every video and keep one recognisable style for your channel — gradually, viewers will start recognising your video just by seeing your thumbnail.`,
   ),
   G(
-    "आयुष्मान कार्ड कैसे बनाएं: PM-JAY पात्रता जांच, e-KYC और कार्ड डाउनलोड",
-    "कैशलेस उपचार के लिए PM-JAY पात्रता कैसे जांचें, Aadhaar e-KYC कैसे पूरी करें और आयुष्मान कार्ड कैसे डाउनलोड करें — 70 वर्ष से अधिक आयु के नागरिकों के लिए वय वंदना कार्ड, दस्तावेज़, आम गलतियों और अक्सर पूछे जाने वाले प्रश्नों सहित।",
+    "How to Make an Ayushman Card: PM-JAY Eligibility Check, e-KYC and Card Download",
+    "How to check PM-JAY eligibility for cashless treatment, complete Aadhaar e-KYC and download your Ayushman card — including the Ayushman Vay Vandana card for citizens above 70 years of age, documents, common mistakes and frequently asked questions.",
     "Government Services",
     "2026-12-31",
     10,
-    `घर में कोई बीमार पड़ जाए और अस्पताल का खर्च लाखों में जाने लगे, तो सबसे पहला सवाल यही होता है: क्या हमारा आयुष्मान कार्ड बना है? आयुष्मान भारत प्रधानमंत्री जन आरोग्य योजना, जिसे PM-JAY कहते हैं, में पात्र परिवारों को हर वर्ष परिवार के हिसाब से 5 लाख रुपये तक का कैशलेस उपचार सूचीबद्ध (empanelled) सरकारी और निजी अस्पतालों में मिल सकता है। कार्ड बनाना मुफ्त है, लेकिन एक बात बहुत से लोग गलत समझते हैं: यह कार्ड हर कोई फॉर्म भरकर नहीं बना सकता। पहले आपके परिवार का नाम योजना की पात्रता सूची में होना चाहिए, उसके बाद ही e-KYC करके कार्ड बनता है।
+    `If someone at home falls ill and the hospital expense starts running into lakhs, the first question is this: has our Ayushman card been made? Under Ayushman Bharat Pradhan Mantri Jan Arogya Yojana, known as PM-JAY, eligible families can get cashless treatment of up to Rs 5 lakh per year per family in empanelled government and private hospitals. Making the card is free, but many people misunderstand one thing: not everyone can make this card simply by filling in a form. First your family's name must be in the scheme's eligibility list; only after that is the card made through e-KYC.
 
-इस गाइड में हम पूरी प्रक्रिया समझाएंगे: कौन पात्र है, सूची में नाम कैसे जांचें, मोबाइल से e-KYC करके कार्ड कैसे डाउनलोड करें, 70 वर्ष से अधिक आयु के बुजुर्गों के लिए आयुष्मान वय वंदना कार्ड क्या है, नाम न मिले तो क्या करें, और कार्ड का उपयोग अस्पताल में कैसे होता है। एक बात पहले स्पष्ट कर दें — Bharat AI Sathi किसी सरकारी विभाग या National Health Authority से जुड़ा नहीं है और कार्ड बनने या उपचार मिलने की गारंटी नहीं देता। पात्रता और कार्ड का अंतिम निर्णय आधिकारिक व्यवस्था ही करती है। काम हमेशा केवल आधिकारिक पोर्टल beneficiary.nha.gov.in, आधिकारिक Ayushman App, निकटतम Common Service Centre (CSC) या सूचीबद्ध अस्पताल के आयुष्मान डेस्क से करें। किसी को कार्ड बनाने के नाम पर पैसे या OTP न दें।
+In this guide we will explain the full process: who is eligible, how to check your name in the list, how to complete e-KYC from your mobile and download the card, what the Ayushman Vay Vandana card for elderly people above 70 years of age is, what to do if your name is not found, and how the card is used in hospital. Let us be clear about one thing first — Bharat AI Sathi is not connected with any government department or the National Health Authority, and does not guarantee that a card will be made or treatment will be given. The final decision on eligibility and the card is made by the official system alone. Always do this work only through the official portal beneficiary.nha.gov.in, the official Ayushman App, the nearest Common Service Centre (CSC), or the Ayushman desk of an empanelled hospital. Do not give anyone money or an OTP in the name of making a card.
 
-## पहले समझें: कार्ड तभी बनता है जब नाम सूची में हो
+## First understand: the card is made only when the name is in the list
 
-PM-JAY कोई ऐसी योजना नहीं है जिसमें आप नया आवेदन देकर अपना नाम जुड़वा लें। पात्र परिवार पहले से तय सूची से आते हैं। इसलिए पहला कदम हमेशा यही है: अपना नाम सूची में खोजना। यदि नाम मिल गया, तो e-KYC करके कार्ड तुरंत डाउनलोड हो सकता है। यदि नाम नहीं मिला, तो केवल फॉर्म भरने से कार्ड नहीं बनेगा — आगे के विकल्प हम नीचे बताएंगे।
+PM-JAY is not a scheme in which you submit a new application and get your name added. Eligible families come from a list decided in advance. So the first step is always this: search for your name in the list. If the name is found, the card can be downloaded at once after e-KYC. If the name is not found, the card will not be made merely by filling in a form — we explain the further options below.
 
-### कौन पात्र हो सकता है
+### Who can be eligible
 
-- वे परिवार जो Socio-Economic Caste Census 2011 (SECC 2011) के आधार पर वंचित माने गए थे।
-- वे परिवार जिन्हें राज्य सरकारों ने अपनी सूची से जोड़ा है, क्योंकि कई राज्यों की अपनी स्वास्थ्य योजना PM-JAY के साथ जुड़ी हुई है। इसलिए एक राज्य की सूची दूसरे राज्य से अलग हो सकती है।
-- ASHA और आंगनवाड़ी कार्यकर्ता और उनके परिवार, जिन्हें बाद में योजना में शामिल किया गया।
-- 70 वर्ष या उससे अधिक आयु के सभी बुजुर्ग, आय चाहे कितनी भी हो। उनके लिए अलग आयुष्मान वय वंदना कार्ड बनता है, जिसकी जानकारी नीचे दी गई है।
+- Families that were considered deprived on the basis of the Socio-Economic Caste Census 2011 (SECC 2011).
+- Families that state governments have added from their own lists, because many states' own health schemes are linked with PM-JAY. That is why one state's list can differ from another state's.
+- ASHA and Anganwadi workers and their families, who were included in the scheme later.
+- All elderly people aged 70 years or more, whatever their income. A separate Ayushman Vay Vandana card is made for them, explained below.
 
-अपने परिवार के लिए और कौन-सी सरकारी योजनाएं देखनी चाहिए, इसका प्रारंभिक अंदाज़ा Bharat AI Sathi के मुफ्त Mera Haq Checker (/mera-haq-checker) से ले सकते हैं। यह केवल दिशा देता है; पात्रता का अंतिम निर्णय आधिकारिक पोर्टल और संबंधित विभाग ही करता है।
+For an initial idea of which other government schemes you should look at for your family, you can use Bharat AI Sathi's free Mera Haq Checker (/mera-haq-checker). It only gives a direction; the final decision on eligibility is made by the official portal and the department concerned.
 
-## दस्तावेज़ और चीजें जो पहले तैयार रखें
+## Documents and things to keep ready first
 
-कार्ड बनाने के लिए कागज़ों का बड़ा बंडल नहीं चाहिए, लेकिन सही चीजें पास हों तो काम एक बार में हो जाता है।
+You do not need a big bundle of papers to make the card, but if the right things are with you, the work is done in one go.
 
-- **Aadhaar कार्ड** — हर उस सदस्य का जिसका कार्ड बनाना है। e-KYC Aadhaar से ही होती है।
-- **Aadhaar से जुड़ा मोबाइल नंबर** — OTP उसी नंबर पर आता है। यदि मोबाइल नंबर Aadhaar से जुड़ा नहीं है, तो पहले उसे अपडेट करवाना पड़ सकता है, या CSC/अस्पताल डेस्क पर फिंगरप्रिंट या फेस ऑथेंटिकेशन से e-KYC करवाएं।
-- **राशन कार्ड नंबर या PM-JAY family ID** — यदि आपके पास है तो सूची में परिवार खोजना आसान हो जाता है। राशन कार्ड से जुड़ा काम हो तो हमारी गाइड "राशन कार्ड: नाम कैसे जोड़ें या हटाएं और जानकारी कैसे सुधारें" (/blog/ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka) पढ़ सकते हैं।
-- **एक चालू मोबाइल नंबर** — पोर्टल पर लॉगिन के लिए OTP आएगा। यह नंबर Aadhaar वाला ही हो, यह आवश्यक नहीं, लेकिन OTP आपके पास आना चाहिए।
+- **Aadhaar card** — of every member whose card is to be made. e-KYC is done through Aadhaar itself.
+- **The mobile number linked to Aadhaar** — the OTP comes to that number. If the mobile number is not linked to Aadhaar, you may first have to get it updated, or get e-KYC done at a CSC or hospital desk through fingerprint or face authentication.
+- **Ration card number or PM-JAY family ID** — if you have it, searching for the family in the list becomes easier. If you have ration-card-related work, you can read our guide "Ration Card: How to Add or Remove a Name and Correct Your Details" (/blog/ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka).
+- **A working mobile number** — an OTP will come for logging in to the portal. This number does not have to be the Aadhaar one, but the OTP must reach you.
 
-नाम की वर्तनी Aadhaar और राशन कार्ड में एक जैसी हो तो e-KYC जल्दी स्वीकृत होती है। यदि दोनों में अंतर है, तो कार्ड अनुमोदन के लिए जा सकता है और समय लग सकता है। दस्तावेज़ों की तैयारी की पूरी जानकारी के लिए हमारी गाइड "सरकारी योजनाओं के लिए दस्तावेज़ों की जांच-सूची: Aadhaar, बैंक, आय प्रमाण और आम गलतियां" (/blog/sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan) भी काम आएगी।
+If the spelling of the name is the same in Aadhaar and the ration card, e-KYC is approved quickly. If there is a difference between the two, the card may go for approval and may take time. For full information on preparing documents, our guide "Document Checklist for Government Schemes: Aadhaar, Bank, Income Proof and Common Mistakes" (/blog/sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan) will also help.
 
-## तरीका 1: मोबाइल से स्वयं कार्ड बनाएं (पोर्टल या Ayushman App)
+## Method 1: Make the card yourself from your mobile (portal or Ayushman App)
 
-यह सबसे तेज़ तरीका है और पूरी तरह मुफ्त है। आधिकारिक पोर्टल beneficiary.nha.gov.in खोलें या National Health Authority की आधिकारिक Ayushman App इंस्टॉल करें। ऐप इंस्टॉल करते समय प्रकाशक का नाम अवश्य जांचें, क्योंकि मिलते-जुलते नाम वाले नकली ऐप भी होते हैं।
+This is the fastest method and it is completely free. Open the official portal beneficiary.nha.gov.in or install the National Health Authority's official Ayushman App. While installing the app, do check the publisher's name, because fake apps with similar names also exist.
 
-### चरण-दर-चरण प्रक्रिया
+### Step-by-step process
 
-1. पोर्टल या ऐप में **Beneficiary** के रूप में लॉगिन चुनें।
-2. अपना मोबाइल नंबर डालें, कैप्चा भरें और OTP से सत्यापित करें।
-3. योजना चुनें: सामान्य परिवार के लिए **PM-JAY**, और 70 वर्ष या उससे अधिक आयु के बुजुर्ग के लिए **आयुष्मान वय वंदना**।
-4. अपना राज्य और ज़िला चुनें। राज्य वही चुनें जहां की सूची में आपके परिवार का नाम होने की संभावना है, आमतौर पर जहां का राशन कार्ड बना है।
-5. परिवार खोजें: Aadhaar नंबर, family ID, राशन कार्ड नंबर या नाम और पते से खोजें, जो विकल्प पोर्टल पर दिखे।
-6. नाम मिल जाए तो उस सदस्य को चुनें जिसका कार्ड बनाना है और **e-KYC** शुरू करें।
-7. e-KYC के लिए Aadhaar OTP, फिंगरप्रिंट, आइरिस या फेस ऑथेंटिकेशन में से जो विकल्प मिले, उसे पूरा करें। लाइव फोटो भी मांगी जा सकती है, इसलिए रोशनी अच्छी रखें और चेहरा साफ दिखाएं।
-8. जानकारी मिल जाए तो कार्ड स्वीकृत हो जाता है। कुछ मामलों में अनुमोदन में कुछ समय लग सकता है।
-9. स्वीकृति के बाद दोबारा लॉगिन करके **Download Card** पर क्लिक करें और कार्ड की PDF फोन में सुरक्षित रखें। प्रिंट निकालकर घर में रखना भी अच्छा रहता है, ताकि आवश्यकता के समय खोजना न पड़े।
+1. On the portal or app, choose to log in as a **Beneficiary**.
+2. Enter your mobile number, fill in the captcha and verify with the OTP.
+3. Choose the scheme: **PM-JAY** for a normal family, and **Ayushman Vay Vandana** for an elderly person aged 70 years or more.
+4. Choose your state and district. Choose the state in whose list your family's name is likely to be, usually the state where your ration card was made.
+5. Search for the family: by Aadhaar number, family ID, ration card number, or name and address, whichever option the portal shows.
+6. If the name is found, select the member whose card is to be made and start **e-KYC**.
+7. For e-KYC, complete whichever option you get — Aadhaar OTP, fingerprint, iris or face authentication. A live photo may also be asked for, so keep the light good and show your face clearly.
+8. If the information matches, the card is approved. In some cases approval may take some time.
+9. After approval, log in again, click **Download Card**, and keep the card PDF safe on your phone. It is also good to take a printout and keep it at home, so you do not have to search for it when needed.
 
-परिवार के हर सदस्य का कार्ड अलग-अलग e-KYC से बनता है। एक सदस्य का कार्ड बन जाने से बाकी सबका अपने आप नहीं बन जाता, इसलिए हर सदस्य के लिए यही प्रक्रिया दोहराएं।
+Every family member's card is made through a separate e-KYC. One member's card being made does not automatically make everyone else's, so repeat the same process for each member.
 
-## तरीका 2: CSC या अस्पताल के आयुष्मान डेस्क से बनवाएं
+## Method 2: Get it made at a CSC or a hospital Ayushman desk
 
-यदि मोबाइल से e-KYC न हो पाए, Aadhaar से मोबाइल जुड़ा न हो, या नाम खोजने में कठिनाई आए, तो निकटतम Common Service Centre (CSC) या किसी सूचीबद्ध अस्पताल के आयुष्मान डेस्क पर जाएं। वहां प्रधानमंत्री आरोग्य मित्र आपकी मदद करता है। Aadhaar कार्ड और राशन कार्ड साथ ले जाएं। कार्ड बनाना मुफ्त है; यदि कोई कार्ड बनाने के बदले पैसे मांगे या OTP मांगे, तो सावधान हो जाएं और आधिकारिक हेल्पलाइन 14555 पर शिकायत करें।
+If e-KYC cannot be done from your mobile, your mobile is not linked to Aadhaar, or you have difficulty searching for the name, go to the nearest Common Service Centre (CSC) or the Ayushman desk of an empanelled hospital. There, the Pradhan Mantri Arogya Mitra helps you. Take your Aadhaar card and ration card with you. Making the card is free; if anyone asks for money in exchange for making the card, or asks for an OTP, be alert and complain on the official helpline 14555.
 
-## 70 वर्ष से अधिक आयु के बुजुर्गों के लिए आयुष्मान वय वंदना कार्ड
+## Ayushman Vay Vandana card for elderly people above 70 years
 
-अक्टूबर 2024 से 70 वर्ष या उससे अधिक आयु के सभी बुजुर्गों को, आय की परवाह किए बिना, आयुष्मान वय वंदना कार्ड मिल सकता है। इसके लिए आमतौर पर केवल Aadhaar की आवश्यकता पड़ती है, क्योंकि आयु Aadhaar से ही सिद्ध होती है। तरीका वही है: पोर्टल या ऐप में लॉगिन करके योजना में **आयुष्मान वय वंदना** चुनें, राज्य-ज़िला चुनें, Aadhaar से खोजकर e-KYC पूरी करें और कार्ड डाउनलोड करें। यदि बुजुर्ग का परिवार पहले से PM-JAY में है, तो उनके लिए अलग से टॉप-अप कवर की व्यवस्था भी बताई जाती है; वर्तमान नियम आधिकारिक पोर्टल पर पुष्टि करें। घर में बुजुर्ग हैं तो उनका कार्ड पहले बनवा लें, क्योंकि उपचार की आवश्यकता सबसे अधिक उन्हीं को पड़ती है और बीमारी के समय कार्ड बनवाना कठिन होता है।
+From October 2024, all elderly people aged 70 years or more can get the Ayushman Vay Vandana card, regardless of income. For this, usually only Aadhaar is needed, because age is proved from Aadhaar itself. The method is the same: log in to the portal or app, choose **Ayushman Vay Vandana** as the scheme, choose the state and district, search by Aadhaar, complete e-KYC and download the card. If the elderly person's family is already in PM-JAY, a separate top-up cover arrangement is also described for them; confirm the current rules on the official portal. If there are elderly people at home, get their cards made first, because they need treatment the most and making a card at the time of illness is difficult.
 
-## नाम सूची में न मिले तो क्या करें
+## What to do if the name is not found in the list
 
-नाम न मिलना सामान्य बात है और इसका अर्थ यह नहीं कि आपने कुछ गलत किया। पहले यह जांच लें:
+Not finding the name is common, and it does not mean you did something wrong. First check these things:
 
-- राज्य और ज़िला सही चुना है या नहीं। राशन कार्ड जिस राज्य का है, पहले वही राज्य आज़माएं।
-- खोज के अलग तरीके आज़माएं: कभी Aadhaar से नहीं मिलता, राशन कार्ड नंबर या family ID से मिल जाता है।
-- नाम की वर्तनी के अलग रूप आज़माएं, क्योंकि पुरानी सूची में नाम अलग तरीके से लिखा हो सकता है।
-- परिवार के किसी दूसरे सदस्य के नाम से खोजकर देखें।
+- Whether the state and district have been chosen correctly. First try the state whose ration card you have.
+- Try different ways of searching: sometimes it is not found by Aadhaar but is found by ration card number or family ID.
+- Try different spellings of the name, because in the old list the name may be written in a different way.
+- Search by the name of another family member.
 
-फिर भी नाम न मिले तो समझ लें कि आपका परिवार वर्तमान PM-JAY सूची में नहीं है, और केवल ऑनलाइन फॉर्म भरकर नाम नहीं जुड़ सकता। ऐसी स्थिति में निकटतम CSC या अस्पताल के आयुष्मान डेस्क पर पूछें कि आपके राज्य में नए परिवार जोड़ने की कोई व्यवस्था है या राज्य की अपनी स्वास्थ्य योजना में आप पात्र हैं या नहीं। साथ ही आधिकारिक हेल्पलाइन 14555 पर भी जानकारी ले सकते हैं। किसी एजेंट के कहने पर पैसे देकर नाम जुड़वाने का वादा कभी न मानें।
+Even then, if the name is not found, understand that your family is not in the current PM-JAY list, and the name cannot be added merely by filling in an online form. In such a situation, ask at the nearest CSC or hospital Ayushman desk whether there is any arrangement in your state to add new families, or whether you are eligible under your state's own health scheme. You can also get information on the official helpline 14555. Never accept an agent's promise to get your name added in exchange for money.
 
-## कार्ड बनने के बाद उपचार कैसे मिलता है
+## How treatment is received after the card is made
 
-कार्ड हाथ में होना ही पर्याप्त नहीं है, सही तरीका जानना भी आवश्यक है।
+Having the card in hand is not enough; knowing the right method is also necessary.
 
-- उपचार केवल सूचीबद्ध (empanelled) अस्पतालों में कैशलेस मिलता है। अस्पताल जाने से पहले आधिकारिक पोर्टल या हेल्पलाइन 14555 से पुष्टि कर लें कि वह अस्पताल PM-JAY में सूचीबद्ध है या नहीं।
-- अस्पताल पहुंचकर सीधे आयुष्मान डेस्क पर जाएं और कार्ड या Aadhaar दिखाएं। वहां प्रधानमंत्री आरोग्य मित्र आपका उपचार योजना के अंतर्गत शुरू करने में मदद करता है।
-- कवर परिवार के हिसाब से हर वर्ष 5 लाख रुपये तक होता है, हर सदस्य के लिए अलग-अलग नहीं। कौन-सी बीमारी और कौन-सा उपचार कवर होगा, यह योजना के पैकेज नियमों पर निर्भर करता है।
-- यदि अस्पताल कार्ड होने के बाद भी उपचार के लिए पैसे मांगे या मना करे, तो पहले आयुष्मान डेस्क और फिर हेल्पलाइन 14555 पर शिकायत करें। रसीद और कागज़ संभालकर रखें।
+- Cashless treatment is available only in empanelled hospitals. Before going to a hospital, confirm from the official portal or helpline 14555 whether that hospital is empanelled under PM-JAY.
+- On reaching the hospital, go straight to the Ayushman desk and show your card or Aadhaar. There, the Pradhan Mantri Arogya Mitra helps you start your treatment under the scheme.
+- The cover is up to Rs 5 lakh per year per family, not separately for each member. Which illness and which treatment will be covered depends on the scheme's package rules.
+- If, even after you have a card, the hospital asks for money for treatment or refuses, complain first at the Ayushman desk and then on helpline 14555. Keep receipts and papers safely.
 
-## आम गलतियां और उनसे कैसे बचें
+## Common mistakes and how to avoid them
 
-1. **गलत राज्य चुनना** — सूची राज्य के हिसाब से होती है। राशन कार्ड वाले राज्य से शुरू करें।
-2. **Aadhaar से जुड़ा मोबाइल बंद होना** — OTP नहीं आएगा और e-KYC अटक जाएगी। पहले मोबाइल नंबर अपडेट करवाएं या CSC जाएं।
-3. **नाम की वर्तनी का अंतर** — Aadhaar और सूची के नाम में बड़ा अंतर हो तो अनुमोदन रुक सकता है। पहले दस्तावेज़ों में नाम का मिलान जांचें।
-4. **नकली वेबसाइट या ऐप पर जानकारी देना** — केवल beneficiary.nha.gov.in और आधिकारिक Ayushman App का उपयोग करें। खोज में ऊपर दिखने वाली हर वेबसाइट आधिकारिक नहीं होती।
-5. **कार्ड के नाम पर पैसे देना** — कार्ड मुफ्त बनता है। पैसे या OTP मांगने वाला व्यक्ति गलत है।
-6. **केवल एक सदस्य का कार्ड बनाना** — हर सदस्य की e-KYC अलग होती है। पूरे परिवार के कार्ड पहले से बना लें।
-7. **बीमारी के समय कार्ड बनाना** — तब समय भी कम होता है और अनुमोदन में देरी भी हो सकती है। कार्ड आज ही बनाकर रखें।
-8. **कार्ड डाउनलोड करके भूल जाना** — PDF फोन में और प्रिंट घर में, दोनों जगह रखें, और परिवार को बता दें कि कार्ड कहां है।
+1. **Choosing the wrong state** — the list is state-wise. Start with the state of your ration card.
+2. **The mobile linked to Aadhaar being closed** — the OTP will not come and e-KYC will get stuck. First get the mobile number updated, or go to a CSC.
+3. **A difference in the spelling of the name** — if there is a big difference between the name in Aadhaar and in the list, approval can stop. First check the name match across documents.
+4. **Giving information on a fake website or app** — use only beneficiary.nha.gov.in and the official Ayushman App. Not every website shown at the top in search results is official.
+5. **Paying money in the name of the card** — the card is made free. A person asking for money or an OTP is in the wrong.
+6. **Making only one member's card** — every member's e-KYC is separate. Make the whole family's cards in advance.
+7. **Making the card at the time of illness** — then time is short and approval may also be delayed. Make the card and keep it ready today itself.
+8. **Downloading the card and forgetting it** — keep the PDF on your phone and a printout at home, in both places, and tell the family where the card is.
 
-## अक्सर पूछे जाने वाले प्रश्न (FAQ)
+## Frequently asked questions (FAQ)
 
-### क्या आयुष्मान कार्ड बनाने की कोई फीस है?
+### Is there any fee for making an Ayushman card?
 
-नहीं। पोर्टल, ऐप, CSC या अस्पताल डेस्क, हर जगह कार्ड बनाना मुफ्त है। कोई पैसे मांगे तो हेल्पलाइन 14555 पर शिकायत करें।
+No. Whether through the portal, the app, a CSC or a hospital desk, making the card is free everywhere. If anyone asks for money, complain on helpline 14555.
 
-### मेरा राशन कार्ड है, क्या मेरा आयुष्मान कार्ड निश्चित रूप से बनेगा?
+### I have a ration card. Will my Ayushman card definitely be made?
 
-आवश्यक नहीं। पात्रता PM-JAY की सूची से तय होती है, केवल राशन कार्ड होने से नहीं। पहले पोर्टल पर नाम जांचें।
+Not necessarily. Eligibility is decided by the PM-JAY list, not merely by having a ration card. First check your name on the portal.
 
-### नाम सूची में है, लेकिन e-KYC विफल हो रही है। क्या करूं?
+### My name is in the list, but e-KYC is failing. What should I do?
 
-पहले जांचें कि OTP वाला मोबाइल Aadhaar से जुड़ा है या नहीं और नाम-जन्म तिथि का मिलान सही है या नहीं। फिर भी न हो तो CSC या अस्पताल डेस्क पर फिंगरप्रिंट या फेस ऑथेंटिकेशन से e-KYC करवाएं।
+First check whether the OTP mobile is linked to Aadhaar and whether the name and date of birth match correctly. If it still does not work, get e-KYC done at a CSC or hospital desk through fingerprint or face authentication.
 
-### कार्ड खो गया है। दोबारा कैसे मिलेगा?
+### My card is lost. How will I get it again?
 
-पोर्टल या ऐप में दोबारा लॉगिन करके कार्ड फिर से डाउनलोड कर सकते हैं। कार्ड की PDF फोन में सुरक्षित रखना इसीलिए आवश्यक है।
+You can log in to the portal or app again and download the card once more. That is why keeping the card PDF safe on your phone is necessary.
 
-### 70 वर्ष से अधिक आयु के माता-पिता का कार्ड कैसे बनेगा?
+### How will the card of parents above 70 years of age be made?
 
-पोर्टल या ऐप में आयुष्मान वय वंदना योजना चुनें और Aadhaar से e-KYC करके कार्ड डाउनलोड करें। आय की कोई शर्त नहीं है।
+On the portal or app, choose the Ayushman Vay Vandana scheme and download the card after e-KYC through Aadhaar. There is no income condition.
 
-### क्या कार्ड दूसरे राज्य के अस्पताल में चलेगा?
+### Will the card work in a hospital in another state?
 
-PM-JAY में उपचार सूचीबद्ध अस्पतालों में देश भर में मिल सकता है, लेकिन अस्पताल का सूचीबद्ध होना आवश्यक है। जाने से पहले पोर्टल या हेल्पलाइन से पुष्टि कर लें।
+Under PM-JAY, treatment can be received in empanelled hospitals across the country, but the hospital must be empanelled. Before going, confirm from the portal or helpline.
 
-## निष्कर्ष
+## Conclusion
 
-आयुष्मान कार्ड बनाना कठिन नहीं है; कठिनाई तब होती है जब बीमारी के समय पता चले कि नाम सूची में है ही नहीं या e-KYC अटकी हुई है। आज ही आधिकारिक पोर्टल beneficiary.nha.gov.in या Ayushman App पर अपने परिवार का नाम जांचें, हर सदस्य की e-KYC करके कार्ड डाउनलोड करें, 70 वर्ष से अधिक आयु के बुजुर्गों का वय वंदना कार्ड अवश्य बनवाएं, और कार्ड की प्रति फोन और घर दोनों जगह रखें। नाम न मिले तो CSC, अस्पताल डेस्क या हेल्पलाइन 14555 से सही जानकारी लें, किसी एजेंट को पैसे न दें। और याद रखें: पात्रता, कवर और नियम समय के साथ बदल सकते हैं, इसलिए अंतिम जानकारी हमेशा आधिकारिक पोर्टल से ही पुष्टि करें। कार्ड पहले से तैयार हो, तो कठिन समय में परिवार को केवल उपचार की चिंता रहती है, खर्च की नहीं।`,
+Making an Ayushman card is not difficult; the difficulty comes when, at the time of illness, you discover that the name is not in the list at all or e-KYC is stuck. Today itself, check your family's name on the official portal beneficiary.nha.gov.in or the Ayushman App, complete every member's e-KYC and download the cards, definitely get the Vay Vandana card made for elderly people above 70 years of age, and keep a copy of the card both on your phone and at home. If the name is not found, get correct information from a CSC, a hospital desk or helpline 14555; do not give money to any agent. And remember: eligibility, cover and rules can change with time, so always confirm the final information from the official portal itself. If the card is ready in advance, in a difficult time the family has to worry only about treatment, not about the expense.`,
   ),
   G(
-    "ड्राइविंग लाइसेंस कैसे बनवाएं: लर्निंग लाइसेंस से स्थायी लाइसेंस तक",
-    "आयु के नियम, दस्तावेज़, Sarathi पोर्टल पर ऑनलाइन आवेदन, लर्नर टेस्ट और ड्राइविंग टेस्ट की तैयारी, आम गलतियां और अक्सर पूछे जाने वाले प्रश्न।",
+    "How to Get a Driving Licence: From Learning Licence to Permanent Licence",
+    "Age rules, documents, online application on the Sarathi portal, preparation for the learner test and driving test, common mistakes and frequently asked questions.",
     "Government Services",
     "2026-12-30",
     10,
-    `बाइक या कार चलाना आता हो, फिर भी बिना ड्राइविंग लाइसेंस के सड़क पर वाहन चलाना कानूनी रूप से गलत है और चालान के साथ-साथ दुर्घटना की स्थिति में बीमा और कानूनी परेशानी भी बढ़ जाती है। बहुत से लोग लाइसेंस इसलिए नहीं बनवा पाते क्योंकि उन्हें लगता है कि RTO के चक्कर, एजेंट के पैसे और टेस्ट का झंझट बहुत बड़ा है। वास्तविकता यह है कि प्रक्रिया दो स्पष्ट चरणों में होती है: पहले लर्निंग लाइसेंस (learner's licence), फिर कुछ समय बाद स्थायी ड्राइविंग लाइसेंस। दोनों के लिए ऑनलाइन आवेदन आधिकारिक Sarathi पोर्टल से होता है।
+    `Even if you know how to ride a bike or drive a car, driving a vehicle on the road without a driving licence is legally wrong, and along with a challan, insurance and legal trouble also increase in case of an accident. Many people cannot get a licence made because they feel that rounds of the RTO, an agent's money and the hassle of the test are too much. The reality is that the process happens in two clear steps: first a learner's licence, then, after some time, a permanent driving licence. Online application for both is done through the official Sarathi portal.
 
-इस गाइड में हम पूरी प्रक्रिया समझाएंगे: किस आयु में कौन-सा लाइसेंस मिल सकता है, कौन-से दस्तावेज़ तैयार रखें, ऑनलाइन फॉर्म कैसे भरें, लर्नर टेस्ट में क्या पूछा जाता है, लर्निंग लाइसेंस मिलने के बाद कौन-से नियम हैं, और स्थायी लाइसेंस के ड्राइविंग टेस्ट की तैयारी कैसे करें। एक बात पहले स्पष्ट कर दें — Bharat AI Sathi किसी सरकारी विभाग या RTO से जुड़ा नहीं है और लाइसेंस मिलने की गारंटी नहीं देता। टेस्ट पास करना और लाइसेंस जारी करना संबंधित RTO और राज्य के Transport Department का निर्णय होता है। आवेदन हमेशा केवल आधिकारिक पोर्टल sarathi.parivahan.gov.in पर करें, और जानकारी के लिए parivahan.gov.in देखें। किसी एजेंट को बिना रसीद के पैसे न दें और अपना OTP किसी को न बताएं।
+In this guide we will explain the full process: at what age which licence can be obtained, which documents to keep ready, how to fill in the online form, what is asked in the learner test, what rules apply after getting a learner's licence, and how to prepare for the driving test for a permanent licence. Let us be clear about one thing first — Bharat AI Sathi is not connected with any government department or RTO and does not guarantee that a licence will be issued. Passing the test and issuing the licence is the decision of the RTO concerned and the state's Transport Department. Always apply only on the official portal sarathi.parivahan.gov.in, and see parivahan.gov.in for information. Do not give money to any agent without a receipt, and do not tell your OTP to anyone.
 
-## पहले समझें: दो चरण, लर्निंग लाइसेंस फिर स्थायी लाइसेंस
+## First understand: two steps, learner's licence then permanent licence
 
-सीधे स्थायी लाइसेंस नहीं बनता। पहले लर्निंग लाइसेंस बनता है, जो आपको सीखने और अभ्यास करने की अनुमति देता है। लर्निंग लाइसेंस आमतौर पर 6 महीने के लिए मान्य होता है। इसके जारी होने के 30 दिन पूरे होने के बाद आप स्थायी ड्राइविंग लाइसेंस के लिए आवेदन कर सकते हैं, और यह आवेदन लर्निंग लाइसेंस की वैधता समाप्त होने से पहले करना होता है। इसलिए समय का हिसाब बहुत आवश्यक है: लर्निंग लाइसेंस मिलते ही कैलेंडर में दो तिथियां नोट कर लें — एक 30 दिन पूरे होने की, और दूसरी 6 महीने की वैधता समाप्त होने की। यदि वैधता निकल जाए तो आमतौर पर नया लर्निंग लाइसेंस दोबारा बनवाना पड़ता है, क्योंकि लर्निंग लाइसेंस नवीनीकृत नहीं होता। तिथि भूलने से बचने के लिए हमारा मुफ्त Deadline Reminder (/deadline-reminder) टूल उपयोग कर सकते हैं।
+A permanent licence is not made directly. First a learner's licence is made, which allows you to learn and practise. A learner's licence is usually valid for 6 months. After 30 days have passed since it was issued, you can apply for a permanent driving licence, and this application must be made before the learner's licence validity ends. So keeping track of time is very necessary: as soon as you get the learner's licence, note two dates in your calendar — one for when 30 days are complete, and the other for when the 6-month validity ends. If the validity passes, usually a new learner's licence has to be made again, because a learner's licence is not renewed. To avoid forgetting the date, you can use our free Deadline Reminder (/deadline-reminder) tool.
 
-## आयु की शर्त: कौन-सा लाइसेंस कब मिल सकता है
+## Age conditions: which licence can be obtained when
 
-- **16 वर्ष** — बिना गियर वाली मोटरसाइकिल (motorcycle without gear) के लिए, माता-पिता या अभिभावक की लिखित सहमति के साथ।
-- **18 वर्ष** — गियर वाली मोटरसाइकिल और कार जैसे हल्के वाहन (Light Motor Vehicle) के लिए।
-- **20 वर्ष** — परिवहन वाहन, जैसे बस या ट्रक, के लाइसेंस के लिए। इसके लिए प्रायः पहले से हल्के वाहन का लाइसेंस और संबंधित प्रशिक्षण की शर्तें भी होती हैं, जो राज्य के नियमों से पुष्टि करें।
+- **16 years** — for a motorcycle without gear, with the written consent of a parent or guardian.
+- **18 years** — for a geared motorcycle and light vehicles such as a car (Light Motor Vehicle).
+- **20 years** — for a transport vehicle licence, such as a bus or truck. For this, there are often also conditions of already holding a light vehicle licence and related training; confirm these from your state's rules.
 
-आयु का हिसाब जन्म तिथि से होता है, इसलिए दस्तावेज़ों में जन्म तिथि सही होनी चाहिए। जन्म प्रमाण पत्र न हो या उसमें गलती हो, तो हमारी गाइड "जन्म प्रमाण पत्र कैसे बनाएं: 21 दिन का नियम, देरी से पंजीकरण और सुधार" (/blog/janam-praman-patra-birth-certificate-kaise-banayein-21-din-ka-niyam-late-registration-aur-correction) काम आएगी।
+Age is calculated from the date of birth, so the date of birth in your documents must be correct. If you do not have a birth certificate or there is a mistake in it, our guide "How to Make a Birth Certificate: The 21-Day Rule, Late Registration and Corrections" (/blog/janam-praman-patra-birth-certificate-kaise-banayein-21-din-ka-niyam-late-registration-aur-correction) will help.
 
-## दस्तावेज़ पहले तैयार रखें
+## Keep documents ready first
 
-ऑनलाइन फॉर्म भरते समय फोटो, हस्ताक्षर और दस्तावेज़ अपलोड करने पड़ सकते हैं, और RTO जाने पर मूल दस्तावेज़ भी दिखाने पड़ते हैं। राज्य के हिसाब से सूची थोड़ी अलग हो सकती है, लेकिन आमतौर पर ये तैयार रखें:
+While filling in the online form, you may have to upload a photo, signature and documents, and when you go to the RTO you also have to show the original documents. The list may differ slightly by state, but usually keep these ready:
 
-- **आयु का प्रमाण** — जन्म प्रमाण पत्र, 10वीं की अंकतालिका, Aadhaar या PAN जैसे दस्तावेज़ों में से जो पोर्टल मांगे।
-- **पते का प्रमाण** — Aadhaar, वोटर ID, राशन कार्ड, बैंक पासबुक या बिजली/पानी का बिल जैसा दस्तावेज़ जिसमें वर्तमान पता साफ लिखा हो। राशन कार्ड से जुड़ा काम हो तो हमारी राशन कार्ड वाली गाइड (/blog/ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka) पढ़ सकते हैं।
-- **फोटो और हस्ताक्षर** — हाल की साफ फोटो और हस्ताक्षर की फाइल, पोर्टल के बताए आकार में।
-- **Form 1** — स्वास्थ्य संबंधी स्व-घोषणा, जो आमतौर पर फॉर्म के साथ ही भरा जाता है।
-- **Form 1A (चिकित्सा प्रमाण पत्र)** — 40 वर्ष या उससे अधिक आयु के आवेदकों के लिए आमतौर पर डॉक्टर का चिकित्सा प्रमाण पत्र लगता है। परिवहन लाइसेंस के लिए चिकित्सा शर्तें और कठोर हो सकती हैं।
+- **Proof of age** — whichever of documents such as a birth certificate, Class 10 marksheet, Aadhaar or PAN the portal asks for.
+- **Proof of address** — a document such as Aadhaar, voter ID, ration card, bank passbook or electricity/water bill in which the current address is clearly written. If you have ration-card-related work, you can read our ration card guide (/blog/ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka).
+- **Photo and signature** — a recent clear photo and signature file, in the size stated by the portal.
+- **Form 1** — a health-related self-declaration, usually filled in along with the form itself.
+- **Form 1A (medical certificate)** — for applicants aged 40 years or more, a doctor's medical certificate is usually required. For a transport licence, the medical conditions may be stricter.
 
-नाम की वर्तनी सभी दस्तावेज़ों में एक जैसी होनी चाहिए। फोटो या हस्ताक्षर का आकार ठीक करना हो तो हमारा मुफ्त Photo/Signature Size टूल (/photo-signature-size) और कागज़ों की एक साफ PDF बनानी हो तो Document PDF Maker (/document-pdf-maker) काम आएगा। दस्तावेज़ों की तैयारी की पूरी जांच-सूची के लिए "सरकारी योजनाओं के लिए दस्तावेज़ों की जांच-सूची: Aadhaar, बैंक, आय प्रमाण और आम गलतियां" (/blog/sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan) भी पढ़ें।
+The spelling of the name should be the same in all documents. If you need to fix the photo or signature size, our free Photo/Signature Size tool (/photo-signature-size) will help, and to make one clean PDF of your papers, Document PDF Maker (/document-pdf-maker). For a complete checklist for preparing documents, also read "Document Checklist for Government Schemes: Aadhaar, Bank, Income Proof and Common Mistakes" (/blog/sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan).
 
-## चरण 1: लर्निंग लाइसेंस के लिए ऑनलाइन आवेदन
+## Step 1: Online application for a learner's licence
 
-1. फोन या कंप्यूटर पर आधिकारिक पोर्टल **sarathi.parivahan.gov.in** खोलें और अपना राज्य चुनें। ध्यान दें — पते में "parivahan.gov.in" अवश्य हो, मिलते-जुलते नकली पते पर अपनी जानकारी या पैसे न दें।
-2. "Learner's Licence" या "Apply for Learner Licence" जैसा विकल्प चुनें। हर राज्य के पोर्टल का डिज़ाइन थोड़ा अलग हो सकता है।
-3. अपना नाम, जन्म तिथि, पता और मोबाइल नंबर बिल्कुल वैसा लिखें जैसा दस्तावेज़ों में है। वाहन की श्रेणी (vehicle class) ध्यान से चुनें — बिना गियर मोटरसाइकिल, गियर वाली मोटरसाइकिल, या कार (LMV) — क्योंकि स्थायी लाइसेंस उसी श्रेणी का बनेगा।
-4. फोटो, हस्ताक्षर और मांगे गए दस्तावेज़ अपलोड करें। तस्वीर धुंधली या कटी हुई न हो।
-5. फीस पोर्टल पर ऑनलाइन भरें और रसीद संभाल लें। फीस राज्य और श्रेणी के हिसाब से अलग होती है, इसलिए सही राशि पोर्टल पर दिखने वाली ही मानें, किसी के बताए हुए दर पर भरोसा न करें।
-6. जमा होने पर जो **आवेदन संख्या** मिले, उसे स्क्रीनशॉट करके और कागज़ पर लिखकर रखें। स्थिति देखने, टेस्ट देने और आगे के हर चरण में यही संख्या चाहिए होगी।
-7. यदि पोर्टल अपॉइंटमेंट मांगे, तो RTO जाने की तिथि चुनें और उस दिन मूल दस्तावेज़ और फीस की रसीद साथ ले जाएं। कुछ राज्यों में Aadhaar-आधारित पहचान से बिना RTO गए भी काम हो जाता है — आपके राज्य में क्या लागू है, यह पोर्टल पर ही दिखेगा।
+1. Open the official portal **sarathi.parivahan.gov.in** on your phone or computer and choose your state. Note — the address must contain "parivahan.gov.in"; do not give your information or money on a similar-looking fake address.
+2. Choose an option such as "Learner's Licence" or "Apply for Learner Licence". Each state's portal design may be slightly different.
+3. Write your name, date of birth, address and mobile number exactly as they are in your documents. Choose the vehicle class carefully — motorcycle without gear, geared motorcycle, or car (LMV) — because the permanent licence will be made for that same class.
+4. Upload your photo, signature and the documents asked for. The picture should not be blurry or cut.
+5. Pay the fee online on the portal and keep the receipt safe. The fee differs by state and class, so treat the amount shown on the portal as correct; do not trust a rate told by someone.
+6. When the form is submitted, note the **application number** you receive, take a screenshot and write it on paper. This number will be needed to see the status, take the test and at every further step.
+7. If the portal asks for an appointment, choose a date to go to the RTO and take the original documents and fee receipt with you that day. In some states, with Aadhaar-based identification, the work is done without going to the RTO — what applies in your state will be shown on the portal itself.
 
-## लर्नर टेस्ट: यातायात नियम और संकेत
+## Learner test: traffic rules and signs
 
-लर्निंग लाइसेंस के लिए एक टेस्ट देना पड़ता है जिसमें सड़क के नियम, यातायात संकेत (traffic sign), और सुरक्षा से जुड़े प्रश्न पूछे जाते हैं। कुछ राज्यों में यह टेस्ट ऑनलाइन घर बैठे होता है, कुछ में RTO जाकर देना पड़ता है। टेस्ट से पहले पोर्टल पर उपलब्ध नमूना प्रश्नों से अभ्यास कर लें, विशेषकर इन चीजों पर ध्यान दें:
+For a learner's licence you have to take a test in which questions are asked about road rules, traffic signs and safety. In some states this test is online, sitting at home; in some, it has to be taken at the RTO. Before the test, practise with the sample questions available on the portal, paying special attention to these things:
 
-- लाल, पीली और हरी बत्ती का अर्थ और चौराहा पार करने के नियम।
-- रुकने (stop), रास्ता देने (give way), गति सीमा, no parking और one-way जैसे संकेत।
-- ओवरटेक कब करना है और कब बिल्कुल नहीं।
-- हेलमेट और सीट बेल्ट के नियम, और शराब पीकर वाहन चलाने के कानूनी परिणाम।
-- एम्बुलेंस जैसे आपातकालीन वाहन को रास्ता देने का नियम।
+- The meaning of red, yellow and green lights and the rules for crossing an intersection.
+- Signs such as stop, give way, speed limit, no parking and one-way.
+- When to overtake and when absolutely not to.
+- The rules for helmets and seat belts, and the legal consequences of driving after drinking alcohol.
+- The rule for giving way to emergency vehicles such as an ambulance.
 
-टेस्ट में असफल हो जाएं तो घबराएं नहीं — आमतौर पर पुनः टेस्ट की फीस भरकर दोबारा अपॉइंटमेंट ली जा सकती है। सही नियम पोर्टल और अपने RTO से पुष्टि करें।
+If you fail the test, do not panic — usually a fresh appointment can be taken by paying the re-test fee. Confirm the correct rules from the portal and your RTO.
 
-## लर्निंग लाइसेंस मिलने के बाद के नियम
+## Rules after getting a learner's licence
 
-लर्निंग लाइसेंस का अर्थ है कि आप सीख सकते हैं, अकेले सड़क पर वाहन नहीं चला सकते। सामान्य नियम ये हैं:
+A learner's licence means you can learn; you cannot drive a vehicle alone on the road. The general rules are:
 
-- वाहन पर आगे और पीछे लाल रंग में **"L"** का संकेत लगाना होता है।
-- साथ में एक ऐसा व्यक्ति बैठा होना चाहिए जिसके पास उसी श्रेणी का स्थायी ड्राइविंग लाइसेंस हो और जो आपको निर्देश दे सके।
-- लर्निंग लाइसेंस हमेशा साथ रखें, चाहे कागज़ पर हो या फोन में डिजिटल रूप में।
-- 30 दिन पूरे होने के बाद स्थायी लाइसेंस के लिए आवेदन करें, और 6 महीने की वैधता समाप्त होने से पहले ड्राइविंग टेस्ट दे दें।
+- An **"L"** sign in red has to be displayed at the front and back of the vehicle.
+- A person who holds a permanent driving licence of the same class and can instruct you must be seated with you.
+- Always keep the learner's licence with you, whether on paper or in digital form on your phone.
+- Apply for the permanent licence after 30 days are complete, and take the driving test before the 6-month validity ends.
 
-इस दौरान रोज़ थोड़ा अभ्यास करें — विशेषकर धीरे चलाना, मोड़ लेना, ब्रेक का सही उपयोग, पीछे देखकर लेन बदलना, और वाहन को सुरक्षित जगह खड़ा करना। यही चीजें ड्राइविंग टेस्ट में देखी जाती हैं।
+During this period, practise a little every day — especially driving slowly, taking turns, using the brake correctly, changing lanes after looking behind, and parking the vehicle in a safe place. These are the things seen in the driving test.
 
-## चरण 2: स्थायी ड्राइविंग लाइसेंस और ड्राइविंग टेस्ट
+## Step 2: Permanent driving licence and the driving test
 
-1. लर्निंग लाइसेंस के 30 दिन पूरे होने के बाद पोर्टल पर "Driving Licence" या "Apply for New Driving Licence" विकल्प चुनें।
-2. अपना लर्निंग लाइसेंस नंबर और जन्म तिथि डालें, जानकारी जांचें और फीस ऑनलाइन भरें।
-3. ड्राइविंग टेस्ट के लिए RTO की अपॉइंटमेंट तिथि चुनें।
-4. टेस्ट वाले दिन मूल दस्तावेज़, लर्निंग लाइसेंस, अपॉइंटमेंट की रसीद और जिस श्रेणी का टेस्ट है उसी श्रेणी का वाहन ले जाएं। वाहन के कागज़ (RC, बीमा, PUC) सही होने चाहिए।
-5. टेस्ट में अधिकारी आपकी चलाने की क्षमता देखता है — वाहन शुरू करना, गियर और क्लच का संतुलन (कार में), मोड़, रिवर्स, पार्किंग, संकेतों का पालन और आत्मविश्वास। घबराहट में जल्दबाज़ी न करें, निर्देश ध्यान से सुनें।
-6. पास होने पर लाइसेंस जारी करने की प्रक्रिया शुरू होती है। कुछ राज्यों में कार्ड डाक से घर आता है, कुछ में डिजिटल लाइसेंस पहले मिल जाता है। स्थिति पोर्टल पर आवेदन संख्या से देखी जा सकती है।
+1. After 30 days of the learner's licence are complete, choose the "Driving Licence" or "Apply for New Driving Licence" option on the portal.
+2. Enter your learner's licence number and date of birth, check the information and pay the fee online.
+3. Choose an RTO appointment date for the driving test.
+4. On the test day, take the original documents, learner's licence, appointment receipt and a vehicle of the same class as the test. The vehicle's papers (RC, insurance, PUC) should be in order.
+5. In the test, the officer sees your driving ability — starting the vehicle, gear and clutch balance (in a car), turns, reverse, parking, following signs and confidence. Do not hurry in nervousness; listen to the instructions carefully.
+6. On passing, the process of issuing the licence begins. In some states the card comes home by post; in some, a digital licence is received first. The status can be seen on the portal with the application number.
 
-टेस्ट में असफल हो जाएं तो दोबारा टेस्ट की तिथि और फीस के नियम पोर्टल या RTO से पुष्टि करके फिर से तैयारी करें। एक बार असफल होना सामान्य बात है; कमज़ोरी समझकर अभ्यास करना ही सही रास्ता है।
+If you fail the test, confirm the rules for a fresh test date and fee from the portal or RTO and prepare again. Failing once is normal; understanding the weakness and practising is the right path.
 
-## डिजिटल लाइसेंस फोन में रखें
+## Keep a digital licence on your phone
 
-लाइसेंस बनने के बाद उसे सरकारी DigiLocker या mParivahan ऐप में रखना सुविधाजनक होता है, ताकि असली कार्ड घर पर सुरक्षित रहे और आवश्यकता पर फोन से दिखा सकें। डिजिटल प्रति किसी अनजान व्यक्ति को WhatsApp पर न भेजें, क्योंकि इसमें आपकी व्यक्तिगत जानकारी होती है। कार्ड खो जाए तो डुप्लिकेट लाइसेंस के लिए भी Sarathi पोर्टल पर ही आवेदन होता है; पुलिस रिपोर्ट जैसे दस्तावेज़ राज्य के नियम के हिसाब से लग सकते हैं।
+After the licence is made, keeping it in the government DigiLocker or mParivahan app is convenient, so the real card stays safe at home and you can show it from your phone when needed. Do not send the digital copy to an unknown person on WhatsApp, because it contains your personal information. If the card is lost, application for a duplicate licence is also made on the Sarathi portal itself; documents such as a police report may be required according to your state's rules.
 
-## आम गलतियां जिनसे काम अटक जाता है
+## Common mistakes that stall the work
 
-- वाहन की गलत श्रेणी चुन लेना — जैसे कार चलानी है पर केवल मोटरसाइकिल का लर्निंग लाइसेंस बनवा लेना।
-- नाम या जन्म तिथि दस्तावेज़ों से अलग लिखना, विशेषकर अंग्रेज़ी वर्तनी में अंतर।
-- लर्निंग लाइसेंस की 6 महीने वाली वैधता निकल जाना और फिर से शुरू करना पड़ना।
-- 30 दिन पूरे हुए बिना स्थायी लाइसेंस के लिए आवेदन करने की कोशिश।
-- धुंधली फोटो या पुराने पते का दस्तावेज़ अपलोड करना।
-- आवेदन संख्या और फीस की रसीद संभालकर न रखना।
-- टेस्ट वाले दिन बिना मूल दस्तावेज़ों या बिना सही वाहन के RTO पहुंचना।
-- नकली वेबसाइट या एजेंट को पैसे दे देना — आवेदन केवल sarathi.parivahan.gov.in पर करें और फीस की आधिकारिक रसीद लें।
+- Choosing the wrong vehicle class — for example, wanting to drive a car but getting a learner's licence only for a motorcycle.
+- Writing the name or date of birth differently from the documents, especially a difference in English spelling.
+- Letting the learner's licence 6-month validity pass and having to start again.
+- Trying to apply for a permanent licence before 30 days are complete.
+- Uploading a blurry photo or a document with an old address.
+- Not keeping the application number and fee receipt safe.
+- Reaching the RTO on the test day without original documents or without the right vehicle.
+- Giving money to a fake website or agent — apply only on sarathi.parivahan.gov.in and take the official fee receipt.
 
-## अक्सर पूछे जाने वाले प्रश्न
+## Frequently asked questions
 
-### क्या लर्निंग लाइसेंस बिना RTO गए बन सकता है?
+### Can a learner's licence be made without going to the RTO?
 
-कुछ राज्यों में Aadhaar-आधारित पहचान और ऑनलाइन टेस्ट से लर्निंग लाइसेंस घर बैठे बन जाता है, जबकि कुछ राज्यों में RTO जाना पड़ता है। आपके राज्य में कौन-सी सुविधा है, यह Sarathi पोर्टल पर राज्य चुनने के बाद साफ दिख जाता है।
+In some states, with Aadhaar-based identification and an online test, a learner's licence is made sitting at home, while in some states you have to go to the RTO. Which facility exists in your state becomes clear on the Sarathi portal after choosing your state.
 
-### फीस कितनी लगती है?
+### How much is the fee?
 
-फीस राज्य, वाहन की श्रेणी और सेवा (लर्निंग लाइसेंस, स्थायी लाइसेंस, पुनः टेस्ट) के हिसाब से अलग होती है। सही राशि हमेशा पोर्टल पर फॉर्म भरते समय दिखती है — वही भरें और रसीद संभाल लें। कोई इससे अधिक मांगे तो सावधान रहें।
+The fee differs by state, vehicle class and service (learner's licence, permanent licence, re-test). The correct amount is always shown on the portal while filling in the form — pay that and keep the receipt safe. If anyone asks for more than this, be careful.
 
-### लर्निंग लाइसेंस के कितने दिन बाद स्थायी लाइसेंस मिलेगा?
+### After how many days of the learner's licence will the permanent licence be received?
 
-लर्निंग लाइसेंस जारी होने के 30 दिन पूरे होने के बाद स्थायी लाइसेंस के लिए आवेदन कर सकते हैं। ड्राइविंग टेस्ट पास करने के बाद लाइसेंस जारी होता है, इसलिए कुल समय आपकी अपॉइंटमेंट और टेस्ट पर निर्भर करता है।
+You can apply for a permanent licence after 30 days from the learner's licence being issued are complete. The licence is issued after you pass the driving test, so the total time depends on your appointment and test.
 
-### कार और बाइक दोनों का लाइसेंस एक साथ बन सकता है क्या?
+### Can a licence for both car and bike be made together?
 
-हां, आवेदन के समय दोनों श्रेणियां चुनी जा सकती हैं, बशर्ते आयु की शर्त पूरी हो। दोनों का ड्राइविंग टेस्ट देना पड़ सकता है, इसलिए दोनों का अभ्यास पहले से कर लें।
+Yes, both classes can be chosen at the time of application, provided the age condition is met. You may have to take the driving test for both, so practise both in advance.
 
-### दूसरे राज्य में स्थानांतरित हो जाएं तो लाइसेंस चलेगा क्या?
+### If I move to another state, will the licence work?
 
-ड्राइविंग लाइसेंस पूरे भारत में मान्य होता है। पता बदलने पर लाइसेंस में पता अपडेट करवाना और लंबे समय के लिए दूसरे राज्य में रहने पर वहां के RTO से संबंधित नियम पुष्टि करना अच्छा रहता है।
+A driving licence is valid across India. On changing your address, it is good to get the address updated in the licence and, if staying in another state for a long time, confirm the related rules from that state's RTO.
 
-### मदद कहां मिलेगी?
+### Where will I get help?
 
-आधिकारिक पोर्टल sarathi.parivahan.gov.in और parivahan.gov.in, अपने क्षेत्र का RTO, और राज्य के Transport Department की वेबसाइट। कोई भी जानकारी केवल इन्हीं आधिकारिक माध्यमों से पुष्टि करें, सोशल मीडिया के दावों पर भरोसा न करें।
+The official portals sarathi.parivahan.gov.in and parivahan.gov.in, your area's RTO, and your state's Transport Department website. Confirm any information only through these official channels; do not trust social media claims.
 
-## अंतिम सलाह
+## Final advice
 
-ड्राइविंग लाइसेंस दो चरणों का काम है: पहले लर्निंग लाइसेंस, फिर 30 दिन के बाद ड्राइविंग टेस्ट देकर स्थायी लाइसेंस। दस्तावेज़ पहले तैयार रखें, सही वाहन श्रेणी चुनें, यातायात संकेतों का अभ्यास करें, और वैधता की तिथि बिल्कुल न भूलें। फोटो-आकार और दस्तावेज़ PDF जैसे छोटे कामों के लिए Bharat AI Sathi के मुफ्त टूल (/photo-signature-size और /document-pdf-maker) आपका समय बचा सकते हैं — लेकिन आवेदन और फीस हमेशा आधिकारिक Sarathi पोर्टल पर ही करें। लाइसेंस मिलने के बाद भी हेलमेट, सीट बेल्ट और गति सीमा का पालन ही आपकी असली सुरक्षा है।`,
+A driving licence is a two-step task: first a learner's licence, then, after 30 days, a permanent licence by taking the driving test. Keep documents ready first, choose the right vehicle class, practise traffic signs, and do not forget the validity date at all. For small tasks such as photo size and document PDFs, Bharat AI Sathi's free tools (/photo-signature-size and /document-pdf-maker) can save your time — but always do the application and fee only on the official Sarathi portal. Even after getting the licence, following helmet, seat belt and speed-limit rules is your real safety.`,
   ),
   G(
-    "वोटर ID कार्ड कैसे बनाएं: Form 6, Form 8 में सुधार और e-EPIC डाउनलोड",
-    "18 वर्ष पूरे करने के बाद मतदाता सूची में नाम कैसे जोड़ें, Form 6 और Form 8 का अंतर, आवश्यक दस्तावेज़, स्थिति की जांच और फोन पर e-EPIC डाउनलोड।",
+    "How to Make a Voter ID Card: Form 6, Corrections with Form 8 and e-EPIC Download",
+    "How to add your name to the voter list after turning 18, the difference between Form 6 and Form 8, the documents needed, checking your application status and downloading the e-EPIC on your phone.",
     "Government Services",
     "2026-12-29",
     9,
-    `चुनाव के दिन मतदान केंद्र पर जाकर पता चले कि मतदाता सूची में नाम ही नहीं है, तो उस दिन कुछ नहीं हो सकता। वोटर ID कार्ड (EPIC) हाथ में होना ही पर्याप्त नहीं है — असली बात यह है कि आपका नाम उस क्षेत्र की मतदाता सूची (electoral roll) में दर्ज हो जहां आप रहते हैं। 18 वर्ष पूरे करने वाले युवा, नई जगह स्थानांतरित हुए परिवार, और विवाह के बाद ससुराल आई लड़कियां — इन सबके लिए नाम जुड़वाना या ठीक करवाना आवश्यक होता है, और यह काम बिल्कुल मुफ्त होता है।
+    `If you reach the polling station on election day and discover that your name is not in the voter list at all, nothing can be done that day. Having a voter ID card (EPIC) in hand is not enough — the real point is that your name must be recorded in the electoral roll of the area where you live. Young people turning 18, families that have moved to a new place, and girls who have come to their in-laws' home after marriage — all of them need to get their name added or corrected, and this work is completely free.
 
-इस गाइड में हम समझाएंगे कि नया मतदाता पंजीकरण Form 6 से कैसे होता है, नाम या पता ठीक करना हो तो Form 8 कब भरना है, कौन-से दस्तावेज़ तैयार रखें, आवेदन की स्थिति कैसे देखें, और डिजिटल वोटर कार्ड यानी e-EPIC फोन पर कैसे डाउनलोड करें। एक बात पहले स्पष्ट कर दें — Bharat AI Sathi किसी सरकारी विभाग या चुनाव आयोग से जुड़ा नहीं है और नाम जुड़ने की गारंटी नहीं देता। अंतिम जांच और निर्णय Electoral Registration Officer (ERO) और आपके क्षेत्र के Booth Level Officer (BLO) के पास होता है। आवेदन हमेशा केवल आधिकारिक पोर्टल voters.eci.gov.in या ECINet ऐप पर करें, किसी एजेंट को पैसे न दें।
+In this guide we will explain how new voter registration happens through Form 6, when to fill in Form 8 to correct a name or address, which documents to keep ready, how to see the status of your application, and how to download the digital voter card, the e-EPIC, on your phone. Let us be clear about one thing first — Bharat AI Sathi is not connected with any government department or the Election Commission and does not guarantee that your name will be added. The final verification and decision rest with the Electoral Registration Officer (ERO) and your area's Booth Level Officer (BLO). Always apply only on the official portal voters.eci.gov.in or the ECINet app, and do not give money to any agent.
 
-## पहले यह जांचें: नाम सूची में है या नहीं
+## First check: is your name in the list or not
 
-आवेदन करने से पहले दो मिनट निकालकर यह जांच लें कि आपका नाम पहले से मतदाता सूची में तो नहीं है। आधिकारिक पोर्टल voters.eci.gov.in पर "Search in Electoral Roll" का विकल्प मिलता है, जहां EPIC नंबर या नाम, आयु और राज्य डालकर खोज सकते हैं। यदि नाम मिल जाए और विवरण सही हों, तो दोबारा आवेदन करने की आवश्यकता नहीं — बस e-EPIC डाउनलोड करके संभाल लें। यदि नाम किसी पुराने पते पर दर्ज है, तो नया Form 6 भरने के बजाय Form 8 से पता स्थानांतरित करवाएं। एक ही व्यक्ति के दो जगह नाम होना गलत है और बाद में परेशानी बन सकता है।
+Before applying, take two minutes and check whether your name is already in the voter list. On the official portal voters.eci.gov.in there is a "Search in Electoral Roll" option, where you can search by EPIC number or by name, age and state. If the name is found and the details are correct, there is no need to apply again — just download the e-EPIC and keep it safe. If the name is recorded at an old address, instead of filling in a new Form 6, get the address shifted through Form 8. Having the same person's name in two places is wrong and can become a problem later.
 
-## कौन-सा फॉर्म कब भरना है
+## Which form to fill in when
 
-- **Form 6** — पहली बार मतदाता बनने के लिए। जो नागरिक 18 वर्ष के हो गए हैं या अर्हता तिथि (1 जनवरी, 1 अप्रैल, 1 जुलाई या 1 अक्टूबर) तक 18 के हो जाएंगे, वे पहले से आवेदन कर सकते हैं।
-- **Form 8** — पहले से मतदाता हैं और कुछ बदलना है: घर स्थानांतरित हुआ (उसी क्षेत्र में या दूसरे क्षेत्र में), नाम की वर्तनी, जन्म तिथि, फोटो या रिश्तेदार के नाम में गलती, मोबाइल नंबर अपडेट, या खोया/क्षतिग्रस्त कार्ड दोबारा चाहिए (replacement EPIC)।
-- **Form 7** — किसी नाम को सूची से हटाने के लिए आपत्ति या आवेदन, जैसे किसी सदस्य का निधन हो गया हो या नाम दो जगह दर्ज हो।
-- **Form 6A** — विदेश में रहने वाले भारतीय नागरिकों के लिए, जिन्होंने किसी अन्य देश की नागरिकता नहीं ली है।
+- **Form 6** — to become a voter for the first time. Citizens who have turned 18, or will turn 18 by a qualifying date (1 January, 1 April, 1 July or 1 October), can apply in advance.
+- **Form 8** — you are already a voter and something has to change: your home has shifted (within the same area or to another area), a mistake in the spelling of the name, date of birth, photo or relative's name, updating your mobile number, or you need a lost or damaged card again (replacement EPIC).
+- **Form 7** — an objection or application to remove a name from the list, such as when a member has died or a name is recorded in two places.
+- **Form 6A** — for Indian citizens living abroad who have not taken citizenship of any other country.
 
-सबसे आम गलती यही होती है कि पता बदलने पर लोग नया Form 6 भर देते हैं। इससे पुरानी प्रविष्टि भी रहती है और नया आवेदन भी अटक सकता है। स्थानांतरण या सुधार हमेशा Form 8 से करें।
+The most common mistake is that when their address changes, people fill in a new Form 6. This leaves the old entry in place and the new application can also get stuck. Always do a shift or correction through Form 8.
 
-## दस्तावेज़ पहले तैयार रखें
+## Keep documents ready first
 
-ऑनलाइन फॉर्म भरते समय फोटो और दस्तावेज़ अपलोड करने पड़ते हैं, इसलिए पहले तैयारी कर लें:
+While filling in the online form, you have to upload a photo and documents, so prepare first:
 
-- **फोटो** — हाल की साफ पासपोर्ट-आकार फोटो, सफेद या हल्की पृष्ठभूमि पर, चेहरा साफ दिखना चाहिए।
-- **आयु का प्रमाण** — जन्म प्रमाण पत्र, 10वीं की अंकतालिका, Aadhaar या PAN जैसे दस्तावेज़ों में से जो पोर्टल मांगे। जन्म प्रमाण पत्र बनवाना हो तो हमारी गाइड "जन्म प्रमाण पत्र कैसे बनाएं: 21 दिन का नियम, देरी से पंजीकरण और सुधार" (/blog/janam-praman-patra-birth-certificate-kaise-banayein-21-din-ka-niyam-late-registration-aur-correction) पढ़ सकते हैं।
-- **पते का प्रमाण** — Aadhaar, राशन कार्ड, बैंक पासबुक, बिजली/पानी का बिल या किराए का अनुबंध जैसा कोई दस्तावेज़ जिसमें वर्तमान पता साफ लिखा हो। राशन कार्ड से जुड़ा काम हो तो "राशन कार्ड: नाम कैसे जोड़ें या हटाएं और जानकारी कैसे सुधारें" (/blog/ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka) गाइड काम आएगी।
-- **मोबाइल नंबर** — अपना चालू मोबाइल नंबर, क्योंकि लॉगिन, OTP और e-EPIC डाउनलोड सब इसी से जुड़ता है।
+- **Photo** — a recent, clear, passport-size photo on a white or light background; the face should be clearly visible.
+- **Proof of age** — whichever of documents such as a birth certificate, Class 10 marksheet, Aadhaar or PAN the portal asks for. If you need to get a birth certificate made, you can read our guide "How to Make a Birth Certificate: The 21-Day Rule, Late Registration and Corrections" (/blog/janam-praman-patra-birth-certificate-kaise-banayein-21-din-ka-niyam-late-registration-aur-correction).
+- **Proof of address** — a document such as Aadhaar, ration card, bank passbook, electricity/water bill or rent agreement in which the current address is clearly written. If you have ration-card-related work, the guide "Ration Card: How to Add or Remove a Name and Correct Your Details" (/blog/ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka) will help.
+- **Mobile number** — your working mobile number, because login, OTP and e-EPIC download are all linked to it.
 
-फोटो या दस्तावेज़ की फाइल बड़ी हो या आकार मेल न खाए, तो हमारे मुफ्त टूल काम आएंगे — फोटो का आकार ठीक करने के लिए Photo/Signature Size टूल (/photo-signature-size) और कागज़ों की एक साफ PDF बनाने के लिए Document PDF Maker (/document-pdf-maker) उपयोग कर सकते हैं। दस्तावेज़ों की तैयारी की पूरी जांच-सूची के लिए "सरकारी योजनाओं के लिए दस्तावेज़ों की जांच-सूची: Aadhaar, बैंक, आय प्रमाण और आम गलतियां" (/blog/sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan) भी पढ़ें।
+If the photo or document file is large or the size does not match, our free tools will help — use the Photo/Signature Size tool (/photo-signature-size) to fix the photo size and Document PDF Maker (/document-pdf-maker) to make one clean PDF of your papers. For a complete checklist for preparing documents, also read "Document Checklist for Government Schemes: Aadhaar, Bank, Income Proof and Common Mistakes" (/blog/sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan).
 
-## Form 6 चरण-दर-चरण: नया मतदाता पंजीकरण
+## Form 6 step by step: new voter registration
 
-1. फोन या कंप्यूटर पर आधिकारिक पोर्टल **voters.eci.gov.in** खोलें, या ECINet ऐप डाउनलोड करें। ध्यान दें — पते में "eci.gov.in" अवश्य हो, मिलते-जुलते नकली पते पर अपनी जानकारी न दें।
-2. मोबाइल नंबर से साइन अप / लॉगिन करें। OTP केवल आधिकारिक पोर्टल पर ही डालें, किसी व्यक्ति को फोन पर OTP कभी न बताएं।
-3. **Form 6** चुनें — "New registration for general electors" जैसा विकल्प दिखेगा।
-4. अपना नाम, जन्म तिथि, लिंग, माता-पिता या पति/पत्नी का नाम और वर्तमान पता बिल्कुल वैसा लिखें जैसा दस्तावेज़ों में है। नाम की वर्तनी में एक अक्षर का अंतर भी बाद में सुधार का चक्कर बन जाता है।
-5. फोटो, आयु का प्रमाण और पते का प्रमाण अपलोड करें। तस्वीर धुंधली या कटी हुई न हो।
-6. फॉर्म जमा करने से पहले पूरा पूर्वावलोकन ध्यान से पढ़ें, फिर जमा करें।
-7. जमा होने पर जो **संदर्भ संख्या** मिले, उसे स्क्रीनशॉट करके और कागज़ पर लिखकर संभाल लें। स्थिति देखने के लिए यही संख्या चाहिए होगी।
+1. Open the official portal **voters.eci.gov.in** on your phone or computer, or download the ECINet app. Note — the address must contain "eci.gov.in"; do not give your information on a similar-looking fake address.
+2. Sign up or log in with your mobile number. Enter the OTP only on the official portal; never tell an OTP to any person on the phone.
+3. Choose **Form 6** — an option such as "New registration for general electors" will appear.
+4. Write your name, date of birth, gender, parents' or spouse's name and current address exactly as they are in your documents. Even a one-letter difference in the spelling of the name later becomes rounds of correction.
+5. Upload your photo, proof of age and proof of address. The picture should not be blurry or cut.
+6. Before submitting the form, read the full preview carefully, then submit.
+7. When it is submitted, keep the **reference number** you receive safe — take a screenshot and write it on paper. This number will be needed to see the status.
 
-ऑफलाइन तरीका भी है — अपने क्षेत्र के BLO या ERO कार्यालय से फॉर्म लेकर भरा जा सकता है। जो लोग ऑनलाइन में सहज नहीं हैं, उनके लिए BLO से मिलना सबसे आसान रास्ता है।
+There is an offline method too — the form can be taken from your area's BLO or ERO office and filled in. For those who are not comfortable online, meeting the BLO is the easiest path.
 
-## Form 8: सुधार, स्थानांतरण और प्रतिस्थापन कार्ड
+## Form 8: correction, shifting and replacement card
 
-नाम की वर्तनी गलत है, फोटो पुरानी है, घर बदल गया है या कार्ड खो गया है — यह सब Form 8 से होता है। पोर्टल पर लॉगिन करके Form 8 चुनें, अपना EPIC नंबर डालें, फिर वह विकल्प चुनें जो आपके काम का है: shifting of residence, correction of entries, replacement EPIC या मोबाइल नंबर अपडेट। जो बदलाव मांग रहे हैं, उसका प्रमाण अपलोड करें — जैसे नया पता हो तो नए पते का दस्तावेज़, जन्म तिथि ठीक करनी हो तो जन्म प्रमाण पत्र या अंकतालिका। बिना प्रमाण के सुधार का आवेदन प्रायः वापस आ जाता है।
+The spelling of the name is wrong, the photo is old, your home has changed or the card is lost — all of this is done through Form 8. Log in to the portal, choose Form 8, enter your EPIC number, then choose the option that matches your work: shifting of residence, correction of entries, replacement EPIC or mobile number update. Upload proof of the change you are asking for — for example, if it is a new address, a document of the new address; if the date of birth has to be corrected, a birth certificate or marksheet. A correction application without proof usually comes back.
 
-## जमा करने के बाद क्या होता है: BLO जांच और स्थिति
+## What happens after submitting: BLO verification and status
 
-फॉर्म जमा होना ही अंतिम चरण नहीं है। आपके क्षेत्र का BLO आमतौर पर घर आकर या फोन पर जानकारी की जांच करता है, इसलिए फॉर्म में दिया मोबाइल नंबर चालू रखें और घर पर कोई मिले इसका ध्यान रखें। जांच के बाद ERO आवेदन स्वीकृत या अस्वीकृत करता है।
+Submitting the form is not the final step. Your area's BLO usually verifies the information by coming home or by phone, so keep the mobile number given in the form switched on and make sure someone is available at home. After verification, the ERO approves or rejects the application.
 
-स्थिति देखने के लिए पोर्टल पर "Track Application" में अपना संदर्भ संख्या डालें। वहां दिखेगा कि आवेदन किस चरण पर है। नाम स्वीकृत होने के बाद मतदाता सूची में जुड़ जाता है, EPIC कार्ड आमतौर पर डाक (speed post) से पते पर भेजा जाता है, और डिजिटल e-EPIC तुरंत डाउनलोड हो सकता है। इस पूरी सेवा के लिए कोई फीस नहीं लगती — कोई पैसे मांगे तो समझें कुछ गलत है।
+To see the status, enter your reference number in "Track Application" on the portal. There you will see at what stage the application is. After the name is approved, it is added to the voter list, the EPIC card is usually sent to your address by post (speed post), and the digital e-EPIC can be downloaded immediately. There is no fee for this entire service — if anyone asks for money, understand that something is wrong.
 
-## e-EPIC डाउनलोड: डिजिटल वोटर कार्ड फोन में
+## e-EPIC download: the digital voter card on your phone
 
-e-EPIC वोटर कार्ड की आधिकारिक डिजिटल PDF है, जो फोन में रख सकते हैं और आवश्यकता पर प्रिंट भी कर सकते हैं। डाउनलोड के लिए पोर्टल पर लॉगिन करके "Download e-EPIC" चुनें, अपना EPIC नंबर और राज्य डालें। OTP उस मोबाइल नंबर पर जाएगा जो मतदाता रिकॉर्ड से जुड़ा है। यदि OTP न आए या नंबर पुराना हो गया हो, तो पहले Form 8 से मोबाइल नंबर अपडेट करें, स्वीकृति के बाद दोबारा डाउनलोड करें। कार्ड की PDF किसी अनजान व्यक्ति को WhatsApp पर न भेजें — इसमें आपकी व्यक्तिगत जानकारी होती है।
+The e-EPIC is the official digital PDF of the voter card, which you can keep on your phone and print when needed. To download, log in to the portal and choose "Download e-EPIC", and enter your EPIC number and state. The OTP will go to the mobile number linked with the voter record. If the OTP does not come or the number has become old, first update the mobile number through Form 8; after approval, download again. Do not send the card PDF to an unknown person on WhatsApp — it contains your personal information.
 
-## आम गलतियां जिनसे आवेदन अटकता है
+## Common mistakes that stall the application
 
-- पता बदलने पर Form 8 की जगह नया Form 6 भर देना, जिससे दो प्रविष्टियां बन जाती हैं।
-- नाम या जन्म तिथि दस्तावेज़ों से अलग लिखना — विशेषकर अंग्रेज़ी वर्तनी में अंतर।
-- धुंधली फोटो या पुरानी फोटो अपलोड करना, जिसमें चेहरा पहचानना कठिन हो।
-- पते का प्रमाण किसी और के नाम का या पुराने पते का लगा देना।
-- संदर्भ संख्या संभालकर न रखना, फिर स्थिति देखने में परेशानी।
-- BLO की जांच के समय घर बंद मिलना या फोन बंद रहना।
-- किसी एजेंट या नकली वेबसाइट को पैसे दे देना — यह सेवा मुफ्त है, केवल आधिकारिक पोर्टल उपयोग करें।
+- Filling in a new Form 6 instead of Form 8 when the address changes, creating two entries.
+- Writing the name or date of birth differently from the documents — especially a difference in English spelling.
+- Uploading a blurry photo or an old photo in which the face is hard to recognise.
+- Attaching proof of address in someone else's name or of the old address.
+- Not keeping the reference number safe, then having trouble seeing the status.
+- The house being found locked, or the phone switched off, at the time of the BLO's verification.
+- Giving money to an agent or a fake website — this service is free; use only the official portal.
 
-## अक्सर पूछे जाने वाले प्रश्न
+## Frequently asked questions
 
-### क्या वोटर ID बनवाने की कोई फीस लगती है?
+### Is there any fee for making a voter ID?
 
-नहीं। Form 6, Form 8, वोटर कार्ड और e-EPIC डाउनलोड — सब मुफ्त हैं। कोई फीस मांगे तो वह आधिकारिक सेवा नहीं है।
+No. Form 6, Form 8, the voter card and e-EPIC download are all free. If anyone asks for a fee, it is not the official service.
 
-### 18 वर्ष पूरे होने से पहले आवेदन कर सकते हैं क्या?
+### Can I apply before turning 18?
 
-हां। अर्हता तिथियां 1 जनवरी, 1 अप्रैल, 1 जुलाई और 1 अक्टूबर हैं। यदि आप इनमें से किसी तिथि तक 18 के हो जाएंगे, तो पहले से Form 6 भर सकते हैं। नाम उसी अर्हता तिथि के हिसाब से सूची में जुड़ेगा।
+Yes. The qualifying dates are 1 January, 1 April, 1 July and 1 October. If you will turn 18 by any of these dates, you can fill in Form 6 in advance. The name will be added to the list according to that qualifying date.
 
-### कार्ड खो गया है, क्या दोबारा Form 6 भरना पड़ेगा?
+### My card is lost. Will I have to fill in Form 6 again?
 
-नहीं। कार्ड खो जाए या क्षतिग्रस्त हो जाए तो Form 8 में replacement EPIC का विकल्प चुनें। तब तक e-EPIC डाउनलोड करके काम चला सकते हैं।
+No. If the card is lost or damaged, choose the replacement EPIC option in Form 8. Until then, you can manage by downloading the e-EPIC.
 
-### विवाह के बाद लड़की का नाम ससुराल की सूची में कैसे जुड़ेगा?
+### After marriage, how will a girl's name be added to the list at her in-laws' place?
 
-यदि पहले से मतदाता है, तो Form 8 से पता स्थानांतरित करवाएं और आवश्यकता हो तो नाम/रिश्तेदार की जानकारी भी ठीक करवाएं। नया Form 6 न भरें, वरना दो जगह नाम हो जाएगा।
+If she is already a voter, get the address shifted through Form 8 and, if needed, also get the name or relative information corrected. Do not fill in a new Form 6, otherwise the name will be in two places.
 
-### नाम सूची में है पर कार्ड नहीं मिला, वोट डाल सकते हैं क्या?
+### My name is in the list but I have not received the card. Can I vote?
 
-वोट के लिए असली शर्त मतदाता सूची में नाम होना है। चुनाव के समय मतदान केंद्र पर पहचान के लिए जो दस्तावेज़ मान्य होते हैं, उनकी सूची चुनाव आयोग उस समय जारी करता है — इसलिए चुनाव से पहले अपना नाम सूची में जांच लें और e-EPIC संभालकर रखें।
+The real condition for voting is that your name is in the voter list. The list of documents valid for identification at the polling station at election time is issued by the Election Commission at that time — so before an election, check your name in the list and keep your e-EPIC safe.
 
-### मदद कहां मिलेगी?
+### Where will I get help?
 
-आधिकारिक पोर्टल voters.eci.gov.in, ECINet ऐप, अपने क्षेत्र के BLO/ERO कार्यालय, और मतदाता हेल्पलाइन 1950 (मोबाइल से डायल करते समय पहले अपने शहर का STD कोड लगाएं)। कोई भी जानकारी केवल इन्हीं आधिकारिक माध्यमों से पुष्टि करें।
+The official portal voters.eci.gov.in, the ECINet app, your area's BLO/ERO office, and the voter helpline 1950 (when dialling from a mobile, first add your city's STD code). Confirm any information only through these official channels.
 
-## अंतिम सलाह
+## Final advice
 
-मतदाता सूची में नाम जुड़वाना एक बार का काम है, लेकिन चुनाव के आस-पास भीड़ और समय की कमी हो जाती है। 18 वर्ष पूरे होते ही, या घर स्थानांतरित होते ही, Form 6 या Form 8 भर दें, संदर्भ संख्या संभाल लें, और स्वीकृति के बाद e-EPIC फोन में रख लें। दस्तावेज़ों की तैयारी और फोटो-आकार जैसे छोटे कामों के लिए Bharat AI Sathi के मुफ्त टूल (/photo-signature-size और /document-pdf-maker) आपका समय बचा सकते हैं — लेकिन आवेदन हमेशा आधिकारिक पोर्टल पर ही करें।`,
+Getting your name added to the voter list is a one-time task, but near an election there is a crowd and a shortage of time. As soon as you turn 18, or as soon as your home shifts, fill in Form 6 or Form 8, keep the reference number safe, and after approval keep the e-EPIC on your phone. For small tasks such as preparing documents and photo size, Bharat AI Sathi's free tools (/photo-signature-size and /document-pdf-maker) can save your time — but always apply only on the official portal.`,
   ),
   G(
-    "जन्म प्रमाण पत्र कैसे बनाएं: 21 दिन का नियम, देरी से पंजीकरण और सुधार",
-    "21 दिनों के भीतर जन्म का पंजीकरण कैसे करें, देरी से पंजीकरण में क्या शामिल है, आवश्यक दस्तावेज़ और प्रमाण पत्र में गलतियां कैसे सुधारें।",
+    "How to Make a Birth Certificate: The 21-Day Rule, Late Registration and Corrections",
+    "How to register a birth within 21 days, what late registration involves, the documents needed and how to correct mistakes in the certificate.",
     "Government Services",
     "2026-12-28",
     9,
-    `बच्चे के जन्म के बाद सबसे पहला सरकारी कागज़ जो बनता है, वह है जन्म प्रमाण पत्र, जिसे आम बोलचाल में birth certificate कहते हैं। स्कूल में प्रवेश, Aadhaar, राशन कार्ड में नाम जोड़ना, पासपोर्ट — हर जगह यही कागज़ जन्म तिथि और जन्म स्थान का प्रमाण बनता है। फिर भी बहुत से परिवार इसे बनवाना टाल देते हैं, और जब स्कूल या किसी फॉर्म के समय आवश्यकता पड़ती है, तब पता चलता है कि देरी हो चुकी है और प्रक्रिया लंबी हो गई है।
+    `The first government paper made after a child's birth is the birth certificate. School admission, Aadhaar, adding a name to the ration card, a passport — everywhere, this is the paper that serves as proof of date of birth and place of birth. Even so, many families keep postponing getting it made, and when it is needed at school or form time, they discover that there has been a delay and the process has become long.
 
-इस गाइड में हम समझाएंगे कि जन्म प्रमाण पत्र कहां और कैसे बनता है, 21 दिन का नियम क्या है, यदि देरी हो जाए तो देरी से पंजीकरण कैसे होता है, नाम बाद में कैसे जोड़ें, और गलती हो जाए तो सुधार कैसे करवाएं। एक बात पहले स्पष्ट कर दें — जन्म का पंजीकरण (registration) उसी जगह के Registrar के पास होता है जहां बच्चे का जन्म हुआ था, और फीस तथा दस्तावेज़ राज्य के नियमों के हिसाब से थोड़े अलग हो सकते हैं। यह गाइड आपको सही दिशा और तैयारी देगी, लेकिन अंतिम नियम अपने राज्य के आधिकारिक पोर्टल या स्थानीय Registrar कार्यालय से ही पुष्टि करें। Bharat AI Sathi किसी सरकारी विभाग से जुड़ा नहीं है और प्रमाण पत्र मिलने की गारंटी नहीं देता।
+In this guide we will explain where and how a birth certificate is made, what the 21-day rule is, how late registration happens if there is a delay, how to add the name later, and how to get a mistake corrected. Let us be clear about one thing first — registration of a birth is done with the Registrar of the place where the child was born, and the fee and documents may differ slightly according to state rules. This guide will give you the right direction and preparation, but always confirm the final rules from your state's official portal or the local Registrar's office. Bharat AI Sathi is not connected with any government department and does not guarantee that a certificate will be issued.
 
-## जन्म प्रमाण पत्र क्यों आवश्यक है
+## Why a birth certificate is necessary
 
-- 1 अक्टूबर 2023 या उसके बाद पैदा हुए बच्चों के लिए जन्म प्रमाण पत्र ही जन्म तिथि और जन्म स्थान का एकमात्र सरकारी प्रमाण माना जाता है — स्कूल में प्रवेश, Aadhaar, पासपोर्ट, ड्राइविंग लाइसेंस, मतदाता सूची और सरकारी नौकरी जैसे कामों में।
-- राशन कार्ड में नवजात का नाम जोड़ने के लिए भी प्रायः जन्म प्रमाण पत्र मांगा जाता है। इस विषय पर हमारी गाइड "राशन कार्ड: नाम कैसे जोड़ें या हटाएं और जानकारी कैसे सुधारें" (/blog/ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka) पढ़ सकते हैं।
-- बिना पंजीकरण के बाद में हर काम में शपथ पत्र और कार्यालय के चक्कर बढ़ जाते हैं, इसलिए समय पर बनवाना ही सबसे आसान रास्ता है।
+- For children born on or after 1 October 2023, the birth certificate is considered the only government proof of date of birth and place of birth — for tasks such as school admission, Aadhaar, passport, driving licence, the voter list and government jobs.
+- A birth certificate is also usually asked for to add a newborn's name to the ration card. On this subject, you can read our guide "Ration Card: How to Add or Remove a Name and Correct Your Details" (/blog/ration-card-mein-naam-jodna-naam-katwana-aur-correction-kaise-karein-documents-aur-poora-tareeka).
+- Without registration, affidavits and rounds of offices increase in every later task, so getting it made on time is the easiest path.
 
-## 21 दिन का नियम: समय पर पंजीकरण बिल्कुल मुफ्त
+## The 21-day rule: registration on time is completely free
 
-Registration of Births and Deaths Act के अंतर्गत हर जन्म की सूचना 21 दिनों के भीतर उस क्षेत्र के Registrar को देनी होती है जहां जन्म हुआ था। 21 दिनों के भीतर पंजीकरण मुफ्त होता है, और पंजीकरण पूरा होने के बाद पहला प्रमाण पत्र भी मुफ्त मिलता है — नियमों के हिसाब से सात दिनों के भीतर, कागज़ पर या इलेक्ट्रॉनिक रूप में।
+Under the Registration of Births and Deaths Act, information about every birth must be given within 21 days to the Registrar of the area where the birth took place. Registration within 21 days is free, and after registration is complete, the first certificate is also free — within seven days according to the rules, on paper or in electronic form.
 
-### अस्पताल में जन्म हो तो
+### If the birth is in a hospital
 
-यदि बच्चा अस्पताल या नर्सिंग होम में पैदा हुआ है, तो आमतौर पर अस्पताल स्वयं जन्म की सूचना Registrar को भेज देता है। आपको बस इतना करना है:
+If the child is born in a hospital or nursing home, the hospital usually sends the birth information to the Registrar itself. You only have to do this much:
 
-- अस्पताल में माता-पिता के नाम की वर्तनी, पता और मोबाइल नंबर सही-सही लिखवाएं, क्योंकि प्रमाण पत्र पर वही छपेगा।
-- डिस्चार्ज के समय पूछें कि जन्म पंजीकरण भेज दिया गया है या नहीं, और कोई पंजीकरण संख्या या SMS आया हो तो उसे संभालकर रखें।
-- प्रमाण पत्र मिलने पर नाम, जन्म तिथि, जन्म स्थान और माता-पिता के नाम ध्यान से जांचें। गलती दिखे तो तुरंत सुधार के लिए कहें — शुरू में सुधार आसान होता है।
+- Get the spelling of the parents' names, the address and the mobile number written correctly at the hospital, because that is what will be printed on the certificate.
+- At discharge time, ask whether the birth registration has been sent, and if any registration number or SMS has come, keep it safe.
+- When you receive the certificate, check the name, date of birth, place of birth and parents' names carefully. If a mistake is visible, ask for correction immediately — correction is easy at the beginning.
 
-### घर पर जन्म हो तो
+### If the birth is at home
 
-घर पर जन्म होने पर परिवार के मुखिया या माता-पिता को स्वयं सूचना देनी होती है। कई राज्यों में यह काम केंद्रीय Civil Registration System (CRS) पोर्टल dc.crsorgi.gov.in पर "General Public Signup" करके ऑनलाइन हो जाता है; कुछ राज्य और बड़े शहर अपना अलग पोर्टल चलाते हैं। यदि ऑनलाइन सुविधा न मिले, तो नगर पालिका, ग्राम पंचायत या अपने क्षेत्र के Registrar कार्यालय में जाकर फॉर्म भरें। निकटतम Common Service Centre (CSC) या सेवा केंद्र से भी सही प्रक्रिया पुष्टि कर सकते हैं।
+When a birth takes place at home, the head of the family or the parents have to give the information themselves. In many states, this work is done online on the central Civil Registration System (CRS) portal dc.crsorgi.gov.in by doing a "General Public Signup"; some states and big cities run their own separate portals. If the online facility is not available, go to the municipality, gram panchayat or your area's Registrar office and fill in the form. You can also confirm the correct process from the nearest Common Service Centre (CSC) or Seva Kendra.
 
-## कौन-से दस्तावेज़ लगेंगे
+## Which documents will be needed
 
-दस्तावेज़ राज्य के हिसाब से बदल सकते हैं, लेकिन आमतौर पर ये तैयार रखें:
+Documents may change according to the state, but usually keep these ready:
 
-- अस्पताल का डिस्चार्ज कार्ड या जन्म सूचना की प्रति, यदि अस्पताल में जन्म हुआ हो।
-- माता-पिता दोनों के Aadhaar कार्ड की प्रति।
-- पता प्रमाण — Aadhaar, वोटर कार्ड, राशन कार्ड या बिजली बिल जैसा कोई कागज़ जो राज्य मांगे।
-- विवाह प्रमाण पत्र, यदि मांगा जाए।
-- घर पर जन्म की स्थिति में राज्य के नियम के हिसाब से घोषणा या गवाह की जानकारी मांगी जा सकती है।
+- A copy of the hospital discharge card or birth information, if the birth took place in a hospital.
+- Copies of both parents' Aadhaar cards.
+- Proof of address — a paper such as Aadhaar, voter card, ration card or electricity bill, whichever the state asks for.
+- Marriage certificate, if asked for.
+- In the case of a birth at home, a declaration or witness information may be asked for according to state rules.
 
-दस्तावेज़ों की साफ स्कैन प्रति या PDF पहले से तैयार रखने से ऑनलाइन फॉर्म भरते समय रुकावट नहीं आती। मोबाइल से साफ PDF बनाना हो तो Bharat AI Sathi का मुफ्त Document PDF Maker (/document-pdf-maker) उपयोग कर सकते हैं। कौन-से कागज़ किस योजना में लगते हैं, इसकी पूरी तैयारी के लिए हमारी दस्तावेज़ जांच-सूची वाली गाइड (/blog/sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan) भी काम आएगी।
+Keeping clean scanned copies or PDFs of documents ready in advance avoids interruptions while filling in the online form. To make a clean PDF from your mobile, you can use Bharat AI Sathi's free Document PDF Maker (/document-pdf-maker). For full preparation on which papers are needed in which scheme, our document checklist guide (/blog/sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan) will also help.
 
-## यदि 21 दिन निकल जाएं: देरी से पंजीकरण
+## If 21 days pass: late registration
 
-देरी हो जाने पर भी पंजीकरण हो सकता है, बस प्रक्रिया धीरे-धीरे लंबी होती जाती है। आमतौर पर नियम इस प्रकार हैं:
+Even if there is a delay, registration can still be done; the process just gradually becomes longer. The rules are usually as follows:
 
-- 22 से 30 दिनों के बीच: निर्धारित विलंब शुल्क देकर पंजीकरण हो जाता है।
-- 30 दिनों से 1 वर्ष के बीच: District Registrar या निर्धारित अधिकारी की लिखित अनुमति, विलंब शुल्क और स्व-सत्यापित दस्तावेज़ लगता है।
-- 1 वर्ष से अधिक देरी: मजिस्ट्रेट के आदेश के बाद ही पंजीकरण होता है, और अधिकारी का स्तर देरी के हिसाब से बढ़ता है। 1 अक्टूबर 2026 से लागू हुए बदलाव के बाद दो वर्ष से अधिक पुराने जन्म के लिए Judicial Magistrate का आदेश चाहिए होता है।
+- Between 22 and 30 days: registration is done by paying the prescribed late fee.
+- Between 30 days and 1 year: written permission of the District Registrar or the prescribed officer, a late fee and self-attested documents are required.
+- Delay of more than 1 year: registration happens only after a magistrate's order, and the level of the officer rises according to the delay. After the change that came into effect from 1 October 2026, a Judicial Magistrate's order is required for a birth older than two years.
 
-विलंब शुल्क की राशि हर राज्य अपने नियमों से तय करता है, इसलिए कोई एक राशि सब जगह लागू नहीं होती — अपने राज्य के पोर्टल या Registrar कार्यालय से सही फीस पुष्टि करें। देरी जितनी अधिक होगी, कागज़ और जांच उतनी ही अधिक होगी, इसलिए जैसे ही याद आए, प्रक्रिया शुरू कर दें। बड़े बच्चों या वयस्कों का जन्म प्रमाण पत्र बनवाना हो तो पहले Registrar कार्यालय से यह पुष्टि करें कि जन्म पहले से दर्ज तो नहीं है; कई बार पुराना रिकॉर्ड मिल जाता है और केवल प्रति निकलवानी पड़ती है।
+The amount of the late fee is decided by every state under its own rules, so no single amount applies everywhere — confirm the correct fee from your state's portal or the Registrar's office. The greater the delay, the more papers and verification there will be, so as soon as you remember, start the process. If a birth certificate has to be made for older children or adults, first confirm from the Registrar's office whether the birth is already recorded; many times an old record is found and only a copy has to be taken out.
 
-## बच्चे का नाम बाद में जोड़ना
+## Adding the child's name later
 
-कई बार पंजीकरण के समय बच्चे का नाम तय नहीं होता और प्रमाण पत्र बिना नाम के बन जाता है। ऐसी स्थिति में नाम बाद में जोड़ा जा सकता है — मॉडल नियमों के हिसाब से पंजीकरण के 12 महीने के भीतर नाम जोड़ना मुफ्त होता है, उसके बाद राज्य के नियम के हिसाब से फीस लग सकती है। नाम जोड़ने के लिए वही Registrar कार्यालय या पोर्टल उपयोग होता है जहां पंजीकरण हुआ था। नाम की वर्तनी Aadhaar और स्कूल रिकॉर्ड में एक जैसी रखें, वरना आगे हर फॉर्म में असंगति की कठिनाई आएगी।
+Many times, at registration time the child's name is not decided and the certificate is made without a name. In such a situation, the name can be added later — according to the model rules, adding the name within 12 months of registration is free; after that, a fee may apply according to state rules. To add the name, the same Registrar office or portal is used where the registration was done. Keep the spelling of the name the same in Aadhaar and school records, otherwise there will be difficulty with inconsistency in every form later.
 
-## गलती हो जाए तो सुधार कैसे करें
+## How to correct a mistake
 
-नाम की वर्तनी, जन्म तिथि या माता-पिता के नाम में गलती हो तो सुधार उसी Registrar के पास होता है जहां पंजीकरण दर्ज है। आमतौर पर ये कागज़ लगते हैं:
+If there is a mistake in the spelling of the name, the date of birth or the parents' names, the correction is done with the same Registrar where the registration is recorded. Usually these papers are needed:
 
-- गलत प्रमाण पत्र की प्रति।
-- सही जानकारी का प्रमाण — अस्पताल रिकॉर्ड, Aadhaar, स्कूल रिकॉर्ड या जो दस्तावेज़ राज्य मांगे।
-- सुधार के लिए आवेदन फॉर्म और निर्धारित फीस।
+- A copy of the wrong certificate.
+- Proof of the correct information — hospital record, Aadhaar, school record, or whichever document the state asks for.
+- The application form for correction and the prescribed fee.
 
-एक बात ध्यान रखें: जन्म तिथि जैसे मूल तथ्य बदलना आसान नहीं होता और उसके लिए मज़बूत प्रमाण और अधिकारी की जांच लगती है। इसलिए प्रमाण पत्र मिलते ही हर जानकारी जांच लेना सबसे बड़ी बचत है। यदि Registrar का निर्णय आपके पक्ष में न हो, तो नियमों के अंतर्गत District Registrar के पास अपील का प्रावधान भी है; उसकी समय-सीमा और प्रक्रिया कार्यालय से पुष्टि करें।
+Keep one thing in mind: changing a basic fact such as the date of birth is not easy, and it requires strong proof and verification by an officer. That is why checking every detail as soon as you receive the certificate is the biggest saving. If the Registrar's decision is not in your favour, there is also a provision under the rules for an appeal to the District Registrar; confirm its time limit and process from the office.
 
-## प्रमाण पत्र डाउनलोड और प्रति कैसे मिलेगी
+## How to download the certificate and get a copy
 
-पंजीकरण के बाद प्रमाण पत्र CRS पोर्टल dc.crsorgi.gov.in या अपने राज्य के पोर्टल से पंजीकरण संख्या और OTP के माध्यम से डाउनलोड हो सकता है, जहां यह सुविधा उपलब्ध हो। अतिरिक्त प्रति चाहिए हो तो राज्य के नियम के हिसाब से छोटी फीस लग सकती है। डाउनलोड की गई PDF को फोन में सुरक्षित फोल्डर में रखें और एक प्रिंट घर पर भी रखें, ताकि स्कूल या फॉर्म के समय खोजना न पड़े।
+After registration, the certificate can be downloaded from the CRS portal dc.crsorgi.gov.in or your state's portal through the registration number and OTP, where this facility is available. If an additional copy is needed, a small fee may apply according to state rules. Keep the downloaded PDF in a safe folder on your phone and also keep one printout at home, so you do not have to search for it at school or form time.
 
-## आम गलतियां जिनसे बचें
+## Common mistakes to avoid
 
-- 21 दिन का समय निकल जाना: सबसे आम और सबसे महंगी गलती। जन्म के तुरंत बाद कैलेंडर में रिमाइंडर लगा लें।
-- माता-पिता के नाम की वर्तनी Aadhaar से अलग लिखवाना: बाद में हर जगह असंगति होती है।
-- गलत जगह आवेदन करना: पंजीकरण जन्म स्थान के Registrar के पास होता है, वर्तमान पते वाले कार्यालय में नहीं। दूसरे शहर में जन्म हुआ हो तो वहीं के रिकॉर्ड से प्रमाण पत्र मिलेगा।
-- नकली वेबसाइट पर फीस भरना: जन्म प्रमाण पत्र केवल सरकारी Registrar और आधिकारिक पोर्टल (dc.crsorgi.gov.in या राज्य का gov.in पोर्टल) से बनता है। किसी अनजान वेबसाइट या व्यक्ति को Aadhaar नंबर, OTP या पैसे न दें।
-- प्रमाण पत्र मिलने पर जांच न करना: छोटी वर्तनी की गलती बाद में बड़ी परेशानी बनती है।
+- Letting the 21-day period pass: the most common and most expensive mistake. Set a reminder in your calendar immediately after the birth.
+- Getting the spelling of the parents' names written differently from Aadhaar: later there is inconsistency everywhere.
+- Applying at the wrong place: registration is done with the Registrar of the place of birth, not at the office of your current address. If the birth took place in another city, the certificate will be received from the record there.
+- Paying a fee on a fake website: a birth certificate is made only through the government Registrar and the official portal (dc.crsorgi.gov.in or the state's gov.in portal). Do not give your Aadhaar number, OTP or money to any unknown website or person.
+- Not checking the certificate when you receive it: a small spelling mistake later becomes a big problem.
 
-## आम प्रश्न (FAQ)
+## Common questions (FAQ)
 
-### क्या जन्म प्रमाण पत्र ऑनलाइन बन सकता है?
-कई राज्यों में घर पर हुए जन्म की सूचना और प्रमाण पत्र डाउनलोड CRS पोर्टल या राज्य पोर्टल से ऑनलाइन हो जाता है। अस्पताल में जन्म में सूचना आमतौर पर अस्पताल भेजता है। देरी से पंजीकरण और सुधार के लिए प्रायः Registrar कार्यालय जाना पड़ता है।
+### Can a birth certificate be made online?
 
-### फीस कितनी लगती है?
-21 दिनों के भीतर पंजीकरण और पहला प्रमाण पत्र मुफ्त है। उसके बाद विलंब शुल्क और अतिरिक्त प्रति की फीस राज्य के नियमों से तय होती है, इसलिए सही राशि आधिकारिक पोर्टल या कार्यालय से पुष्टि करें।
+In many states, information about a birth at home and downloading the certificate are done online through the CRS portal or the state portal. In a hospital birth, the hospital usually sends the information. For late registration and corrections, you usually have to go to the Registrar's office.
 
-### बच्चा दूसरे शहर में पैदा हुआ था, अब हम कहीं और रहते हैं। प्रमाण पत्र कहां से मिलेगा?
-रिकॉर्ड जन्म स्थान के Registrar के पास होता है। ऑनलाइन डाउनलोड उपलब्ध हो तो कहीं से भी मिल सकता है, वरना जन्म स्थान के कार्यालय या वहां के पोर्टल से ही प्रति/सुधार होगा।
+### How much is the fee?
 
-### नाम तय नहीं है, क्या पंजीकरण रुक जाएगा?
-नहीं। बिना नाम के पंजीकरण हो सकता है और नाम बाद में निर्धारित समय के भीतर जोड़ा जा सकता है। पंजीकरण समय पर करवाना नाम तय होने से अधिक आवश्यक है।
+Registration within 21 days and the first certificate are free. After that, the late fee and the fee for an additional copy are decided by state rules, so confirm the correct amount from the official portal or office.
 
-## निष्कर्ष
+### The child was born in another city; now we live somewhere else. Where will the certificate be received from?
 
-जन्म प्रमाण पत्र बच्चे का सबसे पहला और सबसे काम का सरकारी कागज़ है। 21 दिनों के भीतर पंजीकरण मुफ्त और आसान है; देरी होने पर फीस, अनुमति और मजिस्ट्रेट तक के चक्कर बढ़ जाते हैं। अस्पताल में जन्म में डिस्चार्ज के समय पंजीकरण पुष्टि करें, घर पर जन्म हो तो CRS पोर्टल या स्थानीय Registrar से समय पर सूचना दें, प्रमाण पत्र मिलते ही हर जानकारी जांचें, और PDF सुरक्षित रखें। सरकारी योजनाओं के लिए अपनी पात्रता और दस्तावेज़ों की तैयारी जांचनी हो तो Bharat AI Sathi का मुफ्त Mera Haq Checker (/mera-haq-checker) भी देख सकते हैं। अंतिम नियम, फीस और दस्तावेज़ हमेशा अपने राज्य के आधिकारिक पोर्टल या Registrar कार्यालय से पुष्टि करें।`,
+The record is with the Registrar of the place of birth. If online download is available, it can be received from anywhere; otherwise, the copy or correction will be done only from the office or portal of the place of birth.
+
+### The name is not decided. Will registration stop?
+
+No. Registration can be done without a name, and the name can be added later within the prescribed time. Getting registration done on time is more necessary than deciding the name.
+
+## Conclusion
+
+A birth certificate is a child's first and most useful government paper. Registration within 21 days is free and easy; if there is a delay, the fee, permission and rounds up to a magistrate increase. In a hospital birth, confirm the registration at discharge time; if the birth is at home, give the information on time through the CRS portal or the local Registrar, check every detail as soon as you receive the certificate, and keep the PDF safe. If you want to check your eligibility and document preparation for government schemes, you can also see Bharat AI Sathi's free Mera Haq Checker (/mera-haq-checker). Always confirm the final rules, fee and documents from your state's official portal or the Registrar's office.`,
   ),
   G(
-    "राशन कार्ड: नाम कैसे जोड़ें या हटाएं और जानकारी कैसे सुधारें",
-    "आधिकारिक माध्यमों से राशन कार्ड में परिवार के सदस्य का नाम जोड़ने, नाम हटाने और गलतियां सुधारने के दस्तावेज़ और पूरी प्रक्रिया।",
+    "Ration Card: How to Add or Remove a Name and Correct Your Details",
+    "The documents and full process for adding a family member's name to a ration card, removing a name and correcting mistakes through official channels.",
     "Government Services",
     "2026-12-27",
     10,
-    `घर में बच्चा पैदा हो, विवाह के बाद नई बहू आए, किसी सदस्य का निधन हो जाए या राशन कार्ड पर नाम की वर्तनी गलत छप जाए — इन सब स्थितियों में राशन कार्ड अपडेट करवाना पड़ता है। यदि नाम समय पर न जोड़ें तो नए सदस्य को राशन का हिस्सा नहीं मिलता, और यदि पुराना नाम कटा न हो तो eKYC और जांच के समय कठिनाई आ सकती है। बहुत से लोग इसलिए परेशान होते हैं क्योंकि उन्हें यह नहीं पता होता कि आवेदन कहां करना है और कौन-से कागज़ लगेंगे।
+    `A child is born at home, a new daughter-in-law arrives after marriage, a member dies, or the spelling of a name is printed wrongly on the ration card — in all these situations, the ration card has to be updated. If a name is not added in time, the new member does not get a share of the ration, and if an old name is not removed, difficulty can arise at the time of eKYC and verification. Many people are troubled because they do not know where to apply and which papers will be needed.
 
-इस गाइड में हम तीनों काम समझाएंगे: नाम जोड़ना, नाम कटवाना और सुधार। एक बात पहले स्पष्ट कर दें — राशन कार्ड का काम हर राज्य के अपने Food and Civil Supplies विभाग और उसके पोर्टल से होता है। फॉर्म का नाम, ऑनलाइन सुविधा और दस्तावेज़ राज्य के हिसाब से थोड़े अलग हो सकते हैं। इसलिए यह गाइड आपको सही दिशा और तैयारी देगी, लेकिन अंतिम नियम अपने राज्य के आधिकारिक पोर्टल या निकटतम आपूर्ति कार्यालय से ही पुष्टि करें। Bharat AI Sathi किसी सरकारी विभाग से जुड़ा नहीं है और नाम जोड़ने या अनुमोदन की गारंटी नहीं देता।
+In this guide we will explain all three tasks: adding a name, removing a name and correction. Let us be clear about one thing first — ration card work is done through each state's own Food and Civil Supplies Department and its portal. The name of the form, the online facility and the documents may differ slightly according to the state. So this guide will give you the right direction and preparation, but always confirm the final rules from your state's official portal or the nearest supply office. Bharat AI Sathi is not connected with any government department and does not guarantee that a name will be added or approved.
 
-## पहले समझें: नाम जोड़ना, कटवाना और सुधार अलग-अलग काम हैं
+## First understand: adding, removing and correcting a name are separate tasks
 
-- नाम जोड़ना (addition): जब परिवार में नया सदस्य आए — नवजात बच्चा, विवाह के बाद पत्नी या बहू, या कोई सदस्य जो पहले छूट गया था।
-- नाम कटवाना (deletion): जब किसी सदस्य का निधन हो जाए, बेटी के विवाह के बाद वह दूसरे परिवार के कार्ड में जाए, या कोई सदस्य हमेशा के लिए परिवार से अलग हो जाए।
-- सुधार: जब नाम, जन्म तिथि, लिंग या पता गलत दर्ज हो और उसे ठीक करना हो।
+- Adding a name (addition): when a new member comes into the family — a newborn child, a wife or daughter-in-law after marriage, or a member who was left out earlier.
+- Removing a name (deletion): when a member dies, when a daughter goes to another family's card after marriage, or when a member separates from the family permanently.
+- Correction: when the name, date of birth, gender or address is recorded wrongly and has to be set right.
 
-तीनों के फॉर्म और दस्तावेज़ अलग होते हैं, इसलिए पहले यह तय करें कि आपको कौन-सा काम करवाना है। गलत फॉर्म भरने से आवेदन वहीं अटक जाता है।
+The forms and documents for all three are different, so first decide which task you need done. Filling in the wrong form stalls the application right there.
 
-## आवेदन कहां करें: अपने राज्य का आधिकारिक पोर्टल
+## Where to apply: your state's official portal
 
-राशन कार्ड केंद्र सरकार के National Food Security Act (NFSA) के अंतर्गत राज्यों के माध्यम से चलता है। इसलिए सुधार या नाम जोड़ने का काम भी राज्य के पोर्टल पर होता है, किसी एक केंद्रीय वेबसाइट पर नहीं।
+The ration card runs through the states under the central government's National Food Security Act (NFSA). That is why correction or adding a name is also done on the state's portal, not on any single central website.
 
-### सही पोर्टल कैसे खोजें
+### How to find the right portal
 
-- NFSA की आधिकारिक वेबसाइट nfsa.gov.in पर जाएं। वहां राज्यों के राशन कार्ड पोर्टलों के लिंक दिए होते हैं; अपना राज्य चुनें और उसी लिंक से आगे बढ़ें।
-- पंजाब के लिए राशन कार्ड से जुड़े काम Food, Civil Supplies and Consumer Affairs Department, Punjab के माध्यम से होते हैं। ऑनलाइन सेवाओं के लिए ERCMS पोर्टल (ercms.punjab.gov.in) और eServices Punjab देखें, और जानकारी के लिए विभाग की वेबसाइट foodsuppb.gov.in है। पंजाब में कई ऑनलाइन सेवाएं परिवार की मुखिया महिला सदस्य के लॉगिन से होती हैं, इसलिए पोर्टल पर दी गई शर्तें ध्यान से पढ़ें।
-- यदि आपके राज्य में ऑनलाइन सुविधा उपलब्ध नहीं है या पोर्टल पर वह सेवा नहीं दिख रही, तो निकटतम Common Service Centre (CSC), सेवा केंद्र, ब्लॉक आपूर्ति कार्यालय या अपनी Fair Price Shop (राशन की दुकान) पर जाकर सही फॉर्म और प्रक्रिया पुष्टि करें।
+- Go to the official NFSA website, nfsa.gov.in. Links to states' ration card portals are given there; choose your state and proceed through that link.
+- For Punjab, ration-card-related work is done through the Food, Civil Supplies and Consumer Affairs Department, Punjab. For online services, see the ERCMS portal (ercms.punjab.gov.in) and eServices Punjab, and for information, the department's website is foodsuppb.gov.in. In Punjab, many online services are done through the login of the family's head woman member, so read the conditions given on the portal carefully.
+- If the online facility is not available in your state or that service is not visible on the portal, go to the nearest Common Service Centre (CSC), Seva Kendra, block supply office or your Fair Price Shop (ration shop) and confirm the right form and process.
 
-किसी भी अनजान वेबसाइट या वीडियो में दिए गए लिंक पर अपना Aadhaar नंबर, OTP या बैंक विवरण न भरें। सरकारी पोर्टल का पता हमेशा आधिकारिक वेबसाइट से मिलाकर ही खोलें, और OTP कभी किसी को न दें।
+Do not fill in your Aadhaar number, OTP or bank details on any unknown website or a link given in a video. Always open a government portal address only after matching it with the official website, and never give your OTP to anyone.
 
-## कौन-से दस्तावेज़ लगेंगे
+## Which documents will be needed
 
-दस्तावेज़ राज्य के हिसाब से बदल सकते हैं, लेकिन आमतौर पर नीचे वाले कागज़ मांगे जाते हैं। मूल दस्तावेज़ के साथ एक साफ फोटोकॉपी या स्कैन तैयार रखें।
+Documents may change according to the state, but usually the papers below are asked for. Keep a clean photocopy or scan ready along with the original document.
 
-### नवजात बच्चे का नाम जोड़ने के लिए
+### To add a newborn child's name
 
-- बच्चे का जन्म प्रमाण पत्र (birth certificate)।
-- बच्चे का Aadhaar, यदि बन गया हो। छोटे बच्चों के लिए Bal Aadhaar बनता है; कई राज्य नाम जोड़ने के लिए Aadhaar seeding मांगते हैं।
-- परिवार के मुखिया का Aadhaar और मौजूदा राशन कार्ड की प्रति।
+- The child's birth certificate.
+- The child's Aadhaar, if it has been made. For small children, Bal Aadhaar is made; many states ask for Aadhaar seeding to add a name.
+- The family head's Aadhaar and a copy of the existing ration card.
 
-### विवाह के बाद पत्नी या बहू का नाम जोड़ने के लिए
+### To add a wife's or daughter-in-law's name after marriage
 
-- विवाह प्रमाण पत्र (marriage certificate)। कुछ जगह ग्राम प्रधान या संबंधित अधिकारी का प्रमाण भी मांगा जाता है।
-- पत्नी या बहू का Aadhaar कार्ड।
-- मायके के राशन कार्ड से नाम कटने का प्रमाण, जिसे deletion certificate या surrender certificate कहते हैं। यह सबसे आवश्यक कागज़ है, क्योंकि एक ही व्यक्ति का नाम दो राशन कार्डों में नहीं रह सकता। पहले मायके वाले कार्ड से नाम कटवाएं, फिर ससुराल वाले कार्ड में जोड़ें।
+- Marriage certificate. At some places, proof from the gram pradhan or the officer concerned is also asked for.
+- The wife's or daughter-in-law's Aadhaar card.
+- Proof that the name has been removed from the parents' ration card, called a deletion certificate or surrender certificate. This is the most necessary paper, because the same person's name cannot remain in two ration cards. First get the name removed from the parents' card, then add it to the in-laws' card.
 
-### नाम कटवाने के लिए
+### To remove a name
 
-- निधन की स्थिति में मृत्यु प्रमाण पत्र (death certificate) और उस सदस्य का Aadhaar।
-- विवाह के कारण नाम कटवाना हो तो विवाह प्रमाण पत्र और नए परिवार की जानकारी मांगी जा सकती है।
-- परिवार से अलग होने या दूसरी जगह बसने पर संबंधित घोषणा या प्रमाण राज्य के नियम के हिसाब से लग सकता है।
+- In the case of death, the death certificate and that member's Aadhaar.
+- If the name has to be removed because of marriage, the marriage certificate and information about the new family may be asked for.
+- On separating from the family or settling elsewhere, a related declaration or proof may be required according to state rules.
 
-### नाम या जन्म तिथि सुधार के लिए
+### For correction of name or date of birth
 
-- उस सदस्य का Aadhaar कार्ड जिसमें सही नाम और जन्म तिथि हो।
-- जन्म प्रमाण पत्र, वोटर ID या स्कूल का रिकॉर्ड जैसे सहायक दस्तावेज़।
-- यदि Aadhaar में ही नाम गलत है, तो पहले Aadhaar ठीक करवाएं। राशन कार्ड पोर्टल आपकी जानकारी Aadhaar से मिलाता है, इसलिए Aadhaar गलत होगा तो सुधार फिर अटक सकता है।
+- That member's Aadhaar card in which the name and date of birth are correct.
+- Supporting documents such as a birth certificate, voter ID or school record.
+- If the name is wrong in Aadhaar itself, first get Aadhaar corrected. The ration card portal matches your information with Aadhaar, so if Aadhaar is wrong, the correction can get stuck again.
 
-दस्तावेज़ों की स्कैन प्रति साफ और पूरी होनी चाहिए। मोबाइल से दस्तावेज़ों को सही आकार की PDF में बदलने के लिए Bharat AI Sathi का मुफ्त Document PDF Maker (/document-pdf-maker) उपयोग कर सकते हैं, लेकिन फाइल का आकार और प्रारूप हमेशा पोर्टल के निर्देश के हिसाब से रखें।
+Scanned copies of documents should be clean and complete. To convert documents into a PDF of the right size from your mobile, you can use Bharat AI Sathi's free Document PDF Maker (/document-pdf-maker), but always keep the file size and format according to the portal's instructions.
 
-## ऑनलाइन आवेदन का सामान्य तरीका
+## The general method of online application
 
-हर राज्य के पोर्टल का डिज़ाइन अलग है, लेकिन चरण आमतौर पर यही होते हैं:
+Every state's portal design is different, but the steps are usually these:
 
-1. अपने राज्य के आधिकारिक राशन कार्ड पोर्टल पर जाएं और नागरिक लॉगिन करें। लॉगिन प्रायः राशन कार्ड नंबर, पंजीकृत मोबाइल नंबर पर OTP या Aadhaar OTP से होता है।
-2. सेवाओं में से सही विकल्प चुनें — नाम जोड़ना, नाम कटवाना या सुधार/संशोधन। नाम राज्य के हिसाब से अलग हो सकता है।
-3. अपना राशन कार्ड नंबर डालकर मौजूदा सदस्यों की सूची जांच लें, ताकि गलत कार्ड पर आवेदन न हो।
-4. नए सदस्य की जानकारी बिल्कुल वैसी भरें जैसी उसके Aadhaar पर है — नाम की वर्तनी, जन्म तिथि और लिंग में एक अक्षर का अंतर भी जांच में रुकावट बन सकता है।
-5. मांगे गए दस्तावेज़ अपलोड करें। फाइल का प्रारूप और आकार पोर्टल के निर्देश के भीतर रखें और अपलोड के बाद पूर्वावलोकन में हर पृष्ठ जांच लें।
-6. फॉर्म जमा करके पावती या आवेदन संख्या संभालकर रखें। इसी संख्या से आप स्थिति देख सकेंगे।
+1. Go to your state's official ration card portal and log in as a citizen. Login is usually through the ration card number, an OTP on the registered mobile number, or Aadhaar OTP.
+2. From the services, choose the right option — adding a name, removing a name, or correction/amendment. The name may differ according to the state.
+3. Enter your ration card number and check the list of existing members, so that the application is not made on the wrong card.
+4. Fill in the new member's information exactly as it is on their Aadhaar — even a one-letter difference in the spelling of the name, date of birth or gender can become an obstacle in verification.
+5. Upload the documents asked for. Keep the file format and size within the portal's instructions and check every page in the preview after uploading.
+6. Submit the form and keep the acknowledgement or application number safe. With this number you will be able to see the status.
 
-जमा करने के बाद संबंधित अधिकारी दस्तावेज़ों की जांच करता है। कुछ मामलों में क्षेत्र जांच भी हो सकती है। समय राज्य और काम के हिसाब से अलग होता है, इसलिए किसी के बताए हुए निश्चित दिनों पर भरोसा न करें; स्थिति पोर्टल पर ही देखें।
+After submitting, the officer concerned verifies the documents. In some cases, field verification may also happen. The time differs according to the state and the task, so do not trust fixed days told by anyone; see the status on the portal itself.
 
-## ऑफलाइन तरीका: CSC, सेवा केंद्र या आपूर्ति कार्यालय
+## Offline method: CSC, Seva Kendra or supply office
 
-यदि ऑनलाइन आवेदन न हो पाए, मोबाइल नंबर Aadhaar से जुड़ा न हो, या पोर्टल पर सेवा बंद दिखे, तो ऑफलाइन रास्ता अपनाएं:
+If the online application cannot be done, the mobile number is not linked to Aadhaar, or the service appears closed on the portal, take the offline path:
 
-- अपने क्षेत्र के CSC, सेवा केंद्र, ब्लॉक आपूर्ति कार्यालय या Fair Price Shop पर जाएं और अपना काम साफ शब्दों में बताएं — नाम जोड़ना है, कटवाना है या सुधार है।
-- वहां से सही फॉर्म लें। फॉर्म का नाम और संख्या राज्य के हिसाब से अलग होता है, इसलिए कार्यालय से मिला फॉर्म ही भरें।
-- फॉर्म के साथ दस्तावेज़ों की प्रति लगाएं, मूल दस्तावेज़ जांच के लिए साथ ले जाएं।
-- जमा करने पर रसीद या पावती अवश्य लें और उसकी फोटो अपने फोन में संभाल लें।
+- Go to your area's CSC, Seva Kendra, block supply office or Fair Price Shop and state your task in clear words — a name has to be added, removed, or corrected.
+- Take the right form from there. The name and number of the form differ according to the state, so fill in only the form received from the office.
+- Attach copies of the documents with the form; take the original documents along for verification.
+- On submitting, definitely take a receipt or acknowledgement and keep its photo safe on your phone.
 
-कोई व्यक्ति यदि नाम जोड़ने के बदले अधिक पैसे या निश्चित अनुमोदन का वादा करे, तो सावधान रहें। सरकारी फीस जो भी हो, वह आधिकारिक रसीद के साथ ही दें।
+If a person promises to add a name in exchange for a lot of money or guaranteed approval, be careful. Whatever the government fee is, pay it only against an official receipt.
 
-## eKYC और Aadhaar seeding क्यों आवश्यक है
+## Why eKYC and Aadhaar seeding are necessary
 
-आजकल राशन कार्ड के सदस्यों की Aadhaar seeding और eKYC पर ज़ोर दिया जा रहा है, ताकि डुप्लिकेट और गलत नाम हटाए जा सकें और सही परिवार को राशन मिले। इसका अर्थ है कि परिवार के सदस्यों का Aadhaar राशन कार्ड से जुड़ा होना चाहिए और समय-समय पर eKYC पूरा करना पड़ सकता है।
+These days, emphasis is being given to Aadhaar seeding and eKYC of ration card members, so that duplicate and wrong names can be removed and the right family gets the ration. This means family members' Aadhaar should be linked with the ration card, and eKYC may have to be completed from time to time.
 
-- नया नाम जोड़ते समय उस सदस्य का Aadhaar सही और सक्रिय रखें।
-- यदि किसी सदस्य का eKYC बाकी है, तो पहले उसे पूरा करने का तरीका अपनी Fair Price Shop या राज्य पोर्टल से पुष्टि करें।
-- Aadhaar में मोबाइल नंबर पुराना है तो OTP नहीं आएगा; पहले Aadhaar में मोबाइल नंबर अपडेट करवाना पड़ सकता है।
+- While adding a new name, keep that member's Aadhaar correct and active.
+- If a member's eKYC is pending, first confirm the method to complete it from your Fair Price Shop or the state portal.
+- If the mobile number in Aadhaar is old, the OTP will not come; first you may have to get the mobile number updated in Aadhaar.
 
-नाम जोड़ने से पहले अपने बाकी दस्तावेज़ भी जांच लें। इसके लिए हमारी दस्तावेज़ जांच-सूची वाली गाइड पढ़ सकते हैं: /blog/sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan
+Before adding a name, check your other documents too. For this, you can read our document checklist guide: /blog/sarkari-yojana-ke-liye-documents-taiyar-karne-ki-poori-checklist-aadhaar-bank-aay-praman-aur-aam-galtiyaan
 
-## आवेदन अस्वीकृत या लंबित क्यों रहता है
+## Why an application is rejected or stays pending
 
-### नाम दो कार्डों में है
+### The name is in two cards
 
-पत्नी या बहू का नाम मायके के कार्ड से कटे बिना ससुराल के कार्ड में जोड़ने की कोशिश सबसे आम कारण है। पहले deletion certificate लें, फिर जोड़ने के लिए आवेदन करें।
+Trying to add a wife's or daughter-in-law's name to the in-laws' card without it being removed from the parents' card is the most common reason. First take the deletion certificate, then apply to add the name.
 
-### नाम की वर्तनी Aadhaar से अलग है
+### The spelling of the name differs from Aadhaar
 
-फॉर्म में नाम वैसा ही लिखें जैसा Aadhaar पर है। यदि Aadhaar पर ही गलती है, तो पहले Aadhaar सुधार करवाएं।
+Write the name in the form exactly as it is on Aadhaar. If the mistake is on Aadhaar itself, first get Aadhaar corrected.
 
-### दस्तावेज़ धुंधले या अधूरे हैं
+### Documents are blurry or incomplete
 
-स्कैन में किनारे कटे हुए, फोटो धुंधली या पृष्ठ आधा दिख रहा हो तो जांच अधिकारी उसे अस्वीकार कर सकता है। साफ, पूरा और सीधा स्कैन अपलोड करें।
+If the edges are cut in the scan, the photo is blurry or the page is half visible, the verifying officer can reject it. Upload a clean, complete and straight scan.
 
-### गलत फॉर्म या गलत सेवा चुनी गई
+### The wrong form or wrong service was chosen
 
-नाम जोड़ने के लिए सुधार वाला फॉर्म भरने से काम नहीं होगा। सेवा चुनते समय अपना काम दोबारा पढ़ लें।
+Filling in the correction form to add a name will not work. While choosing the service, read your task once again.
 
-### eKYC या Aadhaar seeding बाकी है
+### eKYC or Aadhaar seeding is pending
 
-परिवार के किसी सदस्य का eKYC अधूरा हो तो नया आवेदन भी अटक सकता है। पहले वह पूरा करें।
+If a family member's eKYC is incomplete, the new application can also get stuck. Complete that first.
 
-## स्थिति कैसे देखें और आगे क्या करें
+## How to see the status and what to do next
 
-- पोर्टल पर पावती या आवेदन संख्या से स्थिति देखें। कुछ राज्यों में पंजीकृत मोबाइल पर SMS भी आता है।
-- स्थिति में यदि दस्तावेज़ दोबारा मांगे गए हों, तो वही दस्तावेज़ साफ प्रति में दोबारा अपलोड करें; पूरा नया आवेदन भरने से पहले पोर्टल के निर्देश पढ़ें।
-- नाम जुड़ जाने के बाद नई सदस्य सूची पोर्टल पर जांच लें और अगले राशन वितरण में Fair Price Shop पर भी पुष्टि कर लें कि नया नाम दिख रहा है।
-- यदि लंबे समय तक कोई प्रगति न हो, तो पावती लेकर ब्लॉक आपूर्ति कार्यालय या ज़िला खाद्य एवं आपूर्ति कार्यालय में पूछें। राज्य के शिकायत पोर्टल या हेल्पलाइन की जानकारी आधिकारिक वेबसाइट पर मिलती है।
+- See the status on the portal with the acknowledgement or application number. In some states, an SMS also comes to the registered mobile.
+- If documents are asked for again in the status, upload the same documents again in a clean copy; before filling in a whole new application, read the portal's instructions.
+- After the name is added, check the new member list on the portal and, at the next ration distribution, also confirm at the Fair Price Shop that the new name is visible.
+- If there is no progress for a long time, take the acknowledgement and ask at the block supply office or the district food and supply office. Information about the state's grievance portal or helpline is available on the official website.
 
-अपने परिवार के लिए कौन-सी सरकारी योजनाएं देखनी चाहिए, इसका प्रारंभिक अंदाज़ा Bharat AI Sathi के मुफ्त Mera Haq Checker (/mera-haq-checker) से ले सकते हैं। यह केवल दिशा देता है; पात्रता का अंतिम निर्णय आधिकारिक पोर्टल और संबंधित विभाग ही करता है।
+For an initial idea of which government schemes you should look at for your family, you can use Bharat AI Sathi's free Mera Haq Checker (/mera-haq-checker). It only gives a direction; the final decision on eligibility is made by the official portal and the department concerned.
 
-## आम प्रश्न
+## Common questions
 
-### बच्चे का नाम कितनी आयु में जोड़ सकते हैं?
+### At what age can a child's name be added?
 
-जन्म प्रमाण पत्र बनने के बाद आमतौर पर नाम जोड़ने के लिए आवेदन किया जा सकता है। कुछ राज्य बच्चे के Aadhaar की शर्त रखते हैं, इसलिए अपने राज्य के पोर्टल पर दस्तावेज़ों की सूची पहले देख लें।
+After the birth certificate is made, an application can usually be made to add the name. Some states keep a condition of the child's Aadhaar, so first see the list of documents on your state's portal.
 
-### क्या नाम जोड़ने के लिए पैसे लगते हैं?
+### Does adding a name cost money?
 
-फीस राज्य और सेवा के हिसाब से अलग हो सकती है; कई जगह यह काम बिना फीस या मामूली फीस में होता है। जो भी फीस दें, आधिकारिक रसीद अवश्य लें और किसी को नकद पैसे बिना रसीद के न दें।
+The fee may differ according to the state and service; at many places this work is done without a fee or for a nominal fee. Whatever fee you pay, definitely take an official receipt, and do not give cash money to anyone without a receipt.
 
-### पत्नी का नाम मायके के कार्ड से कटवाना क्यों आवश्यक है?
+### Why is it necessary to remove a wife's name from her parents' card?
 
-एक व्यक्ति एक ही राशन कार्ड का सदस्य रह सकता है। दो जगह नाम होने से डुप्लिकेट प्रविष्टि मानी जाती है और दोनों जगह कठिनाई आ सकती है। इसलिए पहले पुराने कार्ड से नाम कटवाएं, deletion certificate लें, फिर नए कार्ड में जोड़ें।
+A person can remain a member of only one ration card. If the name is in two places, it is treated as a duplicate entry and difficulty can arise at both places. That is why, first get the name removed from the old card, take the deletion certificate, then add it to the new card.
 
-### नाम की वर्तनी केवल एक अक्षर गलत है, क्या सुधार आवश्यक है?
+### The spelling of the name is wrong by only one letter. Is correction necessary?
 
-हां, छोटी गलती भी eKYC और दूसरी योजनाओं के मिलान में रुकावट बन सकती है। Aadhaar के हिसाब से सुधार करवा लेना ही सुरक्षित है।
+Yes, even a small mistake can become an obstacle in eKYC and in matching with other schemes. Getting it corrected according to Aadhaar is the safe thing to do.
 
-### ऑनलाइन आवेदन नहीं हो रहा, क्या करूं?
+### The online application is not working. What should I do?
 
-पहले यह जांचें कि आप सही राज्य के आधिकारिक पोर्टल पर हैं, मोबाइल नंबर Aadhaar से जुड़ा है और दस्तावेज़ों का आकार-प्रारूप सही है। फिर भी न हो तो CSC, सेवा केंद्र या ब्लॉक आपूर्ति कार्यालय से ऑफलाइन आवेदन करें।
+First check that you are on the correct state's official portal, the mobile number is linked to Aadhaar, and the documents' size and format are right. If it still does not work, apply offline through a CSC, Seva Kendra or block supply office.
 
-## निष्कर्ष
+## Conclusion
 
-राशन कार्ड में नाम जोड़ना, कटवाना या सुधार कठिन काम नहीं है, बस सही क्रम आवश्यक है: पहले तय करें कि काम कौन-सा है, फिर उसके दस्तावेज़ तैयार करें, Aadhaar की जानकारी सही रखें, और अपने राज्य के आधिकारिक पोर्टल या निकटतम आपूर्ति कार्यालय से ही आवेदन करें। पत्नी के मामले में deletion certificate और बच्चे के मामले में जन्म प्रमाण पत्र सबसे आवश्यक कागज़ हैं। पावती संभालकर रखें और स्थिति पोर्टल पर देखते रहें। सही तैयारी से आपका काम बिना भागदौड़ के हो सकता है, और परिवार के हर सदस्य को उसका हक मिलता रहेगा।`,
+Adding, removing or correcting a name in the ration card is not a difficult task; only the right order is necessary: first decide what the task is, then prepare its documents, keep the Aadhaar information correct, and apply only through your state's official portal or the nearest supply office. In a wife's case, the deletion certificate, and in a child's case, the birth certificate, are the most necessary papers. Keep the acknowledgement safe and keep seeing the status on the portal. With the right preparation, your work can be done without running around, and every member of the family will keep getting their due.`,
   ),
   G(
-    "सरकारी योजनाओं के लिए दस्तावेज़ों की जांच-सूची: Aadhaar, बैंक, आय प्रमाण और आम गलतियां",
-    "सरकारी योजनाओं के लिए आमतौर पर आवश्यक दस्तावेज़ों की पूरी जांच-सूची, उन्हें अद्यतन कैसे रखें और वे गलतियां जिनसे आवेदन अस्वीकृत होता है।",
+    "Document Checklist for Government Schemes: Aadhaar, Bank, Income Proof and Common Mistakes",
+    "A complete checklist of documents usually needed for government schemes, how to keep them updated, and the mistakes that get applications rejected.",
     "Government Services",
     "2026-12-26",
     11,
-    `बहुत से लोग सरकारी योजना के लिए पात्र होते हैं, फिर भी उनका फॉर्म अटक जाता है। कारण प्रायः योजना की शर्तें नहीं होतीं, बल्कि दस्तावेज़ों की छोटी-छोटी गलतियां होती हैं: Aadhaar में नाम की वर्तनी एक तरह की, बैंक पासबुक में दूसरी तरह की; आय प्रमाण पत्र पुराना; फोटो धुंधली; या बैंक खाता बंद या निष्क्रिय। फॉर्म भरने की जल्दी में ये चीजें अनदेखी हो जाती हैं, और बाद में "documents incomplete" या "verification pending" देखकर परेशानी होती है।
+    `Many people are eligible for a government scheme, yet their form gets stuck. The reason is usually not the scheme's conditions, but small mistakes in the documents: the spelling of the name is one way in Aadhaar and another way in the bank passbook; the income certificate is old; the photo is blurry; or the bank account is closed or inactive. In the hurry of filling in the form, these things go unnoticed, and later seeing "documents incomplete" or "verification pending" causes trouble.
 
-इस गाइड में हम एक व्यावहारिक जांच-सूची देंगे जो अधिकांश केंद्रीय और राज्य सरकारी योजनाओं, छात्रवृत्ति, पेंशन, राशन से जुड़े काम और दूसरे सरकारी फॉर्मों में काम आती है। ध्यान दें: हर योजना के दस्तावेज़, पात्रता और शर्तें अलग होती हैं और समय के साथ बदल भी सकती हैं। इसलिए यह जांच-सूची केवल तैयारी का तरीका है। अंतिम सूची, अंतिम तिथि और नियम हमेशा उस योजना के आधिकारिक पोर्टल या आधिकारिक अधिसूचना पर ही जांचें। Bharat AI Sathi किसी सरकारी विभाग से जुड़ा नहीं है और किसी योजना में चयन या भुगतान की गारंटी नहीं देता।
+In this guide we will give a practical checklist that is useful for most central and state government schemes, scholarships, pensions, ration-related work and other government forms. Note: every scheme's documents, eligibility and conditions are different and can also change with time. So this checklist is only a method of preparation. Always check the final list, final date and rules on that scheme's official portal or official notification itself. Bharat AI Sathi is not connected with any government department and does not guarantee selection or payment in any scheme.
 
-## पहला चरण: योजना की आधिकारिक जानकारी से अपनी सूची बनाएं
+## First step: make your list from the scheme's official information
 
-दस्तावेज़ जमा करने से पहले यह निश्चित करें कि आप सही योजना के लिए सही जगह आवेदन कर रहे हैं। सोशल मीडिया पोस्ट, वीडियो या किसी के भेजे हुए संदेश में प्रायः पुरानी या अधूरी जानकारी होती है।
+Before collecting documents, make sure you are applying for the right scheme at the right place. A social media post, a video or a message sent by someone usually contains old or incomplete information.
 
-### आधिकारिक स्रोत कैसे पहचानें
+### How to recognise an official source
 
-- योजना का नाम लिखकर उसके आधिकारिक पोर्टल पर जाएं। सरकारी वेबसाइटों का डोमेन आमतौर पर gov.in या nic.in होता है, लेकिन कुछ योजनाओं के आधिकारिक पोर्टल अलग डोमेन पर भी होते हैं, इसलिए संबंधित विभाग की वेबसाइट से दिया गया लिंक ही सबसे विश्वसनीय है।
-- पोर्टल पर "Guidelines", "Eligibility" या "Documents Required" वाला अनुभाग पढ़ें।
-- यदि फॉर्म ऑफलाइन भरना है, तो अपने क्षेत्र के संबंधित सरकारी कार्यालय, पंचायत, नगर पालिका या Common Service Centre (CSC) से सही फॉर्म और दस्तावेज़ सूची पुष्टि करें।
-- कोई व्यक्ति यदि फॉर्म भरने के बदले "निश्चित अनुमोदन" का वादा करे या आपका OTP मांगे, तो वहां रुक जाएं। OTP कभी किसी को न दें।
+- Write the scheme's name and go to its official portal. Government websites usually have a gov.in or nic.in domain, but some schemes' official portals are also on a different domain, so the link given from the department concerned's website is the most trustworthy.
+- Read the "Guidelines", "Eligibility" or "Documents Required" section on the portal.
+- If the form has to be filled in offline, confirm the right form and document list from the government office concerned in your area, the panchayat, the municipality or a Common Service Centre (CSC).
+- If a person promises "guaranteed approval" in exchange for filling in the form, or asks for your OTP, stop there. Never give your OTP to anyone.
 
-### अपनी व्यक्तिगत जांच-सूची कागज़ पर लिखें
+### Write your personal checklist on paper
 
-आधिकारिक सूची देखकर एक साफ सूची बनाएं: कौन-सा दस्तावेज़ चाहिए, मूल चाहिए या फोटोकॉपी, स्व-सत्यापित चाहिए या नहीं, और अपलोड करना है तो किस प्रारूप में। इसी सूची के सामने निशान लगाते जाएं। यह छोटा-सा काम अंतिम समय की भागदौड़ समाप्त कर देता है।
+Looking at the official list, make a clean list: which document is needed, whether the original is needed or a photocopy, whether it should be self-attested or not, and if it has to be uploaded, in which format. Keep marking against this list. This small task ends the last-minute running around.
 
-यदि आपको यह समझना है कि आपकी आयु, परिवार की स्थिति और काम के हिसाब से कौन-सी योजनाएं देखनी चाहिए, तो प्रारंभिक अंदाज़े के लिए Bharat AI Sathi का मुफ्त Mera Haq Checker (/mera-haq-checker) देख सकते हैं। यह केवल दिशा देता है; पात्रता का अंतिम निर्णय आधिकारिक पोर्टल और संबंधित विभाग ही करता है।
+If you want to understand which schemes you should look at according to your age, family situation and work, for an initial idea you can see Bharat AI Sathi's free Mera Haq Checker (/mera-haq-checker). It only gives a direction; the final decision on eligibility is made by the official portal and the department concerned.
 
-## Aadhaar: सबसे पहले यह जांच करें
+## Aadhaar: check this first
 
-अधिकांश योजनाओं में Aadhaar पहचान का मुख्य दस्तावेज़ होता है। फॉर्म भरने से पहले अपना Aadhaar कार्ड ध्यान से पढ़ें।
+In most schemes, Aadhaar is the main identity document. Before filling in the form, read your Aadhaar card carefully.
 
-### नाम, जन्म तिथि और पता
+### Name, date of birth and address
 
-- नाम की वर्तनी बिल्कुल वैसे नोट करें जैसे Aadhaar पर छपी है। फॉर्म में वही वर्तनी लिखें, चाहे आप रोज़मर्रा में नाम दूसरे तरीके से लिखते हों।
-- जन्म तिथि दिन, महीना और वर्ष के क्रम में जांचें। केवल जन्म का वर्ष लिखा हो तो कुछ फॉर्मों में कठिनाई आ सकती है; ऐसे में आधिकारिक निर्देश देखें।
-- पता पुराना हो गया हो, जैसे विवाह या नौकरी के कारण शहर बदल गया हो, तो पहले यह समझें कि योजना में वर्तमान पता चाहिए या Aadhaar वाला पता। दोनों अलग होने पर निवास प्रमाण जैसे अतिरिक्त दस्तावेज़ की आवश्यकता पड़ सकती है।
+- Note the spelling of the name exactly as it is printed on Aadhaar. Write the same spelling in the form, even if in daily life you write your name in a different way.
+- Check the date of birth in day, month and year order. If only the year of birth is written, difficulty can arise in some forms; in that case, see the official instructions.
+- If the address has become old, such as the city changing because of marriage or a job, first understand whether the scheme needs the current address or the Aadhaar address. If the two are different, an additional document such as proof of residence may be needed.
 
-### मोबाइल नंबर जुड़ा है या नहीं
+### Is the mobile number linked or not
 
-कई ऑनलाइन फॉर्मों में Aadhaar से जुड़े मोबाइल नंबर पर OTP आता है। यदि वह नंबर बंद हो चुका है या किसी और के पास है, तो फॉर्म बीच में अटक सकता है। ऐसी स्थिति में पहले Aadhaar में मोबाइल नंबर अपडेट करवाने की आधिकारिक प्रक्रिया समझें। यह काम आमतौर पर Aadhaar सेवा केंद्र से होता है; किसी अनजान वेबसाइट या व्यक्ति को अपना Aadhaar नंबर और OTP देकर "online update" करवाने की कोशिश न करें। सही प्रक्रिया और वर्तमान नियम UIDAI के आधिकारिक पोर्टल uidai.gov.in पर जांचें।
+In many online forms, an OTP comes to the mobile number linked to Aadhaar. If that number is closed or is with someone else, the form can get stuck in the middle. In such a situation, first understand the official process to get the mobile number updated in Aadhaar. This work is usually done through an Aadhaar Seva Kendra; do not try to get an "online update" done by giving your Aadhaar number and OTP to an unknown website or person. Check the correct process and current rules on UIDAI's official portal, uidai.gov.in.
 
-### Aadhaar की प्रति सुरक्षित रखें
+### Keep a copy of Aadhaar safe
 
-Aadhaar की फोटोकॉपी हर जगह बिना सोचे न दें। जहां प्रति देनी आवश्यक हो, वहां प्रति पर काम का नाम और तिथि लिखने की आदत अच्छी मानी जाती है, ताकि प्रति का गलत उपयोग कठिन हो। अपना Aadhaar नंबर किसी भी AI चैट, सोशल मीडिया संदेश या अनजान फॉर्म में न लिखें।
+Do not give a photocopy of Aadhaar everywhere without thinking. Where giving a copy is necessary, writing the name of the task and the date on the copy is considered a good habit, so that misuse of the copy becomes difficult. Do not write your Aadhaar number in any AI chat, social media message or unknown form.
 
-## बैंक खाता: भुगतान अटकने का सबसे आम कारण
+## Bank account: the most common reason payment gets stuck
 
-बहुत-सी योजनाओं में लाभ सीधे बैंक खाते में भेजा जाता है, जिसे आम भाषा में DBT कहा जाता है। इसलिए बैंक विवरण की गलती सबसे महंगी पड़ती है: फॉर्म स्वीकृत हो जाए, फिर भी पैसा न पहुंचे।
+In many schemes, the benefit is sent directly to the bank account, which in common language is called DBT. That is why a mistake in bank details costs the most: the form may be approved, yet the money does not arrive.
 
-### ये चीजें बैंक से पुष्टि करें
+### Confirm these things with the bank
 
-- खाता चालू (active) है या लंबे समय से उपयोग न होने के कारण निष्क्रिय (dormant) हो गया है। संदेह हो तो बैंक शाखा या आधिकारिक बैंक ऐप से स्थिति जांचें।
-- खाते में नाम की वर्तनी Aadhaar वाले नाम से मिलती है या नहीं। छोटा-सा अंतर, जैसे बीच का नाम एक जगह है और दूसरी जगह नहीं, सत्यापन में कठिनाई दे सकता है।
-- IFSC कोड सही है। बैंक की शाखा बदलने या बैंक के विलय होने पर IFSC बदल सकता है, इसलिए पुरानी पासबुक पर छपा कोड बिना जांचे फॉर्म में न भरें। पासबुक या चेक पर दिया गया वर्तमान कोड, या बैंक की आधिकारिक जानकारी, ही उपयोग करें।
-- खाता संख्या के अंक एक-एक करके पढ़ें। एक अंक इधर-उधर होने से भुगतान विफल हो सकता है।
+- Whether the account is active or has become dormant because of not being used for a long time. If in doubt, check the status from the bank branch or the official bank app.
+- Whether the spelling of the name in the account matches the name in Aadhaar. A small difference, such as a middle name being present in one place and not in the other, can cause difficulty in verification.
+- Whether the IFSC code is correct. On the bank branch changing or banks merging, the IFSC can change, so do not fill in the code printed on an old passbook in the form without checking. Use only the current code given on the passbook or cheque, or the bank's official information.
+- Read the digits of the account number one by one. One digit here or there can make the payment fail.
 
-### Aadhaar और बैंक का संबंध
+### The relationship between Aadhaar and the bank
 
-कुछ योजनाओं में भुगतान Aadhaar से जुड़े बैंक खाते में भेजा जाता है, जबकि कुछ में फॉर्म में दिया गया खाता उपयोग होता है। दोनों में अंतर है। इसलिए आधिकारिक निर्देश पढ़कर समझें कि आपकी योजना में कौन-सा तरीका लागू है। यदि Aadhaar seeding या NPCI mapper जैसी बात निर्देशों में आए और समझ न आए, तो अपनी बैंक शाखा से सीधे पूछें। किसी एजेंट को इस काम के लिए अपना PIN, OTP या इंटरनेट बैंकिंग पासवर्ड कभी न दें; बैंक कभी यह नहीं मांगता।
+In some schemes, payment is sent to the bank account linked to Aadhaar, while in some, the account given in the form is used. The two are different. So read the official instructions and understand which method applies in your scheme. If things such as Aadhaar seeding or the NPCI mapper appear in the instructions and you do not understand them, ask your bank branch directly. Never give your PIN, OTP or internet banking password to any agent for this work; the bank never asks for these.
 
-## आय प्रमाण पत्र (income certificate)
+## Income certificate
 
-जिन योजनाओं में परिवार की आय के आधार पर पात्रता तय होती है, वहां आय प्रमाण पत्र मांगा जाता है। इसमें तीन बातों पर विशेष ध्यान दें।
+In schemes where eligibility is decided on the basis of the family's income, an income certificate is asked for. Pay special attention to three things in it.
 
-### किसकी आय और किस अवधि की
+### Whose income, and of which period
 
-कुछ योजनाओं में केवल आवेदक की आय देखी जाती है, कुछ में पूरे परिवार की। प्रमाण पत्र बनवाते समय यही स्पष्ट करें कि प्रमाण पत्र किस काम के लिए चाहिए, ताकि उसमें सही जानकारी दर्ज हो। गलत जानकारी देकर प्रमाण पत्र बनवाना बाद में आवेदन रद्द होने का कारण बन सकता है, इसलिए आय हमेशा सच-सच बताएं।
+In some schemes only the applicant's income is seen; in some, the whole family's. While getting the certificate made, make it clear what task the certificate is needed for, so that the correct information is recorded in it. Getting a certificate made by giving wrong information can later become a reason for the application to be cancelled, so always state income truthfully.
 
-### प्रमाण पत्र कितना पुराना चलेगा
+### How old a certificate will be accepted
 
-हर योजना और हर राज्य के नियम अलग होते हैं कि आय प्रमाण पत्र कितना पुराना मान्य होगा। इसलिए पुराना प्रमाण पत्र अलमारी से निकालकर सीधे लगा देने से पहले आधिकारिक निर्देश में इसकी वैधता जांचें। यदि नया बनवाना पड़े, तो उसमें समय लग सकता है, इसलिए यह काम सबसे पहले शुरू करें, फॉर्म की अंतिम तिथि के पास नहीं।
+Every scheme and every state has different rules about how old an income certificate will be valid. So before taking an old certificate out of the cupboard and attaching it directly, check its validity in the official instructions. If a new one has to be made, it can take time, so start this work first, not near the form's final date.
 
-### नाम और परिवार के सदस्य
+### Name and family members
 
-प्रमाण पत्र में नाम की वर्तनी और परिवार के सदस्यों की जानकारी अपने बाकी दस्तावेज़ों से मिलाकर देखें। यदि राशन कार्ड या परिवार रजिस्टर में कोई सदस्य जुड़ा या हटा है, तो वह बदलाव पहले संबंधित जगह पर सही करवाना बेहतर रहता है।
+Match and see the spelling of the name and the information about family members in the certificate against your other documents. If a member has been added or removed in the ration card or family register, it is better to first get that change corrected at the place concerned.
 
-## निवास, जाति और दूसरे प्रमाण पत्र
+## Residence, caste and other certificates
 
-### निवास प्रमाण (domicile/residence certificate)
+### Residence certificate (domicile/residence certificate)
 
-राज्य की योजनाओं में प्रायः उसी राज्य का निवासी होना आवश्यक होता है। निवास प्रमाण पत्र बनवाने के नियम और दस्तावेज़ राज्य के हिसाब से अलग होते हैं। अपने राज्य के आधिकारिक सेवा पोर्टल या संबंधित कार्यालय से सही जानकारी लें।
+In state schemes, it is usually necessary to be a resident of that state. The rules and documents for getting a residence certificate made differ according to the state. Take the correct information from your state's official service portal or the office concerned.
 
-### जाति प्रमाण पत्र (caste certificate)
+### Caste certificate
 
-यदि योजना में श्रेणी के हिसाब से छूट या आरक्षण है, तो जाति प्रमाण पत्र सही प्रारूप में होना चाहिए। केंद्रीय और राज्य स्तर की योजनाओं में प्रारूप अलग हो सकता है। पुराना प्रमाण पत्र होने पर भी यह जांचें कि वह उसी योजना के लिए मान्य है या नहीं। नाम की वर्तनी यहां भी Aadhaar और शिक्षा के दस्तावेज़ों से मिलनी चाहिए।
+If the scheme has a concession or reservation according to category, the caste certificate should be in the correct format. The format can differ in central and state-level schemes. Even if you have an old certificate, check whether it is valid for that scheme or not. Here too, the spelling of the name should match Aadhaar and education documents.
 
-### शिक्षा और आयु के दस्तावेज़
+### Education and age documents
 
-छात्रवृत्ति और कुछ दूसरी योजनाओं में अंकतालिका, स्कूल/कॉलेज का प्रमाण या जन्म प्रमाण पत्र मांगा जाता है। बच्चों के आवेदन में माता-पिता के दस्तावेज़ भी लग सकते हैं। अंकतालिका पर नाम की वर्तनी और जन्म तिथि फॉर्म से मिलाकर देखें; अंतर हो तो पहले उसे सही करवाने की प्रक्रिया समझें, क्योंकि बाद में सुधार कठिन हो सकता है।
+In scholarships and some other schemes, a marksheet, school/college proof or a birth certificate is asked for. In a child's application, the parents' documents may also be needed. Match and see the spelling of the name and the date of birth on the marksheet against the form; if there is a difference, first understand the process to get it corrected, because correction later can be difficult.
 
-### फोटो और हस्ताक्षर
+### Photo and signature
 
-हाल की साफ फोटो रखें जिसमें चेहरा स्पष्ट दिखे। पुरानी, धुंधली या समूह फोटो से काटी गई तस्वीर प्रायः अस्वीकृत होती है। ऑनलाइन फॉर्म के लिए फोटो और हस्ताक्षर का आकार बदलना हो तो Bharat AI Sathi का मुफ्त Photo/Signature Size टूल (/photo-signature-size) उपयोग कर सकते हैं, लेकिन आकार हमेशा आधिकारिक निर्देश में दिया गया ही रखें, अंदाज़े से नहीं।
+Keep a recent, clear photo in which the face is clearly visible. An old, blurry photo, or a picture cut from a group photo, is usually rejected. To change the photo and signature size for an online form, you can use Bharat AI Sathi's free Photo/Signature Size tool (/photo-signature-size), but always keep the size given in the official instructions, not by guesswork.
 
-## नाम की वर्तनी का असंगत होना: छोटी गलती, बड़ी रुकावट
+## Inconsistent spelling of the name: a small mistake, a big obstacle
 
-दस्तावेज़ तैयार करते समय सबसे काम की जांच यह है: सभी दस्तावेज़ सामने रखकर नाम की वर्तनी एक-एक अक्षर करके मिलाएं। Aadhaar, बैंक पासबुक, अंकतालिका, राशन कार्ड और प्रमाण पत्रों में नाम एक जैसा होना चाहिए। "Mohd" और "Mohammad", या बीच के नाम का होना-न-होना, जैसे अंतर सत्यापन में प्रश्न खड़े कर सकते हैं।
+While preparing documents, the most useful check is this: keep all the documents in front of you and match the spelling of the name letter by letter. The name should be the same in Aadhaar, the bank passbook, the marksheet, the ration card and the certificates. Differences such as "Mohd" and "Mohammad", or a middle name being present or not, can raise questions in verification.
 
-यदि अंतर मिल जाए तो घबराएं नहीं, लेकिन उसे छिपाएं भी नहीं। पहले यह तय करें कि कौन-सा दस्तावेज़ सबसे मुख्य है और किस दस्तावेज़ में सुधार आसान है। सुधार की प्रक्रिया हर दस्तावेज़ के लिए अलग होती है और उसमें समय लग सकता है, इसलिए यह जांच फॉर्म भरने से हफ्तों पहले कर लेना समझदारी है। किसी दस्तावेज़ को स्वयं संपादित करके या नकली प्रति बनाकर मिलान करने की कोशिश कभी न करें; यह आवेदन रद्द होने के साथ-साथ कानूनी परेशानी भी ला सकता है।
+If you find a difference, do not panic, but do not hide it either. First decide which document is the most important and in which document correction is easy. The correction process is different for every document and can take time, so doing this check weeks before filling in the form is sensible. Never try to match documents by editing a document yourself or making a fake copy; along with the application being cancelled, this can also bring legal trouble.
 
-## प्रतियां, स्कैन और फाइल तैयार करना
+## Preparing copies, scans and files
 
-### फोटोकॉपी और स्व-सत्यापन
+### Photocopies and self-attestation
 
-- हर दस्तावेज़ की साफ फोटोकॉपी करवाएं जिसमें सारा पाठ, फोटो और मोहर (seal) पढ़ने योग्य हो। आधी कटी हुई प्रति न लगाएं।
-- जहां स्व-सत्यापित (self-attested) लिखा हो, वहां प्रति पर अपने हस्ताक्षर करें। जहां राजपत्रित अधिकारी या संबंधित अधिकारी से सत्यापन मांगा गया हो, वहां केवल अपने हस्ताक्षर पर्याप्त नहीं होंगे; निर्देश ध्यान से पढ़ें।
-- मूल दस्तावेज़ सत्यापन के समय मांगे जा सकते हैं, इसलिए उन्हें सुरक्षित रखें और फॉर्म जमा करते समय साथ ले जाएं, जब तक निर्देश कुछ और न कहें।
+- Get a clean photocopy of every document in which all the text, photo and seal are readable. Do not attach a half-cut copy.
+- Where self-attested is written, sign on the copy yourself. Where attestation by a gazetted officer or the officer concerned is asked for, only your own signature will not be enough; read the instructions carefully.
+- Original documents may be asked for at verification time, so keep them safe and take them along while submitting the form, unless the instructions say something else.
 
-### ऑनलाइन अपलोड के लिए स्कैन
+### Scanning for online upload
 
-मोबाइल से स्कैन करते समय दस्तावेज़ को समतल जगह पर रखें, अच्छी रोशनी में सीधी फोटो लें और किनारे काटने (crop) के बाद ज़ूम करके पढ़ें कि हर शब्द साफ है या नहीं। कई दस्तावेज़ों को एक PDF में जोड़ना हो तो Bharat AI Sathi का मुफ्त Document PDF Maker (/document-pdf-maker) काम आ सकता है। फाइल का आकार और प्रारूप आधिकारिक पोर्टल के निर्देश के हिसाब से ही रखें। अपलोड के बाद पूर्वावलोकन में हर पृष्ठ खोलकर देखें; गलत फाइल या उल्टा पृष्ठ अपलोड होना आम गलती है।
+While scanning from your mobile, keep the document on a flat surface, take a straight photo in good light, and after cropping the edges, zoom in and read whether every word is clear or not. To join many documents into one PDF, Bharat AI Sathi's free Document PDF Maker (/document-pdf-maker) can help. Keep the file size and format only according to the official portal's instructions. After uploading, open and see every page in the preview; uploading the wrong file or an upside-down page is a common mistake.
 
-## समय की योजना: अंतिम तिथि का इंतज़ार न करें
+## Planning time: do not wait for the final date
 
-दस्तावेज़, विशेषकर नए प्रमाण पत्र, बनने में समय लगता है। इसलिए जैसे ही योजना की जानकारी मिले, पहले दस्तावेज़ सूची बनाएं और जो दस्तावेज़ नया बनवाना है उसके लिए तुरंत आवेदन करें। फॉर्म भरने की अंतिम तिथि और दस्तावेज़ जमा करने की तिथि अलग-अलग हो सकती है, इसलिए दोनों आधिकारिक पोर्टल से नोट करें।
+Documents, especially new certificates, take time to be made. So as soon as you get information about a scheme, first make the document list and immediately apply for whichever document has to be made new. The final date for filling in the form and the date for submitting documents can be different, so note both from the official portal.
 
-तिथियां भूलना आसान है, विशेषकर जब घर के कई सदस्यों के फॉर्म एक साथ चल रहे हों। अपनी याद के लिए Bharat AI Sathi का मुफ्त Deadline Reminder (/deadline-reminder) उपयोग करके अपनी नोट की हुई तिथि का रिमाइंडर लगा सकते हैं। याद रखें, रिमाइंडर केवल आपकी सहायता के लिए है; असली अंतिम तिथि हमेशा आधिकारिक पोर्टल पर ही पुष्टि करें, क्योंकि तिथियां बढ़ाई या बदली भी जा सकती हैं।
+Forgetting dates is easy, especially when forms for many members of the house are going on together. For your own memory, you can use Bharat AI Sathi's free Deadline Reminder (/deadline-reminder) to set a reminder for your noted date. Remember, the reminder is only for your help; always confirm the real final date on the official portal itself, because dates can also be extended or changed.
 
-## आम गलतियां जो आवेदन अटकाती हैं
+## Common mistakes that stall an application
 
-1. सोशल मीडिया पर देखी पुरानी दस्तावेज़ सूची पर भरोसा करना, आधिकारिक सूची न पढ़ना।
-2. Aadhaar और बैंक में नाम की वर्तनी अलग होना और उसे पहले न जांचना।
-3. बंद या निष्क्रिय बैंक खाते का नंबर फॉर्म में भर देना।
-4. पुराना आय या जाति प्रमाण पत्र बिना वैधता जांचे लगा देना।
-5. धुंधली फोटो, उल्टी स्कैन प्रति या गलत फाइल अपलोड करना।
-6. मोबाइल नंबर गलत भरना, जिससे OTP और स्थिति के संदेश ही न आएं।
-7. फॉर्म भरने के बाद पावती या आवेदन संख्या संभालकर न रखना।
-8. किसी अनजान व्यक्ति को OTP, PIN या मूल दस्तावेज़ दे देना।
+1. Trusting an old document list seen on social media and not reading the official list.
+2. The spelling of the name being different in Aadhaar and the bank, and not checking it first.
+3. Filling in the number of a closed or dormant bank account in the form.
+4. Attaching an old income or caste certificate without checking its validity.
+5. Uploading a blurry photo, an upside-down scanned copy or the wrong file.
+6. Filling in the mobile number wrongly, so that OTP and status messages do not come at all.
+7. Not keeping the acknowledgement or application number safe after filling in the form.
+8. Giving an OTP, PIN or original documents to an unknown person.
 
-## फॉर्म जमा करने के बाद क्या संभालें
+## What to keep after submitting the form
 
-फॉर्म ऑनलाइन भरा हो या ऑफलाइन, पावती पर्ची, आवेदन या पंजीकरण संख्या, और जमा किए गए दस्तावेज़ों की एक प्रति अपने पास रखें। स्थिति जांचने के लिए यही संख्या काम आएगी। यदि कोई कमी (objection) आए तो उसे ध्यान से पढ़ें और केवल वही दस्तावेज़ दोबारा दें जो मांगा गया है, वह भी दिए गए समय के भीतर और आधिकारिक तरीके से। स्थिति और सुधार की जानकारी के लिए हमेशा आधिकारिक पोर्टल या संबंधित कार्यालय ही देखें।
+Whether the form was filled in online or offline, keep the acknowledgement slip, the application or registration number, and one copy of the submitted documents with you. This number will be useful for checking the status. If an objection comes, read it carefully and give again only the document that is asked for, that too within the given time and through the official method. For status and correction information, always see only the official portal or the office concerned.
 
-## निष्कर्ष
+## Conclusion
 
-सरकारी योजना का फॉर्म भरना कठिन नहीं है; कठिनाई तब होती है जब दस्तावेज़ अंतिम समय पर जमा किए जाएं। आधिकारिक सूची से अपनी जांच-सूची बनाएं, Aadhaar और बैंक में नाम का मिलान करें, प्रमाण पत्रों की वैधता जांचें, साफ प्रतियां और स्कैन तैयार रखें, और पावती संभालकर रखें। और सबसे आवश्यक बात: दस्तावेज़, पात्रता, अंतिम तिथि और नियम हर योजना के अलग होते हैं और बदल सकते हैं, इसलिए आवेदन करने से पहले आधिकारिक पोर्टल या संबंधित सरकारी कार्यालय से वर्तमान जानकारी अवश्य पुष्टि करें। सही तैयारी ही आपके हक तक पहुंचने का पहला कदम है।`,
+Filling in a government scheme form is not difficult; the difficulty comes when documents are collected at the last moment. Make your checklist from the official list, match the name in Aadhaar and the bank, check the validity of certificates, keep clean copies and scans ready, and keep the acknowledgement safe. And the most necessary thing: documents, eligibility, final date and rules are different for every scheme and can change, so before applying, definitely confirm the current information from the official portal or the government office concerned. The right preparation is the first step to reaching your due.`,
   ),
   G(
-    "फोन पर फोटो, हस्ताक्षर और दस्तावेज़ PDF सही आकार में कैसे तैयार करें",
-    "केवल अपने फोन का उपयोग करके ऑनलाइन सरकारी फॉर्मों की आकार-सीमा के भीतर फोटो और हस्ताक्षर का आकार कैसे बदलें और दस्तावेज़ PDF कैसे बनाएं।",
+    "How to Prepare Photos, Signatures and Document PDFs in the Right Size on Your Phone",
+    "How to resize a photo and signature within the size limits of online government forms and make document PDFs, using only your phone.",
     "Online Forms",
     "2026-12-26",
     10,
-    `सरकारी नौकरी, छात्रवृत्ति, प्रवेश या किसी योजना का ऑनलाइन फॉर्म भरते समय सबसे अधिक लोग एक ही जगह अटकते हैं: फोटो अपलोड नहीं होती। कभी फाइल का आकार अधिक होता है, कभी फोटो के आयाम गलत होते हैं, कभी हस्ताक्षर की फाइल इतनी छोटी हो जाती है कि पोर्टल उसे स्वीकार ही नहीं करता। फिर लोग साइबर कैफे भागते हैं, या बार-बार वही गलती दोहराते हैं, और अंतिम दिन सर्वर की भीड़ में फॉर्म अधूरा रह जाता है।
+    `While filling in an online form for a government job, scholarship, admission or any scheme, most people get stuck at the same place: the photo does not upload. Sometimes the file size is too large, sometimes the photo dimensions are wrong, sometimes the signature file becomes so small that the portal does not accept it at all. Then people run to a cyber cafe, or repeat the same mistake again and again, and on the last day, in the crowd on the server, the form remains incomplete.
 
-अच्छी बात यह है कि यह सारा काम आप अपने मोबाइल से ही कर सकते हैं, यदि तरीका सही हो। इस गाइड में हम समझेंगे कि फोटो और हस्ताक्षर कैसे तैयार करें, दस्तावेज़ों को स्कैन करके साफ PDF कैसे बनाएं, और अपलोड से पहले क्या-क्या जांचें। एक बात पहले ही स्पष्ट कर दें: हर फॉर्म के फोटो, हस्ताक्षर और दस्तावेज़ के आकार, प्रारूप और आयाम अलग होते हैं। इस गाइड में कोई निश्चित आकार नहीं दिया गया है, क्योंकि सही आकार वही है जो आपके फॉर्म की आधिकारिक अधिसूचना या पोर्टल पर लिखा है। हमेशा वही पढ़कर काम करें।
+The good news is that you can do all this work from your own mobile, if the method is right. In this guide we will understand how to prepare a photo and signature, how to scan documents and make a clean PDF, and what to check before uploading. Let us be clear about one thing first: every form's photo, signature and document size, format and dimensions are different. No fixed size is given in this guide, because the right size is the one written in your form's official notification or on the portal. Always read that and work accordingly.
 
-## पहले आधिकारिक निर्देश पढ़ें, अंदाज़ा न लगाएं
+## First read the official instructions; do not guess
 
-फोटो बनाने से पहले फॉर्म की अधिसूचना या पोर्टल के अपलोड अनुभाग में ये तीन चीजें नोट करें।
+Before making the photo, note these three things in the form's notification or the portal's upload section.
 
-### तीन चीजें जो नोट करनी हैं
+### Three things to note
 
-- फाइल का आकार: फोटो और हस्ताक्षर की फाइल कितने KB के बीच होनी चाहिए। प्रायः न्यूनतम और अधिकतम दोनों सीमा दी होती है; फाइल उससे छोटी हो तब भी अपलोड विफल हो सकता है।
-- आयाम: फोटो की चौड़ाई और ऊंचाई पिक्सेल या सेंटीमीटर में कितनी होनी चाहिए।
-- प्रारूप: फाइल JPG/JPEG में चाहिए या PNG में, और दस्तावेज़ PDF में चाहिए या छवि में।
+- File size: between how many KB the photo and signature files should be. Usually both a minimum and a maximum limit are given; if the file is smaller than that, the upload can still fail.
+- Dimensions: how much the photo's width and height should be in pixels or centimetres.
+- Format: whether the file is needed in JPG/JPEG or PNG, and whether documents are needed in PDF or as an image.
 
-यह जानकारी कागज़ पर लिख लें। बहुत से लोग पुराने फॉर्म का आकार याद करके नया फॉर्म भरते हैं और वहीं गलती होती है, क्योंकि हर भर्ती और हर पोर्टल के नियम अलग होते हैं। यदि निर्देश समझ न आए तो पोर्टल के FAQ या हेल्पडेस्क की जानकारी देखें, किसी वीडियो के बताए आकार पर आंख बंद करके भरोसा न करें।
+Write this information on paper. Many people fill in a new form remembering the size from an old form and make the mistake right there, because every recruitment and every portal has different rules. If you do not understand the instructions, see the information in the portal's FAQ or helpdesk; do not blindly trust a size told in a video.
 
-## अच्छी फोटो कैसे लें या चुनें
+## How to take or choose a good photo
 
-आकार सही करने से पहले फोटो का सही होना आवश्यक है। गलत फोटो को छोटा कर देने से वह सही नहीं हो जाती।
+Before fixing the size, the photo itself must be right. Making a wrong photo smaller does not make it right.
 
-### फोटो लेते समय ध्यान दें
+### Pay attention while taking the photo
 
-- हाल की रंगीन फोटो उपयोग करें जिसमें आपका वर्तमान चेहरा साफ पहचाना जाए।
-- पृष्ठभूमि साफ और हल्के रंग की रखें, जैसा निर्देश में कहा गया हो। कुछ फॉर्मों में सफेद पृष्ठभूमि स्पष्ट रूप से मांगी जाती है।
-- चेहरा कैमरे की ओर सीधा रखें, आंखें खुली रखें और चेहरे पर परछाई न पड़ने दें।
-- सेल्फी लेते समय फोन को चेहरे से थोड़ा दूर और आंखों के स्तर पर रखें, ताकि चेहरा बिगड़ा हुआ न लगे। किसी दूसरे से फोटो खिंचवाना और भी बेहतर रहता है।
-- फिल्टर, ब्यूटी मोड या अधिक संपादन वाली फोटो न लगाएं। परीक्षा हॉल या सत्यापन में चेहरा फोटो से मिलना चाहिए।
-- कुछ फॉर्मों में फोटो पर नाम और तिथि लिखी होनी चाहिए होती है, कुछ में नहीं। यह निर्देश पढ़कर ही तय करें; बिना मांगे नाम-तिथि जोड़ना भी गलती हो सकती है।
-- टोपी, काला चश्मा या चेहरा ढकने वाली चीज फोटो में न हो, जब तक निर्देश में कोई विशेष छूट न दी गई हो।
+- Use a recent colour photo in which your current face is clearly recognisable.
+- Keep the background clean and light-coloured, as stated in the instructions. In some forms, a white background is explicitly asked for.
+- Keep your face straight towards the camera, keep your eyes open, and do not let a shadow fall on your face.
+- While taking a selfie, keep the phone a little away from your face and at eye level, so the face does not look distorted. Getting the photo taken by someone else is even better.
+- Do not use a photo with a filter, beauty mode or heavy editing. In the examination hall or at verification, your face should match the photo.
+- In some forms, the name and date must be written on the photo; in some, not. Decide this only after reading the instructions; adding a name and date without being asked can also be a mistake.
+- There should be no cap, dark glasses or anything covering the face in the photo, unless a special exemption is given in the instructions.
 
-### पुरानी स्टूडियो फोटो का उपयोग
+### Using an old studio photo
 
-यदि आपके पास स्टूडियो से खिंचवाई हुई अच्छी फोटो है, तो उसे मोबाइल से स्कैन करके भी उपयोग कर सकते हैं। फोटो को समतल जगह पर रखें, ऊपर से सीधी फोटो लें ताकि टेढ़ापन न आए, और किनारे काट दें। रोशनी ऐसी हो कि फोटो पर चमक (glare) न पड़े। स्कैन के बाद ज़ूम करके देखें कि चेहरा धुंधला तो नहीं हो गया।
+If you have a good photo taken at a studio, you can also use it by scanning it with your mobile. Keep the photo on a flat surface, take a straight photo from above so there is no tilt, and cut the edges. The light should be such that there is no glare on the photo. After scanning, zoom in and see whether the face has become blurry.
 
-## हस्ताक्षर सही तरीके से बनाएं
+## Make the signature in the right way
 
-हस्ताक्षर की गलती भी अस्वीकृति का बड़ा कारण है, और इसका असर बाद तक रहता है क्योंकि वही हस्ताक्षर परीक्षा हॉल और कार्यग्रहण के समय भी करना पड़ता है।
+A signature mistake is also a big reason for rejection, and its effect lasts later because the same signature has to be done in the examination hall and at the time of joining.
 
-### हस्ताक्षर करते समय
+### While signing
 
-- सफेद सादे कागज़ पर काले या नीले पेन से, जैसा निर्देश में कहा गया हो, अपना असली हस्ताक्षर करें।
-- बड़े अक्षरों में पूरा नाम लिख देना आमतौर पर हस्ताक्षर नहीं माना जाता।
-- हस्ताक्षर इतना बड़ा करें कि स्कैन के बाद साफ दिखे, लेकिन कागज़ के किनारों से चिपका हुआ न हो।
-- एक ही कागज़ पर दो-तीन बार हस्ताक्षर करके सबसे साफ वाला चुनें, फिर केवल उसी हिस्से को काटें।
-- हस्ताक्षर के आस-पास अधिक खाली जगह न छोड़ें, वरना अपलोड के बाद हस्ताक्षर बहुत छोटा दिखेगा।
+- On plain white paper, with a black or blue pen, as stated in the instructions, do your real signature.
+- Writing your full name in capital letters is usually not considered a signature.
+- Make the signature large enough to be clearly visible after scanning, but not stuck to the edges of the paper.
+- Sign two or three times on the same paper, choose the cleanest one, then cut only that part.
+- Do not leave too much empty space around the signature, otherwise after uploading the signature will look very small.
 
-अपना हस्ताक्षर किसी को भेजकर या किसी और से करवाकर अपलोड न करें। बाद में मिलान के समय यही सबसे बड़ी कठिनाई बनती है।
+Do not upload a signature by sending it to someone or getting it done by someone else. At matching time later, this becomes the biggest difficulty.
 
-## फोटो और हस्ताक्षर का आकार मोबाइल से सही करें
+## Fix the photo and signature size from your mobile
 
-अब आता है असली काम: फाइल को निर्देश के आकार और आयामों में लाना। इसके लिए Bharat AI Sathi का मुफ्त Photo/Signature Size टूल (/photo-signature-size) उपयोग कर सकते हैं, जो मोबाइल ब्राउज़र में ही चलता है। सामान्य तरीका यह है।
+Now comes the real work: bringing the file to the size and dimensions in the instructions. For this, you can use Bharat AI Sathi's free Photo/Signature Size tool (/photo-signature-size), which runs in the mobile browser itself. The general method is this.
 
-### चरण-दर-चरण प्रक्रिया
+### Step-by-step process
 
-1. टूल खोलकर अपनी फोटो या हस्ताक्षर की छवि चुनें।
-2. आधिकारिक निर्देश में दिया गया आकार और आयाम वहां भरें। अपने मन से कोई पुराना आकार न डालें।
-3. काटते समय चेहरा बीच में रखें और सिर के ऊपर थोड़ी जगह छोड़ें, ताकि चेहरा कटा हुआ न लगे।
-4. तैयार फाइल डाउनलोड करके फोन की गैलरी या Files में उसका आकार जांचें। फाइल पर लॉन्ग-प्रेस करके या विवरण में जाकर KB में आकार देखा जा सकता है।
-5. फोटो को ज़ूम करके देखें: चेहरा साफ है, आंखें दिख रही हैं, और छवि अधिक धुंधली तो नहीं हो गई।
+1. Open the tool and choose your photo or signature image.
+2. Fill in the size and dimensions given in the official instructions there. Do not enter any old size from your own mind.
+3. While cropping, keep the face in the middle and leave a little space above the head, so the face does not look cut.
+4. Download the prepared file and check its size in your phone gallery or Files. By long-pressing the file or going into its details, the size in KB can be seen.
+5. Zoom in and look at the photo: the face is clear, the eyes are visible, and the image has not become too blurry.
 
-### आकार कम करने पर गुणवत्ता का ध्यान
+### Pay attention to quality while reducing size
 
-फाइल का आकार बहुत अधिक कम करने से फोटो धुंधली हो जाती है, और बहुत अधिक बड़ा रखने से पोर्टल अपलोड नहीं करता। इसलिए हमेशा निर्देश की सीमा के बीच का आकार रखें, सबसे छोटा संभव आकार नहीं। यदि फोटो बार-बार आकार बदलने से खराब हो गई हो, तो मूल (original) फोटो से दोबारा शुरू करें; खराब हो चुकी प्रति को और छोटा करने से गुणवत्ता और बिगड़ेगी। मूल फोटो हमेशा अलग से सुरक्षित रखें, उसी पर अधिलेखन न करें।
+Reducing the file size too much makes the photo blurry, and keeping it too large means the portal does not upload it. So always keep a size in the middle of the limit in the instructions, not the smallest possible size. If the photo has been spoiled by resizing again and again, start again from the original photo; making an already spoiled copy smaller will worsen the quality further. Always keep the original photo safe separately; do not overwrite it.
 
-### फाइल का नाम साफ रखें
+### Keep the file name clean
 
-डाउनलोड की गई फाइल का नाम सरल रखें, जैसे photo.jpg और signature.jpg। नाम में विशेष चिह्न (special characters) या बहुत लंबा नाम कुछ पोर्टलों पर कठिनाई दे सकता है। फोटो और हस्ताक्षर की फाइल अलग-अलग पहचान में रखें ताकि अपलोड के समय उलट-पुलट न हो जाए; फोटो की जगह हस्ताक्षर लग जाना आम और महंगी गलती है।
+Keep the downloaded file's name simple, such as photo.jpg and signature.jpg. Special characters in the name or a very long name can cause difficulty on some portals. Keep the photo and signature files separately identifiable so there is no mix-up at upload time; a signature being uploaded in place of the photo is a common and expensive mistake.
 
-## दस्तावेज़ों को स्कैन करके PDF बनाएं
+## Scan documents and make a PDF
 
-अंकतालिका, प्रमाण पत्र, Aadhaar या दूसरे दस्तावेज़ प्रायः PDF में मांगे जाते हैं। मोबाइल से साफ PDF बनाना कठिन नहीं है, बस कुछ आदतें चाहिए।
+Marksheets, certificates, Aadhaar or other documents are usually asked for in PDF. Making a clean PDF from a mobile is not difficult; it just needs a few habits.
 
-### स्कैन करते समय
+### While scanning
 
-- दस्तावेज़ को समतल, साफ जगह पर रखें और किनारे सीधे करें।
-- दिन की रोशनी या अच्छी सफेद रोशनी में फोटो लें। परछाई और चमक से बचें, विशेषकर लेमिनेटेड दस्तावेज़ों पर।
-- फोन को दस्तावेज़ के बिल्कुल ऊपर, समानांतर (parallel) रखें ताकि पाठ टेढ़ा न आए।
-- पूरा दस्तावेज़ फ्रेम में आना चाहिए: चारों किनारे, मोहर और हस्ताक्षर सहित। आधा कटा दस्तावेज़ अस्वीकृत हो सकता है।
-- हर पृष्ठ की अलग साफ छवि लें, फिर उन्हें सही क्रम में जोड़ें।
+- Keep the document on a flat, clean surface and straighten the edges.
+- Take the photo in daylight or good white light. Avoid shadow and glare, especially on laminated documents.
+- Keep the phone exactly above the document, parallel to it, so the text does not come out tilted.
+- The whole document should be in the frame: all four edges, including the seal and signature. A half-cut document can be rejected.
+- Take a separate clean image of every page, then join them in the correct order.
 
-### PDF बनाना और आकार जांचना
+### Making the PDF and checking its size
 
-कई पृष्ठों को एक PDF में जोड़ने के लिए Bharat AI Sathi का मुफ्त Document PDF Maker (/document-pdf-maker) उपयोग कर सकते हैं। PDF बनाने के बाद उसे खोलकर हर पृष्ठ देखें: पृष्ठ उल्टा तो नहीं, क्रम सही है, पाठ पढ़ने योग्य है। फिर फाइल का आकार जांचें और आधिकारिक निर्देश की सीमा से मिलाएं। यदि PDF बहुत बड़ी है तो स्कैन की गुणवत्ता थोड़ी कम करके दोबारा बनाएं, लेकिन इतनी कम भी न करें कि मोहर और छोटा पाठ पढ़ना कठिन हो जाए। यदि पोर्टल हर दस्तावेज़ की अलग PDF मांगता है तो सबको एक फाइल में न जोड़ें; निर्देश जैसा कहे वैसा ही करें।
+To join many pages into one PDF, you can use Bharat AI Sathi's free Document PDF Maker (/document-pdf-maker). After making the PDF, open it and see every page: the page is not upside down, the order is correct, the text is readable. Then check the file size and match it with the limit in the official instructions. If the PDF is too large, reduce the scan quality a little and make it again, but not so much that reading the seal and small text becomes difficult. If the portal asks for a separate PDF for every document, do not join everything into one file; do exactly as the instructions say.
 
-### कौन-सा दस्तावेज़, कौन-सी फाइल
+### Which document, which file
 
-अपलोड से पहले एक छोटी सूची बना लें: किस अनुभाग में कौन-सी फाइल लगेगी। फाइलों के नाम भी उसी हिसाब से रखें, जैसे marksheet.pdf या aay-praman.pdf, ताकि गलत दस्तावेज़ गलत जगह अपलोड न हो। यह छोटी-सी सावधानी सत्यापन के समय बड़ी परेशानी से बचाती है।
+Before uploading, make a small list: which file will go in which section. Keep the file names accordingly too, such as marksheet.pdf or aay-praman.pdf, so the wrong document is not uploaded in the wrong place. This small caution saves you from big trouble at verification time.
 
-## अपलोड करते समय की जांच
+## Checking at upload time
 
-फाइलें तैयार होने के बाद भी अपलोड के समय गलती हो सकती है। अंतिम जमा करने से पहले यह जांच अवश्य करें।
+Even after the files are ready, a mistake can happen at upload time. Before the final submission, definitely do this check.
 
-- पूर्वावलोकन में फोटो और हस्ताक्षर खोलकर देखें: सही जगह पर हैं, उल्टे नहीं लगे, चेहरा साफ दिख रहा है।
-- हर दस्तावेज़ का पूर्वावलोकन खोलकर पहला और अंतिम पृष्ठ देखें।
-- फॉर्म में भरा नाम, जन्म तिथि और श्रेणी दस्तावेज़ों से मिलाएं।
-- मोबाइल नंबर और ईमेल सही भरें, क्योंकि आगे की जानकारी वहीं आएगी।
-- इंटरनेट कनेक्शन स्थिर हो तब अपलोड करें। बीच में पृष्ठ बंद या रीफ़्रेश न करें।
-- जमा करने के बाद पुष्टि पृष्ठ या आवेदन संख्या का स्क्रीनशॉट और PDF संभालकर रखें।
+- Open and see the photo and signature in the preview: they are in the right place, not upside down, and the face is clearly visible.
+- Open the preview of every document and see the first and last page.
+- Match the name, date of birth and category filled in the form with the documents.
+- Fill in the mobile number and email correctly, because further information will come there.
+- Upload when the internet connection is stable. Do not close or refresh the page in between.
+- After submitting, keep a screenshot and PDF of the confirmation page or application number safe.
 
-यदि अपलोड बार-बार विफल हो रहा हो, तो पहले फाइल का आकार, प्रारूप और आयाम निर्देश से दोबारा मिलाएं। फिर भी न हो तो पोर्टल के हेल्पडेस्क या FAQ में दी गई जानकारी देखें। अंतिम दिन का इंतज़ार करने से सर्वर पर भीड़ बढ़ जाती है, इसलिए फॉर्म समय रहते भरना ही सबसे सुरक्षित तरीका है। अपनी नोट की हुई अंतिम तिथि याद रखने के लिए Bharat AI Sathi का मुफ्त Deadline Reminder (/deadline-reminder) लगा सकते हैं, लेकिन असली अंतिम तिथि हमेशा आधिकारिक पोर्टल पर ही पुष्टि करें।
+If the upload is failing again and again, first match the file size, format and dimensions with the instructions once more. If it still does not work, see the information given in the portal's helpdesk or FAQ. Waiting for the last day increases the crowd on the server, so filling in the form in good time is the safest method. To remember your noted final date, you can set Bharat AI Sathi's free Deadline Reminder (/deadline-reminder), but always confirm the real final date on the official portal itself.
 
-## सुरक्षा की कुछ आवश्यक बातें
+## Some necessary safety points
 
-फोटो, हस्ताक्षर और दस्तावेज़ आपकी पहचान हैं। इन्हें हर वेबसाइट या हर व्यक्ति को न भेजें।
+Your photo, signature and documents are your identity. Do not send them to every website or every person.
 
-- केवल आधिकारिक पोर्टल पर ही दस्तावेज़ अपलोड करें। फॉर्म के नाम पर बनी नकली वेबसाइटें दस्तावेज़ और पैसे दोनों चुरा सकती हैं। वेबसाइट का पता अधिसूचना से मिलाएं।
-- अपना Aadhaar नंबर, OTP, बैंक PIN या पासवर्ड किसी को न दें, चाहे वह फॉर्म भरने में मदद के नाम पर ही क्यों न मांगे।
-- साइबर कैफे या किसी और के फोन से फॉर्म भरा हो, तो काम के बाद अपनी फाइलें वहां से हटा दें और खाते से लॉग आउट कर दें।
-- अपने दस्तावेज़ों की मूल फाइलें अपने फोन में एक सुरक्षित फोल्डर में रखें, ताकि अगले फॉर्म में दोबारा मेहनत न करनी पड़े।
+- Upload documents only on the official portal. Fake websites made in the name of a form can steal both documents and money. Match the website address with the notification.
+- Do not give your Aadhaar number, OTP, bank PIN or password to anyone, even if they ask in the name of helping you fill in the form.
+- If you filled in the form at a cyber cafe or on someone else's phone, after the work remove your files from there and log out of the account.
+- Keep the original files of your documents in a safe folder on your phone, so you do not have to work hard again for the next form.
 
-## आम गलतियां और उनका समाधान
+## Common mistakes and their solutions
 
-### फाइल का आकार सीमा से अधिक है
+### The file size is more than the limit
 
-फोटो को निर्देश के आयामों में आकार बदलकर दोबारा डाउनलोड करें और आकार जांचकर अपलोड करें। केवल फाइल का नाम बदलने से आकार नहीं बदलता।
+Resize the photo to the dimensions in the instructions, download it again, check the size and upload it. Merely changing the file name does not change the size.
 
-### फाइल का आकार सीमा से कम है
+### The file size is less than the limit
 
-कुछ पोर्टल न्यूनतम आकार भी मांगते हैं। ऐसे में मूल फोटो से दोबारा, बेहतर गुणवत्ता पर फाइल बनाएं ताकि आकार सीमा के भीतर आए और चेहरा भी साफ रहे।
+Some portals also ask for a minimum size. In that case, make the file again from the original photo, at better quality, so the size comes within the limit and the face also stays clear.
 
-### फोटो धुंधली दिख रही है
+### The photo looks blurry
 
-मूल फोटो ही धुंधली है या बार-बार आकार बदला गया है। नई साफ फोटो लेकर एक ही बार सही आकार में बनाएं।
+Either the original photo itself is blurry, or it has been resized again and again. Take a new, clear photo and make it in the right size in one go.
 
-### हस्ताक्षर बहुत छोटा दिख रहा है
+### The signature looks very small
 
-काटने में अधिक खाली जगह आ गई है। हस्ताक्षर के चारों ओर की फालतू जगह काटकर दोबारा फाइल बनाएं।
+Too much empty space has come in while cropping. Cut the extra space around the signature and make the file again.
 
-### PDF अपलोड नहीं हो रही
+### The PDF is not uploading
 
-फाइल का प्रारूप और आकार निर्देश से मिलाएं। कुछ पोर्टल केवल PDF लेते हैं, कुछ केवल छवि। गलत प्रारूप की फाइल नाम बदलकर PDF नहीं बन जाती; उसे सही तरीके से दोबारा बनाएं।
+Match the file format and size with the instructions. Some portals take only PDF, some only an image. A file in the wrong format does not become a PDF by changing its name; make it again in the correct way.
 
-## निष्कर्ष
+## Conclusion
 
-मोबाइल से सरकारी फॉर्म के लिए फोटो, हस्ताक्षर और दस्तावेज़ PDF बनाना बिल्कुल संभव है। शर्त केवल इतनी है कि पहले आधिकारिक निर्देश में दिया गया आकार, आयाम और प्रारूप पढ़ें, साफ फोटो और असली हस्ताक्षर लें, दस्तावेज़ों को सीधा और पूरा स्कैन करें, और अपलोड के बाद पूर्वावलोकन में हर फाइल जांच लें। Bharat AI Sathi के मुफ्त टूल — Photo/Signature Size (/photo-signature-size), Document PDF Maker (/document-pdf-maker) और Deadline Reminder (/deadline-reminder) — इस काम को आसान बना सकते हैं, लेकिन आकार और नियम हमेशा आधिकारिक अधिसूचना के ही लागू होंगे। फॉर्म समय पर भरें, पुष्टि संभालें, और अपने दस्तावेज़ों की सुरक्षा का ध्यान रखें।`,
+Making a photo, signature and document PDF for a government form from a mobile is completely possible. The only condition is that you first read the size, dimensions and format given in the official instructions, take a clear photo and a real signature, scan documents straight and complete, and after uploading, check every file in the preview. Bharat AI Sathi's free tools — Photo/Signature Size (/photo-signature-size), Document PDF Maker (/document-pdf-maker) and Deadline Reminder (/deadline-reminder) — can make this work easy, but the size and rules will always be those of the official notification. Fill in the form on time, keep the confirmation safe, and pay attention to the safety of your documents.`,
   ),
 ];

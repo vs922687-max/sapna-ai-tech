@@ -145,7 +145,7 @@ function drawPoster(
   ctx.fillStyle = template.accent; ctx.fillRect(330, 900, 420, 5);
   ctx.font = "500 31px Inter, sans-serif";
   ctx.fillStyle = "#fffaf0";
-  ctx.fillText(whatsapp.trim() ? `WhatsApp: ${whatsapp.trim()}` : "Aapka bharosemand local business", 540, 950);
+  ctx.fillText(whatsapp.trim() ? `WhatsApp: ${whatsapp.trim()}` : "Your trusted local business", 540, 950);
 
   if (watermark) {
     ctx.save(); ctx.translate(540, 540); ctx.rotate(-Math.PI / 5.3);
