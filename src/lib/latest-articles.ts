@@ -4,6 +4,13 @@
 // BLOG_POSTS, so update it whenever a newer post is published.
 export const LATEST_ARTICLES = [
   {
+    slug: "e-shram-card-kaise-banayein-free-registration-uan-download-aur-correction",
+    title: "e-Shram कार्ड कैसे बनाएं: मुफ्त पंजीकरण, UAN डाउनलोड और सुधार",
+    description:
+      "असंगठित श्रमिकों के लिए e-Shram पर मुफ्त पंजीकरण कैसे करें — पात्रता (16–59 वर्ष), Aadhaar और मोबाइल की तैयारी, चरण-दर-चरण ऑनलाइन प्रक्रिया, UAN कार्ड डाउनलोड, जानकारी सुधार, आम गलतियां और अक्सर पूछे जाने वाले प्रश्न।",
+    category: "Government Services",
+  },
+  {
     slug: "youtube-thumbnail-phone-se-free-kaise-banayein-thumbnail-maker-guide",
     title: "YouTube थंबनेल फोन से मुफ्त कैसे बनाएं: Thumbnail Maker की पूरी गाइड",
     description:
@@ -15,13 +22,6 @@ export const LATEST_ARTICLES = [
     title: "आयुष्मान कार्ड कैसे बनाएं: PM-JAY पात्रता जांच, e-KYC और कार्ड डाउनलोड",
     description:
       "कैशलेस उपचार के लिए PM-JAY पात्रता कैसे जांचें, Aadhaar e-KYC कैसे पूरी करें और आयुष्मान कार्ड कैसे डाउनलोड करें — 70 वर्ष से अधिक आयु के नागरिकों के लिए वय वंदना कार्ड, दस्तावेज़, आम गलतियों और अक्सर पूछे जाने वाले प्रश्नों सहित।",
-    category: "Government Services",
-  },
-  {
-    slug: "driving-licence-kaise-banayein-learning-licence-se-permanent-licence-tak-poora-tareeka",
-    title: "ड्राइविंग लाइसेंस कैसे बनवाएं: लर्निंग लाइसेंस से स्थायी लाइसेंस तक",
-    description:
-      "आयु के नियम, दस्तावेज़, Sarathi पोर्टल पर ऑनलाइन आवेदन, लर्नर टेस्ट और ड्राइविंग टेस्ट की तैयारी, आम गलतियां और अक्सर पूछे जाने वाले प्रश्न।",
     category: "Government Services",
   },
 ] as const;

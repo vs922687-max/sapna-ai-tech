@@ -1005,6 +1005,8 @@ function guideSources(post: BlogPost): BlogPost {
   let sources: { title: string; url: string }[];
   if (slug.includes("youtube-thumbnail") || slug.includes("youtube-shorts"))
     sources = [src("YouTube Help: upload and thumbnail guidance", "https://support.google.com/youtube/")];
+  else if (slug.includes("e-shram"))
+    sources = [src("e-Shram: official portal and FAQs", "https://eshram.gov.in/")];
   else if (slug.includes("ayushman")) sources = [SOURCE_LINKS.health, SOURCE_LINKS.senior];
   else if (slug.includes("driving-licence"))
     sources = [src("Parivahan Sewa: driving licence services", "https://parivahan.gov.in/")];
