@@ -82,13 +82,17 @@ function useRegisterPrimaryNative(enabled: boolean) {
 }
 
 /**
- * One labelled Native Banner slot. Loads lazily near the viewport and only
- * with advertising consent. If no creative fills the container within
+ * One labelled Native Banner slot, loaded only with advertising consent.
+ * Primary placements (homepage/blog) load immediately on consent so the
+ * invoke script gets the full page-view to fill; the footer slot stays
+ * lazy near the viewport. If no creative fills the container within
  * ADSTERRA_NATIVE_COLLAPSE_MS of the load attempt (no fill, ad blocker,
- * consent denied), the reserved space collapses so visitors never stare at
- * a blank black box; a late fill re-opens it via MutationObserver.
+ * consent denied), the reserved space collapses via visibility/height
+ * (never display:none, which stops many networks rendering/counting) so
+ * visitors never stare at a blank black box; a late fill re-opens it via
+ * MutationObserver.
  */
-function NativeBannerSlot({ className }: { className?: string }) {
+function NativeBannerSlot({ className, primary = false }: { className?: string; primary?: boolean }) {
   const consent = useAdvertisingConsent();
   const slotRef = useRef<HTMLDivElement>(null);
   const containerRef = useRef<HTMLDivElement>(null);
@@ -143,7 +147,7 @@ function NativeBannerSlot({ className }: { className?: string }) {
       }, ADSTERRA_NATIVE_COLLAPSE_MS);
     };
 
-    if (typeof IntersectionObserver !== "function") {
+    if (primary || typeof IntersectionObserver !== "function") {
       load();
     } else {
       observer = new IntersectionObserver(
@@ -162,13 +166,18 @@ function NativeBannerSlot({ className }: { className?: string }) {
       mutationObserver?.disconnect();
       if (collapseTimer !== undefined) clearTimeout(collapseTimer);
     };
-  }, [consent]);
+  }, [consent, primary]);
 
   return (
     <aside
       aria-label="Advertisement"
       className={className ?? "mx-auto w-full max-w-7xl px-4 pt-10 sm:px-6"}
-      style={collapsed ? { display: "none" } : undefined}
+      aria-hidden={collapsed || undefined}
+      style={
+        collapsed
+          ? { visibility: "hidden", height: 0, minHeight: 0, overflow: "hidden", paddingTop: 0, marginTop: 0 }
+          : undefined
+      }
     >
       <p className="mb-1 text-center text-[10px] uppercase tracking-widest text-muted-foreground">
         Advertisement
@@ -187,7 +196,7 @@ function NativeBannerSlot({ className }: { className?: string }) {
  */
 export function AdsterraNativeAd({ className }: { className?: string }) {
   useRegisterPrimaryNative(true);
-  return <NativeBannerSlot className={className} />;
+  return <NativeBannerSlot className={className} primary />;
 }
 
 function SponsoredSmartLink() {

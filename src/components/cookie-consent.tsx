@@ -3,7 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { Cookie } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Switch } from "@/components/ui/switch";
-import { onConsentChange, readChoice, saveChoices, type Choice, type Purpose } from "@/lib/consent";
+import { needsAnswer, onConsentChange, readChoice, saveChoices, type Choice, type Purpose } from "@/lib/consent";
 
 const OPEN_EVENT = "bas:open-cookie-prefs";
 const PURPOSES: Purpose[] = ["analytics", "advertising"];
@@ -25,12 +25,6 @@ function hasGpc() {
   );
 }
 
-/** First visit (or an expired answer) shows the banner, unless the browser sends Global Privacy Control. */
-function unanswered() {
-  if (hasGpc()) return false;
-  return PURPOSES.some((p) => readChoice(p) === null);
-}
-
 export function CookieConsent() {
   const [show, setShow] = useState(false);
   const [settings, setSettings] = useState(false);
@@ -50,7 +44,13 @@ export function CookieConsent() {
   useEffect(() => {
     setGpc(hasGpc());
     syncSwitches();
-    if (unanswered()) setShow(true);
+    // Banner only where consent is legally required (EU/UK/CA etc.) and no
+    // fresh answer is saved. India/US visitors are not troubled with it;
+    // Cookie settings in the footer still opens this panel anywhere.
+    let cancelled = false;
+    void needsAnswer(PURPOSES).then((needed) => {
+      if (!cancelled && needed) setShow(true);
+    });
     const open = (event: Event) => {
       setGpc(hasGpc());
       syncSwitches();
@@ -61,6 +61,7 @@ export function CookieConsent() {
     window.addEventListener(OPEN_EVENT, open);
     const off = onConsentChange(syncSwitches);
     return () => {
+      cancelled = true;
       window.removeEventListener(OPEN_EVENT, open);
       off();
     };
