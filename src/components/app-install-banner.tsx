@@ -56,8 +56,7 @@ export function AppInstallBanner() {
         <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-2 sm:px-6">
           <Smartphone className="h-5 w-5 shrink-0 text-primary" aria-hidden="true" />
           <p className="min-w-0 flex-1 text-xs leading-relaxed sm:text-sm">
-            <strong className="text-primary">Use it like an app.</strong>{" "}
-            Add Bharat AI Sathi to your phone's Home Screen.
+            <strong className="text-primary">Install Bharat AI Sathi as an app for faster access.</strong>
           </p>
           <Button size="sm" variant="outline" className="shrink-0 border-primary/40 text-primary" onClick={install} disabled={busy}>
             <Download className="mr-1 h-4 w-4" aria-hidden="true" />

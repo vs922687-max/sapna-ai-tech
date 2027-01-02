@@ -223,14 +223,28 @@ function fallbackGuide(slug: string) {
 export function AiToolGuide({ slug }: { slug: string }) {
   const guide = GUIDES[slug] ?? UNIQUE_GUIDES[slug] ?? fallbackGuide(slug);
   if (!guide) return null;
+  const name = FALLBACK_TITLES[slug] ?? guide.title.replace(/^How to (use|prepare|ask|review) /, "").replace(/^the /, "");
+  const faqs = [
+    {
+      q: `Do I need an account to read about the ${name}?`,
+      a: "No. This guide is public and can be read without signing in. AI generation may ask for a free sign-in so usage stays fair and your work can be saved where the tool supports it.",
+    },
+    {
+      q: "Is the result ready to send or submit as it is?",
+      a: "No. Treat every result as a first draft. Check names, dates, amounts and facts, remove anything untrue, and adapt the wording to your own situation before sending, publishing or submitting it.",
+    },
+    {
+      q: "What should I never enter into the tool?",
+      a: "Never enter passwords, OTPs, Aadhaar numbers, bank details or other private information. For government, legal, medical or financial matters, always verify the final output on the official portal or with a qualified professional.",
+    },
+  ];
   return <section aria-labelledby="tool-guide-title" className="mt-12 space-y-5 border-t border-border/60 pt-8 text-sm leading-relaxed text-muted-foreground">
     <h2 id="tool-guide-title" className="font-display text-2xl font-bold text-foreground">{guide.title}</h2>
     <p>{guide.intro}</p>
-    <h3 className="font-display text-lg font-semibold text-foreground">Step-by-step use</h3>
-    <ol className="list-decimal space-y-3 pl-5">{guide.steps.map((step) => <li key={step}>{step}</li>)}</ol>
-    <div className="rounded-xl border border-border/60 bg-card/40 p-4"><h3 className="mb-2 font-semibold text-foreground">Illustrative example</h3><p>{guide.example}</p></div>
-    <h3 className="font-display text-lg font-semibold text-foreground">Before you use the result</h3>
-    <ul className="list-disc space-y-2 pl-5">{guide.checks.map((check) => <li key={check}>{check}</li>)}</ul>
-    <h3 className="font-display text-lg font-semibold text-foreground">Limitations and privacy</h3><p>{guide.limits}</p>
+    <h3 className="font-display text-lg font-semibold text-foreground">How to use</h3>
+    <ol className="list-decimal space-y-3 pl-5">{guide.steps.slice(0, 4).map((step) => <li key={step}>{step}</li>)}</ol>
+    <h3 className="font-display text-lg font-semibold text-foreground">Frequently asked questions</h3>
+    <div className="space-y-4">{faqs.map((f) => <div key={f.q}><h4 className="font-semibold text-foreground">{f.q}</h4><p>{f.a}</p></div>)}</div>
+    <p className="rounded-xl border border-border/60 bg-card/40 p-4">Reminder: AI output can be incomplete or wrong. Always verify government information, deadlines, fees and eligibility on the official government portal before you apply or pay.</p>
   </section>;
 }
