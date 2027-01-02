@@ -4,6 +4,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { ArrowLeft, ArrowRight, Calendar, Clock, Home, PenLine, User } from "lucide-react";
 import { BLOG_POSTS, BLOG_REDIRECTS, getPostBySlug, isIndexableBlogPost, type BlogPost } from "@/lib/blog-posts";
 import { AdSlot } from "@/components/ad-slot";
+import { AdsterraNativeAd } from "@/components/adsterra-ads";
 import { ShareButtons } from "@/components/share-buttons";
 import { coverImageForPost, ogImageForPost } from "@/lib/og-image";
 
@@ -118,6 +119,7 @@ function renderBody(body: string) {
       return (
         <div key={i}>
           {node}
+          <AdsterraNativeAd className="my-8" />
           <AdSlot name="articleInline" className="my-8" />
         </div>
       );
