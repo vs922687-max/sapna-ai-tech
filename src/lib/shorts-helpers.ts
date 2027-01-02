@@ -73,10 +73,10 @@ export function buildShortsPack(topic: string, hook: string, language: HookLangu
 }
 
 export const POSTING_TIPS: string[] = [
-  "Best time (India): shaam 7-9 baje — YouTube Shorts 7 PM, Facebook/Instagram Reel 8 PM try karo.",
+  "Best time (India): 7-9 PM — try YouTube Shorts at 7 PM and Facebook/Instagram Reels at 8 PM.",
   "Ek din mein ek hi video; dono platform par ek saath mat daalo, 1 ghante ka gap rakho.",
   "Pehle 30-60 minute har comment ka jawab do — algorithm ko signal milta hai.",
   "Pinned comment mein link ya sawaal rakho, taaki log comment karein.",
   "AI se bani video hai to platform par AI label zaroor lagao.",
-  "Pehle 2 second mein hook bolo — intro/logo mein time waste mat karo.",
+  "Say the hook in the first 2 seconds — do not waste time on an intro or logo.",
 ];

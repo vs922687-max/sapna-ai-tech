@@ -15,7 +15,7 @@ export type ModernTemplate = { id: string; label: string; badge: string; headlin
 export const MODERN_TEMPLATES: ModernTemplate[] = [
   { id: "festival", label: "🎉 Festival Wishes", badge: "FESTIVAL SPECIAL", headline: "Happy Diwali!", subtext: "Aap sab ko dil se shubhkamnayein" },
   { id: "offer", label: "🏪 Shop Offer", badge: "SPECIAL OFFER", headline: "Flat 50% OFF", subtext: "Sabhi items par bhari chhoot — sirf kuch din!" },
-  { id: "sale", label: "🔥 Mega Sale", badge: "LIMITED TIME", headline: "MEGA SALE", subtext: "Jaldi karo, stock khatam hone wala hai" },
+  { id: "sale", label: "🔥 Mega Sale", badge: "LIMITED TIME", headline: "MEGA SALE", subtext: "Hurry, stock is running out" },
   { id: "birthday", label: "🎂 Birthday", badge: "HAPPY BIRTHDAY", headline: "Janamdin Mubarak!", subtext: "Khushiyon bhara har pal ho" },
   { id: "quote", label: "💬 Quote / Motivation", badge: "AAJ KA VICHAR", headline: "Mehnat hi safalta ki chaabi hai", subtext: "Roz thoda aage badho" },
   { id: "business", label: "💼 Business / Opening", badge: "GRAND OPENING", headline: "Ab Aapke Shehar Mein!", subtext: "Nayi dukaan khul gayi hai — zaroor aayein" },
@@ -100,7 +100,7 @@ export function drawModernPoster(canvas: HTMLCanvasElement, size: ModernSize, o:
   y += 78 * u;
 
   // Headline (wrapped, auto-fit)
-  const headline = o.headline.trim() || "Aapka Headline";
+  const headline = o.headline.trim() || "Your Headline";
   let hSize = 104 * u * o.headlineScale;
   let lines: string[] = [];
   while (hSize > 34 * u) {

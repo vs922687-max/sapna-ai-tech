@@ -3,14 +3,14 @@
 import type { BlogPost } from "./blog-posts";
 
 const SLUG_OVERRIDES: Record<string, string> = {
-  "AI से GST इनवॉइस और बिज़नेस डॉक्यूमेंट कैसे बनाएं": "ai-se-gst-invoice-aur-business-documents-kaise-banayein",
-  "ऑनलाइन फ्रॉड से कैसे बचें: UPI, KYC और डिजिटल अरेस्ट स्कैम की पूरी जानकारी": "online-fraud-se-kaise-bachein-upi-kyc-aur-digital-arrest-scams-ki-poori-guide",
-  "AI से पढ़ाई कैसे करें: छात्रों के लिए 10 व्यावहारिक तकनीकें": "ai-se-padhai-kaise-karein-students-ke-liye-10-practical-techniques",
-  "सरकारी फ़ॉर्म भरते समय होने वाली 12 आम गलतियां और उनसे कैसे बचें": "sarkari-form-bharte-waqt-hone-wali-12-galtiyaan-aur-unse-kaise-bachein",
-  "AI से कंटेंट लिखने का सही तरीका: ब्लॉग, सोशल मीडिया और ईमेल": "ai-se-content-likhne-ka-sahi-tareeka-blog-social-media-aur-emails",
-  "वॉयस असिस्टेंट और स्पीच-टू-टेक्स्ट: एक व्यावहारिक डिक्टेशन गाइड": "voice-assistant-aur-speech-to-text-hindi-mein-dictation-ka-practical-guide",
-  "घर बैठे सरकारी काम: अब ऑनलाइन उपलब्ध 15 सेवाएं": "ghar-baithe-sarkari-kaam-15-services-jo-ab-online-ho-jaati-hain",
-  "AI चैटबॉट से बेहतर जवाब कैसे निकालें: प्रॉम्प्टिंग की पूरी गाइड": "ai-chatbot-se-behtar-jawab-kaise-nikalein-prompting-ka-poora-guide",
+  "How to Create GST Invoices and Business Documents with AI": "ai-se-gst-invoice-aur-business-documents-kaise-banayein",
+  "How to Avoid Online Fraud: A Complete Guide to UPI, KYC and Digital Arrest Scams": "online-fraud-se-kaise-bachein-upi-kyc-aur-digital-arrest-scams-ki-poori-guide",
+  "How to Study with AI: 10 Practical Techniques for Students": "ai-se-padhai-kaise-karein-students-ke-liye-10-practical-techniques",
+  "12 Common Mistakes When Filling Government Forms and How to Avoid Them": "sarkari-form-bharte-waqt-hone-wali-12-galtiyaan-aur-unse-kaise-bachein",
+  "The Right Way to Write Content with AI: Blogs, Social Media and Email": "ai-se-content-likhne-ka-sahi-tareeka-blog-social-media-aur-emails",
+  "Voice Assistants and Speech-to-Text: A Practical Dictation Guide": "voice-assistant-aur-speech-to-text-hindi-mein-dictation-ka-practical-guide",
+  "Government Work from Home: 15 Services Now Available Online": "ghar-baithe-sarkari-kaam-15-services-jo-ab-online-ho-jaati-hain",
+  "How to Get Better Answers from AI Chatbots: A Complete Prompting Guide": "ai-chatbot-se-behtar-jawab-kaise-nikalein-prompting-ka-poora-guide",
 };
 const G = (
   title: string,
@@ -36,907 +36,912 @@ const G = (
 
 export const GUIDE_POSTS_B: BlogPost[] = [
   G(
-    "AI से GST इनवॉइस और बिज़नेस डॉक्यूमेंट कैसे बनाएं",
-    "छोटे व्यवसाय AI की मदद से GST इनवॉइस और रोज़मर्रा के दस्तावेज़ कैसे तैयार कर सकते हैं, और उन्हें जारी करने से पहले किन जांचों की आवश्यकता है।",
+    "How to Create GST Invoices and Business Documents with AI",
+    "How small businesses can use AI to prepare GST invoices and everyday documents, and the checks needed before issuing them.",
     "Finance",
     "2026-07-20",
     11,
-    `हर छोटे व्यवसाय के लिए कागज़ी काम एक छिपी हुई लागत है। एक फ़्रीलांसर महीने में 3-4 घंटे सिर्फ़ इनवॉइस बनाने, फ़ॉलो-अप करने और एग्रीमेंट तैयार करने में लगाता है। AI इस समय को काफी कम कर सकता है — लेकिन अनुपालन की ज़िम्मेदारी फिर भी आपकी है।
+    `Paperwork is a hidden cost for every small business. A freelancer can spend 3-4 hours a month just creating invoices, following up on payments and preparing agreements. AI can cut that time considerably — but responsibility for compliance still rests with you. Used in the right places, AI speeds up the writing and formatting around your documents. Used in the wrong places, it can introduce errors into tax calculations and legal wording that are expensive to fix later. This guide explains where AI genuinely helps, where it does not, and the checks every business should run before an invoice or agreement leaves the door.
 
-## एक वैध GST इनवॉइस में क्या-क्या होना चाहिए
+## What a valid GST invoice must contain
 
-CGST Rules के तहत टैक्स इनवॉइस में ये फ़ील्ड ज़रूरी हैं। इसे चेकलिस्ट की तरह इस्तेमाल कीजिए:
+Under the CGST Rules, a tax invoice must include the fields below. Use this as a checklist every time you issue one:
 
-1. आपूर्तिकर्ता का नाम, पता और **GSTIN**
-2. क्रमवार **इनवॉइस नंबर** — वित्तीय वर्ष के भीतर अद्वितीय, 16 अक्षरों तक
-3. **इनवॉइस तिथि**
-4. प्राप्तकर्ता का नाम, पता और GSTIN (यदि पंजीकृत है)
-5. अपंजीकृत प्राप्तकर्ता के लिए — यदि मूल्य ₹50,000 से अधिक है तो पता और डिलीवरी राज्य
-6. **HSN कोड** (सामान) या **SAC कोड** (सेवाएं)
-7. विवरण, मात्रा और इकाई
-8. कर योग्य मूल्य, छूट के बाद
-9. **कर दर और राशि** — CGST + SGST (राज्य के भीतर) या IGST (अंतर-राज्यीय) अलग-अलग
-10. **आपूर्ति का स्थान** — अंतर-राज्यीय आपूर्ति में ज़रूरी
-11. रिवर्स चार्ज लागू है या नहीं
-12. आपूर्तिकर्ता या अधिकृत व्यक्ति के हस्ताक्षर या डिजिटल हस्ताक्षर
+1. The supplier's name, address and **GSTIN**
+2. A consecutive **invoice number** — unique within the financial year, up to 16 characters
+3. The **invoice date**
+4. The recipient's name, address and GSTIN (if registered)
+5. For an unregistered recipient — the address and state of delivery if the value exceeds ₹50,000
+6. The **HSN code** (for goods) or **SAC code** (for services)
+7. Description, quantity and unit
+8. Taxable value, after discount
+9. **Tax rate and amount** — CGST + SGST (within the state) or IGST (inter-state), shown separately
+10. **Place of supply** — essential for inter-state supplies
+11. Whether reverse charge applies
+12. The signature or digital signature of the supplier or an authorised person
 
-एक छोटी-सी बात जो बहुत महंगी पड़ती है: **CGST/SGST बनाम IGST का निर्णय "आपूर्ति के स्थान" से होता है, खरीदार के पते से नहीं।** यदि आप दिल्ली में हैं और सेवा दिल्ली में ही उपयोग हुई, तो CGST+SGST लगेगा — चाहे ग्राहक बेंगलुरु का हो। सेवाओं के लिए डिफ़ॉल्ट नियम प्राप्तकर्ता का स्थान है, लेकिन अपवाद हैं (अचल संपत्ति, कार्यक्रम, परिवहन)। भ्रम हो तो CA से पूछिए।
+One small point that can prove very expensive: **the choice between CGST/SGST and IGST is decided by the "place of supply", not by the buyer's address.** If you are in Delhi and the service was used in Delhi, CGST+SGST applies — even if the client is from Bengaluru. For services, the default rule is the recipient's location, but there are exceptions (immovable property, events, transport). If you are in any doubt, ask a CA rather than guessing, because correcting the tax head later means credit notes, amended returns and a client whose input tax credit may be stuck in the meantime.
 
-## इनवॉइस नंबरिंग का सिस्टम
+## A system for invoice numbering
 
-एक सरल, लगातार चलने वाली शृंखला बनाइए: BAS/2026-27/001. वित्तीय वर्ष शामिल कीजिए, और शृंखला कभी तोड़िए मत। यदि इनवॉइस रद्द करना पड़े तो नंबर दोबारा इस्तेमाल मत कीजिए — क्रेडिट नोट जारी कीजिए।
+Create a simple, continuous series: BAS/2026-27/001. Include the financial year, and never break the series. If an invoice has to be cancelled, do not reuse its number — issue a credit note instead. A clean, unbroken numbering series is one of the first things an auditor looks for, and gaps invite questions you do not want to answer. Decide the format once, write it down, and make sure everyone who raises invoices in your business follows exactly the same pattern.
 
-## AI की भूमिका कहां है
+## Where AI actually helps
 
-AI आपके लिए कर की गणना का सच्चाई का स्रोत नहीं है। उसका सबसे अच्छा उपयोग यह है:
+AI is not a reliable source of truth for your tax calculations. Its best uses are around the words, not the numbers:
 
-**विवरण लिखना।** "Website redesign, 3 revisions, 2 months support" को एक पेशेवर लाइन-आइटम विवरण में बदलना।
+**Writing descriptions.** Turning "Website redesign, 3 revisions, 2 months support" into a professional line-item description that a client can understand and an auditor can follow.
 
-**भुगतान शर्तें और विलंब शुल्क खंड तैयार करना।** "एक पंक्ति लिखो जो बताए कि 15 दिन बाद 1.5% मासिक ब्याज लगेगा।"
+**Drafting payment terms and late-fee clauses.** For example: "Write one line stating that 1.5% monthly interest will apply after 15 days."
 
-**फ़ॉलो-अप ईमेल।** पहला विनम्र अनुस्मारक, दूसरा दृढ़, तीसरा औपचारिक। AI तीनों के मसौदे 30 सेकंड में दे देता है।
+**Follow-up emails.** A first polite reminder, a second firmer one, and a third formal notice. AI can draft all three in 30 seconds, and you can adjust the tone before sending.
 
-**कोटेशन को इनवॉइस में बदलना।** कार्य-क्षेत्र का विवरण दोबारा इस्तेमाल करके।
+**Turning a quotation into an invoice.** By reusing the scope-of-work description you have already agreed with the client, instead of typing it again and introducing inconsistencies.
 
-**नियम और शर्तें अनुभाग।** मानक खंड — अधिकार क्षेत्र, भुगतान पर IP हस्तांतरण, संशोधन सीमाएं।
+**Terms and conditions sections.** Standard clauses covering jurisdiction, transfer of IP on payment, and limits on revisions.
 
-गणना हमेशा टूल या स्प्रेडशीट से कीजिए। Bharat AI Sathi का Invoice Generator GST दर चुनते ही CGST/SGST/IGST विभाजन और INR फ़ॉर्मेटिंग स्वयं संभालता है, और PDF डाउनलोड देता है — यह AI से संख्या निकलवाने से कहीं सुरक्षित है।
+Always do the calculation with a tool or a spreadsheet. Bharat AI Sathi's Invoice Generator handles the CGST/SGST/IGST split and INR formatting itself once you choose the GST rate, and gives you a PDF download — far safer than asking AI to produce the numbers. Language models are fluent, but fluency is not arithmetic accuracy, and a tax invoice is the last place you want a confident-sounding rounding error.
 
-## कोटेशन और प्रस्ताव
+## Quotations and proposals
 
-कोटेशन इनवॉइस से पहले आता है और उसका उद्देश्य अलग है: ग्राहक को आश्वस्त करना। अच्छे कोटेशन में:
+A quotation comes before the invoice and has a different purpose: to reassure the client. A good quotation includes:
 
-- **कार्य-क्षेत्र** — क्या शामिल है, और साफ़-साफ़ क्या शामिल नहीं है
-- **समय-सीमा** — माइलस्टोन के साथ
-- **मूल्य निर्धारण** — लाइन आइटम में बांटा हुआ, ताकि ग्राहक तुलना कर सके
-- **वैधता** — "यह कोटेशन 15 दिन तक वैध है"
-- **भुगतान अनुसूची** — 40% अग्रिम, 40% माइलस्टोन, 20% डिलीवरी
+- **Scope of work** — what is included, and clearly what is not included
+- **Timeline** — with milestones
+- **Pricing** — broken into line items so the client can compare
+- **Validity** — "This quotation is valid for 15 days"
+- **Payment schedule** — for example, 40% advance, 40% at the milestone, 20% on delivery
 
-AI प्रॉम्प्ट: "मेरी सेवा [विवरण] के लिए एक पेशेवर कोटेशन लिखो। कार्य-क्षेत्र, कार्य-क्षेत्र से बाहर की बातें, समय-सीमा, मूल्य तालिका और भुगतान शर्तें शामिल करो। लहजा पेशेवर लेकिन मित्रतापूर्ण हो।"
+A useful AI prompt is: "Write a professional quotation for my service [description]. Include the scope of work, out-of-scope items, timeline, a pricing table and payment terms. Keep the tone professional but friendly."
 
-"कार्य-क्षेत्र से बाहर" वाला अनुभाग सबसे ज़्यादा विवाद बचाता है। उसे ज़रूर रखिए।
+The "out of scope" section prevents more disputes than any other part of the document. Always include it. Most disagreements between freelancers and clients are not about the work that was promised, but about extra work one side assumed was included and the other did not.
 
-## खरीद आदेश और डिलीवरी चालान
+## Purchase orders and delivery challans
 
-यदि आप सामान का व्यापार करते हैं तो डिलीवरी चालान भी ज़रूरी हो सकता है — ख़ासकर जॉब वर्क या स्वीकृति के आधार पर भेजे गए माल के लिए। इसमें इनवॉइस जैसे विवरण होते हैं लेकिन कर राशि वैकल्पिक होती है।
+If you trade in goods, a delivery challan may also be required — especially for job work or goods sent on approval. It carries details similar to an invoice, but the tax amount is optional. AI can help you draft the covering note and keep the wording consistent across challans, but the quantities, batch details and vehicle information must come from your own records.
 
-## एग्रीमेंट — कहां AI मदद करता है और कहां नहीं
+## Agreements — where AI helps and where it does not
 
-आम व्यावसायिक एग्रीमेंट: सेवा एग्रीमेंट, NDA, फ़्रीलांस अनुबंध, किराया एग्रीमेंट, विक्रेता एग्रीमेंट।
+Common business agreements include service agreements, NDAs, freelance contracts, rent agreements and vendor agreements.
 
-**AI अच्छा है:** पहला मसौदा बनाने में, खंड का अर्थ समझाने में, और छूटे हुए खंड बताने में ("इस एग्रीमेंट में समाप्ति खंड नहीं है")।
+**AI is good at:** producing a first draft, explaining what a clause means, and pointing out missing clauses ("this agreement has no termination clause").
 
-**AI पर्याप्त नहीं है:** स्टाम्प ड्यूटी की राज्य-वार आवश्यकता, पंजीकरण की ज़रूरत, और ऐसे खंड जो आपके विशिष्ट व्यावसायिक जोखिम से जुड़े हैं। हर राज्य में स्टाम्प ड्यूटी अलग है, और गलत स्टाम्प पेपर पर बना एग्रीमेंट अदालत में साक्ष्य के रूप में कमज़ोर हो जाता है।
+**AI is not enough for:** state-wise stamp duty requirements, whether registration is needed, and clauses tied to your specific business risks. Stamp duty differs in every state, and an agreement made on the wrong stamp paper becomes weak as evidence in court.
 
-व्यावहारिक तरीका: AI से मसौदा बनवाइए, फिर एक अधिवक्ता से एक बार समीक्षा करवा लीजिए। एक बार की कानूनी समीक्षा का खर्च आप अगले 50 अनुबंधों में इस्तेमाल कर सकते हैं।
+The practical approach: get AI to draft it, then have an advocate review it once. The cost of a one-time legal review can be reused across your next 50 contracts, because most small businesses sign variations of the same few documents again and again.
 
-## रिकॉर्ड रखना
+## Keeping records
 
-GST के तहत रिकॉर्ड 6 साल (72 महीने) तक रखने होते हैं — वार्षिक रिटर्न की देय तिथि से। इसका अर्थ है:
+Under GST, records must be kept for 6 years (72 months) from the due date of the annual return. That means keeping:
 
-- हर इनवॉइस की PDF एक तिथि-आधारित फ़ोल्डर संरचना में
-- खरीद इनवॉइस भी (इनपुट टैक्स क्रेडिट के लिए)
-- बैंक विवरण और भुगतान प्रमाण
-- ई-वे बिल, यदि लागू हों
+- A PDF of every invoice in a date-based folder structure
+- Purchase invoices too (for input tax credit)
+- Bank statements and proof of payment
+- E-way bills, where applicable
 
-क्लाउड बैकअप रखिए। लैपटॉप चोरी हो जाना GST नोटिस के समय वैध बहाना नहीं होता।
+Keep a cloud backup. A stolen laptop is not a valid excuse when a GST notice arrives. Organise folders by financial year and month now, while the volume is small, rather than trying to reconstruct three years of paperwork under deadline pressure.
 
-## इनपुट टैक्स क्रेडिट की चार शर्तें
+## The four conditions for input tax credit
 
-ITC का दावा करने के लिए:
+To claim ITC:
 
-1. आपके पास वैध टैक्स इनवॉइस हो
-2. सामान/सेवाएं वास्तव में प्राप्त हुई हों
-3. आपूर्तिकर्ता ने कर सरकार को जमा किया हो (GSTR-2B में दिखे)
-4. आपने रिटर्न दाखिल किया हो
+1. You hold a valid tax invoice
+2. The goods or services were actually received
+3. The supplier has deposited the tax with the government (it shows in GSTR-2B)
+4. You have filed your return
 
-बिंदु 3 सबसे महत्वपूर्ण है — यदि आपका विक्रेता रिटर्न दाखिल नहीं करता, तो आपकी क्रेडिट अटक जाती है। इसलिए नए विक्रेता की GSTIN स्थिति और दाखिल करने का इतिहास जांचना एक अच्छी आदत है।
+Point 3 is the most important — if your vendor does not file their return, your credit gets stuck. That is why checking a new vendor's GSTIN status and filing history is a good habit before you place a large order with them.
 
-## एक सरल मासिक लय
+## A simple monthly rhythm
 
-- **हर सप्ताह:** नए इनवॉइस बनाइए, पुरानों पर फ़ॉलो-अप कीजिए
-- **महीने के पहले सप्ताह:** पिछले महीने के खरीद इनवॉइस का GSTR-2B से मिलान कीजिए
-- **11 तारीख तक:** GSTR-1
-- **20 तारीख तक:** GSTR-3B और कर भुगतान
-- **हर तिमाही:** नकदी प्रवाह और बकाया प्राप्तियों की समीक्षा कीजिए
+- **Every week:** raise new invoices and follow up on old ones
+- **First week of the month:** reconcile the previous month's purchase invoices with GSTR-2B
+- **By the 11th:** GSTR-1
+- **By the 20th:** GSTR-3B and tax payment
+- **Every quarter:** review cash flow and outstanding receivables
 
-यह लय बना लेने से साल के अंत में होने वाली भाग-दौड़ खत्म हो जाती है।
+Building this rhythm ends the year-end scramble. Small, regular checks catch mismatches while they are still easy to correct, and your CA will thank you for records that arrive organised instead of in a last-minute pile.
 
-यह लेख सामान्य जानकारी है, कर या कानूनी सलाह नहीं। GST दरें और नियम बदलते रहते हैं — अपने विशिष्ट मामले के लिए एक योग्य चार्टर्ड अकाउंटेंट से सलाह लीजिए।`,
+This article is general information, not tax or legal advice. GST rates and rules keep changing — consult a qualified chartered accountant for your specific case.`,
   ),
 
   G(
-    "ऑनलाइन फ्रॉड से कैसे बचें: UPI, KYC और डिजिटल अरेस्ट स्कैम की पूरी जानकारी",
-    "भारत में आम UPI, KYC और डिजिटल अरेस्ट स्कैम पर पूरी सुरक्षा गाइड, चेतावनी के संकेत और पैसा खो जाने पर क्या करें।",
+    "How to Avoid Online Fraud: A Complete Guide to UPI, KYC and Digital Arrest Scams",
+    "A complete safety guide to common UPI, KYC and digital arrest scams in India, the warning signs, and what to do if you lose money.",
     "Cyber Security",
     "2026-07-19",
     12,
-    `डिजिटल भुगतान ने भारत में ज़िंदगी आसान कर दी है — और स्कैमर के लिए भी। एक बात समझ लीजिए: आज के धोखे तकनीकी हैकिंग से नहीं होते। वे **आपसे करवाए जाते हैं**। स्कैमर आपको इतना डरा या ललचा देता है कि पैसा आप खुद भेजते हैं। इसलिए सबसे अच्छी सुरक्षा तकनीक नहीं, पैटर्न पहचानना है।
+    `Digital payments have made life easier in India — and easier for scammers too. Understand one thing first: today's frauds do not happen through technical hacking. They are **made to happen through you**. The scammer frightens or tempts you so much that you send the money yourself. That is why the best protection is not technology, but recognising the pattern. Once you know how these scripts work, they lose most of their power, because nearly every scam in this guide follows the same emotional sequence: urgency first, thinking later.
 
-## सबसे आम धोखे और उनके पहचान वाले तरीके
+## The most common frauds and how to recognise them
 
-### 1. UPI "collect request" जाल
-आपको OLX या Facebook Marketplace पर कुछ बेचना है। खरीदार कहता है "मैं अग्रिम भेज देता हूं" और एक UPI अनुरोध भेजता है। आप PIN डालते हैं — और पैसा **कट जाता है**।
+### 1. The UPI "collect request" trap
+You are selling something on OLX or Facebook Marketplace. The buyer says "I will send an advance" and sends a UPI request. You enter your PIN — and the money is **debited**.
 
-**एक सुनहरा नियम याद रखिए:** पैसा **लेने** के लिए कभी PIN नहीं लगता। PIN सिर्फ़ पैसा **देने** के लिए लगता है। यदि कोई पैसा भेजने के लिए आपसे PIN मांग रहा है, वह 100% धोखा है।
+**Remember one golden rule:** you never need a PIN to **receive** money. A PIN is only for **giving** money. If someone is asking for your PIN so they can send you money, it is 100% fraud. No exceptions, whatever story they tell about verification, processing or refundable deposits.
 
-### 2. डिजिटल अरेस्ट स्कैम
-कॉल आता है: "मैं CBI/Customs/TRAI से बोल रहा हूं। आपके नाम पर पार्सल में ड्रग्स मिला है / आपका Aadhaar मनी लॉन्ड्रिंग में इस्तेमाल हुआ है।" फिर वीडियो कॉल पर वर्दी में बैठा आदमी "गिरफ़्तारी वारंट" दिखाता है, आपको घर में "डिजिटल अरेस्ट" में रखता है, और "सत्यापन" के नाम पर पैसे हस्तांतरित करवाता है।
+### 2. The digital arrest scam
+A call comes: "I am calling from CBI/Customs/TRAI. A parcel in your name was found with drugs / your Aadhaar was used in money laundering." Then a man in uniform on a video call shows an "arrest warrant", keeps you under "digital arrest" at home, and makes you transfer money in the name of "verification".
 
-**सच:** कोई भी भारतीय जांच एजेंसी वीडियो कॉल पर गिरफ़्तार नहीं करती, पैसा "सत्यापन" के लिए नहीं मांगती, और न ही किसी को घर में कैमरे के सामने बैठने को कहती है। कॉल काट दीजिए। परिवार को बताइए।
+**The truth:** no Indian investigating agency arrests anyone over a video call, asks for money for "verification", or tells anyone to sit in front of a camera at home. Disconnect the call. Tell your family. The secrecy the caller demands is itself the biggest warning sign.
 
-### 3. KYC अपडेट धोखा
-SMS आता है: "आपका बैंक खाता आज बंद हो जाएगा, KYC अपडेट कीजिए" — एक लिंक के साथ। लिंक पर बैंक जैसा दिखने वाला पेज खुलता है। या फिर आपसे AnyDesk/TeamViewer इंस्टॉल करवाया जाता है "मदद" के नाम पर।
+### 3. The KYC update fraud
+An SMS arrives: "Your bank account will be closed today, update your KYC" — with a link. The link opens a page that looks like your bank. Or you are made to install AnyDesk/TeamViewer in the name of "help".
 
-**सच:** बैंक कभी लिंक भेजकर KYC नहीं करवाता, और कभी स्क्रीन-शेयरिंग ऐप इंस्टॉल करने को नहीं कहता।
+**The truth:** a bank never gets KYC done by sending a link, and never asks you to install a screen-sharing app. If a message creates panic about your account closing today, treat that panic as the product being sold to you.
 
-### 4. फ़र्ज़ी ग्राहक सेवा नंबर
-आप Google पर "Paytm customer care" खोजते हैं। सबसे ऊपर का परिणाम एक फ़र्ज़ी नंबर होता है। वे लोग आपसे "रिफ़ंड प्रक्रिया" के नाम पर UPI PIN या OTP ले लेते हैं।
+### 4. Fake customer care numbers
+You search Google for "Paytm customer care". The top result is a fake number. The people on it take your UPI PIN or OTP in the name of a "refund process".
 
-**सच:** ग्राहक सेवा नंबर हमेशा आधिकारिक ऐप के अंदर से लीजिए, Google खोज से नहीं।
+**The truth:** always take customer care numbers from inside the official app, never from a Google search. Scammers pay for advertisements and edit listings precisely because people in trouble search in a hurry.
 
-### 5. नौकरी और टास्क स्कैम
-Telegram/WhatsApp पर "घर बैठे ₹5,000 रोज़" का संदेश। पहले छोटे कार्यों पर सच में पैसा मिलता है (यह विश्वास बनाने के लिए है)। फिर बड़ा "निवेश" मांगा जाता है, और वहीं सब खत्म।
+### 5. Job and task scams
+A Telegram/WhatsApp message promising "₹5,000 a day from home". At first, small tasks genuinely pay money (this is to build trust). Then a large "investment" is demanded, and that is where it all ends. The early payments are not income; they are bait, funded by the money of earlier victims.
 
-### 6. लोन ऐप उत्पीड़न
-अवैध लोन ऐप छोटा ऋण देते हैं, आपकी संपर्क सूची और तस्वीरों तक पहुंच ले लेते हैं, और फिर चूक पर आपके रिश्तेदारों को बदली हुई तस्वीरें भेजकर ब्लैकमेल करते हैं।
+### 6. Loan app harassment
+Illegal loan apps give a small loan, take access to your contact list and photos, and then blackmail you by sending morphed pictures to your relatives when you default.
 
-**बचाव:** सिर्फ़ RBI-पंजीकृत NBFC या बैंक के ऐप से ऋण लीजिए। किसी भी ऐप को संपर्क, गैलरी और SMS की अनुमति मत दीजिए।
+**Protection:** borrow only from apps of RBI-registered NBFCs or banks. Do not give any app permission for contacts, gallery and SMS. An app that needs your photo gallery to lend you money is telling you exactly what it plans to do with it.
 
-### 7. SIM स्वैप
-स्कैमर आपके नंबर का डुप्लिकेट SIM ले लेता है, और फिर आपके सारे OTP उसके पास जाते हैं।
+### 7. SIM swap
+A scammer obtains a duplicate SIM for your number, and then all your OTPs go to him.
 
-**चेतावनी संकेत:** आपका फ़ोन अचानक "No Service" दिखाने लगे और काफी देर तक रहे। तुरंत ऑपरेटर को कॉल कीजिए (किसी दूसरे फ़ोन से)।
+**Warning sign:** your phone suddenly shows "No Service" and stays that way for a long time. Call your operator immediately, from another phone, and ask for the number to be blocked and reissued only to you.
 
-## सात चेतावनी संकेत जो हर धोखे में आम हैं
+## Seven warning signs common to every fraud
 
-1. **जल्दबाज़ी।** "अभी करना होगा, वरना खाता बंद।"
-2. **डर या लालच।** गिरफ़्तारी का डर, या लॉटरी का लालच।
-3. **गोपनीयता।** "किसी को मत बताना, जांच गोपनीय है।"
-4. **असामान्य भुगतान तरीका।** निजी नंबर पर UPI, गिफ़्ट कार्ड, क्रिप्टो।
-5. **स्क्रीन शेयरिंग या रिमोट ऐप।**
-6. **आपसे OTP/PIN/CVV मांगना।**
-7. **व्याकरण और नाम में गलतियां** आधिकारिक संचार में।
+1. **Urgency.** "It has to be done now, otherwise the account will close."
+2. **Fear or greed.** Fear of arrest, or the temptation of a lottery.
+3. **Secrecy.** "Do not tell anyone, the investigation is confidential."
+4. **An unusual payment method.** UPI to a personal number, gift cards, crypto.
+5. **Screen sharing or a remote-access app.**
+6. **Asking you for OTP/PIN/CVV.**
+7. **Grammar and name mistakes** in official-looking communication.
 
-यदि तीन से अधिक संकेत हैं, तो वह धोखा है — चाहे कितना भी विश्वसनीय लगे।
+If more than three of these signs are present, it is fraud — however convincing it seems. Real institutions can survive you taking an hour to verify; scammers cannot, which is exactly why they will not give you that hour.
 
-## धोखा हो गया? पहले 60 मिनट सबसे महत्वपूर्ण हैं
+## Fraud has happened? The first 60 minutes matter most
 
-**गोल्डन ऑवर** की अवधारणा याद रखिए। जितनी जल्दी रिपोर्ट करेंगे, पैसा फ़्रीज़ होने की संभावना उतनी अधिक।
+Remember the concept of the **golden hour**. The sooner you report, the greater the chance the money can be frozen before it is moved onward through mule accounts.
 
-1. **1930 पर कॉल कीजिए।** यह राष्ट्रीय साइबर अपराध हेल्पलाइन है, 24x7. विवरण तैयार रखिए: लेन-देन ID/UTR, राशि, समय, लाभार्थी विवरण।
-2. **cybercrime.gov.in पर शिकायत दर्ज कीजिए।** "Report Financial Fraud" अनुभाग। आपको पावती नंबर मिलेगा।
-3. **बैंक को कॉल कीजिए** और खाता/कार्ड ब्लॉक करवाइए। RBI के नियमों के तहत यदि आप **3 कार्य दिवसों** के भीतर अनधिकृत लेन-देन की रिपोर्ट करते हैं, तो शून्य दायित्व हो सकता है (जब गलती आपकी न हो)।
-4. **लिखित शिकायत** बैंक को ईमेल कीजिए — फ़ोन कॉल का रिकॉर्ड कमज़ोर होता है।
-5. **स्क्रीनशॉट और कॉल रिकॉर्डिंग** सहेजिए। चैट हटाइए मत।
-6. **स्थानीय पुलिस स्टेशन** में FIR — बड़ी राशि के लिए ज़रूरी है।
+1. **Call 1930.** This is the national cyber crime helpline, 24x7. Keep the details ready: transaction ID/UTR, amount, time and beneficiary details.
+2. **File a complaint on cybercrime.gov.in.** Use the "Report Financial Fraud" section. You will receive an acknowledgement number.
+3. **Call your bank** and get the account/card blocked. Under RBI rules, if you report an unauthorised transaction within **3 working days**, there may be zero liability (when the fault is not yours).
+4. **Email a written complaint** to the bank — a phone call leaves a weak record.
+5. **Save screenshots and call recordings.** Do not delete the chat.
+6. **File an FIR** at the local police station — essential for large amounts.
 
-## रोज़ाना की 10 आदतें जो आपको सुरक्षित रखती हैं
+## Ten daily habits that keep you safe
 
-1. UPI PIN सिर्फ़ पैसा भेजने के लिए — कभी लेने के लिए नहीं
-2. हर खाते पर **2-फ़ैक्टर प्रमाणीकरण** चालू
-3. बैंक और ईमेल के पासवर्ड अलग और लंबे
-4. किसी भी ऐप को संपर्क/SMS/गैलरी की अनुमति बिना सोचे मत दीजिए
-5. सार्वजनिक WiFi पर बैंकिंग मत कीजिए
-6. UPI पर **लेन-देन सीमा** तय कर दीजिए
-7. बैंक अलर्ट SMS और ईमेल दोनों पर चालू रखिए
-8. महीने में एक बार विवरण पढ़िए — छोटे परीक्षण लेन-देन धोखे की शुरुआत होते हैं
-9. फ़ोन का OS और ऐप अपडेट रखिए
-10. घर के बुज़ुर्गों को यह सब समझाइए — 60+ आयु वर्ग सबसे अधिक निशाना बनता है
+1. UPI PIN only for sending money — never for receiving it
+2. **2-factor authentication** switched on for every account
+3. Separate, long passwords for banking and email
+4. Do not give any app contacts/SMS/gallery permission without thinking
+5. Do not do banking on public WiFi
+6. Set a **transaction limit** on UPI
+7. Keep bank alerts on for both SMS and email
+8. Read your statement once a month — small test transactions are the start of fraud
+9. Keep your phone OS and apps updated
+10. Explain all of this to elderly people at home — the 60+ age group is targeted the most
 
-## बच्चों और बुज़ुर्गों के लिए अतिरिक्त ध्यान
+## Extra care for children and the elderly
 
-बुज़ुर्गों के लिए: उनके फ़ोन पर UPI सीमा कम रखिए, और एक नियम बनाइए — "कोई भी पैसा भेजने से पहले एक परिवार के सदस्य को कॉल करना है, चाहे कितनी भी जल्दबाज़ी हो।" यह एक नियम ज़्यादातर स्कैम रोक देता है।
+For elderly parents: keep the UPI limit low on their phone, and make one family rule — "before sending any money, call a family member, however urgent it seems." That single rule stops most scams, because it breaks the isolation the scammer depends on.
 
-बच्चों के लिए: गेमिंग ऐप में इन-ऐप खरीद बंद कीजिए, और उन्हें समझाइए कि कोई भी "मुफ़्त स्किन/डायमंड" प्रस्ताव जो OTP मांगे, धोखा है।
+For children: switch off in-app purchases in gaming apps, and explain that any "free skins/diamonds" offer that asks for an OTP is fraud.
 
-## AI और नए धोखे
+## AI and the new frauds
 
-2026 में दो नए पैटर्न तेज़ी से बढ़ रहे हैं:
+In 2026, two new patterns are growing fast:
 
-**वॉयस क्लोनिंग।** स्कैमर आपके बेटे की आवाज़ क्लोन करके कॉल करता है — "पापा मैं मुसीबत में हूं, पैसा भेजो।" बचाव: परिवार में एक **गुप्त कोड शब्द** तय कर लीजिए जो सिर्फ़ आप लोग जानते हों। आपातकालीन कॉल पर वह शब्द पूछिए।
+**Voice cloning.** A scammer clones your son's voice and calls — "Papa, I am in trouble, send money." Protection: agree on a **secret code word** within the family that only you know. Ask for that word on any emergency call.
 
-**डीपफ़ेक वीडियो।** किसी सेलिब्रिटी या अधिकारी का फ़र्ज़ी वीडियो निवेश योजना का प्रचार करता हुआ। बचाव: कोई भी निवेश सिर्फ़ आधिकारिक, विनियमित माध्यम से — SEBI-पंजीकृत सलाहकार, या बैंक।
+**Deepfake video.** A fake video of a celebrity or official promoting an investment scheme. Protection: invest only through official, regulated channels — a SEBI-registered adviser, or your bank. A famous face in a video is no longer proof of anything.
 
-## कहां रिपोर्ट करें — त्वरित संदर्भ
+## Where to report — quick reference
 
-- **साइबर धोखा हेल्पलाइन:** 1930
-- **पोर्टल:** cybercrime.gov.in
-- **बैंकिंग शिकायत:** पहले बैंक, फिर RBI लोकपाल (cms.rbi.org.in)
-- **फ़र्ज़ी लोन ऐप:** Google Play/App Store पर रिपोर्ट + साइबर अपराध पोर्टल
-- **दूरसंचार धोखा (फ़र्ज़ी कॉल/SMS):** संचार साथी पोर्टल पर रिपोर्ट
+- **Cyber fraud helpline:** 1930
+- **Portal:** cybercrime.gov.in
+- **Banking complaints:** first the bank, then the RBI Ombudsman (cms.rbi.org.in)
+- **Fake loan apps:** report on Google Play/App Store plus the cyber crime portal
+- **Telecom fraud (fake calls/SMS):** report on the Sanchar Saathi portal
 
-धोखे का शिकार होना शर्म की बात नहीं है — ये स्कैम पेशेवर टीमें चलाती हैं। शर्म में चुप रहना ही असली नुकसान है। रिपोर्ट कीजिए, जल्दी कीजिए, और दूसरों को बताइए।`,
+Being a victim of fraud is nothing to be ashamed of — these scams are run by professional teams. Staying silent out of shame is the real loss. Report it, report it quickly, and tell others, because every report helps freeze accounts and warn the next person in line.`,
   ),
 
   G(
-    "AI से पढ़ाई कैसे करें: छात्रों के लिए 10 व्यावहारिक तकनीकें",
-    "छात्र नोट्स, दोहराव, अभ्यास प्रश्नों और स्पष्टीकरण के लिए AI का उपयोग अंधाधुंध उत्तर नकल किए बिना कैसे कर सकते हैं, इसके दस व्यावहारिक तरीके।",
+    "How to Study with AI: 10 Practical Techniques for Students",
+    "Ten practical ways students can use AI for notes, revision, practice questions and explanations without blindly copying answers.",
     "Education",
     "2026-07-18",
     11,
-    `AI छात्रों के लिए दो बिल्कुल अलग चीज़ हो सकता है: एक शॉर्टकट जो आपको कुछ नहीं सिखाता, या एक निजी शिक्षक जो आपके साथ 24 घंटे उपलब्ध है। अंतर सिर्फ़ इसमें है कि आप उसका उपयोग कैसे करते हैं।
+    `For students, AI can be two completely different things: a shortcut that teaches you nothing, or a private tutor available 24 hours a day. The difference lies only in how you use it. The same tool that can finish your homework in ten seconds can also quiz you, find the gaps in your understanding and build a revision plan around your exam date. Which of those happens depends on the instructions you give it — and on whether you are willing to do the thinking yourself.
 
-यह गाइड उन तकनीकों पर है जो वास्तव में सीखने में मदद करती हैं।
+This guide is about the techniques that genuinely help you learn.
 
-## पहले: वह गलती जो सबसे अधिक होती है
+## First: the mistake that happens most often
 
-गृहकार्य का उत्तर AI से नकल करके जमा कर देना। इससे दो नुकसान होते हैं — आप कुछ नहीं सीखते, और आपको झूठा आत्मविश्वास मिलता है कि आपको विषय आता है। परीक्षा में यह आत्मविश्वास टूट जाता है।
+Copying homework answers from AI and submitting them. This causes two losses — you learn nothing, and you gain false confidence that you know the subject. That confidence collapses in the exam hall.
 
-शोध लगातार यह दिखाता है कि सीखना **प्रयास** से होता है — जब दिमाग जानकारी को दोबारा निकालने की कोशिश करता है। यदि AI वह प्रयास आपके लिए कर दे, तो सीखना नहीं होता।
+Research consistently shows that learning happens through **effort** — when the brain tries to retrieve information again on its own. If AI does that effort for you, the learning does not happen. Reading a polished answer feels like understanding, but recognition is not recall, and exams test recall.
 
-इसलिए नियम यह रखिए: **AI से पूछिए "मुझे समझाओ" और "मुझे परखो", न कि "उत्तर दो"।**
+So keep this rule: **ask AI to "explain to me" and "test me", not to "give me the answer".**
 
-## तकनीक 1 — फ़ाइनमैन विधि
+## Technique 1 — The Feynman method
 
-किसी विषय को पढ़ने के बाद, उसे अपने शब्दों में AI को समझाइए। फिर कहिए:
+After reading a topic, explain it to AI in your own words. Then say:
 
-> "मैंने इसे समझाने की कोशिश की है। बताओ कहां मेरी समझ गलत या अधूरी है।"
+> "I have tried to explain this. Tell me where my understanding is wrong or incomplete."
 
-AI आपकी व्याख्या में कमियां पकड़ लेता है। यह सबसे शक्तिशाली तकनीक है क्योंकि इसमें मेहनत आप करते हैं।
+AI catches the gaps in your explanation. This is the most powerful technique because the hard work is done by you. If you cannot explain something simply, you have found exactly the part you need to study again.
 
-## तकनीक 2 — अपने नोट्स से प्रश्न बैंक बनवाइए
+## Technique 2 — Build a question bank from your own notes
 
-अपने कक्षा के नोट्स या पाठ्यपुस्तक का अध्याय चिपकाइए:
+Paste your class notes or a textbook chapter:
 
-> "इस सामग्री से 15 प्रश्न बनाओ: 5 आसान तथ्यात्मक, 5 अनुप्रयोग-आधारित, और 5 पेचीदा वैचारिक। उत्तर अभी मत दो — सिर्फ़ प्रश्न।"
+> "Make 15 questions from this material: 5 easy factual, 5 application-based, and 5 tricky conceptual ones. Do not give the answers yet — only the questions."
 
-फिर खुद प्रयास कीजिए। उसके बाद:
+Then attempt them yourself, on paper, without looking. Afterwards:
 
-> "अब उत्तर दो, और हर प्रश्न के साथ बताओ कि गलती करने वाले छात्र अक्सर क्या सोचते हैं।"
+> "Now give the answers, and with each question tell me what students who get it wrong usually think."
 
-वह अंतिम हिस्सा — आम भ्रांतियां — बहुत मूल्यवान होता है।
+That last part — the common misconceptions — is extremely valuable, because examiners design options around exactly those wrong turns.
 
-## तकनीक 3 — अवधारणा को तीन स्तरों पर समझिए
+## Technique 3 — Understand a concept at three levels
 
-> "प्रकाश संश्लेषण को तीन स्तरों पर समझाओ: (1) एक 10 साल के बच्चे के लिए, (2) एक कक्षा 12 के छात्र के लिए, (3) एक विश्वविद्यालय परीक्षा के लिए।"
+> "Explain photosynthesis at three levels: (1) for a 10-year-old child, (2) for a Class 12 student, (3) for a university exam."
 
-पहला स्तर सहज समझ देता है, तीसरा स्तर परीक्षा-तैयार गहराई। बीच का स्तर दोनों को जोड़ता है।
+The first level gives intuitive understanding, the third gives exam-ready depth. The middle level connects the two. If the simple version and the technical version do not match in your head, your understanding still has a hole in it.
 
-## तकनीक 4 — उपमा मांगिए, अपने संदर्भ से
+## Technique 4 — Ask for an analogy from your own world
 
-> "मुझे क्रिकेट पसंद है। आपूर्ति और मांग को क्रिकेट के उदाहरण से समझाओ।"
+> "I like cricket. Explain supply and demand using a cricket example."
 
-जब नई अवधारणा पुरानी जान-पहचान वाली चीज़ से जुड़ती है, तो वह याद रह जाती है।
+When a new concept connects to something familiar, it stays in memory. The analogy does not need to be perfect; it needs to give your brain a hook to hang the idea on until the formal definition settles.
 
-## तकनीक 5 — सक्रिय स्मरण अनुसूची
+## Technique 5 — An active recall schedule
 
-> "यह मेरा पाठ्यक्रम है [चिपकाएं]। मेरी परीक्षा 6 सप्ताह बाद है। एक अंतराल-आधारित दोहराव योजना बनाओ जिसमें हर विषय तीन बार आए — पहले पढ़ने के बाद 1 दिन, 7 दिन और 21 दिन पर।"
+> "This is my syllabus [paste]. My exam is in 6 weeks. Make a spaced-repetition plan in which every topic appears three times — 1 day, 7 days and 21 days after first studying it."
 
-अंतराल-आधारित दोहराव का वैज्ञानिक आधार बहुत मज़बूत है। AI का काम यहां सिर्फ़ अनुसूची बनाना है, जो वह अच्छा करता है।
+The scientific basis for spaced repetition is very strong. AI's job here is only to build the schedule, which it does well. Your job is to actually sit for each recall session and write answers from memory before checking.
 
-## तकनीक 6 — मॉक वाइवा और साक्षात्कार
+## Technique 6 — Mock viva and interviews
 
-> "तुम एक साक्षात्कारकर्ता हो। मुझसे ऊष्मागतिकी पर 10 मिनट का वाइवा लो। एक-एक करके सवाल पूछो, मेरे उत्तर का इंतज़ार करो, और अंत में प्रतिक्रिया दो।"
+> "You are an interviewer. Take a 10-minute viva with me on thermodynamics. Ask questions one at a time, wait for my answer, and give feedback at the end."
 
-यह ख़ासकर UPSC साक्षात्कार, MBA प्रवेश और नौकरी साक्षात्कार की तैयारी में काम आता है।
+This is especially useful for UPSC interview, MBA admission and job interview preparation, where thinking aloud under mild pressure is itself a skill that improves with practice.
 
-## तकनीक 7 — गलतियों का पैटर्न खोजिए
+## Technique 7 — Find the pattern in your mistakes
 
-अपने परीक्षण के गलत उत्तर AI को दीजिए:
+Give AI the wrong answers from your test:
 
-> "ये मेरे 12 गलत उत्तर हैं। इनमें कोई पैटर्न है? मैं किस अवधारणा में बार-बार फंस रहा हूं?"
+> "These are my 12 wrong answers. Is there a pattern in them? Which concept do I keep getting stuck on?"
 
-अक्सर पता चलता है कि 12 अलग गलतियां असल में 2 ही कमज़ोरियां हैं।
+Often you discover that 12 separate mistakes are really just 2 weaknesses. Fixing those two concepts can raise your score far more than re-reading the whole syllabus.
 
-## तकनीक 8 — निबंध और उत्तर लेखन पर प्रतिक्रिया
+## Technique 8 — Feedback on essays and written answers
 
-अपना लिखा हुआ उत्तर दीजिए:
+Give it an answer you have written yourself:
 
-> "यह मेरा UPSC मुख्य परीक्षा का उत्तर है, 250 शब्द। इसे संरचना, सामग्री की गहराई और प्रस्तुति पर 10 में अंक दो। बताओ कि टॉपर का उत्तर इससे कैसे अलग होता। मेरा उत्तर दोबारा मत लिखो — सिर्फ़ प्रतिक्रिया दो।"
+> "This is my UPSC Mains answer, 250 words. Mark it out of 10 on structure, depth of content and presentation. Tell me how a topper's answer would differ from this. Do not rewrite my answer — only give feedback."
 
-"दोबारा मत लिखो" वाली पंक्ति महत्वपूर्ण है। वरना आप दूसरे का उत्तर पढ़कर आगे बढ़ जाएंगे।
+The line "do not rewrite" matters. Otherwise you will read someone else's answer, nod, and move on without improving your own writing.
 
-## तकनीक 9 — भाषा की बाधा तोड़िए
+## Technique 9 — Break the language barrier
 
-यदि आपका पाठ्यक्रम English में है लेकिन आप Hindi में सोचते हैं:
+If your syllabus is in English but you think in Hindi:
 
-> "इस अनुच्छेद को Hindi में समझाओ, लेकिन तकनीकी शब्द English में ही रखो, क्योंकि परीक्षा English में देनी है।"
+> "Explain this paragraph in Hindi, but keep the technical terms in English, because the exam has to be written in English."
 
-इससे आप अवधारणा अपनी भाषा में समझते हैं और शब्दावली परीक्षा की भाषा में याद रखते हैं।
+This way you understand the concept in your own language and remember the terminology in the language of the exam. The same approach works for any home language — understanding first, vocabulary second.
 
-## तकनीक 10 — अध्ययन सामग्री का चयन
+## Technique 10 — Choose what to study
 
-बहुत सारी सामग्री हो तो:
+When there is too much material:
 
-> "यह 40 पृष्ठ का अध्याय है। परीक्षा का पैटर्न [विवरण] है। बताओ कौन-से 10 पृष्ठ सबसे महत्वपूर्ण हैं और कौन-से छोड़े जा सकते हैं, कारण सहित।"
+> "This is a 40-page chapter. The exam pattern is [details]. Tell me which 10 pages are most important and which can be skipped, with reasons."
 
-फिर वे 10 पृष्ठ खुद, ध्यान से पढ़िए।
+Then read those 10 pages yourself, carefully. AI helps you prioritise; it cannot do the reading for you.
 
-## क्या सत्यापित करना ज़रूरी है
+## What must be verified
 
-AI तथ्य गलत बोल सकता है, ख़ासकर:
+AI can state facts wrongly, especially:
 
-- **तिथियां और संख्याएं** — ऐतिहासिक तिथियां, संवैधानिक अनुच्छेद, आंकड़े
-- **समसामयिक घटनाएं** — मॉडल का डेटा कटऑफ़ हो सकता है
-- **सूत्र** — व्युत्पत्ति अक्सर सही, लेकिन स्थिरांक गलत हो सकते हैं
-- **स्थानीय/राज्य-विशिष्ट पाठ्यक्रम विवरण**
+- **Dates and numbers** — historical dates, constitutional articles, statistics
+- **Current events** — the model may have a data cutoff
+- **Formulae** — the derivation is often right, but constants can be wrong
+- **Local or state-specific syllabus details**
 
-इसलिए: अवधारणाओं के लिए AI, तथ्यों के लिए पाठ्यपुस्तक और आधिकारिक स्रोत।
+So: AI for concepts, textbooks and official sources for facts. A single wrong date memorised confidently can cost marks that a doubtful student would have checked.
 
-## परीक्षा-विशिष्ट टिप्पणियां
+## Exam-specific notes
 
-**प्रतियोगी परीक्षाएं (UPSC, SSC, बैंकिंग):** AI समसामयिक घटनाओं के लिए विश्वसनीय नहीं है। उसका उपयोग अवधारणा स्पष्टता, उत्तर लेखन अभ्यास और दोहराव योजना तक सीमित रखिए।
+**Competitive exams (UPSC, SSC, banking):** AI is not reliable for current affairs. Limit its use to concept clarity, answer-writing practice and revision planning.
 
-**इंजीनियरिंग/चिकित्सा:** संख्यात्मक समस्याओं में AI चरण दिखाता है — लेकिन हर चरण सत्यापित कीजिए। आरेख और व्युत्पत्ति पाठ्यपुस्तक से।
+**Engineering/medicine:** AI shows steps in numerical problems — but verify every step. Take diagrams and derivations from the textbook.
 
-**स्कूल बोर्ड परीक्षाएं:** अंकन योजना के अनुसार उत्तर संरचना सीखने में AI बहुत मदद करता है। "इस 5-अंकीय प्रश्न का उत्तर बोर्ड की अंकन योजना के अनुसार बिंदुवार लिखकर दिखाओ।"
+**School board exams:** AI helps a great deal in learning answer structure according to the marking scheme. "Show me how to write the answer to this 5-mark question point by point according to the board's marking scheme."
 
-## ईमानदारी का सवाल
+## The honesty question
 
-यदि आपका संस्थान AI उपयोग की नीति रखता है, उसे पढ़िए और उसका पालन कीजिए। असाइनमेंट में AI का उपयोग बताना अक्सर अनुमत होता है; छिपाना नहीं। और व्यावहारिक स्तर पर — जो आपने खुद नहीं समझा, वह वाइवा या परीक्षा में पकड़ा जाता है।
+If your institution has a policy on AI use, read it and follow it. Declaring AI use in an assignment is often permitted; hiding it is not. And at a practical level — whatever you have not understood yourself gets caught in a viva or an exam. Shortcuts borrow marks from your future self at a high rate of interest.
 
-## एक दिन की सरल दिनचर्या
+## A simple daily routine
 
-- **सुबह:** नई अवधारणा पढ़िए (खुद, बिना AI के)
-- **पढ़ने के बाद:** AI को समझाइए, कमियां खोजिए
-- **दोपहर:** AI से बनाए प्रश्नों का प्रयास कीजिए
-- **शाम:** गलतियां देखिए, पैटर्न निकालिए
-- **रात:** कल के लिए 10-मिनट का स्मरण परीक्षण
+- **Morning:** read a new concept (yourself, without AI)
+- **After reading:** explain it to AI and find the gaps
+- **Afternoon:** attempt questions AI has made for you
+- **Evening:** review mistakes and extract the pattern
+- **Night:** a 10-minute recall test for tomorrow
 
-यह दिनचर्या AI को वह जगह देती है जहां वह सबसे अच्छा है — प्रतिक्रिया और परीक्षण — और सीखने का असली काम आपके पास रहने देती है।`,
+This routine gives AI the place where it is strongest — feedback and testing — and lets the real work of learning stay with you, where it belongs.`,
   ),
 
   G(
-    "सरकारी फ़ॉर्म भरते समय होने वाली 12 आम गलतियां और उनसे कैसे बचें",
-    "ऑनलाइन सरकारी आवेदन फ़ॉर्म में सबसे आम त्रुटियां — फ़ोटो का आकार, नाम की वर्तनी, तिथियां और दस्तावेज़ — और अस्वीकृति से बचने की चेकलिस्ट।",
+    "12 Common Mistakes When Filling Government Forms and How to Avoid Them",
+    "The most common errors in online government application forms — photo size, name spelling, dates and documents — and a checklist to avoid rejection.",
     "Online Forms",
     "2026-07-17",
     10,
-    `सरकारी आवेदन अस्वीकार होने का दुख दो तरह का होता है: समय का नुकसान, और यह न पता चलना कि गलती क्या थी। अच्छी बात यह है कि 90% अस्वीकृतियां सिर्फ़ एक दर्जन आम गलतियों से आती हैं। एक बार इन्हें जान लें, तो आपका आवेदन पहली बार में पास होने की संभावना काफी बढ़ जाती है।
+    `The pain of a rejected government application is twofold: the time lost, and not knowing what the mistake was. The good news is that 90% of rejections come from just a dozen common mistakes. Learn them once, and the chance of your application passing the first time rises considerably. Most of these errors are not about eligibility at all — they are about consistency, file formats and small details that a verification system checks mechanically, without any human sympathy for what you meant to write.
 
-## 1. नाम का असंगत होना — सबसे बड़ा घातक कारण
+## 1. Inconsistent name — the single biggest killer
 
-आपके Aadhaar पर "Ramesh Kumar Yadav", PAN पर "Ramesh K Yadav", और बैंक में "R K Yadav". हर सिस्टम इन्हें तीन अलग लोग समझता है।
+Your Aadhaar says "Ramesh Kumar Yadav", your PAN says "Ramesh K Yadav", and your bank has "R K Yadav". Every system treats these as three different people.
 
-**समाधान:** एक "मुख्य नाम" तय कीजिए — अक्सर Aadhaar वाला सबसे अच्छा है क्योंकि वह सबसे अधिक जुड़ा है। फिर बाकी दस्तावेज़ों को धीरे-धीरे उससे मिलान करवाइए। आवेदन भरते समय हमेशा वही नाम लिखिए जो उस विशिष्ट दस्तावेज़ पर है जिसे आप प्रमाण के रूप में लगा रहे हैं।
+**Solution:** decide on one "master name" — the Aadhaar version is usually best because it is linked to the most places. Then gradually get your other documents aligned with it. While filling an application, always write the name exactly as it appears on the specific document you are attaching as proof.
 
-## 2. दस्तावेज़ 3 महीने से पुराना
+## 2. A document older than 3 months
 
-उपयोगिता बिल, बैंक विवरण और कुछ प्रमाणपत्रों की वैधता अक्सर 3 महीने होती है। लोग पुराना बिजली का बिल लगा देते हैं और फ़ॉर्म अस्वीकार हो जाता है।
+Utility bills, bank statements and some certificates are often valid for only 3 months. People attach an old electricity bill and the form gets rejected.
 
-**समाधान:** आवेदन से एक सप्ताह पहले ताज़ा बिल डाउनलोड कीजिए। डिजिटल बिल भी वैध होता है — उसमें नाम और पता स्पष्ट दिखना चाहिए।
+**Solution:** download a fresh bill a week before applying. A digital bill is also valid — your name and address must be clearly visible on it. Check the date on the document, not the date you downloaded it.
 
-## 3. स्कैन गुणवत्ता खराब
+## 3. Poor scan quality
 
-धुंधला, टेढ़ा, या आधा कटा हुआ स्कैन सत्यापनकर्ता अस्वीकार कर देता है। मोबाइल से फ़ोटो लेना बुरा नहीं है, लेकिन:
+A blurred, tilted or half-cut scan is rejected by the verifier. Taking a photo with a mobile is not a bad option, but:
 
-- पूरी रोशनी में, छाया के बिना
-- दस्तावेज़ पूरे फ़्रेम में, चारों कोने दिखें
-- फ़्लैश बंद — चमक दस्तावेज़ को अपठनीय बना देती है
-- पोर्ट्रेट मोड या दस्तावेज़ स्कैनर ऐप इस्तेमाल कीजिए जो किनारे स्वतः काटे
+- In full light, without shadows
+- The document filling the whole frame, all four corners visible
+- Flash off — glare makes the document unreadable
+- Use portrait mode or a document scanner app that crops the edges automatically
 
-**परीक्षण:** अपने स्कैन को 100% ज़ूम पर खोलिए। यदि आप छोटे अक्षर नहीं पढ़ पा रहे, सत्यापनकर्ता भी नहीं पढ़ पाएगा।
+**Test:** open your scan at 100% zoom. If you cannot read the small print, the verifier will not be able to either.
 
-## 4. फ़ाइल आकार और प्रारूप
+## 4. File size and format
 
-हर पोर्टल का अपना नियम होता है — कभी 50 KB से 200 KB, कभी 2 MB तक। प्रारूप भी JPEG, PNG या PDF में से कोई एक।
+Every portal has its own rule — sometimes 50 KB to 200 KB, sometimes up to 2 MB. The format too is one of JPEG, PNG or PDF.
 
-**समाधान:** अपलोड से पहले निर्देश ध्यान से पढ़िए। फ़ाइल संपीड़ित करने के लिए ऑनलाइन टूल इस्तेमाल कीजिए लेकिन इतना संपीड़ित मत कीजिए कि पाठ धुंधला हो जाए। फ़ाइल का नाम सरल रखिए — सिर्फ़ अक्षर, संख्याएं और हाइफ़न।
+**Solution:** read the instructions carefully before uploading. Use an online tool to compress the file, but do not compress so much that the text blurs. Keep the file name simple — only letters, numbers and hyphens. Strange characters in file names can cause silent upload failures on older portals.
 
-## 5. बैंक खाता Aadhaar से सीडेड नहीं
+## 5. Bank account not seeded with Aadhaar
 
-यह गलती छात्रवृत्ति, सब्सिडी और DBT वाली हर योजना में पैसा रोक देती है। लोग सोचते हैं "Aadhaar बैंक में दिया था" — लेकिन **Aadhaar लिंकिंग और NPCI सीडिंग दो अलग चीज़ें हैं**। DBT के लिए NPCI मैपर में आपका Aadhaar उस खाते से जुड़ा होना चाहिए।
+This mistake stops money in scholarships, subsidies and every DBT scheme. People think "I gave my Aadhaar to the bank" — but **Aadhaar linking and NPCI seeding are two different things**. For DBT, your Aadhaar must be mapped to that account in the NPCI mapper.
 
-**समाधान:** बैंक शाखा या नेट बैंकिंग से "Aadhaar सीडिंग स्थिति" जांचिए। या "bhimupi"-स्वतंत्र NPCI की आधिकारिक Aadhaar मैपर स्थिति सेवा इस्तेमाल कीजिए। एक Aadhaar एक ही खाते से सीडेड हो सकता है — यदि आपके कई खाते हैं, तो वह चुनिए जिसे आप सक्रिय रखेंगे।
+**Solution:** check your "Aadhaar seeding status" at the bank branch or through net banking, or use NPCI's official Aadhaar mapper status service, which is separate from BHIM UPI. One Aadhaar can be seeded to only one account — if you have several accounts, choose the one you will keep active.
 
-## 6. मोबाइल नंबर पंजीकृत नहीं या बंद
+## 6. Mobile number not registered, or disconnected
 
-हर OTP-आधारित प्रक्रिया Aadhaar या PAN से जुड़े मोबाइल पर निर्भर करती है। पुराना नंबर बंद हो गया तो पूरी प्रक्रिया रुक जाती है।
+Every OTP-based process depends on the mobile linked to your Aadhaar or PAN. If the old number has been disconnected, the whole process stops.
 
-**समाधान:** कोई भी बड़ा आवेदन शुरू करने से पहले अपना Aadhaar मोबाइल सत्यापित कर लीजिए। नंबर बदलना हो तो Aadhaar Seva Kendra जाना पड़ता है — यह ऑनलाइन नहीं होता, और उसमें 2-3 दिन लगते हैं। इसकी पहले से योजना बनाइए।
+**Solution:** verify your Aadhaar mobile number before starting any major application. Changing the number requires a visit to an Aadhaar Seva Kendra — it does not happen online, and it takes 2-3 days. Plan for this in advance instead of discovering it on the last date of a form.
 
-## 7. पता प्रमाण वर्तमान पते से मेल नहीं खाता
+## 7. Address proof does not match the current address
 
-पासपोर्ट और पुलिस सत्यापन में यह सबसे आम समस्या है। आप पुणे में रहते हैं लेकिन सारा प्रमाण पटना का है।
+This is the most common problem in passport and police verification. You live in Pune, but all your proof is from Patna.
 
-**समाधान:** वर्तमान पते के लिए पंजीकृत किराया एग्रीमेंट, नियोक्ता प्रमाणपत्र, या उस पते पर आने वाला बैंक विवरण बनवाइए। कम से कम एक प्रमाण जो आपके वर्तमान पते पर हो।
+**Solution:** arrange a registered rent agreement, an employer certificate, or a bank statement that comes to your current address. At least one proof must show the address where you actually live now.
 
-## 8. श्रेणी प्रमाणपत्र पुराना या गलत प्रारूप
+## 8. Category certificate outdated or in the wrong format
 
-SC/ST प्रमाणपत्र आजीवन वैध होता है, लेकिन **OBC नॉन-क्रीमी लेयर प्रमाणपत्र और EWS प्रमाणपत्र अक्सर एक वित्तीय वर्ष के लिए वैध होते हैं**, और केंद्र सरकार के पदों के लिए केंद्रीय प्रारूप में होने चाहिए — राज्य प्रारूप अलग होता है।
+An SC/ST certificate is valid for life, but **OBC non-creamy layer certificates and EWS certificates are often valid for one financial year**, and for central government posts they must be in the central format — the state format is different.
 
-**समाधान:** आवेदन के निर्देशों में देखिए कि "केंद्रीय" प्रारूप चाहिए या "राज्य"। वैधता तिथि जांचिए।
+**Solution:** check the application instructions for whether the "central" or "state" format is required. Check the validity date before you apply, not after you are called for document verification.
 
-## 9. फ़ोटो और हस्ताक्षर विनिर्देश की अनदेखी
+## 9. Ignoring photo and signature specifications
 
-पोर्टल अक्सर सटीक आयाम मांगते हैं — फ़ोटो 3.5cm x 4.5cm, पृष्ठभूमि सफ़ेद, 20-50 KB; हस्ताक्षर काली स्याही, सफ़ेद कागज़, 10-20 KB.
+Portals often demand exact dimensions — photo 3.5cm x 4.5cm, white background, 20-50 KB; signature in black ink on white paper, 10-20 KB.
 
-**समाधान:** एक बार सही विनिर्देश वाली फ़ोटो और हस्ताक्षर बनाकर फ़ोन और ईमेल दोनों में सहेज लीजिए। हर आवेदन में काम आएगी।
+**Solution:** make one correctly specified photo and signature and save them on both your phone and email. They will be useful in every application. A photo that is too dark, too cropped or taken against a patterned background is a surprisingly common reason for rejection.
 
-## 10. ड्राफ़्ट सहेजना भूलना
+## 10. Forgetting to save the draft
 
-लंबे फ़ॉर्म में सत्र समय-समाप्त हो जाता है और सारा डेटा चला जाता है।
+In long forms the session times out and all the data is lost.
 
-**समाधान:** हर अनुभाग के बाद "Save Draft" दबाइए। और भरने से पहले सारी जानकारी एक नोटपैड फ़ाइल में लिख लीजिए — फिर कॉपी-पेस्ट कीजिए। इससे टाइपिंग की गलतियां भी कम होती हैं।
+**Solution:** press "Save Draft" after every section. And before filling, write all the information in a notepad file — then copy-paste. This also reduces typing mistakes, because you proofread once in the notepad instead of under time pressure on the portal.
 
-## 11. पावती नंबर सहेजना भूलना
+## 11. Forgetting to save the acknowledgement number
 
-जमा करने के बाद लोग पेज बंद कर देते हैं। बाद में स्थिति जांचने का कोई तरीका नहीं बचता।
+After submitting, people close the page. Later there is no way left to check the status.
 
-**समाधान:** जमा होते ही तुरंत: स्क्रीनशॉट लीजिए, PDF डाउनलोड कीजिए, और नंबर एक जगह नोट कर लीजिए। एक सरल तरीका — अपने आप को ईमेल भेज दीजिए जिसमें विषय में योजना का नाम और नंबर हो।
+**Solution:** the moment it is submitted: take a screenshot, download the PDF, and note the number somewhere safe. A simple method — email yourself with the scheme name and number in the subject line, so it is searchable months later.
 
-## 12. एजेंट पर अंधा भरोसा
+## 12. Blind trust in an agent
 
-एजेंट ₹500-2,000 लेकर फ़ॉर्म भर देते हैं, लेकिन उनके पास आपका लॉगिन, आपका मोबाइल नंबर जुड़ जाता है, और गलती होने पर आप कुछ नहीं कर सकते।
+Agents charge ₹500-2,000 to fill a form, but they end up holding your login, their mobile number gets linked, and if a mistake happens you can do nothing.
 
-**समाधान:** यदि एजेंट की मदद लेनी ही है, तो अपने सामने फ़ॉर्म भरवाइए, अपने मोबाइल नंबर और ईमेल इस्तेमाल कीजिए, और लॉगिन विवरण खुद रखिए। कभी भी अपना Aadhaar OTP किसी को फ़ोन पर मत बताइए।
+**Solution:** if you must take an agent's help, get the form filled in front of you, use your own mobile number and email, and keep the login details yourself. Never tell anyone your Aadhaar OTP over the phone, whatever they claim to be.
 
-## जमा करने से पहले की चेकलिस्ट
+## Checklist before submitting
 
-जमा करने का बटन दबाने से पहले 5 मिनट यह जांचिए:
+Spend 5 minutes checking this before pressing the submit button:
 
-1. नाम हर जगह बिल्कुल एक जैसा है?
-2. जन्म तिथि सभी दस्तावेज़ों पर मेल खाती है?
-3. पता प्रमाण वर्तमान है और 3 महीने से नया है?
-4. बैंक खाता Aadhaar-सीडेड और सक्रिय है?
-5. सभी अपलोड की गई फ़ाइलें खुलती हैं और पढ़ी जा सकती हैं?
-6. मोबाइल नंबर सक्रिय है और आपके पास है?
-7. श्रेणी प्रमाणपत्र वैध और सही प्रारूप में है?
-8. पूर्वावलोकन पेज ध्यान से पढ़ा?
+1. Is the name exactly the same everywhere?
+2. Does the date of birth match across all documents?
+3. Is the address proof current and less than 3 months old?
+4. Is the bank account Aadhaar-seeded and active?
+5. Do all uploaded files open and can they be read?
+6. Is the mobile number active and with you?
+7. Is the category certificate valid and in the right format?
+8. Have you read the preview page carefully?
 
-## अस्वीकार हो जाए तो क्या करें
+## If it is rejected, what then?
 
-घबराइए मत। ज़्यादातर पोर्टल अस्वीकृति का कारण बताते हैं। वह पढ़िए, सिर्फ़ वह चीज़ ठीक कीजिए, और दोबारा आवेदन कीजिए। कई योजनाओं में पुनः जमा करने की कोई सीमा नहीं होती।
+Do not panic. Most portals state the reason for rejection. Read it, fix only that thing, and apply again. Many schemes have no limit on resubmission.
 
-यदि कारण स्पष्ट नहीं है, तो शिकायत अनुभाग इस्तेमाल कीजिए या CPGRAMS पर शिकायत दर्ज कीजिए — उसमें आवेदन नंबर और अस्वीकृति तिथि ज़रूर लिखिए।
+If the reason is not clear, use the grievance section or file a complaint on CPGRAMS — and make sure to write the application number and rejection date in it.
 
-Bharat AI Sathi का Form Center आपके सहेजे गए प्रोफ़ाइल से फ़ॉर्म स्वतः भरता है, जिससे नाम और पते की एकरूपता स्वतः हो जाती है। लेकिन अंतिम जमा हमेशा आधिकारिक पोर्टल पर ही होता है — हम आपकी ओर से कुछ जमा नहीं करते।`,
+Bharat AI Sathi's Form Center auto-fills forms from your saved profile, so name and address consistency happens automatically. But the final submission always happens on the official portal — we do not submit anything on your behalf.`,
   ),
 
   G(
-    "AI से कंटेंट लिखने का सही तरीका: ब्लॉग, सोशल मीडिया और ईमेल",
-    "AI से ब्लॉग, सोशल पोस्ट और ईमेल का मसौदा कैसे बनाएं, उन्हें अपनी आवाज़ में संपादित करें और सामान्य, निम्न-गुणवत्ता वाले परिणाम से बचें।",
+    "The Right Way to Write Content with AI: Blogs, Social Media and Email",
+    "How to draft blogs, social posts and emails with AI, edit them into your own voice, and avoid generic, low-quality output.",
     "Productivity",
     "2026-07-16",
     11,
-    `AI से लिखा हुआ कंटेंट अक्सर दूर से पहचाना जाता है — वह साफ़ होता है, व्याकरण सही होता है, और बिल्कुल भी याद नहीं रहता। अंतर इसमें है कि आप AI को पहला मसौदा बनाने का टूल मानते हैं या अंतिम।
+    `AI-written content can often be recognised from a distance — it is clean, the grammar is correct, and it is completely forgettable. The difference lies in whether you treat AI as a tool for making the first draft or the final one. Professional writers who use AI well are not publishing raw output; they are running a workflow in which AI supplies speed and structure, while a human supplies judgement, examples and voice. This guide sets out that workflow, step by step, for blogs, social media and email.
 
-यह गाइड एक पेशेवर कार्यप्रवाह देती है जो AI की गति और मानवीय आवाज़ दोनों रखती है।
+## Step 1 — Think before writing, not before prompting
 
-## चरण 1 — लिखने से पहले सोचिए, प्रॉम्प्ट लिखने से पहले नहीं
+For any piece of content, decide four things first:
 
-किसी भी कंटेंट के लिए चार चीज़ें तय कीजिए:
+- **Who will read it?** "A small business owner who wants to understand GST" — not "a general audience".
+- **What will they be thinking when they arrive?** What is their question or their pain?
+- **What will they be able to do after reading?** One concrete outcome.
+- **What is your voice like?** Formal, friendly, direct, or slightly humorous?
 
-- **कौन पढ़ेगा?** "छोटा व्यवसाय मालिक जो GST समझना चाहता है" — न कि "सामान्य दर्शक"।
-- **वह क्या सोचकर आएगा?** उसका सवाल या दर्द क्या है?
-- **पढ़ने के बाद वह क्या कर पाएगा?** एक ठोस परिणाम।
-- **आपकी आवाज़ कैसी है?** औपचारिक, मित्रतापूर्ण, सीधी, या थोड़ी हास्यपूर्ण?
+These four answers do half the work of your prompt. Without them, AI fills the gaps with averages, and average is exactly what readers scroll past.
 
-ये चार उत्तर आपके प्रॉम्प्ट का आधा काम कर देते हैं।
+## Step 2 — The structure of a prompt
 
-## चरण 2 — प्रॉम्प्ट की संरचना
+A good prompt has five parts:
 
-एक अच्छा प्रॉम्प्ट पांच हिस्सों में होता है:
+1. **Role** — "You are an Indian personal finance writer who writes in simple Hindi."
+2. **Task** — "Write a 900-word article..."
+3. **Audience** — "...for people investing in mutual funds for the first time."
+4. **Constraints** — "Use H2 headings, keep every section under 150 words, avoid jargon, give examples in rupees, do not recommend any specific fund."
+5. **Format** — "An introduction, 5 sections, a closing checklist."
 
-1. **भूमिका** — "तुम एक भारतीय व्यक्तिगत वित्त लेखक हो जो आसान Hindi में लिखता है।"
-2. **कार्य** — "एक 900-शब्द का लेख लिखो..."
-3. **दर्शक** — "...उन लोगों के लिए जो पहली बार म्यूचुअल फ़ंड में निवेश कर रहे हैं।"
-4. **बाधाएं** — "H2 शीर्षक इस्तेमाल करो, हर अनुभाग 150 शब्द से कम, शब्दजाल से बचो, रुपये के उदाहरण दो, कोई विशिष्ट फ़ंड सुझाओ मत।"
-5. **प्रारूप** — "एक परिचय, 5 अनुभाग, एक समापन चेकलिस्ट।"
+Constraints make the biggest difference. Without constraints, AI always produces safe, average content, because safe and average is the statistical centre of everything it has read.
 
-बाधाएं सबसे अधिक अंतर डालती हैं। बिना बाधाओं के AI हमेशा सुरक्षित, औसत कंटेंट देता है।
+## Step 3 — Do not settle for one draft
 
-## चरण 3 — एक मसौदे से संतुष्ट मत होइए
+A professional workflow is sequential:
 
-पेशेवर कार्यप्रवाह क्रमिक होता है:
+**Round 1 — Outline.** "Give only an outline, do not write the content. 6 sections, each with a one-line description."
 
-**दौर 1 — रूपरेखा।** "सिर्फ़ रूपरेखा दो, कंटेंट मत लिखो। 6 अनुभाग, हर एक के साथ एक पंक्ति का विवरण।"
+Edit the outline yourself. This is the most important step, because structure is 70% of content. Fixing a weak structure after 900 words have been written is far harder than fixing it in six lines.
 
-रूपरेखा को आप खुद संपादित कीजिए। यह सबसे महत्वपूर्ण चरण है क्योंकि संरचना ही कंटेंट का 70% है।
+**Round 2 — Section by section.** Do not get the whole article written at once. One section, then the next. Quality stays much better, and you can change direction midway when you see where the argument is going.
 
-**दौर 2 — अनुभाग दर अनुभाग।** पूरा लेख एक साथ मत लिखवाइए। एक अनुभाग, फिर अगला। गुणवत्ता काफी बेहतर रहती है और आप बीच में दिशा बदल सकते हैं।
+**Round 3 — Add specificity.** "Add a real example to this section — a grocery shop owner in Jaipur, with numbers."
 
-**दौर 3 — विशिष्टता जोड़ना।** "इस अनुभाग में एक असली उदाहरण जोड़ो — एक जयपुर के किराना दुकान मालिक का, संख्याओं सहित।"
+**Round 4 — Cut.** "Make this 20% shorter without removing any information." This prompt is magic — AI removes its own filler lines. Almost every first draft, human or machine, improves when forced to shrink.
 
-**दौर 4 — काटना।** "इसे 20% छोटा करो बिना कोई जानकारी हटाए।" यह प्रॉम्प्ट जादू है — AI खुद अपनी भराव पंक्तियां हटा देता है।
+## Step 4 — Turn AI's voice into your voice
 
-## चरण 4 — AI की आवाज़ को अपनी आवाज़ बनाइए
+The recognisable signs of AI content:
 
-AI कंटेंट के पहचाने जाने वाले संकेत:
-
-- हर अनुच्छेद एक जैसी लंबाई का
+- Every paragraph the same length
 - "In today's fast-paced world", "It is important to note that", "delve into", "moreover"
-- हर सूची में ठीक तीन बिंदु
-- हर अनुभाग एक छोटी सारांश से समाप्त
-- कोई असली उदाहरण नहीं, सिर्फ़ सामान्य बातें
-- कोई राय नहीं — सब कुछ संतुलित और खोखला
+- Exactly three points in every list
+- Every section ending with a small summary
+- No real examples, only general statements
+- No opinion — everything balanced and hollow
 
-इन्हें ठीक करने का सबसे आसान तरीका: **अपने कुछ पुराने लिखे हुए अनुच्छेद AI को दिखाइए** और कहिए "मेरी लेखन शैली का विश्लेषण करो, फिर इसी शैली में लिखो।"
+The easiest way to fix these: **show AI some paragraphs you wrote earlier** and say "analyse my writing style, then write in this style."
 
-और खुद संपादन में: अनुच्छेद की लंबाई बदलिए, एक-दो जगह छोटा वाक्य रखिए, एक अपना निजी अनुभव जोड़िए, और एक जगह स्पष्ट राय लिखिए।
+And in your own editing: vary paragraph length, keep a short sentence in one or two places, add a personal experience of your own, and write a clear opinion somewhere. Readers remember a point of view; they forget a summary of everybody else's.
 
-## चरण 5 — तथ्य सत्यापित कीजिए
+## Step 5 — Verify the facts
 
-AI संख्याएं, तिथियां, कानून की धारा और आंकड़े आत्मविश्वास से गलत लिख देता है। नियम सरल है: **कोई भी संख्या या दावा जो आप खुद सत्यापित नहीं कर सकते, हटा दीजिए।**
+AI writes numbers, dates, sections of law and statistics wrongly, with full confidence. The rule is simple: **remove any number or claim you cannot verify yourself.**
 
-ख़ासकर ध्यान दीजिए:
-- सरकारी योजना की राशियां और समय-सीमाएं
-- कर दरें और सीमाएं
-- ऐतिहासिक तिथियां
-- "Studies show that..." — AI अक्सर अध्ययन का आविष्कार कर देता है
+Pay special attention to:
 
-## सोशल मीडिया के लिए अलग दृष्टिकोण
+- Government scheme amounts and deadlines
+- Tax rates and limits
+- Historical dates
+- "Studies show that..." — AI often invents the study
 
-दीर्घ-रूप और सोशल मीडिया बिल्कुल अलग कौशल है। सोशल पर पहली पंक्ति ही सब कुछ है।
+Your name goes on the article, not the model's. A reader who catches one invented figure will doubt everything else you publish.
 
-**अच्छा प्रॉम्प्ट:**
-> "इस ब्लॉग पोस्ट [चिपकाएं] से 5 LinkedIn पोस्ट बनाओ। हर पोस्ट का पहला वाक्य स्क्रॉल रोकने वाला हो। 120 शब्द से कम। कोई हैशटैग स्पैम नहीं — 3 तक। हर पोस्ट में एक ठोस अंतर्दृष्टि हो, प्रचारात्मक लहजा बिल्कुल नहीं।"
+## A different approach for social media
 
-Instagram/WhatsApp के लिए Hinglish बेहतर चलता है: "Roman लिपि में Hinglish, जैसे लोग WhatsApp पर लिखते हैं।"
+Long-form and social media are completely different skills. On social media, the first line is everything.
 
-## ईमेल के लिए
+**A good prompt:**
+> "Make 5 LinkedIn posts from this blog post [paste]. The first sentence of every post should stop the scroll. Under 120 words. No hashtag spam — up to 3. Every post should carry one concrete insight, with no promotional tone at all."
 
-ईमेल में AI की सबसे बड़ी मदद संरचना और लहजे में है।
+For Instagram/WhatsApp, Hinglish works better: "Hinglish in Roman script, the way people write on WhatsApp." Match the language of the platform instead of forcing formal English where your audience chats informally.
 
-**कोल्ड ईमेल:**
-> "150 शब्दों का ईमेल लिखो। पहला अनुच्छेद उनके बारे में हो, मेरे बारे में नहीं। एक विशिष्ट मूल्य प्रस्ताव। एक स्पष्ट, छोटा अनुरोध। कोई 'I hope this email finds you well' नहीं।"
+## For email
 
-**कठिन ईमेल (शिकायत, अस्वीकृति, फ़ॉलो-अप):**
-> "यह स्थिति है [विवरण]। एक पेशेवर ईमेल लिखो जो दृढ़ हो लेकिन रिश्ता न बिगाड़े। दो संस्करण दो — एक थोड़ा नरम, एक थोड़ा सीधा।"
+AI's biggest help with email is structure and tone.
 
-दो संस्करण मांगना एक कम इस्तेमाल की जाने वाली तरकीब है। आप दोनों पढ़कर बीच का चुन सकते हैं।
+**Cold email:**
+> "Write a 150-word email. The first paragraph should be about them, not about me. One specific value proposition. One clear, small request. No 'I hope this email finds you well'."
 
-## SEO के साथ संतुलन
+**Difficult email (complaint, rejection, follow-up):**
+> "This is the situation [details]. Write a professional email that is firm but does not damage the relationship. Give two versions — one slightly softer, one slightly more direct."
 
-AI से SEO कंटेंट बनवाना आसान है, लेकिन कीवर्ड भरना अब काम नहीं करता — Google का "helpful content" ढांचा मूल, प्रत्यक्ष मूल्य देखता है।
+Asking for two versions is an underused trick. You can read both and choose something in between, which is usually where the right tone lives.
 
-व्यावहारिक नियम: **पहले इंसान के लिए लिखिए, फिर एक बार कीवर्ड जांचिए।** प्रॉम्प्ट: "इस लेख में मुख्य कीवर्ड [X] स्वाभाविक रूप से 4-5 बार आता है क्या? यदि ज़बरदस्ती लग रहा हो तो बताओ कहां।"
+## Balancing SEO
 
-और E-E-A-T याद रखिए — Experience, Expertise, Authoritativeness, Trust. AI आपको विशेषज्ञता नहीं दे सकता; वह सिर्फ़ आपकी विशेषज्ञता को ठीक से प्रस्तुत कर सकता है। इसलिए हर लेख में कुछ ऐसा होना चाहिए जो सिर्फ़ आप जानते हैं।
+Getting SEO content made by AI is easy, but keyword stuffing no longer works — Google's "helpful content" framework looks for original, first-hand value.
 
-## एक अंतिम संपादन चेकलिस्ट
+A practical rule: **write for the human first, then check keywords once.** Prompt: "Does the main keyword [X] appear naturally 4-5 times in this article? If it feels forced anywhere, tell me where."
 
-1. पहली पंक्ति दिलचस्प है? (यदि नहीं, पूरा लेख नहीं पढ़ा जाएगा)
-2. हर अनुभाग में कम से कम एक ठोस विवरण या उदाहरण है?
-3. कोई भी वाक्य ऐसा है जो आप बोलकर नहीं कहेंगे? उसे बदलिए।
-4. सारी संख्याएं सत्यापित हो गईं?
-5. क्या इसमें आपकी कोई असली राय है?
-6. क्या पढ़ने वाला कुछ **कर** सकता है इसे पढ़कर?
-7. 10% और छोटा कर सकते हैं?
+And remember E-E-A-T — Experience, Expertise, Authoritativeness, Trust. AI cannot give you expertise; it can only present your expertise properly. So every article should contain something that only you know: a result you saw, a mistake you made, a customer you actually served.
 
-## पारदर्शिता
+## A final editing checklist
 
-यदि आपका कंटेंट पेशेवर या संपादकीय है, तो AI का उपयोग बताना आजकल अच्छी प्रथा मानी जाती है — बिल्कुल वैसे जैसे Bharat AI Sathi अपनी AI Usage Policy और Editorial Policy में करता है। पढ़ने वाले इसे बुरा नहीं मानते; वे छिपाने पर बुरा मानते हैं।`,
+1. Is the first line interesting? (If not, the whole article will not be read)
+2. Does every section have at least one concrete detail or example?
+3. Is there any sentence you would not say out loud? Change it.
+4. Have all the numbers been verified?
+5. Does it contain a real opinion of yours?
+6. Can the reader **do** something after reading it?
+7. Can you make it 10% shorter still?
+
+## Transparency
+
+If your content is professional or editorial, declaring AI use is now considered good practice — exactly as Bharat AI Sathi does in its AI Usage Policy and Editorial Policy. Readers do not mind the use; they mind the hiding. Honesty about the process, combined with genuine human editing, is what separates a publication people trust from a content farm they learn to ignore.`,
   ),
 
   G(
-    "वॉयस असिस्टेंट और स्पीच-टू-टेक्स्ट: एक व्यावहारिक डिक्टेशन गाइड",
-    "Hindi और English में आवाज़ से नोट्स और संदेश कैसे बोलकर लिखें, एक सामान्य Android फ़ोन पर सटीकता के सुझावों सहित।",
+    "Voice Assistants and Speech-to-Text: A Practical Dictation Guide",
+    "How to dictate notes and messages by voice in Hindi and English, with accuracy tips for an ordinary Android phone.",
     "Technology",
     "2026-07-14",
     9,
-    `टाइपिंग सबके लिए आसान नहीं है — ख़ासकर देवनागरी में। वॉयस इनपुट इसी अंतर को भरता है। आज Hindi वाक् पहचान इतनी बेहतर हो चुकी है कि रोज़ के काम के लिए वह व्यावहारिक है, यदि आप उसकी सीमाएं जानते हों।
+    `Typing is not easy for everyone — especially in Devanagari. Voice input fills that gap. Hindi speech recognition has now improved enough to be practical for everyday work, if you know its limits. For millions of people who speak fluently but type slowly, dictation is not a novelty feature; it is the fastest keyboard they own. This guide explains where voice beats typing, where it does not, how to raise accuracy on an ordinary phone, and how to turn a raw transcript into useful notes without losing control of your privacy.
 
-## कहां वॉयस टाइपिंग से बेहतर है
+## Where voice is better than typing
 
-**लंबा पहला मसौदा।** बोलना टाइपिंग से 3 गुना तेज़ है। लेख, ईमेल या रिपोर्ट का कच्चा मसौदा बोलकर बनाइए, फिर संपादित कीजिए।
+**A long first draft.** Speaking is 3 times faster than typing. Dictate the rough draft of an article, email or report, then edit it. Editing text on screen is much easier than composing it letter by letter on a small keyboard.
 
-**चलते-फिरते नोट्स।** विचार आया, फ़ोन निकाला, बोल दिया। बाद में व्यवस्थित कर लीजिए।
+**Notes on the move.** An idea strikes, you take out your phone, you say it. Organise it later. The best note-taking system is the one that captures the thought before it evaporates.
 
-**बैठकें और साक्षात्कार।** लिप्यंतरित करके सारांश बनवाना — यह सबसे उच्च-मूल्य वाला उपयोग है।
+**Meetings and interviews.** Transcribing and then summarising is the highest-value use of all, because the alternative — writing minutes from memory — loses decisions and deadlines.
 
-**उन लोगों के लिए जो टाइपिंग में सहज नहीं।** बुज़ुर्ग, या वे लोग जिनकी भाषा की कीबोर्ड व्यवस्था उन्हें नहीं आती।
+**For people who are not comfortable typing.** Elderly users, or people who never learned the keyboard layout of their own language.
 
-## कहां वॉयस ठीक नहीं है
+## Where voice is not suitable
 
-- कोड लिखना
-- संख्या-प्रधान डेटा प्रविष्टि
-- सार्वजनिक जगह पर गोपनीय बात
-- ऐसा पाठ जिसमें सटीक वर्तनी महत्वपूर्ण है (नाम, खाता नंबर)
+- Writing code
+- Number-heavy data entry
+- Confidential matters in a public place
+- Text where exact spelling matters (names, account numbers)
 
-## Hindi डिक्टेशन की सटीकता कैसे बढ़ाएं
+Knowing these limits saves frustration. Dictation is a drafting tool, not a replacement for careful checking where precision is the whole point.
 
-**1. वातावरण सबसे अधिक मायने रखता है।** पंखा, AC, यातायात और TV सटीकता को 20-30% तक गिरा देते हैं। एक बंद कमरा या हेडसेट माइक बहुत अंतर डालता है।
+## How to improve Hindi dictation accuracy
 
-**2. माइक के पास रहिए, लेकिन बिल्कुल सामने नहीं।** 15-20 cm की दूरी, थोड़ा किनारे से — इससे सांस की आवाज़ें नहीं आतीं।
+**1. The environment matters most.** A fan, AC, traffic and TV can drop accuracy by 20-30%. A closed room or a headset microphone makes a huge difference.
 
-**3. सामान्य गति पर बोलिए।** लोग धीरे बोलने की कोशिश करते हैं, जिससे वास्तव में सटीकता गिरती है। स्वाभाविक लय सबसे अच्छा काम करती है।
+**2. Stay close to the mic, but not directly in front of it.** A distance of 15-20 cm, slightly to the side — this keeps breath sounds out of the recording.
 
-**4. विराम चिह्न बोलना सीखिए।** "comma", "full stop", "नया अनुच्छेद" — ज़्यादातर सिस्टम इन्हें समझते हैं। यह संपादन का आधा काम बचा देता है।
+**3. Speak at a normal speed.** People try to speak slowly, which actually reduces accuracy. A natural rhythm works best, because the model was trained on natural speech.
 
-**5. विशेष नाम पहले लिख लीजिए।** नाम, गांव, कंपनी — इन्हें डिक्टेशन के बाद स्वयं ठीक कीजिए। यह सबसे आम त्रुटि क्षेत्र है।
+**4. Learn to speak punctuation.** "comma", "full stop", "new paragraph" — most systems understand these. This saves half the editing work.
 
-**6. एक बार में 2-3 मिनट।** लंबी रिकॉर्डिंग में त्रुटि बढ़ती जाती है और सुधार मुश्किल हो जाता है।
+**5. Write special names down first.** Names, villages, companies — correct these yourself after dictation. This is the most common error area, because rare names sound like common words.
 
-**7. कोड-मिक्सिंग लगातार रखिए।** यदि आप Hinglish बोल रहे हैं तो पूरे सत्र में वही रखिए — बीच-बीच में शुद्ध Hindi और English बदलना मॉडल को भ्रमित करता है।
+**6. Two to three minutes at a time.** In long recordings errors keep accumulating and correction becomes difficult. Short chunks let you fix mistakes while you still remember what you said.
 
-## लिप्यंतरण से सारांश तक — एक कार्यप्रवाह
+**7. Keep code-mixing consistent.** If you are speaking Hinglish, keep it that way for the whole session — switching between pure Hindi and English in between confuses the model.
 
-यह कार्यप्रवाह बैठकों, व्याख्यानों और साक्षात्कारों तीनों के लिए काम करता है।
+## From transcript to summary — a workflow
 
-**चरण 1 — रिकॉर्ड कीजिए।** फ़ोन का वॉयस रिकॉर्डर पर्याप्त है। यदि बैठक ऑनलाइन है तो प्लेटफ़ॉर्म की रिकॉर्डिंग इस्तेमाल कीजिए (सहमति लेकर)।
+This workflow works for meetings, lectures and interviews alike.
 
-**चरण 2 — लिप्यंतरित कीजिए।** ऑडियो फ़ाइल को स्पीच-टू-टेक्स्ट टूल में डालिए। Hindi, English और Hinglish तीनों में आधुनिक मॉडल ठीक काम करते हैं।
+**Step 1 — Record.** Your phone's voice recorder is enough. If the meeting is online, use the platform's recording, with consent.
 
-**चरण 3 — साफ़ कीजिए।** लिप्यंतरण में "उम्म", दोहराव और अधूरी शुरुआतें होती हैं। प्रॉम्प्ट: "इस लिप्यंतरण को साफ़ करो — भराव शब्द हटाओ, लेकिन किसी का अर्थ मत बदलो।"
+**Step 2 — Transcribe.** Put the audio file into a speech-to-text tool. Modern models work reasonably well in Hindi, English and Hinglish.
 
-**चरण 4 — संरचना निकालिए।** यही असली मूल्य है:
+**Step 3 — Clean it up.** A transcript contains "umm", repetitions and false starts. Prompt: "Clean up this transcript — remove filler words, but do not change anyone's meaning."
 
-> "इस बैठक लिप्यंतरण से यह निकालो: (1) 5-बिंदु सारांश, (2) लिए गए निर्णय, (3) कार्रवाई बिंदु — किस पर, क्या, कब तक, (4) वे सवाल जो अनसुलझे रह गए।"
+**Step 4 — Extract the structure.** This is where the real value is:
 
-**चरण 5 — सत्यापित कीजिए।** कार्रवाई बिंदु और तिथियां हमेशा खुद जांचिए। यहां गलती महंगी पड़ती है।
+> "Extract this from the meeting transcript: (1) a 5-point summary, (2) decisions taken, (3) action points — who, what, by when, (4) questions that remained unresolved."
 
-Bharat AI Sathi का Meeting Notes टूल ठीक यही प्रक्रिया चलाता है — ऑडियो अपलोड या लाइव डिक्टेशन से लिप्यंतरण, फिर संरचित सारांश, कार्रवाई बिंदु और निर्णय।
+**Step 5 — Verify.** Always check action points and dates yourself. A mistake here is expensive, because people act on the summary, not on the recording.
 
-## वॉयस असिस्टेंट बनाम डिक्टेशन
+Bharat AI Sathi's Meeting Notes tool runs exactly this process — transcription from an audio upload or live dictation, then a structured summary, action points and decisions.
 
-दो अलग चीज़ें हैं:
+## Voice assistant versus dictation
 
-**डिक्टेशन** — आप बोलते हैं, वह पाठ बनाता है। एक-तरफ़ा।
+These are two different things:
 
-**वॉयस असिस्टेंट** — आप सवाल पूछते हैं, वह उत्तर बोलकर देता है। दो-तरफ़ा बातचीत।
+**Dictation** — you speak, it makes text. One-way.
 
-वॉयस असिस्टेंट ख़ासकर तब उपयोगी है जब आपके हाथ व्यस्त हों — गाड़ी चलाते समय, खाना बनाते समय, या किसी काम के बीच में।
+**Voice assistant** — you ask a question, it speaks the answer. A two-way conversation.
 
-इसकी सीमा यह है कि लंबा उत्तर सुनना पढ़ने से धीमा है। इसलिए अच्छा वॉयस असिस्टेंट छोटे उत्तर देता है। प्रॉम्प्ट में बता दीजिए: "उत्तर दो पंक्ति में दो।"
+A voice assistant is especially useful when your hands are busy — while driving, cooking, or in the middle of a task. Its limit is that listening to a long answer is slower than reading one. So a good voice assistant gives short answers. Say so in your prompt: "Answer in two lines."
 
-## गोपनीयता — यह ज़रूर सोचिए
+## Privacy — think about this properly
 
-वॉयस डेटा सामान्य पाठ से अधिक संवेदनशील है, क्योंकि:
+Voice data is more sensitive than ordinary text, because:
 
-- उसमें आपकी आवाज़ होती है, जो आज क्लोन की जा सकती है
-- पृष्ठभूमि में दूसरे लोग बोल सकते हैं, जिनकी सहमति नहीं है
-- बैठक रिकॉर्डिंग में गोपनीय व्यावसायिक जानकारी होती है
+- It contains your voice, which can now be cloned
+- Other people may be speaking in the background, without their consent
+- Meeting recordings contain confidential business information
 
-**व्यावहारिक नियम:**
+**Practical rules:**
 
-1. बैठक रिकॉर्ड करने से पहले सबको बताइए — कई जगह यह कानूनी रूप से ज़रूरी भी है
-2. बैंक विवरण, पासवर्ड और चिकित्सा जानकारी बोलकर मत लिखवाइए
-3. रिकॉर्डिंग फ़ाइलों को काम खत्म होने के बाद हटाइए
-4. डिवाइस पर ही प्रोसेसिंग वाले विकल्पों को प्राथमिकता दीजिए जहां उपलब्ध हों
-5. किसी दूसरे व्यक्ति का साक्षात्कार लिप्यंतरित करने से पहले उनकी अनुमति लीजिए
+1. Tell everyone before recording a meeting — in many places this is also a legal requirement
+2. Do not dictate bank details, passwords or medical information
+3. Delete recording files after the work is done
+4. Prefer on-device processing options where available
+5. Take permission before transcribing someone else's interview
 
-## सुगम्यता का पहलू
+## The accessibility angle
 
-वॉयस तकनीक का सबसे बड़ा असर उन लोगों पर है जिनके लिए टाइपिंग मुश्किल है — गति संबंधी दिव्यांगता, कम रोशनी, या कम साक्षरता। भारत में यह ख़ास तौर पर महत्वपूर्ण है, क्योंकि बहुत से लोग बोल तो धाराप्रवाह सकते हैं लेकिन अपनी भाषा में टाइप नहीं कर पाते।
+The biggest impact of voice technology is on people for whom typing is difficult — motor disability, low vision, or low literacy. This matters especially in India, because many people can speak fluently but cannot type in their own language. For them, a microphone button is not a convenience; it is the difference between participating and being locked out.
 
-यदि आप कोई उत्पाद या सेवा बना रहे हैं, तो वॉयस इनपुट जोड़ना सिर्फ़ एक सुविधा नहीं है — वह आपके उपयोगकर्ताओं की संख्या काफी बढ़ा सकता है।
+If you are building a product or service, adding voice input is not just a feature — it can considerably increase your number of users.
 
-## शुरू कैसे करें
+## How to get started
 
-आज ही एक छोटा प्रयोग कीजिए: अपने अगले ईमेल को टाइप करने के बजाय बोलकर बनाइए, फिर 2 मिनट संपादित कीजिए। ज़्यादातर लोग पाते हैं कि कुल समय आधा हो गया — और मसौदा अधिक स्वाभाविक लगता है, क्योंकि हम बोलते समय अधिक सीधे होते हैं।`,
+Try a small experiment today: dictate your next email instead of typing it, then edit for 2 minutes. Most people find the total time has halved — and the draft sounds more natural, because we are more direct when we speak than when we type. Start with low-stakes messages, learn how the system hears your voice and your names, and only then move on to longer documents and meetings.`,
   ),
 
   G(
-    "घर बैठे सरकारी काम: अब ऑनलाइन उपलब्ध 15 सेवाएं",
-    "पंद्रह भारतीय सरकारी सेवाएं जो आप घर से ऑनलाइन पूरी कर सकते हैं, प्रमाणपत्रों और सुधारों से लेकर भुगतान और स्थिति जांच तक।",
+    "Government Work from Home: 15 Services Now Available Online",
+    "Fifteen Indian government services you can complete online from home, from certificates and corrections to payments and status checks.",
     "Digital India",
     "2026-07-13",
     10,
-    `कुछ साल पहले हर सरकारी काम का अर्थ था लंबी लाइन, कई चक्कर, और "कल आना"। आज काफी कुछ बदल चुका है। यह गाइड उन 15 सेवाओं पर है जो सच में ऑनलाइन हो जाती हैं — और वह काम भी बताती है जो अभी भी कार्यालय जाने की मांग करते हैं।
+    `A few years ago, every piece of government work meant a long queue, several trips, and "come tomorrow". A great deal has changed since then. This guide covers 15 services that genuinely get done online — and also names the work that still demands a visit to an office. Knowing which is which saves you both money and days: you stop paying agents for tasks that are free on an official portal, and you stop wasting weeks online for the few tasks where physical presence is genuinely compulsory.
 
-## 1. जन्म और मृत्यु प्रमाणपत्र
+## 1. Birth and death certificates
 
-अब CRS (Civil Registration System) पोर्टल और ज़्यादातर नगर निगम वेबसाइटों पर ऑनलाइन आवेदन होता है। नए जन्म के लिए अस्पताल खुद पंजीकरण कर देता है; आपको सिर्फ़ प्रमाणपत्र डाउनलोड करना होता है।
+Applications are now made online on the CRS (Civil Registration System) portal and most municipal corporation websites. For a new birth, the hospital registers it itself; you only have to download the certificate.
 
-पुराने रिकॉर्ड (जैसे 1990 का जन्म) के लिए अक्सर कार्यालय जाना पड़ता है, क्योंकि डिजिटलीकरण सब जगह पूरा नहीं हुआ।
+For old records (such as a birth in 1990) an office visit is often still needed, because digitisation is not complete everywhere.
 
-## 2. आय, जाति और निवास प्रमाणपत्र
+## 2. Income, caste and residence certificates
 
-हर राज्य का अपना e-District पोर्टल है — जैसे UP का e-Sathi, महाराष्ट्र का Aaple Sarkar, दिल्ली का e-District. आवेदन ऑनलाइन, दस्तावेज़ अपलोड, और प्रमाणपत्र डिजिटल हस्ताक्षरित PDF में।
+Every state has its own e-District portal — such as UP's e-Sathi, Maharashtra's Aaple Sarkar, and Delhi's e-District. You apply online, upload documents, and the certificate arrives as a digitally signed PDF.
 
-प्रक्रिया में 7-21 दिन लगते हैं। तहसीलदार स्तर पर भौतिक सत्यापन हो सकता है।
+The process takes 7-21 days. Physical verification at the tehsildar level may still happen, so give a mobile number that stays switched on.
 
-## 3. राशन कार्ड
+## 3. Ration card
 
-नया कार्ड, सदस्य जोड़ना/हटाना, और पता बदलना — ज़्यादातर राज्यों में ऑनलाइन। राष्ट्रीय खाद्य सुरक्षा पोर्टल से आप अपने कार्ड की स्थिति, हकदारी और निकटतम FPS दुकान भी देख सकते हैं।
+A new card, adding or removing members, and changing the address are online in most states. From the National Food Security Portal you can also see your card status, your entitlement and the nearest FPS shop.
 
-**One Nation One Ration Card** के तहत अब आप किसी भी राज्य में अपना राशन ले सकते हैं — बस Aadhaar बायोमेट्रिक प्रमाणीकरण चाहिए।
+Under **One Nation One Ration Card** you can now take your ration in any state — all you need is Aadhaar biometric authentication. This matters most for migrant workers whose families live in a different state from their workplace.
 
-## 4. ड्राइविंग लाइसेंस नवीनीकरण
+## 4. Driving licence renewal
 
-परिवहन सारथी पोर्टल ("sarathi.parivahan.gov.in") पर नवीनीकरण ऑनलाइन होता है। 40 साल से ऊपर वालों को चिकित्सा प्रमाणपत्र (Form 1A) अपलोड करना पड़ता है।
+Renewal happens online on the Parivahan Sarathi portal ("sarathi.parivahan.gov.in"). Those above 40 years of age have to upload a medical certificate (Form 1A).
 
-नया लाइसेंस लेने के लिए शिक्षार्थी परीक्षा अब कई राज्यों में घर से ऑनलाइन हो गई है, लेकिन ड्राइविंग परीक्षण के लिए RTO जाना ही पड़ता है।
+For a new licence, the learner's test has now gone online from home in many states, but you still have to go to the RTO for the driving test itself.
 
-## 5. वाहन RC — हस्तांतरण, पता बदलना, डुप्लिकेट
+## 5. Vehicle RC — transfer, address change, duplicate
 
-परिवहन पोर्टल पर। स्वामित्व हस्तांतरण में दोनों पक्षों की Aadhaar OTP सहमति चाहिए। हाइपोथेकेशन हटाना (ऋण चुकाने के बाद) भी ऑनलाइन हो जाता है — बैंक से NOC लेकर।
+On the Parivahan portal. Ownership transfer needs Aadhaar OTP consent from both parties. Removing hypothecation (after repaying the loan) also happens online, with an NOC from the bank.
 
-## 6. संपत्ति पंजीकरण के दस्तावेज़ देखना
+## 6. Viewing property registration documents
 
-हर राज्य का अपना पंजीकरण विभाग पोर्टल है। आप देख सकते हैं: भार प्रमाणपत्र, बाज़ार मूल्य, और पंजीकृत विलेख की प्रति। पंजीकरण खुद अभी भी उप-पंजीयक कार्यालय में होता है (बायोमेट्रिक सहित), लेकिन अपॉइंटमेंट और स्टाम्प ड्यूटी भुगतान ऑनलाइन।
+Every state has its own registration department portal. You can view the encumbrance certificate, market value, and a copy of the registered deed. Registration itself still happens at the sub-registrar's office, with biometrics, but the appointment and stamp duty payment are online. Checking the encumbrance certificate before buying a property can reveal loans or disputes that a seller may not mention.
 
-## 7. पेंशन — जीवन प्रमाण
+## 7. Pension — Jeevan Pramaan
 
-सबसे बड़ा बदलाव पेंशनभोगियों के लिए आया है। **Digital Life Certificate (Jeevan Pramaan)** अब घर से बन जाता है — स्मार्टफ़ोन के चेहरा प्रमाणीकरण से। पहले हर साल बैंक या कोषागार जाना पड़ता था।
+The biggest change has come for pensioners. The **Digital Life Certificate (Jeevan Pramaan)** can now be made from home, through smartphone face authentication. Earlier, a trip to the bank or treasury was needed every year.
 
-ऐप डाउनलोड कीजिए, Aadhaar और PPO नंबर डालिए, चेहरा स्कैन कीजिए — हो गया।
+Download the app, enter your Aadhaar and PPO number, scan your face — done. For an elderly pensioner in a village, this single change removes the hardest journey of the year.
 
-## 8. EPF निकासी और हस्तांतरण
+## 8. EPF withdrawal and transfer
 
-EPFO का एकीकृत पोर्टल। UAN सक्रिय होने के बाद: पासबुक देखना, KYC अपडेट, ऑनलाइन दावा (Form 19, 10C, 31), और नौकरी बदलने पर हस्तांतरण — सब ऑनलाइन। दावा अक्सर 7-20 दिन में निपटता है।
+EPFO's unified portal. Once your UAN is active: viewing the passbook, KYC update, online claims (Form 19, 10C, 31), and transfer when you change jobs — all online. A claim is often settled in 7-20 days.
 
-ज़रूरी: UAN पर Aadhaar, PAN और बैंक खाता सत्यापित होने चाहिए, और नियोक्ता ने DOJ/DOE अपडेट किया हो।
+Essential: Aadhaar, PAN and bank account must be verified on the UAN, and the employer must have updated DOJ/DOE. Most rejected claims fail on one of these small mismatches, so check them before filing rather than after rejection.
 
-## 9. आयकर रिटर्न और रिफ़ंड
+## 9. Income tax return and refund
 
-"incometax.gov.in" पर ITR दाखिल करना, ई-सत्यापन और रिफ़ंड ट्रैकिंग। सरल वेतनभोगी मामलों में पहले से भरा डेटा आ जाता है — आपको सिर्फ़ सत्यापित करना होता है।
+Filing ITR, e-verification and refund tracking on "incometax.gov.in". In simple salaried cases, pre-filled data arrives — you only have to verify it. Even then, check the figures carefully before submitting, because pre-filled does not always mean complete.
 
-## 10. पासपोर्ट अपॉइंटमेंट और पुनः जारी करना
+## 10. Passport appointment and reissue
 
-आवेदन और भुगतान ऑनलाइन; बायोमेट्रिक के लिए एक PSK यात्रा ज़रूरी है। कुछ पुनः जारी करने के मामलों में पुलिस सत्यापन भी छूट जाता है।
+Application and payment are online; one PSK visit is necessary for biometrics. In some reissue cases, police verification is also waived. Book the appointment only on the official Passport Seva website — lookalike sites charge extra for the same slot.
 
-## 11. मतदाता पहचान पत्र (EPIC) सेवाएं
+## 11. Voter ID card (EPIC) services
 
-NVSP / Voter Helpline ऐप पर: नया पंजीकरण (Form 6), पता बदलना (Form 8), नाम सुधार, और e-EPIC डाउनलोड। बूथ और BLO की जानकारी भी मिलती है।
+On NVSP / the Voter Helpline app: new registration (Form 6), address change (Form 8), name correction, and e-EPIC download. Booth and BLO information is also available, which helps you confirm where you actually have to vote.
 
-## 12. अदालत मामले की स्थिति
+## 12. Court case status
 
-eCourts पोर्टल और ऐप पर मामला नंबर, पक्ष का नाम या अधिवक्ता के नाम से स्थिति देख सकते हैं — जिला अदालतों से लेकर उच्च न्यायालय तक। वाद सूची और अगली सुनवाई तिथि भी।
+On the eCourts portal and app, you can check status by case number, party name or advocate name — from district courts to the High Court. Cause lists and the next hearing date are also shown, so you no longer depend on anyone's phone call to know whether your case is listed.
 
-## 13. पुलिस सेवाएं
+## 13. Police services
 
-ज़्यादातर राज्यों में ऑनलाइन: FIR स्थिति, खोई वस्तु रिपोर्ट (खोए हुए दस्तावेज़ के लिए), किरायेदार सत्यापन, और चरित्र प्रमाणपत्र आवेदन। ध्यान दें: **संज्ञेय अपराध की FIR के लिए अक्सर पुलिस स्टेशन जाना ही पड़ता है**; ऑनलाइन सिर्फ़ खोई-रिपोर्ट और असंज्ञेय शिकायत होती है।
+Online in most states: FIR status, lost item report (for lost documents), tenant verification, and character certificate applications. Note: **for an FIR in a cognizable offence you usually still have to go to the police station**; online covers only lost reports and non-cognizable complaints.
 
-## 14. बिजली, पानी और संपत्ति कर
+## 14. Electricity, water and property tax
 
-हर राज्य उपयोगिता का पोर्टल, साथ ही Bharat BillPay एग्रीगेटर। नया कनेक्शन आवेदन भी अब कई जगह ऑनलाइन है। संपत्ति कर नगर निगम के पोर्टल पर — कई जगह जल्दी भुगतान पर छूट मिलती है।
+Every state utility has a portal, along with Bharat BillPay aggregators. New connection applications are also online in many places now. Property tax is paid on the municipal corporation portal — many places give a discount for early payment, which is worth taking if your bill is large.
 
-## 15. छात्रवृत्ति और कौशल कार्यक्रम
+## 15. Scholarships and skill programmes
 
-National Scholarship Portal और राज्य पोर्टलों पर। Skill India और PMKVY पाठ्यक्रमों का पंजीकरण भी ऑनलाइन।
+On the National Scholarship Portal and state portals. Registration for Skill India and PMKVY courses is also online. Apply well before the deadline, because scholarship portals slow down heavily in the final week.
 
-## वह काम जो अभी भी कार्यालय जाने की मांग करते हैं
+## Work that still demands an office visit
 
-यथार्थवादी रहना ज़रूरी है। इन मामलों में आपको शारीरिक रूप से जाना ही होगा:
+It is important to stay realistic. In these cases you will have to go in person:
 
-- Aadhaar में मोबाइल नंबर या बायोमेट्रिक अपडेट
-- संपत्ति पंजीकरण का अंतिम निष्पादन
-- ड्राइविंग परीक्षण
-- पासपोर्ट बायोमेट्रिक
-- विवाह पंजीकरण (दोनों पक्षों की उपस्थिति)
-- अदालत में उपस्थिति
-- संज्ञेय FIR
+- Updating the mobile number or biometrics in Aadhaar
+- Final execution of property registration
+- The driving test
+- Passport biometrics
+- Marriage registration (both parties present)
+- Appearance in court
+- A cognizable FIR
 
-## एक समझदार दृष्टिकोण
+## A sensible approach
 
-**पहले आधिकारिक पोर्टल खोजिए, Google के विज्ञापन परिणाम नहीं।** खोज परिणामों में सबसे ऊपर अक्सर सशुल्क, फ़र्ज़ी साइटें होती हैं जो ₹500 "सेवा शुल्क" लेती हैं उस काम के लिए जो मुफ़्त है। आधिकारिक साइटें ".gov.in" या ".nic.in" पर होती हैं।
+**Find the official portal first, not Google's advertisement results.** At the top of search results there are often paid, fake sites that charge a ₹500 "service fee" for work that is free. Official sites are on ".gov.in" or ".nic.in".
 
-**CSC (Common Service Centre) एक वैध विकल्प है** यदि आपके पास इंटरनेट या डिवाइस नहीं है। उनके शुल्क सरकार द्वारा अधिसूचित होते हैं और प्रदर्शित होने चाहिए। रसीद ज़रूर लीजिए।
+**A CSC (Common Service Centre) is a valid option** if you do not have internet or a device. Their charges are notified by the government and must be displayed. Always take a receipt.
 
-**हर आवेदन का रिकॉर्ड रखिए।** एक फ़ोल्डर बनाइए — भौतिक और डिजिटल दोनों — जिसमें हर आवेदन का नंबर, तिथि और रसीद हो। यह फ़ॉलो-अप के समय सबसे अधिक काम आता है।
+**Keep a record of every application.** Make a folder — physical and digital — containing every application number, date and receipt. This is most useful at follow-up time, when the first question is always for the application number.
 
-**शिकायत प्रणाली इस्तेमाल कीजिए।** यदि कोई आवेदन 30 दिन से अधिक अटका है, तो CPGRAMS ("pgportal.gov.in") या राज्य शिकायत पोर्टल पर शिकायत दर्ज कीजिए। यह सच में काम करता है — हर शिकायत ट्रैक होती है और नोडल अधिकारी को उत्तर देना पड़ता है।
+**Use the grievance system.** If an application is stuck for more than 30 days, file a complaint on CPGRAMS ("pgportal.gov.in") or the state grievance portal. This genuinely works — every complaint is tracked and the nodal officer has to reply.
 
-Bharat AI Sathi के Government अनुभाग में 270+ सेवाओं के लिए पात्रता, दस्तावेज़ और आधिकारिक लिंक एक जगह मिल जाते हैं — लेकिन आवेदन हमेशा आधिकारिक सरकारी पोर्टल पर ही कीजिए। हम एक स्वतंत्र मार्गदर्शन मंच हैं, सरकारी वेबसाइट नहीं।`,
+In Bharat AI Sathi's Government section you will find eligibility, documents and official links for 270+ services in one place — but always apply on the official government portal. We are an independent guidance platform, not a government website.`,
   ),
 
   G(
-    "AI चैटबॉट से बेहतर जवाब कैसे निकालें: प्रॉम्प्टिंग की पूरी गाइड",
-    "स्पष्ट प्रॉम्प्ट संदर्भ, उदाहरणों और बाधाओं सहित कैसे लिखें ताकि AI चैटबॉट उपयोगी, जांचने योग्य उत्तर दे।",
+    "How to Get Better Answers from AI Chatbots: A Complete Prompting Guide",
+    "How to write clear prompts with context, examples and constraints so AI chatbots give useful, checkable answers.",
     "Artificial Intelligence",
     "2026-07-11",
     11,
-    `दो लोग एक ही AI से एक ही काम करवाते हैं, और एक को शानदार उत्तर मिलता है जबकि दूसरे को बेकार। अंतर मॉडल में नहीं है — अंतर सवाल में है।
+    `Two people get the same AI to do the same task, and one receives a brilliant answer while the other gets a useless one. The difference is not in the model — the difference is in the question. Prompting sounds like a technical skill, but at its core it is simply clear communication: telling a very fast, very literal assistant exactly what you want, what it is for, and what a good result looks like. This guide covers the techniques that genuinely change the result.
 
-यह गाइड उन तकनीकों पर है जो सच में परिणाम बदलती हैं।
+## First: what AI is and what it is not
 
-## सबसे पहले: AI क्या है और क्या नहीं
+AI is a prediction machine that guesses the next word based on the data it was trained on. This means three practical things:
 
-AI एक भविष्यवाणी मशीन है जो अगला शब्द अनुमानित करता है, उस डेटा के आधार पर जिस पर वह प्रशिक्षित हुआ। इसका अर्थ तीन व्यावहारिक बातें हैं:
+1. **It knows nothing about you** unless you tell it.
+2. **It can be confidently wrong** — it often does not know how to say "I don't know" unless you tell it to.
+3. **It adopts the pattern of your words** — good, specific words bring a good answer.
 
-1. **वह आपके बारे में कुछ नहीं जानता** जब तक आप बताएं न।
-2. **वह आत्मविश्वास से गलत हो सकता है** — उसे "पता नहीं" बोलना अक्सर नहीं आता जब तक आप कहें न।
-3. **वह आपके शब्दों का पैटर्न अपनाता है** — अच्छे, विशिष्ट शब्द अच्छा उत्तर लाते हैं।
+Keep these three facts in mind and most prompting advice becomes obvious.
 
-## तकनीक 1 — संदर्भ दीजिए, सवाल से पहले
+## Technique 1 — Give context before the question
 
-कमज़ोर: "एक व्यवसाय योजना बनाओ।"
+Weak: "Make a business plan."
 
-बेहतर: "मैं नागपुर में एक क्लाउड किचन शुरू कर रहा हूं, बजट ₹8 लाख, लक्ष्य कार्यालय लंच भीड़। मेरा कोई रेस्तरां अनुभव नहीं है। एक 6-महीने की लॉन्च योजना बनाओ जिसमें मासिक माइलस्टोन और बजट आवंटन हो।"
+Better: "I am starting a cloud kitchen in Nagpur, budget ₹8 lakh, target the office lunch crowd. I have no restaurant experience. Make a 6-month launch plan with monthly milestones and budget allocation."
 
-दूसरे प्रॉम्प्ट में AI के पास काम करने के लिए कुछ है। सामान्य नियम: **जितना संदर्भ एक नए कर्मचारी को देते, उतना AI को दीजिए।**
+In the second prompt, AI has something to work with. A general rule: **give AI as much context as you would give a new employee.** A new employee who is told only "make a plan" will also produce something generic, for exactly the same reason.
 
-## तकनीक 2 — भूमिका सौंपिए
+## Technique 2 — Assign a role
 
-"तुम एक 15 साल के अनुभव वाले भारतीय कर सलाहकार हो" — यह पंक्ति उत्तर का लहजा, गहराई और शब्दावली बदल देती है।
+"You are an Indian tax adviser with 15 years of experience" — this line changes the tone, depth and vocabulary of the answer.
 
-लेकिन ध्यान रहे: भूमिका देने से AI विशेषज्ञ नहीं बन जाता। वह सिर्फ़ विशेषज्ञ **जैसा बोलने** लगता है। तथ्यों के सत्यापन की ज़रूरत कम नहीं होती।
+But note: assigning a role does not make AI an expert. It only starts **sounding like** an expert. The need to verify facts does not reduce at all. Treat role-play as a style setting, not a qualification.
 
-## तकनीक 3 — परिणाम का प्रारूप बताइए
+## Technique 3 — State the format of the result
 
-AI डिफ़ॉल्ट में अनुच्छेद लिखता है। यदि आपको कुछ और चाहिए तो मांगिए:
+By default AI writes paragraphs. If you want something else, ask for it:
 
-- "तालिका में दो, कॉलम: विकल्प, लागत, समय, जोखिम"
-- "सिर्फ़ बुलेट बिंदु, हर बिंदु 15 शब्द से कम"
-- "पहले एक 2-पंक्ति सारांश, फिर विवरण"
-- "JSON प्रारूप में दो"
-- "एक चेकलिस्ट बनाओ जिसे मैं प्रिंट कर सकूं"
+- "Give it in a table, columns: option, cost, time, risk"
+- "Only bullet points, each point under 15 words"
+- "First a 2-line summary, then the details"
+- "Give it in JSON format"
+- "Make a checklist that I can print"
 
-## तकनीक 4 — उदाहरण दीजिए (few-shot प्रॉम्प्टिंग)
+Format is not decoration. A table forces comparison, a checklist forces action steps, and a word limit forces the model to choose what matters most.
 
-यह सबसे कम इस्तेमाल की जाने वाली और सबसे प्रभावी तकनीक है।
+## Technique 4 — Give examples (few-shot prompting)
 
-> "मैं उत्पाद विवरण लिखवाना चाहता हूं। यह मेरी शैली है:
+This is the least used and most effective technique.
+
+> "I want product descriptions written. This is my style:
 >
-> [उदाहरण 1]
-> [उदाहरण 2]
+> [Example 1]
+> [Example 2]
 >
-> अब इसी शैली में इन 5 उत्पादों के लिए लिखो: ..."
+> Now write in this same style for these 5 products: ..."
 
-दो उदाहरण देने से परिणाम की गुणवत्ता नाटकीय रूप से बढ़ती है — किसी भी लंबे निर्देश से अधिक।
+Giving two examples raises the quality of the result dramatically — more than any long instruction. Showing beats telling, for AI just as much as for people.
 
-## तकनीक 5 — बाधाएं लगाइए
+## Technique 5 — Apply constraints
 
-बाधाएं रचनात्मकता बढ़ाती हैं, घटाती नहीं।
+Constraints increase creativity; they do not reduce it.
 
-- "सिर्फ़ 100 शब्द"
-- "कोई शब्दजाल नहीं — 10वीं कक्षा का छात्र समझ सके"
-- "सिर्फ़ वे विकल्प दो जो ₹50,000 के भीतर हों"
-- "कोई भी ऐसी बात मत लिखो जो दस्तावेज़ में नहीं है"
-- "यदि तुम्हें पता नहीं है तो बोलो 'मुझे नहीं पता'"
+- "Only 100 words"
+- "No jargon — a Class 10 student should be able to understand"
+- "Give only options within ₹50,000"
+- "Do not write anything that is not in the document"
+- "If you do not know, say 'I don't know'"
 
-अंतिम वाला मतिभ्रम काफी कम कर देता है।
+That last one reduces hallucination considerably, because it gives the model permission to admit a gap instead of filling it with a plausible invention.
 
-## तकनीक 6 — सोचने को कहिए
+## Technique 6 — Ask it to think
 
-जटिल समस्याओं में: "चरण दर चरण सोचो, फिर उत्तर दो।" या "पहले तीन अलग दृष्टिकोण सोचो, उनकी तुलना करो, फिर सबसे अच्छा चुनो।"
+For complex problems: "Think step by step, then give the answer." Or "First think of three different approaches, compare them, then choose the best."
 
-इससे AI का तर्क बेहतर होता है — और आप उसका तर्क देखकर गलती पकड़ सकते हैं।
+This improves AI's reasoning — and you can watch its reasoning and catch the mistake, instead of receiving only a final answer you cannot audit.
 
-## तकनीक 7 — दोहराइए, फिर से शुरू नहीं
+## Technique 7 — Iterate, do not start over
 
-ज़्यादातर लोग पहले उत्तर से खुश नहीं होते और नया प्रॉम्प्ट लिखकर शुरू से करते हैं। बेहतर है बातचीत जारी रखना:
+Most people are unhappy with the first answer and write a fresh prompt from the beginning. It is better to continue the conversation:
 
-- "यह थोड़ा औपचारिक है, आसान कर दो"
-- "बिंदु 3 पर और विवरण दो"
-- "अब इसे आधा कर दो"
-- "एक और अलग कोण से सोचो"
+- "This is a bit formal, make it simpler"
+- "Give more detail on point 3"
+- "Now make it half the length"
+- "Think from one more, different angle"
 
-AI को पुरानी बात याद रहती है उस बातचीत में, इसलिए हर फ़ॉलो-अप में वह बेहतर होता जाता है।
+AI remembers the earlier conversation within that chat, so with every follow-up it gets better. Starting over throws away all the context you have built.
 
-## तकनीक 8 — AI से प्रॉम्प्ट बनवाइए
+## Technique 8 — Get AI to write the prompt
 
-मेटा तरकीब: "मैं [यह काम] करवाना चाहता हूं। मुझे एक अच्छा प्रॉम्प्ट लिखकर दो जो मैं तुम्हें दूं।" अक्सर वह आपसे बेहतर प्रॉम्प्ट लिखता है, क्योंकि उसे पता है उसे क्या चाहिए।
+A meta trick: "I want to get [this task] done. Write me a good prompt that I can give you." It often writes a better prompt than you would, because it knows what it needs. Answer its clarifying questions honestly and the final prompt improves further.
 
-## तकनीक 9 — आलोचक मोड
+## Technique 9 — Critic mode
 
-अपना काम AI से समीक्षा करवाइए, लेकिन सही तरह से:
+Get your work reviewed by AI, but in the right way:
 
-कमज़ोर: "यह कैसा है?" (AI हमेशा प्रशंसा करेगा)
+Weak: "How is this?" (AI will always praise)
 
-बेहतर: "एक सख्त समीक्षक बनो। इस योजना में तीन सबसे बड़ी कमज़ोरियां बताओ और हर एक का ठोस समाधान दो। प्रशंसा मत करो।"
+Better: "Be a strict reviewer. Tell me the three biggest weaknesses in this plan and give a concrete solution for each. Do not praise."
 
-## तकनीक 10 — दो संस्करण मांगिए
+Models are trained to be agreeable, so you must explicitly switch that agreeableness off when you want honest criticism.
 
-"दो संस्करण दो — एक सुरक्षित और पारंपरिक, एक साहसिक और अलग।" आप दोनों पढ़कर तय कर सकते हैं, या दोनों का सबसे अच्छा मिला सकते हैं।
+## Technique 10 — Ask for two versions
 
-## आम गलतियां
+"Give two versions — one safe and traditional, one bold and different." You can read both and decide, or combine the best of the two. A single version hides the choices the model made on your behalf; two versions expose them.
 
-**बहुत लंबा, बिखरा हुआ प्रॉम्प्ट।** एक प्रॉम्प्ट में 5 अलग काम मत मांगिए। एक-एक करके कीजिए।
+## Common mistakes
 
-**"अच्छा" या "पेशेवर" जैसे शब्द।** ये AI को कुछ नहीं बताते। "पेशेवर" का अर्थ बताइए — "औपचारिक लहजा, कोई विस्मयादिबोधक नहीं, अन्य पुरुष में"।
+**A very long, scattered prompt.** Do not ask for 5 different tasks in one prompt. Do them one at a time.
 
-**तथ्यों पर अंधा भरोसा।** हर संख्या, तिथि, कानून की धारा और नाम सत्यापित कीजिए।
+**Words like "good" or "professional".** These tell AI nothing. Explain what "professional" means — "formal tone, no exclamation marks, in the third person".
 
-**संवेदनशील डेटा डालना।** Aadhaar, PAN, बैंक विवरण, चिकित्सा रिकॉर्ड, और कंपनी का गोपनीय डेटा AI में मत डालिए।
+**Blind trust in facts.** Verify every number, date, section of law and name.
 
-**एक ही बातचीत में बिल्कुल अलग विषय।** नया काम, नई चैट — वरना पुराना संदर्भ उत्तर को खराब करता है।
+**Putting in sensitive data.** Do not put Aadhaar, PAN, bank details, medical records, or a company's confidential data into AI.
 
-## Hindi और Hinglish में प्रॉम्प्टिंग
+**Completely different topics in one conversation.** New task, new chat — otherwise the old context spoils the answer.
 
-आधुनिक मॉडल Hinglish अच्छे से समझते हैं। लेकिन परिणाम की भाषा स्पष्ट रूप से बताइए:
+## Prompting in Hindi and Hinglish
 
-- "उत्तर Hindi में दो, देवनागरी लिपि में"
-- "Hinglish में दो, जैसे WhatsApp पर बात करते हैं"
-- "English में लिखो लेकिन उदाहरण भारतीय संदर्भ के हों"
+Modern models understand Hinglish well. But state the language of the result explicitly:
 
-और एक उपयोगी तरकीब: यदि आपको लगता है कि Hindi परिणाम की गुणवत्ता कम है, तो पहले English में बनवाइए फिर अनुवाद करवाइए। दो-चरण प्रक्रिया अक्सर बेहतर निकलती है।
+- "Answer in Hindi, in Devanagari script"
+- "Give it in Hinglish, the way people talk on WhatsApp"
+- "Write in English but keep the examples in an Indian context"
 
-## एक प्रॉम्प्ट टेम्पलेट जो हमेशा काम आता है
+And one useful trick: if you feel the quality of the Hindi result is lower, get it made in English first and then translated. The two-step process often turns out better, because the model's reasoning is strongest in English and translation preserves the structure.
 
-> **भूमिका:** तुम एक [भूमिका] हो।
-> **संदर्भ:** [स्थिति, पृष्ठभूमि, बाधाएं]
-> **कार्य:** [ठीक क्या चाहिए]
-> **प्रारूप:** [संरचना, लंबाई]
-> **नियम:** [क्या नहीं करना है]
+## A prompt template that always works
 
-इसे एक नोट में सहेज लीजिए और हर बार भर लीजिए। पांच मिनट में आप उस स्तर के उत्तर पाने लगेंगे जिसके लिए लोग "बेहतर AI" खोजते रहते हैं।
+> **Role:** You are a [role].
+> **Context:** [situation, background, constraints]
+> **Task:** [exactly what is needed]
+> **Format:** [structure, length]
+> **Rules:** [what not to do]
 
-## अंत में
+Save this in a note and fill it in every time. Within five minutes you will start getting the level of answers for which people keep searching for a "better AI".
 
-प्रॉम्प्टिंग कोई जादू नहीं है — यह स्पष्ट सोच का अभ्यास है। जब आप AI को कुछ अच्छे से समझा पाते हैं, तो इसका अर्थ है कि आपको खुद स्पष्टता आ गई है कि आपको चाहिए क्या। यही इस कौशल का सबसे बड़ा लाभ है।`,
+## In the end
+
+Prompting is not magic — it is the practice of clear thinking. When you can explain something well to AI, it means you yourself have gained clarity about what you want. That is the biggest benefit of this skill, and it transfers to every conversation, brief and meeting in your working life.`,
   ),
 ];
