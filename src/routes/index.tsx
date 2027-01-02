@@ -1,9 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { ArrowRight, Check, Sparkles, Zap, Shield, Globe, UserPlus, MousePointerClick, Download, ChevronDown, Search, Mic, FileText, Languages, Image, Briefcase, Landmark, Grid2X2, BellRing, Palette, Play, Users } from "lucide-react";
+import { ArrowRight, Check, Sparkles, Zap, Shield, Globe, UserPlus, MousePointerClick, Download, ChevronDown, Search, Mic, FileText, Languages, Image, Briefcase, Landmark, Grid2X2, BellRing, Palette, Play, Users, Facebook } from "lucide-react";
 import { SiteHeader } from "@/components/site-header";
 import { NewYearGreeting } from "@/components/new-year-greeting";
 import { SiteFooter } from "@/components/site-footer";
+import { AdsterraNativeAd } from "@/components/adsterra-ads";
 import { Button } from "@/components/ui/button";
 import { CORE_TOOLS, OFFICE_TOOLS, accentClass, type AiTool } from "@/lib/ai-tools";
 import { LATEST_ARTICLES } from "@/lib/latest-articles";
@@ -87,6 +88,7 @@ function HomePage() {
       <Hero query={query} onQuery={setQuery} />
       <WebsiteVideo />
       <ToolsGrid query={query} />
+      <AdsterraNativeAd />
       <AboutIntro />
       <Features />
       <HowItWorks />
@@ -169,18 +171,27 @@ function WebsiteVideo() {
           Government guides and free AI tools — see everything on one website in this short video.
         </p>
       </div>
-      <div className="mx-auto mt-8 w-full max-w-[340px] overflow-hidden rounded-2xl border border-border/60 bg-card/40 shadow-glow">
-        <div className="relative aspect-[9/16] w-full">
-          <iframe
-            src="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2067438110601127%2F&show_text=false&width=340"
-            title="Video about the Bharat AI Sathi website"
-            loading="lazy"
-            allowFullScreen
-            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-            referrerPolicy="strict-origin-when-cross-origin"
-            className="absolute inset-0 h-full w-full border-0"
+      <div className="mx-auto mt-8 w-full max-w-[340px]">
+        <div className="relative aspect-[9/16] w-full overflow-hidden rounded-2xl border border-border/60 bg-black shadow-glow">
+          <video
+            className="absolute inset-0 h-full w-full object-cover"
+            src="/website-explainer-video.mp4"
+            poster="/website-explainer-poster.jpg"
+            controls
+            playsInline
+            preload="metadata"
+            aria-label="Video about the Bharat AI Sathi website"
           />
         </div>
+        <Button asChild className="mt-3 w-full" size="lg" variant="outline">
+          <a
+            href="https://www.facebook.com/share/r/1HLSRYN2vF/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <Facebook className="mr-2 h-4 w-4" /> Watch on Facebook
+          </a>
+        </Button>
       </div>
     </section>
   );
