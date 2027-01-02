@@ -21,9 +21,36 @@ const WELCOME: SathiMessage = {
 
 
 function renderRich(text: string) {
-  return text.split(/(\*\*[^*]+\*\*)/g).map((part, k) =>
-    part.startsWith("**") && part.endsWith("**") ? <strong key={k}>{part.slice(2, -2)}</strong> : part.replace(/^#{1,3}\s+/gm, ""),
-  );
+  // Render the small markdown subset the agent emits: **bold**, *italic*
+  // and [label](url) links, so raw markdown never leaks into the chat.
+  const parts = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)\s]+\)|\*[^*\n]+\*)/g);
+  return parts.map((part, k) => {
+    if (part.startsWith("**") && part.endsWith("**")) {
+      return <strong key={k}>{part.slice(2, -2)}</strong>;
+    }
+    const link = part.match(/^\[([^\]]+)\]\(([^)\s]+)\)$/);
+    if (link) {
+      const [, label, href] = link;
+      const internal = href.startsWith("/");
+      if (internal || href.startsWith("https://")) {
+        return (
+          <a
+            key={k}
+            href={href}
+            className="font-medium text-primary underline underline-offset-2"
+            {...(internal ? {} : { target: "_blank", rel: "noopener noreferrer" })}
+          >
+            {label}
+          </a>
+        );
+      }
+      return label;
+    }
+    if (part.startsWith("*") && part.endsWith("*") && part.length > 2) {
+      return <em key={k}>{part.slice(1, -1)}</em>;
+    }
+    return part.replace(/^#{1,3}\s+/gm, "");
+  });
 }
 
 export function SathiAgentChat({ className }: { className?: string }) {
