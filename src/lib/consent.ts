@@ -10,6 +10,8 @@ const MAX_AGE_DAYS: Record<Choice, number> = { denied: 183, granted: 365 };
 const DAY_MS = 86_400_000;
 const CHANGE_EVENT = "consent-change";
 const CONSENT_COUNTRIES = "AT,BE,BG,HR,CY,CZ,DK,EE,FI,FR,DE,GR,HU,IE,IT,LV,LT,LU,MT,NL,PL,PT,RO,SK,SI,ES,SE,IS,LI,NO,GB,CH,RE,GP,MQ,GF,YT,MF,AX,CA".split(",");
+const REGION_CACHE_KEY = "consent_region";
+const REGION_CACHE_MAX_AGE_MS = DAY_MS;
 let consentRegion: Promise<boolean> | undefined;
 const unsaved: Partial<Record<Purpose, Choice>> = {};
 
@@ -29,24 +31,67 @@ function isConsentRequiredRegion(): Promise<boolean> {
   return (consentRegion ??= lookupConsentRegion());
 }
 
-async function lookupConsentRegion(): Promise<boolean> {
+/** Country from a /cdn-cgi/trace body, or null when it cannot be trusted. */
+export function parseTraceCountry(trace: string, hostname: string): string | null {
+  // Behind a rewrite proxy the trace answers for the proxy's connection under another host.
+  const host = trace
+    .match(/^h=(.+)$/m)?.[1]
+    ?.trim()
+    .toLowerCase()
+    .replace(/:\d+$/, "");
+  if (host !== hostname.toLowerCase()) return null;
+  const country = trace.match(/^loc=([A-Z0-9]{2})$/m)?.[1];
+  if (!country || country === "XX" || country === "T1") return null;
+  return country;
+}
+
+/** Unknown region stays fail-closed: consent is required until proven otherwise. */
+export function isConsentRequiredCountry(country: string | null): boolean {
+  return country === null || CONSENT_COUNTRIES.includes(country);
+}
+
+function cachedCountry(): string | null {
   try {
-    const res = await fetch("/cdn-cgi/trace", { signal: AbortSignal.timeout(2000) });
-    if (!res.ok) return true;
-    const trace = await res.text();
-    // Behind a rewrite proxy the trace answers for the proxy's connection under another host.
-    const host = trace
-      .match(/^h=(.+)$/m)?.[1]
-      ?.trim()
-      .toLowerCase()
-      .replace(/:\d+$/, "");
-    if (host !== location.hostname) return true;
-    const country = trace.match(/^loc=([A-Z0-9]{2})$/m)?.[1];
-    if (!country || country === "XX" || country === "T1") return true;
-    return CONSENT_COUNTRIES.includes(country);
+    const saved = JSON.parse(localStorage.getItem(REGION_CACHE_KEY) ?? "null");
+    if (typeof saved?.country !== "string" || typeof saved.at !== "number") return null;
+    if (Date.now() - saved.at >= REGION_CACHE_MAX_AGE_MS) return null;
+    return saved.country;
   } catch {
-    return true;
+    return null;
   }
+}
+
+function cacheCountry(country: string) {
+  try {
+    localStorage.setItem(REGION_CACHE_KEY, JSON.stringify({ country, at: Date.now() }));
+  } catch {
+    // Region caching is only an optimisation; the lookup result still applies.
+  }
+}
+
+async function fetchTraceCountry(timeoutMs: number): Promise<string | null> {
+  const res = await fetch("/cdn-cgi/trace", { signal: AbortSignal.timeout(timeoutMs) });
+  if (!res.ok) return null;
+  return parseTraceCountry(await res.text(), location.hostname);
+}
+
+async function lookupConsentRegion(): Promise<boolean> {
+  const cached = cachedCountry();
+  if (cached !== null) return isConsentRequiredCountry(cached);
+  // One retry with a longer timeout, so a single slow mobile fetch does not
+  // block advertising for the whole visit. Still fail-closed after both fail.
+  for (const timeoutMs of [2000, 4000]) {
+    try {
+      const country = await fetchTraceCountry(timeoutMs);
+      if (country !== null) {
+        cacheCountry(country);
+        return isConsentRequiredCountry(country);
+      }
+    } catch {
+      // Fall through to the retry, then to fail-closed below.
+    }
+  }
+  return true;
 }
 
 function storedAnswer(purpose: Purpose): { choice: Choice; stale: boolean } | null {

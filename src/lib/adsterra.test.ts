@@ -16,8 +16,8 @@ describe("Adsterra approved units", () => {
     expect(ADSTERRA_SMARTLINK_URL).toStartWith("https://");
   });
 
-  test("collapses an unfilled native slot after about five seconds", () => {
-    expect(ADSTERRA_NATIVE_COLLAPSE_MS).toBe(5000);
+  test("collapses an unfilled native slot after about fifteen seconds", () => {
+    expect(ADSTERRA_NATIVE_COLLAPSE_MS).toBe(15000);
     expect(isAdContainerFilled({ childElementCount: 0, textContent: "" })).toBe(false);
     expect(isAdContainerFilled({ childElementCount: 0, textContent: "  " })).toBe(false);
     expect(isAdContainerFilled({ childElementCount: 0, textContent: null })).toBe(false);

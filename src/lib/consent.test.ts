@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { readChoice, saveChoices } from "./consent";
+import { isConsentRequiredCountry, parseTraceCountry, readChoice, saveChoices } from "./consent";
 
 describe("advertising-only preferences", () => {
   function withBrowser(run: (signals: unknown[][]) => void) {
@@ -44,5 +44,26 @@ describe("advertising-only preferences", () => {
       assert.equal(readChoice("analytics"), "denied");
       assert.equal(readChoice("advertising"), "granted");
     });
+  });
+});
+describe("consent region detection", () => {
+  it("India and US do not require a consent banner", () => {
+    assert.equal(isConsentRequiredCountry("IN"), false);
+    assert.equal(isConsentRequiredCountry("US"), false);
+  });
+
+  it("EU, UK and Canada stay fail-closed behind consent", () => {
+    for (const country of ["DE", "FR", "GB", "CA"]) {
+      assert.equal(isConsentRequiredCountry(country), true, country);
+    }
+    assert.equal(isConsentRequiredCountry(null), true);
+  });
+
+  it("parses only a trace answering for this host", () => {
+    const trace = "fl=1\nh=www.bharataisathi.com\nloc=IN\n";
+    assert.equal(parseTraceCountry(trace, "www.bharataisathi.com"), "IN");
+    assert.equal(parseTraceCountry(trace, "other.example"), null);
+    assert.equal(parseTraceCountry("h=www.bharataisathi.com\nloc=XX\n", "www.bharataisathi.com"), null);
+    assert.equal(parseTraceCountry("h=www.bharataisathi.com\n", "www.bharataisathi.com"), null);
   });
 });
